@@ -1,5 +1,5 @@
 import 'fake-indexeddb/auto'
-import { beforeEach, expect, test } from 'vitest'
+import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { Store } from '../../src/storage/store.ts'
 
 let store: Store
@@ -8,6 +8,7 @@ beforeEach(async () => {
   store = new Store(`himatsubushi-test-${n++}`)
   await store.start({ gameId: 'sudoku', puzzleId: 'p1', formatVersion: 1, variant: '4x4-easy', initial: { a: 0 } })
 })
+afterEach(() => vi.restoreAllMocks())
 const save = (puzzleId: string, a: number, playMs: number, cleared = false) =>
   store.save('sudoku', puzzleId, { state: { a }, playMs, cleared })
 
@@ -54,4 +55,45 @@ test('ゲームごとの途中経過と記録は互いに影響しない', async
   await store.save('parking', 'q', { state: 1, playMs: 10, cleared: true })
   expect((await store.record('sudoku')).count).toBe(0)
   expect(await store.session('sudoku')).toMatchObject({ puzzleId: 'p1' })
+})
+
+test('累計の書き込みだけが失敗しても、途中経過だけがクリア済みになることはない', async () => {
+  const put = IDBObjectStore.prototype.put
+  const spy = vi.spyOn(IDBObjectStore.prototype, 'put').mockImplementation(function (this: IDBObjectStore, value, key) {
+    if (this.name === 'records') throw new Error('容量不足')
+    return put.call(this, value, key)
+  })
+  await expect(save('p1', 9, 100, true)).rejects.toThrow('容量不足')
+  spy.mockRestore()
+  expect(await store.session('sudoku')).toMatchObject({ state: { a: 0 }, cleared: false })
+  expect(await save('p1', 9, 100, true)).toMatchObject({ status: 'saved', variantCount: 1 })
+})
+
+test('保存先が無反応なら失敗として扱い、回復後の再試行で1回だけ数える', async () => {
+  const quick = new Store(store.name, 50)
+  const spy = vi.spyOn(IDBObjectStore.prototype, 'get').mockImplementation(() => ({}) as IDBRequest)
+  const progress = { state: { a: 9 }, playMs: 10, cleared: true }
+  await expect(quick.save('sudoku', 'p1', progress)).rejects.toThrow('応答')
+  spy.mockRestore()
+  expect(await quick.save('sudoku', 'p1', progress)).toMatchObject({ status: 'saved', variantCount: 1 })
+  expect((await quick.record('sudoku')).count).toBe(1)
+})
+
+test('開く処理が無反応でも失敗として扱い、遅れて開いても古い内容を書き込まない', async () => {
+  const quick = new Store(store.name, 50)
+  const open = indexedDB.open.bind(indexedDB)
+  const late: IDBOpenDBRequest[] = []
+  const spy = vi.spyOn(indexedDB, 'open').mockImplementation(() => {
+    late.push({} as IDBOpenDBRequest)
+    return late[0]
+  })
+  const input = { gameId: 'sudoku', puzzleId: 'late', formatVersion: 1, variant: 'v', initial: 0 } as const
+  await expect(quick.start(input)).rejects.toThrow('応答')
+  spy.mockRestore()
+  const request = open(store.name)
+  await new Promise((done) => { request.onsuccess = done })
+  Object.assign(late[0], { result: request.result })
+  late[0].onsuccess!(new Event('success'))
+  await new Promise((done) => setTimeout(done, 20))
+  expect(await quick.session('sudoku')).toMatchObject({ puzzleId: 'p1' })
 })

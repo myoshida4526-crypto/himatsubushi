@@ -38,8 +38,11 @@ export class Store {
   readonly name: string
   #db: Promise<IDBDatabase> | undefined
 
-  constructor(name = 'himatsubushi') {
+  #timeoutMs: number
+
+  constructor(name = 'himatsubushi', timeoutMs = 5000) {
     this.name = name
+    this.#timeoutMs = timeoutMs
   }
 
   #open(): Promise<IDBDatabase> {
@@ -70,15 +73,46 @@ export class Store {
     this.#db = undefined
   }
 
-  /** work の全体が1つの処理単位になり、途中で失敗した場合は何も書かれない */
+  /**
+   * work の全体が1つの処理単位になり、途中で失敗した場合は何も書かれない。
+   * 保存先が応答しないときも、待ち続けずに取り消して失敗とする。
+   */
   async #transaction<T>(mode: IDBTransactionMode, work: (tx: IDBTransaction) => Promise<T>): Promise<T> {
-    const tx = (await this.#open()).transaction(['sessions', 'records'], mode)
-    const done = new Promise<void>((resolve, reject) => {
-      tx.oncomplete = () => resolve()
-      tx.onabort = () => reject(tx.error ?? new Error('保存が中断されました'))
+    let tx: IDBTransaction | undefined
+    let expired = false
+    const abort = () => {
+      try { tx?.abort() } catch { /* すでに終了している */ }
+    }
+    const run = async () => {
+      const db = await this.#open()
+      if (expired) throw new Error('時間切れの後に開きました')
+      const current = (tx = db.transaction(['sessions', 'records'], mode))
+      const done = new Promise<void>((resolve, reject) => {
+        current.oncomplete = () => resolve()
+        current.onabort = () => reject(current.error ?? new Error('保存が中断されました'))
+      })
+      const working = work(current).catch((error) => {
+        // 例外で抜けただけでは、それまでの書き込みが確定してしまうため、明示的に取り消す。
+        abort()
+        throw error
+      })
+      const [result] = await Promise.all([working, done])
+      return result
+    }
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const timeout = new Promise<never>((_, reject) => {
+      timer = setTimeout(() => {
+        expired = true
+        if (tx) abort()
+        else this.#db = undefined // 次回は開き直す
+        reject(new Error('保存先が応答しません'))
+      }, this.#timeoutMs)
     })
-    const [result] = await Promise.all([work(tx), done])
-    return result
+    try {
+      return await Promise.race([run(), timeout])
+    } finally {
+      clearTimeout(timer)
+    }
   }
 
   session<S>(gameId: GameId): Promise<Session<S> | undefined> {

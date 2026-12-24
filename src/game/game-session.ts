@@ -8,27 +8,37 @@ export class GameSession<S> {
   state: S
   cleared: boolean
   result: SaveResult | undefined
+  /** 直前の保存に失敗した。flush() で再試行できる */
+  failed = false
   #store: Store
   #timer: PlayTimer
   #isCleared: (state: S) => boolean
-  #onError: (error: unknown) => void
+  /** 問題の開始を保存済みか */
+  #started: boolean
   #requested = false
   #stashed = false
-  /** クリアを保存し終えた、または別の問題に置き換わった */
+  /** クリアを保存し終えた、別の問題に置き換わった、または記録しないことを利用者が了承した */
   #done = false
   #running: Promise<void> | undefined
 
   constructor(
-    store: Store, saved: Session<S>, timer: PlayTimer,
-    isCleared: (state: S) => boolean, onError: (error: unknown) => void,
+    store: Store, saved: Session<S>, timer: PlayTimer, isCleared: (state: S) => boolean, started = true,
   ) {
     this.#store = store
     this.#timer = timer
     this.#isCleared = isCleared
-    this.#onError = onError
+    this.#started = started
     this.saved = saved
     this.state = saved.state
     this.cleared = isCleared(saved.state)
+  }
+
+  /** クリアしたが、まだ記録できていない */
+  get unsavedClear() {
+    return this.cleared && !this.#done
+  }
+  get playMs() {
+    return this.#timer.elapsed()
   }
 
   update(state: S): Promise<void> {
@@ -39,22 +49,32 @@ export class GameSession<S> {
     return this.flush()
   }
 
-  /** 今の状態を保存する。保存中なら、終わり次第もう一度保存する */
+  /** 今の状態を保存する。保存中なら、終わり次第もう一度保存する。成否は failed で確かめる */
   async flush(): Promise<void> {
     if (this.#done) return
     this.#requested = true
     return (this.#running ??= this.#run())
   }
 
-  /** 画面が閉じられる直前に呼ぶ。保存が間に合わなくても、次に開いたとき取り戻せる */
+  /** 画面が閉じられる直前と保存に失敗したときに控える。次に開いたとき取り戻せる */
   stash() {
     if (this.#done) return
-    writeStash(this.saved.gameId, { puzzleId: this.saved.puzzleId, progress: this.#progress() })
+    writeStash(this.saved.gameId, {
+      puzzleId: this.saved.puzzleId,
+      progress: this.#progress(),
+      ...(this.#started ? {} : { unstarted: this.saved }),
+    })
     this.#stashed = true
   }
 
+  /** 記録を残さないことを利用者が了承したときに呼ぶ */
+  abandon() {
+    this.#done = true
+    clearStash(this.saved.gameId)
+  }
+
   #progress(): Progress<S> {
-    return { state: this.state, playMs: this.#timer.elapsed(), cleared: this.cleared }
+    return { state: this.state, playMs: this.playMs, cleared: this.cleared }
   }
 
   async #run() {
@@ -62,15 +82,21 @@ export class GameSession<S> {
       while (this.#requested && !this.#done) {
         this.#requested = false
         const progress = this.#progress()
+        if (!this.#started) {
+          await this.#store.start(this.saved)
+          this.#started = true
+        }
         this.result = await this.#store.save(this.saved.gameId, this.saved.puzzleId, progress)
-        this.#done = progress.cleared || this.result.status !== 'saved'
+        this.failed = false
+        this.#done ||= progress.cleared || this.result.status !== 'saved'
         if (this.#stashed && (this.#done || !this.#requested)) {
           clearStash(this.saved.gameId)
           this.#stashed = false
         }
       }
-    } catch (error) {
-      this.#onError(error)
+    } catch {
+      this.failed = true
+      this.stash()
     } finally {
       this.#running = undefined
     }

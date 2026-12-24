@@ -3,7 +3,7 @@ import { beforeEach, expect, test, vi } from 'vitest'
 import { GameSession } from '../../src/game/game-session.ts'
 import { PlayTimer } from '../../src/game/play-timer.ts'
 import { formatDuration } from '../../src/game/format-duration.ts'
-import { recoverStash } from '../../src/storage/stash.ts'
+import { hasStashedClear, recoverStash } from '../../src/storage/stash.ts'
 import { Store } from '../../src/storage/store.ts'
 
 let local: Map<string, string>
@@ -38,10 +38,9 @@ async function setup(name: string) {
   const store = new Store(name)
   const saved = await store.start({ gameId: 'sudoku', puzzleId: 'p', formatVersion: 1, variant: 'v', initial: 0 })
   const timer = new PlayTimer(0, () => now)
-  const errors: unknown[] = []
-  const session = new GameSession<number>(store, saved, timer, (s) => s >= 3, (e) => errors.push(e))
+  const session = new GameSession<number>(store, saved, timer, (s) => s >= 3)
   timer.resume()
-  return { store, session, errors, advance: (ms: number) => { now += ms } }
+  return { store, session, advance: (ms: number) => { now += ms } }
 }
 
 test('続けて操作しても最後の状態と全時間が残る', async () => {
@@ -62,23 +61,106 @@ test('クリア後の操作は受け付けず、1回だけ数える', async () =
   expect((await store.record('sudoku')).count).toBe(1)
 })
 
-test('保存に失敗しても、次の保存で状態と時間とクリアを取り戻す', async () => {
-  const { store, session, errors, advance } = await setup('s3')
+const failing = () => Promise.reject(new Error('容量不足'))
+
+test('クリアの保存に何度失敗しても状態を保ち、再試行で1回だけ数える', async () => {
+  const { store, session, advance } = await setup('s3')
   const real = store.save
-  store.save = () => Promise.reject(new Error('容量不足'))
+  store.save = failing
   advance(30); await session.update(3)
-  expect(errors).toHaveLength(1)
+  await session.flush()
+  expect(session).toMatchObject({ cleared: true, state: 3, failed: true, unsavedClear: true })
+  expect((await store.record('sudoku')).count).toBe(0)
   store.save = real
   await session.flush()
+  await session.flush()
+  expect(session).toMatchObject({ failed: false, unsavedClear: false })
   expect(await store.session('sudoku')).toMatchObject({ state: 3, playMs: 30, cleared: true })
+  expect(await store.record('sudoku')).toEqual({ count: 1, byVariant: { v: 1 }, playMs: 30 })
+})
+
+test('書き込めたのに失敗と報告された場合も、再試行で二重に数えない', async () => {
+  const { store, session } = await setup('s8')
+  const real = store.save
+  store.save = async (...args) => { await real.apply(store, args); throw new Error('応答なし') }
+  await session.update(3)
+  expect(session.unsavedClear).toBe(true)
+  store.save = real
+  await session.flush()
+  expect(session.unsavedClear).toBe(false)
   expect((await store.record('sudoku')).count).toBe(1)
+})
+
+test('クリアの保存に失敗したまま強制終了しても、次に開いたとき1回だけ数える', async () => {
+  const { store, session } = await setup('s9')
+  store.save = failing
+  await session.update(3) // 閉じる合図(stash)は来ない
+  expect(hasStashedClear('sudoku')).toBe(true)
+  const reopened = new Store('s9')
+  await recoverStash(reopened, 'sudoku')
+  await recoverStash(reopened, 'sudoku')
+  expect((await reopened.record('sudoku')).count).toBe(1)
+  expect(hasStashedClear('sudoku')).toBe(false)
+})
+
+test('取り込みに失敗した控えは消さずに残す', async () => {
+  const { store, session } = await setup('s10')
+  const real = store.save
+  store.save = failing
+  await session.update(3)
+  await expect(recoverStash(store, 'sudoku')).rejects.toThrow()
+  expect(hasStashedClear('sudoku')).toBe(true)
+  store.save = real
+  await recoverStash(store, 'sudoku')
+  expect((await store.record('sudoku')).count).toBe(1)
+})
+
+const unstarted = { gameId: 'sudoku', puzzleId: 'new', formatVersion: 1, variant: 'v', initial: 0, state: 0, playMs: 0, cleared: false } as const
+
+test('問題の開始を保存できなくても、保存先が回復すればクリアを数える', async () => {
+  const { store } = await setup('s11')
+  const real = store.start
+  store.start = failing
+  const session = new GameSession<number>(store, unstarted, new PlayTimer(), (s) => s >= 3, false)
+  await session.update(3)
+  expect(session.unsavedClear).toBe(true)
+  store.start = real
+  await session.flush()
+  await session.flush()
+  expect(session.unsavedClear).toBe(false)
+  expect((await store.record('sudoku')).count).toBe(1)
+})
+
+test('開始を保存できないまま閉じても、控えからクリアを数える', async () => {
+  const { store } = await setup('s12')
+  store.start = failing
+  const session = new GameSession<number>(store, unstarted, new PlayTimer(), (s) => s >= 3, false)
+  await session.update(3)
+  const reopened = new Store('s12')
+  await recoverStash(reopened, 'sudoku')
+  await recoverStash(reopened, 'sudoku')
+  expect(await reopened.session('sudoku')).toMatchObject({ puzzleId: 'new', cleared: true })
+  expect((await reopened.record('sudoku')).count).toBe(1)
+})
+
+test('記録しないと了承したクリアは、後から数えない', async () => {
+  const { store, session } = await setup('s13')
+  const real = store.save
+  store.save = failing
+  await session.update(3)
+  session.abandon()
+  store.save = real
+  await session.flush()
+  await recoverStash(store, 'sudoku')
+  expect(session.unsavedClear).toBe(false)
+  expect((await store.record('sudoku')).count).toBe(0)
 })
 
 test('クリアの保存前に終了していたら、再開時に数え直す', async () => {
   const { store } = await setup('s4')
   await store.save('sudoku', 'p', { state: 3, playMs: 0, cleared: false })
   const saved = (await store.session<number>('sudoku'))!
-  const session = new GameSession<number>(store, saved, new PlayTimer(), (s) => s >= 3, () => {})
+  const session = new GameSession<number>(store, saved, new PlayTimer(), (s) => s >= 3)
   await session.flush()
   expect((await store.record('sudoku')).count).toBe(1)
 })

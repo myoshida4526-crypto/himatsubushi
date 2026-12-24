@@ -2,7 +2,7 @@ import type { ComponentChildren } from 'preact'
 import { useEffect, useReducer, useRef, useState } from 'preact/hooks'
 import type { GameId } from '../games.ts'
 import { playSound } from '../sound.ts'
-import { recoverStash } from '../storage/stash.ts'
+import { clearStash, hasStashedClear, recoverStash } from '../storage/stash.ts'
 import type { Session, Store } from '../storage/store.ts'
 import { ConfirmDialog } from '../ui/ConfirmDialog.tsx'
 import { Screen } from '../ui/Screen.tsx'
@@ -33,24 +33,42 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   const { gameId, title, variants, Board } = definition
   const [phase, setPhase] = useState<Phase>('loading')
   const [resumable, setResumable] = useState<Session<S>>()
+  const [loadFailed, setLoadFailed] = useState(false)
+  const [createFailed, setCreateFailed] = useState(false)
+  const [busy, setBusy] = useState(false)
   const [confirm, setConfirm] = useState<Confirm>()
-  const [problem, setProblem] = useState<string>()
   const [, redraw] = useReducer<number, void>((n) => n + 1, 0)
   const session = useRef<GameSession<S> | undefined>(undefined)
   const timer = useRef(new PlayTimer())
   const active = useRef(true)
 
   const labelOf = (id: string) => variants.find((v) => v.id === id)?.label ?? ''
-  const saveFailed = () => setProblem('記録を保存できませんでした。このまま遊べますが、続きや記録が残らないことがあります。')
+
+  /** 前回の控えを取り込み、再開できる問題を読み込む */
+  async function load() {
+    try {
+      await recoverStash(store, gameId)
+      const saved = await store.session<S>(gameId)
+      const found = saved && !saved.cleared && saved.formatVersion === definition.formatVersion ? saved : undefined
+      setResumable(found)
+      setLoadFailed(false)
+      return { ok: true, found }
+    } catch {
+      setLoadFailed(true)
+      return { ok: false, found: undefined }
+    }
+  }
+
+  async function flush() {
+    await session.current?.flush()
+    if (active.current) redraw()
+  }
 
   useEffect(() => {
     active.current = true
-    recoverStash(store, gameId).then(() => store.session<S>(gameId)).then((saved) => {
-      if (saved && !saved.cleared && saved.formatVersion === definition.formatVersion) setResumable(saved)
-    }).catch(saveFailed).finally(() => setPhase('menu'))
+    void load().then(() => setPhase('menu'))
 
-    const flush = () => void session.current?.flush()
-    const leave = () => { session.current?.stash(); flush() }
+    const leave = () => { session.current?.stash(); void flush() }
     const syncTimer = () => {
       if (!document.hidden && session.current && !session.current.cleared) timer.current.resume()
       else timer.current.pause()
@@ -58,7 +76,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     }
     document.addEventListener('visibilitychange', syncTimer)
     window.addEventListener('pagehide', leave)
-    const interval = setInterval(flush, AUTOSAVE_MS)
+    const interval = setInterval(() => void flush(), AUTOSAVE_MS)
     return () => {
       active.current = false
       document.removeEventListener('visibilitychange', syncTimer)
@@ -69,70 +87,98 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     }
   }, [])
 
-  function open(saved: Session<S>) {
+  function open(saved: Session<S>, started: boolean) {
     timer.current = new PlayTimer(saved.playMs)
-    const next = new GameSession(store, saved, timer.current, definition.isCleared, saveFailed)
-    session.current = next
-    if (!next.cleared && !document.hidden) timer.current.resume()
+    session.current = new GameSession(store, saved, timer.current, definition.isCleared, started)
+    if (!session.current.cleared && !document.hidden) timer.current.resume()
     setPhase('playing')
     window.scrollTo(0, 0)
-    // 前回クリアの保存前に終わっていた場合は、ここで記録する。
-    if (next.cleared) void next.flush().then(() => redraw())
+    // 新しい問題の開始と、前回記録できていなかったクリアを、ここで保存する。
+    void flush()
   }
 
   async function start(variant: string) {
-    setProblem(undefined)
+    setCreateFailed(false)
     setPhase('creating')
-    // 直前のクリアの記録が終わる前に、次の問題で上書きしない。
-    await session.current?.flush()
     let initial: S
     try {
       initial = await definition.create(variant)
     } catch {
       if (!active.current) return
-      setProblem('問題を作れませんでした。もう一度お試しください。')
+      setCreateFailed(true)
       setPhase('menu')
       return
     }
     // 作成中にホームへ戻っていたら、前の途中経過を残したまま何もしない。
     if (!active.current) return
-    const input = { gameId, puzzleId: crypto.randomUUID(), formatVersion: definition.formatVersion, variant, initial }
-    let saved: Session<S>
-    try {
-      saved = await store.start(input)
-    } catch {
-      saveFailed()
-      saved = { ...input, state: initial, playMs: 0, cleared: false }
-    }
     // 端末の空き容量が減っても消されにくくなるよう頼む(断られても遊べる)。
     void navigator.storage?.persist?.().catch(() => {})
     setResumable(undefined)
-    if (active.current) open(saved)
+    open({
+      gameId, puzzleId: crypto.randomUUID(), formatVersion: definition.formatVersion, variant,
+      initial, state: initial, playMs: 0, cleared: false,
+    }, false)
   }
 
   function update(state: S) {
     const current = session.current
     if (!current || current.cleared) return
-    const saving = current.update(state)
+    void current.update(state).then(() => { if (active.current) redraw() })
     if (current.cleared) playSound('clear')
     redraw()
-    void saving.then(() => redraw())
   }
 
-  const ask = (next: Confirm) => setConfirm(next)
-  const choose = (variant: string) => {
-    if (!resumable) return void start(variant)
-    ask({
-      message: `途中の問題(${labelOf(resumable.variant)})は消えます。新しく始めますか?`,
+  /** 保存が終わるまでの間、ボタンの二度押しを防ぐ */
+  async function whileBusy(work: () => Promise<void>) {
+    if (busy) return
+    setBusy(true)
+    await work()
+    if (active.current) setBusy(false)
+  }
+
+  const askWithoutRecord = (onAccept: () => void) => setConfirm({
+    message: '前のクリアをまだ記録できていません。記録を残さずに次の問題へ進みますか?',
+    action: '記録せずに進む', run: onAccept,
+  })
+
+  const choose = (variant: string) => whileBusy(async () => {
+    let found = resumable
+    if (loadFailed) {
+      const loaded = await load()
+      if (!active.current) return
+      if (!loaded.ok && hasStashedClear(gameId)) {
+        return askWithoutRecord(() => { clearStash(gameId); void start(variant) })
+      }
+      found = loaded.found
+    }
+    if (!found) return void start(variant)
+    setConfirm({
+      message: `途中の問題(${labelOf(found.variant)})は消えます。新しく始めますか?`,
       action: '新しく始める', run: () => void start(variant),
     })
-  }
+  })
+
+  /** クリアの記録が終わったことを確かめてから、次の問題へ進む */
+  const next = (current: GameSession<S>) => whileBusy(async () => {
+    const { variant } = current.saved
+    await flush()
+    if (!active.current) return
+    if (current.unsavedClear) return askWithoutRecord(() => { current.abandon(); void start(variant) })
+    void start(variant)
+  })
 
   const current = phase === 'playing' ? session.current : undefined
   const result = current?.result
   return (
     <Screen title={title}>
-      {problem && <p class="notice" role="alert">{problem}</p>}
+      {(phase === 'menu' ? loadFailed : current?.failed && !current.cleared) && (
+        <p class="notice" role="alert">
+          記録を保存できませんでした。このまま遊べますが、続きや記録が残らないことがあります。
+        </p>
+      )}
+      {phase === 'menu' && createFailed && (
+        <p class="notice" role="alert">問題を作れませんでした。もう一度お試しください。</p>
+      )}
       {result?.status === 'stale' && (
         <p class="notice" role="alert">別の画面で新しい問題が始まったため、この問題は記録されません。</p>
       )}
@@ -140,12 +186,12 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
       {phase === 'menu' && (
         <div class="stack">
           {resumable && (
-            <button type="button" class="primary" onClick={() => open(resumable)}>
+            <button type="button" class="primary" onClick={() => open(resumable, true)}>
               続きから({labelOf(resumable.variant)})
             </button>
           )}
           {variants.map(({ id, label }) => (
-            <button key={id} type="button" onClick={() => choose(id)}>{label}</button>
+            <button key={id} type="button" disabled={busy} onClick={() => void choose(id)}>{label}</button>
           ))}
         </div>
       )}
@@ -161,22 +207,26 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
                 {definition.stats?.(current.state).map(({ label, value }) => (
                   <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
                 ))}
-                {result && result.status !== 'stale' && (
-                  <>
-                    <div><dt>プレイ時間</dt><dd>{formatDuration(result.playMs)}</dd></div>
-                    <div><dt>累計クリア数({labelOf(current.saved.variant)})</dt><dd>{result.variantCount}回</dd></div>
-                  </>
+                <div><dt>プレイ時間</dt><dd>{formatDuration(current.playMs)}</dd></div>
+                {!current.unsavedClear && result && result.status !== 'stale' && (
+                  <div><dt>累計クリア数({labelOf(current.saved.variant)})</dt><dd>{result.variantCount}回</dd></div>
                 )}
               </dl>
+              {current.unsavedClear && current.failed && (
+                <div class="notice stack" role="alert">
+                  <p>クリアを記録できませんでした。</p>
+                  <button type="button" disabled={busy} onClick={() => void whileBusy(flush)}>もう一度保存する</button>
+                </div>
+              )}
               <div class="stack">
-                <button type="button" class="primary" onClick={() => void start(current.saved.variant)}>次の問題</button>
+                <button type="button" class="primary" disabled={busy} onClick={() => void next(current)}>次の問題</button>
                 <a class="button" href="#/">ホームに戻る</a>
               </div>
             </section>
           ) : (
             <button
               type="button"
-              onClick={() => ask({
+              onClick={() => setConfirm({
                 message: 'この問題を最初の状態に戻しますか?', action: '最初に戻す',
                 run: () => update(current.saved.initial),
               })}

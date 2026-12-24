@@ -1,28 +1,10 @@
 // 全パズル共通の流れを、3回押すとクリアになるテスト用ゲームで確かめる。
-import { chromium, expect, test, type Page } from '@playwright/test'
+import { chromium, expect, test } from '@playwright/test'
+import { HARNESS_URL, savedState, tap, taps, totals } from './harness.ts'
 
-const URL = 'http://localhost:4174/'
 test.skip(!!process.env.E2E_BASE_URL, 'テスト用ゲームは公開版に含まれない')
 
-const tap = (page: Page, times = 1) => page.getByRole('button', { name: '押す' }).click({ clickCount: times })
-const taps = (page: Page) => page.getByTestId('taps')
-const read = <T>(page: Page, name: 'records' | 'sessions') => page.evaluate(async (name) => {
-  const db = await new Promise<IDBDatabase>((ok, ng) => {
-    const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result); r.onerror = () => ng(r.error)
-  })
-  const value = await new Promise<unknown>((ok) => {
-    const r = db.transaction(name).objectStore(name).get('sudoku'); r.onsuccess = () => ok(r.result)
-  })
-  db.close()
-  return value
-}, name) as Promise<T>
-const totals = async (page: Page) => {
-  const { count, byVariant } = await read<{ count: number; byVariant: Record<string, number> }>(page, 'records')
-  return { count, byVariant }
-}
-const savedState = async (page: Page) => (await read<{ state: number }>(page, 'sessions')).state
-
-test.beforeEach(async ({ page }) => { await page.goto(URL) })
+test.beforeEach(async ({ page }) => { await page.goto(HARNESS_URL) })
 
 test('途中で再読み込みしても、続きから再開できる', async ({ page }) => {
   await expect(page.getByRole('button', { name: '続きから' })).toHaveCount(0)
@@ -108,7 +90,7 @@ test('ブラウザを終了しても、続きから再開できる', async ({ br
   for (const expected of ['1', '2']) {
     const context = await chromium.launchPersistentContext(profile)
     const page = context.pages()[0]
-    await page.goto(URL)
+    await page.goto(HARNESS_URL)
     await page.getByRole('button', { name: expected === '1' ? 'ふつう' : /続きから/ }).click()
     await tap(page)
     await expect(taps(page)).toHaveText(expected)

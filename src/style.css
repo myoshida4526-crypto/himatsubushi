@@ -78,6 +78,7 @@ button, .button {
   cursor: pointer;
   touch-action: manipulation;
 }
+button:disabled { opacity: 0.6; cursor: default; }
 .primary { border-color: var(--primary); color: var(--on-primary); background: var(--primary); }
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
 
