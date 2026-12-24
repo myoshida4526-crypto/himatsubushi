@@ -67,3 +67,64 @@ test('初回読み込み後、ブラウザを終了して通信を切っても�
   expect(icon).toBe(200)
   await offline.close()
 })
+
+test('トップから4ゲーム・プレイ記録・設定を開き、戻れる', async ({ page }) => {
+  await page.goto('./')
+  for (const name of ['数独', '駐車場脱出パズル', 'ウォーターソートパズル', 'クイズ', 'プレイ記録', '設定']) {
+    await page.getByRole('link', { name }).click()
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(name)
+    await page.getByRole('link', { name: 'ホームへ戻る' }).click()
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('ひまつぶし')
+  }
+  await page.getByRole('link', { name: '設定' }).click()
+  await page.goBack()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('ひまつぶし')
+})
+
+test('明暗は端末に従って始まり、切り替えは再読み込み後も残る', async ({ page }) => {
+  const background = () => page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor)
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.goto('./#/settings')
+  await expect(page.getByRole('radio', { name: 'ダーク' })).toBeChecked()
+  const dark = await background()
+  await page.getByText('ライト', { exact: true }).click()
+  const light = await background()
+  expect(light).not.toBe(dark)
+  await page.reload()
+  await expect(page.getByRole('radio', { name: 'ライト' })).toBeChecked()
+  expect(await background()).toBe(light)
+})
+
+test('効果音は初期OFFで、ONにしたときだけ音を使う', async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { audioCount: number; AudioContext: typeof AudioContext }
+    w.audioCount = 0
+    const Original = w.AudioContext
+    w.AudioContext = class extends Original { constructor() { super(); w.audioCount++ } }
+  })
+  const count = () => page.evaluate(() => (window as unknown as { audioCount: number }).audioCount)
+  await page.goto('./#/settings')
+  test.skip(!(await page.evaluate(() => 'AudioContext' in window)), 'このテスト用ブラウザは音声機能を持たない')
+  const sound = page.getByRole('switch', { name: '効果音' })
+  await expect(sound).not.toBeChecked()
+  expect(await count()).toBe(0)
+  await page.getByText('効果音', { exact: true }).click()
+  await expect(sound).toBeChecked()
+  expect(await count()).toBe(1)
+  await page.reload()
+  await expect(sound).toBeChecked()
+  expect(await count()).toBe(0)
+})
+
+test('ボタンは指で押しやすい大きさで、暗い画面でも横にはみ出さない', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.setViewportSize({ width: 320, height: 568 })
+  for (const hash of ['#/', '#/settings', '#/records']) {
+    await page.goto('./' + hash)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+    for (const box of await page.locator('a, button, label').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height))) {
+      expect(box).toBeGreaterThanOrEqual(48)
+    }
+  }
+})

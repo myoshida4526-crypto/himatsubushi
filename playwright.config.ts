@@ -14,9 +14,8 @@ export default defineConfig({
     { name: 'iphone', use: { ...devices['iPhone 15'] } },
     { name: 'pc', use: { ...devices['Desktop Chrome'] } },
   ],
-  webServer: published ? undefined : {
-    command: 'npm run preview',
-    url: 'http://localhost:4173/himatsubushi/',
-    reuseExistingServer: false,
-  },
+  webServer: published ? undefined : [
+    { command: 'npm run preview', url: 'http://localhost:4173/himatsubushi/', reuseExistingServer: false },
+    { command: 'npm run harness', url: 'http://localhost:4174/', reuseExistingServer: false },
+  ],
 })

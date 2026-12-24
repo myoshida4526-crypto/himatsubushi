@@ -1,0 +1,127 @@
+import type { GameId } from '../games.ts'
+
+/** 1ゲームにつき1件だけ持つ、途中経過 */
+export type Session<S> = {
+  gameId: GameId
+  puzzleId: string
+  /** ゲームごとの状態の形式番号。形を変えたら増やす */
+  formatVersion: number
+  variant: string
+  initial: S
+  state: S
+  playMs: number
+  cleared: boolean
+}
+export type NewSession<S> = Pick<Session<S>, 'gameId' | 'puzzleId' | 'formatVersion' | 'variant' | 'initial'>
+
+/** 1ゲーム分の累計。count はクリア数(クイズは正解数) */
+export type GameRecord = { count: number; byVariant: Record<string, number>; playMs: number }
+
+/** ある時点の状態と、その問題を始めてからの合計プレイ時間 */
+export type Progress<S> = { state: S; playMs: number; cleared: boolean }
+
+export type SaveResult =
+  | { status: 'saved' | 'already-cleared'; playMs: number; variantCount: number }
+  /** 別のタブなどで新しい問題が始まっていた */
+  | { status: 'stale' }
+
+const DB_VERSION = 1
+const emptyRecord = (): GameRecord => ({ count: 0, byVariant: {}, playMs: 0 })
+
+const wait = <T>(request: IDBRequest<T>) =>
+  new Promise<T>((resolve, reject) => {
+    request.onsuccess = () => resolve(request.result)
+    request.onerror = () => reject(request.error)
+  })
+
+export class Store {
+  readonly name: string
+  #db: Promise<IDBDatabase> | undefined
+
+  constructor(name = 'himatsubushi') {
+    this.name = name
+  }
+
+  #open(): Promise<IDBDatabase> {
+    return (this.#db ??= new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open(this.name, DB_VERSION)
+      request.onupgradeneeded = (event) => {
+        // 形式を変えるときは DB_VERSION を増やし、既存の記録を残したまま段階的に移行する。
+        if (event.oldVersion < 1) {
+          request.result.createObjectStore('sessions')
+          request.result.createObjectStore('records')
+        }
+      }
+      request.onsuccess = () => {
+        // 別のタブが新しい版で開くのを妨げない。
+        request.result.onversionchange = () => this.close()
+        request.result.onclose = () => { this.#db = undefined }
+        resolve(request.result)
+      }
+      request.onerror = () => reject(request.error)
+    }).catch((e) => {
+      this.#db = undefined
+      throw e
+    }))
+  }
+
+  close() {
+    void this.#db?.then((db) => db.close(), () => {})
+    this.#db = undefined
+  }
+
+  /** work の全体が1つの処理単位になり、途中で失敗した場合は何も書かれない */
+  async #transaction<T>(mode: IDBTransactionMode, work: (tx: IDBTransaction) => Promise<T>): Promise<T> {
+    const tx = (await this.#open()).transaction(['sessions', 'records'], mode)
+    const done = new Promise<void>((resolve, reject) => {
+      tx.oncomplete = () => resolve()
+      tx.onabort = () => reject(tx.error ?? new Error('保存が中断されました'))
+    })
+    const [result] = await Promise.all([work(tx), done])
+    return result
+  }
+
+  session<S>(gameId: GameId): Promise<Session<S> | undefined> {
+    return this.#transaction('readonly', (tx) => wait<Session<S> | undefined>(tx.objectStore('sessions').get(gameId)))
+  }
+
+  record(gameId: GameId): Promise<GameRecord> {
+    return this.#transaction('readonly', async (tx) =>
+      (await wait<GameRecord | undefined>(tx.objectStore('records').get(gameId))) ?? emptyRecord())
+  }
+
+  async start<S>(input: NewSession<S>): Promise<Session<S>> {
+    const session: Session<S> = { ...input, state: input.initial, playMs: 0, cleared: false }
+    await this.#transaction('readwrite', (tx) => wait(tx.objectStore('sessions').put(session, input.gameId)))
+    return session
+  }
+
+  /**
+   * 途中経過と累計を同時に更新する。クリア数は、保存済みの問題が未クリアのときだけ増やすため、
+   * 再起動・再送・複数タブがあっても二重に数えない。
+   */
+  save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
+    return this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
+      const sessions = tx.objectStore('sessions')
+      const records = tx.objectStore('records')
+      const session = await wait<Session<S> | undefined>(sessions.get(gameId))
+      if (session?.puzzleId !== puzzleId) return { status: 'stale' }
+      const record = (await wait<GameRecord | undefined>(records.get(gameId))) ?? emptyRecord()
+      const status = session.cleared ? 'already-cleared' : 'saved'
+      if (!session.cleared) {
+        const addedMs = Math.max(0, progress.playMs - session.playMs)
+        session.state = progress.state
+        session.playMs += addedMs
+        session.cleared = progress.cleared
+        record.playMs += addedMs
+        if (progress.cleared) {
+          record.count += 1
+          record.byVariant[session.variant] = (record.byVariant[session.variant] ?? 0) + 1
+        }
+        sessions.put(session, gameId)
+        records.put(record, gameId)
+      }
+      return { status, playMs: session.playMs, variantCount: record.byVariant[session.variant] ?? 0 }
+    })
+  }
+}
