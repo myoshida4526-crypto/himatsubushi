@@ -10,7 +10,7 @@
 
 | 文書 | 内容 |
 | --- | --- |
-| [開発仕様書](docs/spec/himatsubushi-v1.0-spec.md) | Ver.1.0の確定仕様(公開用に個人名のみ置換) |
+| [開発仕様書](docs/spec/himatsubushi-v1.0-spec.md) | Ver.1.0の確定仕様(公開用に個人名を置換。改訂は末尾の改訂履歴に記載) |
 | [開発計画](docs/plan.md) | 段階と進み具合 |
 | [設計判断の記録](docs/decisions.md) | 技術の選定理由、仕様に明記がない点の扱い |
 | [クイズ問題データ形式](docs/quiz-data-format.md) | 問題作成・検証の手引き |
@@ -31,6 +31,7 @@ npm run dev
 | `npm run check` | 型検査、単体テスト、問題データ検査、ビルド、画面テストをすべて実行 |
 | `npm run quiz:validate` | クイズ問題データの検査 |
 | `npm run sudoku:verify -- 1000` | 数独を種類ごとに指定数作り、唯一解と難易度を検査 |
+| `npm run parking:verify -- 100` | 駐車場脱出を難易度ごとに指定数作り、脱出できることと難易度を検査 |
 | `npm run icons` | `public/icon.svg` からPNGアイコンを作り直す |
 | `npm run build` のあと `npm run preview` | 公開版と同じ状態(オフライン機能を含む)を手元で確認 |
 

@@ -1,3 +1,4 @@
+import { shuffle } from '../../game/shuffle.ts'
 import { boxIndexOf, colOf, conflicts, rowOf, unitsOf, type Size } from './board.ts'
 
 /**
@@ -124,11 +125,3 @@ export function countSolutions(size: Size, givens: readonly number[], limit = 2)
 /** すべて埋まった正しい盤面を1つ、無作為に作る */
 export const randomSolution = (size: Size, random: () => number) =>
   search(size, Array<number>(size * size).fill(0), 1, () => shuffle(digits(size), random))[0]
-
-export function shuffle<T>(items: T[], random: () => number): T[] {
-  for (let i = items.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1))
-    ;[items[i], items[j]] = [items[j], items[i]]
-  }
-  return items
-}

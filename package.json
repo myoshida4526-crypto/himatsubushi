@@ -15,6 +15,7 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "quiz:validate": "node scripts/validate-quiz.ts",
+    "parking:verify": "node scripts/verify-parking.ts",
     "sudoku:verify": "node scripts/verify-sudoku.ts",
     "icons": "node scripts/generate-icons.ts",
     "check": "npm run typecheck && npm test && npm run quiz:validate && npm run build && npm run test:e2e"

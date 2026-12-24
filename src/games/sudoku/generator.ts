@@ -1,5 +1,6 @@
 import type { Size } from './board.ts'
-import { countSolutions, randomSolution, shuffle, solveWith, type Method } from './solver.ts'
+import { shuffle } from '../../game/shuffle.ts'
+import { countSolutions, randomSolution, solveWith, type Method } from './solver.ts'
 
 export const LEVELS = ['easy', 'normal', 'hard'] as const
 export type Level = (typeof LEVELS)[number]
