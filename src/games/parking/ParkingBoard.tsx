@@ -3,7 +3,7 @@ import { playSound } from '../../sound.ts'
 import { CarPicture, KIND_NAMES, PAINTS } from './CarPicture.tsx'
 import { rangeOf, type Car } from './lot.ts'
 import { nextMove, type Move } from './solver.ts'
-import { isCleared, movesOf, slide, undo, type ParkingState } from './state.ts'
+import { isCleared, movesOf, shortestFromStart, slide, undo, type ParkingState } from './state.ts'
 import './parking.css'
 
 type Props = { state: ParkingState; cleared: boolean; update: (state: ParkingState) => void }
@@ -11,6 +11,12 @@ type Drag = { pointer: number; car: number; origin: number; unit: number; from: 
 
 /** これより短い動きは、スライドではなく押しただけとみなす */
 const TAP_PX = 6
+/** 排気煙。delay は出る時刻(秒)、at は赤い車の後ろ端からの距離(車の長さを1とする)、drift は流れる向き */
+const PUFFS = [
+  { delay: 0, at: 0, drift: 1 }, { delay: 0.1, at: 0, drift: -1 }, { delay: 0.2, at: 0, drift: 1 },
+  { delay: 0.3, at: 0.02, drift: -1 }, { delay: 0.42, at: 0.1, drift: 1 }, { delay: 0.52, at: 0.25, drift: -1 },
+  { delay: 0.6, at: 0.45, drift: 1 }, { delay: 0.68, at: 0.7, drift: -1 }, { delay: 0.74, at: 0.95, drift: 1 },
+]
 const STEPS: Record<string, { vertical: boolean; step: number }> = {
   ArrowUp: { vertical: true, step: -1 }, ArrowDown: { vertical: true, step: 1 },
   ArrowLeft: { vertical: false, step: -1 }, ArrowRight: { vertical: false, step: 1 },
@@ -21,6 +27,7 @@ export function ParkingBoard({ state, cleared, update }: Props) {
   const { size, cars } = lot
   const [drag, setDrag] = useState<Drag>()
   const [hint, setHint] = useState<Move & { shownFor: ParkingState }>()
+  const [showsShortest, setShowsShortest] = useState(false)
   const [guide, setGuide] = useState('')
   const area = useRef<HTMLDivElement>(null)
   const shownHint = !cleared && hint?.shownFor === state ? hint : undefined
@@ -97,7 +104,14 @@ export function ParkingBoard({ state, cleared, update }: Props) {
 
   return (
     <div class="parking">
-      <p class="moves">移動回数 <strong>{movesOf(state)}</strong>回</p>
+      {!cleared && (
+        <div class="status">
+          <p class="moves">移動回数 <strong>{movesOf(state)}</strong>回</p>
+          {showsShortest
+            ? <p>最短手数 <strong>{shortestFromStart(state)}</strong>回</p>
+            : <button type="button" onClick={() => setShowsShortest(true)}>最短手数を見る</button>}
+        </div>
+      )}
       <div class="lot" style={{ '--size': size, '--exit-row': cars[0].line }}>
         <div class="exit" aria-hidden="true">出口</div>
         <div ref={area} class="area" role="group" aria-label="駐車場">
@@ -114,6 +128,16 @@ export function ParkingBoard({ state, cleared, update }: Props) {
             >
               <CarPicture car={car} />
             </button>
+          ))}
+          {cleared && PUFFS.map(({ delay, at, drift }) => (
+            <span
+              key={delay} class="puff" aria-hidden="true"
+              style={{
+                left: `${((positions[0] + at * cars[0].length) / size) * 100}%`,
+                top: `${((cars[0].line + 0.68) / size) * 100}%`,
+                animationDelay: `${delay}s`, '--drift': drift,
+              }}
+            />
           ))}
           {shownHint && <div class="target" data-testid="target" style={place(cars[shownHint.car], shownHint.to)} />}
         </div>

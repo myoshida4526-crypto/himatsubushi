@@ -3,6 +3,7 @@ import { chromium, expect, test, type Page } from '@playwright/test'
 import { cellsOf, rangeOf } from '../../src/games/parking/lot.ts'
 import { nextMove } from '../../src/games/parking/solver.ts'
 import type { ParkingState } from '../../src/games/parking/state.ts'
+import { shortestEscape } from '../unit/parking-helpers.ts'
 import { read, totals } from './harness.ts'
 
 const open = (page: Page) => page.goto('./#/game/parking')
@@ -72,6 +73,7 @@ for (const [level, id] of [['やさしい', 'easy'], ['ふつう', 'normal'], ['
     expect(s.lot.size).toBe(id === 'easy' ? 5 : 6)
     const count = await solve(page, s)
     await expect(cleared(page)).toContainText(new RegExp(`移動回数\\s*${count}回`))
+    await expect(cleared(page)).toContainText(new RegExp(`最短手数\\s*${shortestEscape(s.lot, s.positions)}回`))
     await expect(cleared(page)).toContainText(/プレイ時間\s*\d+秒/)
     await expect(cleared(page)).toContainText(new RegExp(`累計クリア数\\(${level}\\)\\s*1回`))
     await expect(cleared(page).locator('.stack > *')).toHaveText(['次の問題', '問題選択に戻る', 'ホームに戻る'])
@@ -140,6 +142,75 @@ test('車は前後にだけ動き、壁や他の車で止まり、半マス未�
   await expect(moves(page)).toHaveText(String(count))
   await car(page, free).click()
   await expect(page.getByRole('status')).toContainText('スライドしてください')
+})
+
+test('最短手数は押すまで見えず、動かした後も初期配置からの回数を示し、超えても記録は変わらない', async ({ page }) => {
+  await open(page)
+  const s = await start(page, 'やさしい')
+  const shortest = shortestEscape(s.lot, s.positions)!
+  const shown = page.locator('.parking').getByText(/最短手数\s*\d+回/)
+  await expect(shown).toHaveCount(0)
+  // 遠回りになる往復を2回加える
+  const i = s.lot.cars.findIndex((_, n) => { const [min, max] = rangeOf(s.lot, s.positions, n); return n > 0 && max > min })
+  const [min, max] = rangeOf(s.lot, s.positions, i)
+  const far = s.positions[i] === max ? min : max
+  await drag(page, s, i, far - s.positions[i])
+  await expectShown(page, s, s.positions.with(i, far))
+  await button(page, '最短手数を見る').click()
+  await expect(shown).toHaveText(new RegExp(`${shortest}回`))
+  await expect(button(page, '最短手数を見る')).toHaveCount(0)
+  await drag(page, s, i, s.positions[i] - far)
+  await expectShown(page, s, s.positions)
+  await expect(shown).toHaveText(new RegExp(`${shortest}回`))
+  // 開き直すと、また隠れている
+  await button(page, '問題選択に戻る').click()
+  await button(page, /続きから/).click()
+  await expect(button(page, '最短手数を見る')).toBeVisible()
+  await expect(shown).toHaveCount(0)
+  await solve(page, s)
+  await expect(cleared(page)).toContainText(new RegExp(`移動回数\\s*${shortest + 2}回`))
+  await expect(cleared(page)).toContainText(new RegExp(`最短手数\\s*${shortest}回`))
+  await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+  expect(await totals(page, 'parking')).toEqual({ count: 1, byVariant: { easy: 1 } })
+  await button(page, '次の問題').click()
+  await expect(button(page, '最短手数を見る')).toBeVisible()
+})
+
+test('脱出の演出は1〜1.5秒で、排気煙は消え、待たずに次の問題へ進める', async ({ page }) => {
+  await open(page)
+  await solve(page, await start(page, 'やさしい'))
+  const animations = await page.locator('.parking').evaluate((root) => root.getAnimations({ subtree: true })
+    .filter((a) => a instanceof CSSAnimation)
+    .map((a) => ({ name: (a as CSSAnimation).animationName, end: Number(a.effect!.getComputedTiming().endTime) })))
+  expect(animations.filter((a) => a.name === 'escape')).toHaveLength(1)
+  expect(animations.filter((a) => a.name === 'puff').length).toBeGreaterThanOrEqual(5)
+  const end = Math.max(...animations.map((a) => a.end))
+  expect(end).toBeGreaterThanOrEqual(1000)
+  expect(end).toBeLessThanOrEqual(1500)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await page.waitForTimeout(1600)
+  const opacities = await page.locator('.puff').evaluateAll((els) => els.map((e) => Number(getComputedStyle(e).opacity)))
+  expect(Math.max(...opacities)).toBe(0)
+  // 赤い車は駐車場の外へ出きっている
+  const [car0, area] = [(await car(page, 0).boundingBox())!, (await page.locator('.area').boundingBox())!]
+  expect(car0.x).toBeGreaterThan(area.x + area.width)
+  await button(page, '次の問題').click()
+  await expect(page.locator('.puff')).toHaveCount(0)
+  // 2問目は演出の途中で次へ進む
+  await expect.poll(async () => (await saved(page))!.state.history.length).toBe(0)
+  const { puzzleId } = (await saved(page))!
+  await solve(page, await stateOf(page))
+  await button(page, '次の問題').click({ timeout: 900 })
+  await expect.poll(async () => (await saved(page))!.puzzleId).not.toBe(puzzleId)
+  await expect(cleared(page)).toHaveCount(0)
+})
+
+test('動きを減らす設定では、脱出の演出を省く', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await open(page)
+  await solve(page, await start(page, 'やさしい'))
+  for (const puff of await page.locator('.puff').all()) await expect(puff).toBeHidden()
+  expect(await page.locator('.parking').evaluate((root) => root.getAnimations({ subtree: true }).length)).toBe(0)
 })
 
 test('何回でも元に戻せ、リセットで最初の配置に戻る', async ({ page }) => {
@@ -265,7 +336,7 @@ test('小さな画面でも横にはみ出さず、クリア後すぐに3つの�
     await page.setViewportSize({ width, height })
     await open(page)
     await page.reload()
-    const s = await start(page, 'やさしい')
+    const s = await start(page, 'ふつう')
     const fits = async () => expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
     await fits()
     const heights = await page.locator('a, button:not([data-car])').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height))
@@ -274,6 +345,7 @@ test('小さな画面でも横にはみ出さず、クリア後すぐに3つの�
     await expect(page.locator('.exit')).toBeInViewport({ ratio: 1 })
     await solve(page, s)
     await fits()
+    await expect(page.locator('.exit')).toBeInViewport({ ratio: 1 }) // 脱出の演出も見える
     for (const choice of await cleared(page).locator('button, a').all()) await expect(choice).toBeInViewport({ ratio: 1 })
   }
 })

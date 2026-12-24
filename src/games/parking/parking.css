@@ -1,6 +1,8 @@
-.parking { display: flex; flex-direction: column; gap: 10px; overflow-x: clip; }
-.moves { text-align: center; }
-.moves strong { font-size: 1.3rem; }
+/* 走り去る赤い車が画面の端まで見えるよう、左右の余白まで広げて切り取る */
+.parking { display: flex; flex-direction: column; gap: 10px; margin-inline: -16px; padding-inline: 16px; overflow-x: clip; }
+.status { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.status strong { font-size: 1.3rem; }
+.status button { min-height: 48px; padding: 4px 12px; font-size: 0.85rem; }
 .parking .guide { min-height: 1.5em; font-size: 0.85rem; line-height: 1.5; text-align: center; }
 
 /* 壁の内側に駐車場を置き、赤い車の行だけ右の壁を開ける */
@@ -72,10 +74,33 @@
   pointer-events: none;
 }
 
+/* 赤い車の排気煙。動きを減らす設定では出さない */
+.puff {
+  display: none;
+  position: absolute;
+  z-index: 4;
+  width: calc(70% / var(--size));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff 25%, rgb(255 255 255 / 0.75) 50%, rgb(235 238 240 / 0) 72%);
+  pointer-events: none;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .car:not(.dragging) { transition: left 0.14s ease-out, top 0.14s ease-out; }
   .hinted-car { animation: glow 1s ease-in-out infinite alternate; }
-  .area .escaping { z-index: 4; animation: escape 0.9s ease-in forwards; }
+  .area .escaping { z-index: 5; animation: escape 1s forwards; }
+  .puff { display: block; animation: puff 0.65s ease-out both; }
   @keyframes glow { from { box-shadow: 0 0 0 3px #ffe08a; } }
-  @keyframes escape { 85% { opacity: 1; } to { opacity: 0; transform: translateX(180%); } }
+  /* 少し沈み込んでから、一気に加速する */
+  @keyframes escape {
+    0% { transform: none; animation-timing-function: ease-out; }
+    22% { transform: translateX(-4%); animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5); }
+    100% { transform: translateX(210%); }
+  }
+  @keyframes puff {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(0.25); }
+    20% { opacity: 0.95; }
+    100% { opacity: 0; transform: translate(-110%, calc(-50% + var(--drift) * 45%)) scale(1.5); }
+  }
 }

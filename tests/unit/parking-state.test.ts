@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import type { Car } from '../../src/games/parking/lot.ts'
-import { isCleared, movesOf, newGame, slide, undo, type ParkingState } from '../../src/games/parking/state.ts'
+import { isCleared, movesOf, newGame, shortestFromStart, slide, undo, type ParkingState } from '../../src/games/parking/state.ts'
 
 const car = (line: number, length: number, vertical: boolean): Car =>
   ({ line, length, vertical, kind: 'sedan', color: 'blue', flipped: false })
@@ -42,6 +42,17 @@ test('赤い車が出口に着いたときだけクリアになる', () => {
   s = slide(s, 0, 2)
   expect(isCleared(s)).toBe(false)
   expect(isCleared(slide(s, 0, 3))).toBe(true)
+})
+
+test('最短手数は、動かした後やクリア後でも、初期配置から数える', () => {
+  let s = start()
+  expect(shortestFromStart(s)).toBe(2)
+  for (const [car, to] of [[1, 3], [0, 1], [1, 2], [1, 3], [0, 3]]) {
+    s = slide(s, car, to)
+    expect(shortestFromStart(s)).toBe(2)
+  }
+  expect(isCleared(s)).toBe(true)
+  expect(movesOf(s)).toBeGreaterThan(2)
 })
 
 test('途中経過はそのまま保存・復元できる形になっている', () => {

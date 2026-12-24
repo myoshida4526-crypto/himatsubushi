@@ -68,11 +68,8 @@ test.each(LEVELS)('%s:必ず脱出でき、難易度の基準を満たし、ヒ�
   expect(seen.size).toBe(15)
 }, 60_000)
 
-test('難しくなるほど、車と必要な移動回数が増える', () => {
-  expect(LEVELS.map((level) => RULES[level].size)).toEqual([5, 6, 6])
-  for (const key of ['cars', 'moves'] as const) {
-    const [easy, normal, hard] = LEVELS.map((level) => RULES[level][key])
-    expect(easy[1]).toBeLessThan(normal[0])
-    expect(normal[1]).toBeLessThan(hard[0])
-  }
+test('難易度の基準は、仕様で定めた盤面・台数・最短の移動回数になっている', () => {
+  expect(LEVELS.map((level) => [RULES[level].size, RULES[level].cars, RULES[level].moves])).toEqual([
+    [5, [4, 6], [3, 5]], [6, [6, 8], [5, 7]], [6, [9, 11], [8, 12]],
+  ])
 })

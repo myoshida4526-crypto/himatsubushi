@@ -1,4 +1,5 @@
 import { isEscaped, rangeOf, type Lot, type Positions } from './lot.ts'
+import { shortestMoves } from './solver.ts'
 
 /** 形を変えるときは、definition.ts の formatVersion を増やす */
 export type ParkingState = {
@@ -28,3 +29,15 @@ export function undo(s: ParkingState): ParkingState {
 export const movesOf = (s: ParkingState) => s.history.length
 
 export const isCleared = (s: ParkingState) => isEscaped(s.lot, s.positions)
+
+const shortest = new WeakMap<Lot, number>()
+
+/** 初期配置から脱出までの最短手数。初期配置は、動かした記録を逆にたどって求める */
+export function shortestFromStart({ lot, positions, history }: ParkingState): number {
+  let moves = shortest.get(lot)
+  if (moves === undefined) {
+    moves = shortestMoves(lot, history.reduceRight((p, { car, from }) => p.with(car, from), positions))!
+    shortest.set(lot, moves)
+  }
+  return moves
+}

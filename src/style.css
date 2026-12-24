@@ -136,6 +136,14 @@ dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 
 .clear { text-align: center; }
 .clear .stack { margin-top: 12px; }
+/* 背の低い画面でも、クリア時の演出が結果の上に見えるように詰める */
+@media (max-height: 700px) {
+  .clear { padding-block: 8px; }
+  .clear h2 { margin-bottom: 0; }
+  .clear dl > div { padding: 0; }
+  .clear .stack { margin-top: 6px; gap: 6px; }
+  .clear .stack > * { min-height: 48px; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .clear { animation: appear 0.3s ease-out; }
   @keyframes appear { from { opacity: 0; transform: translateY(12px); } }
