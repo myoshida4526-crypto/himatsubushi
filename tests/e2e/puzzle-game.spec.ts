@@ -6,16 +6,21 @@ test.skip(!!process.env.E2E_BASE_URL, 'テスト用ゲームは公開版に含�
 
 const tap = (page: Page, times = 1) => page.getByRole('button', { name: '押す' }).click({ clickCount: times })
 const taps = (page: Page) => page.getByTestId('taps')
-const totals = (page: Page) => page.evaluate(async () => {
+const read = <T>(page: Page, name: 'records' | 'sessions') => page.evaluate(async (name) => {
   const db = await new Promise<IDBDatabase>((ok, ng) => {
     const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result); r.onerror = () => ng(r.error)
   })
-  const record = await new Promise<{ count: number; byVariant: Record<string, number> }>((ok) => {
-    const r = db.transaction('records').objectStore('records').get('sudoku'); r.onsuccess = () => ok(r.result)
+  const value = await new Promise<unknown>((ok) => {
+    const r = db.transaction(name).objectStore(name).get('sudoku'); r.onsuccess = () => ok(r.result)
   })
   db.close()
-  return { count: record.count, byVariant: record.byVariant }
-})
+  return value
+}, name) as Promise<T>
+const totals = async (page: Page) => {
+  const { count, byVariant } = await read<{ count: number; byVariant: Record<string, number> }>(page, 'records')
+  return { count, byVariant }
+}
+const savedState = async (page: Page) => (await read<{ state: number }>(page, 'sessions')).state
 
 test.beforeEach(async ({ page }) => { await page.goto(URL) })
 
@@ -107,6 +112,8 @@ test('ブラウザを終了しても、続きから再開できる', async ({ br
     await page.getByRole('button', { name: expected === '1' ? 'ふつう' : /続きから/ }).click()
     await tap(page)
     await expect(taps(page)).toHaveText(expected)
+    // 表示から保存完了までは数ミリ秒の差がある。保存後の終了で失われないことを確かめる。
+    await expect.poll(() => savedState(page)).toBe(Number(expected))
     await context.close()
   }
 })
