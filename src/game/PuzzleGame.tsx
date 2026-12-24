@@ -42,6 +42,13 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   const session = useRef<GameSession<S> | undefined>(undefined)
   const timer = useRef(new PlayTimer())
   const active = useRef(true)
+  /** 盤面を表示しているか。問題選択にいる間は時間を数えない */
+  const onBoard = useRef(false)
+
+  /** 問題選択に戻ったときに保存できず、手元に残っている問題 */
+  const kept = phase === 'menu' ? session.current : undefined
+  const unfinished = kept && !kept.cleared ? kept : undefined
+  const resumeTarget = unfinished?.saved ?? (kept ? undefined : resumable)
 
   const groups = [...new Set(variants.map((v) => v.group))]
   const labelOf = (id: string) => variants.find((v) => v.id === id)?.label ?? ''
@@ -72,7 +79,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
 
     const leave = () => { session.current?.stash(); void flush() }
     const syncTimer = () => {
-      if (!document.hidden && session.current && !session.current.cleared) timer.current.resume()
+      if (!document.hidden && onBoard.current && session.current && !session.current.cleared) timer.current.resume()
       else timer.current.pause()
       if (document.hidden) leave()
     }
@@ -90,9 +97,17 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   }, [])
 
   function open(saved: Session<S>, started: boolean) {
+    // 保存できないまま残っていた前の問題は、ここで手放す(確認済み)。控えから復活させない。
+    session.current?.abandon()
     timer.current = new PlayTimer(saved.playMs)
     session.current = new GameSession(store, saved, timer.current, definition.isCleared, started)
-    if (!session.current.cleared && !document.hidden) timer.current.resume()
+    setLoadFailed(false)
+    show(session.current)
+  }
+
+  function show(target: GameSession<S>) {
+    onBoard.current = true
+    if (!target.cleared && !document.hidden) timer.current.resume()
     setPhase('playing')
     window.scrollTo(0, 0)
     // 新しい問題の開始と、前回記録できていなかったクリアを、ここで保存する。
@@ -143,9 +158,26 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     action: '記録せずに進む', run: onAccept,
   })
 
+  /** 途中経過を保存して、問題選択に戻る */
+  const backToMenu = (current: GameSession<S>) => whileBusy(async () => {
+    timer.current.pause()
+    onBoard.current = false
+    await flush()
+    if (!active.current) return
+    // 保存できなかった問題は、失わないよう手元に残し、自動保存で再試行を続ける。
+    if (!current.failed && (await load()).ok) session.current = undefined
+    if (!active.current) return
+    setPhase('menu')
+    window.scrollTo(0, 0)
+  })
+
   const choose = (variant: string) => whileBusy(async () => {
-    let found = resumable
-    if (loadFailed) {
+    let found = kept ? unfinished?.saved : resumable
+    if (kept) {
+      await flush()
+      if (!active.current) return
+      if (kept.unsavedClear) return askWithoutRecord(() => { kept.abandon(); void start(variant) })
+    } else if (loadFailed) {
       const loaded = await load()
       if (!active.current) return
       if (!loaded.ok && hasStashedClear(gameId)) {
@@ -173,12 +205,13 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   const clearCard = useRef<HTMLElement>(null)
   useEffect(() => {
     // 盤面が大きいと結果が画面の外に出るため、続けて遊べる位置まで送る。
+    // 記録が終わると累計の行が増えるため、そのときも送り直す。
     if (current?.cleared) clearCard.current?.scrollIntoView({ block: 'end' })
-  }, [current?.cleared])
+  }, [current?.cleared, current?.result, current?.failed])
   const result = current?.result
   return (
     <Screen title={current ? `${title} ${labelOf(current.saved.variant)}` : title}>
-      {(phase === 'menu' ? loadFailed : current?.failed && !current.cleared) && (
+      {(current ? current.failed && !current.cleared : loadFailed || kept?.unsavedClear || unfinished?.failed) && (
         <p class="notice" role="alert">
           記録を保存できませんでした。このまま遊べますが、続きや記録が残らないことがあります。
         </p>
@@ -192,9 +225,12 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
 
       {phase === 'menu' && (
         <div class="stack">
-          {resumable && (
-            <button type="button" class="primary" onClick={() => open(resumable, true)}>
-              続きから({labelOf(resumable.variant)})
+          {resumeTarget && (
+            <button
+              type="button" class="primary" disabled={busy}
+              onClick={() => (unfinished ? show(unfinished) : open(resumeTarget, true))}
+            >
+              続きから({labelOf(resumeTarget.variant)})
             </button>
           )}
           {groups.map((group) => {
@@ -234,19 +270,23 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
               )}
               <div class="stack">
                 <button type="button" class="primary" disabled={busy} onClick={() => void next(current)}>次の問題</button>
+                <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>問題選択に戻る</button>
                 <a class="button" href="#/">ホームに戻る</a>
               </div>
             </section>
           ) : (
-            <button
-              type="button"
-              onClick={() => setConfirm({
-                message: 'この問題を最初の状態に戻しますか?', action: '最初に戻す',
-                run: () => update(current.saved.initial),
-              })}
-            >
-              リセット
-            </button>
+            <div class="actions">
+              <button
+                type="button"
+                onClick={() => setConfirm({
+                  message: 'この問題を最初の状態に戻しますか?', action: '最初に戻す',
+                  run: () => update(current.saved.initial),
+                })}
+              >
+                リセット
+              </button>
+              <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>問題選択に戻る</button>
+            </div>
           )}
         </>
       )}

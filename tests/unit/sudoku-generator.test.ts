@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { boxOf, conflicts, SIZES, unitsOf } from '../../src/games/sudoku/board.ts'
+import { boxOf, completedDigits, conflicts, SIZES, unitsOf } from '../../src/games/sudoku/board.ts'
 import { createPuzzle, LEVELS, meetsLevel, RULES } from '../../src/games/sudoku/generator.ts'
 import { countSolutions, solveWith } from '../../src/games/sudoku/solver.ts'
 import { bruteForce, seeded } from './sudoku-helpers.ts'
@@ -29,6 +29,27 @@ test('行・列・ブロックの重複をそれぞれ見つけ、空欄は無�
   expect(at(0, 5)).toEqual([0, 5])
   expect(at(0, 6)).toEqual([])
   expect(at()).toEqual([])
+})
+
+test.each(SIZES)('盤面の大きさ%iで、必要な個数が重複なくそろった数字だけを「配置済み」とする', (size) => {
+  const { solution } = createPuzzle(size, 'easy', seeded(size))
+  const digits = Array.from({ length: size }, (_, i) => i + 1)
+  expect([...completedDigits(size, solution)].sort()).toEqual(digits)
+  expect([...completedDigits(size, solution.map(() => 0))]).toEqual([])
+  for (const d of digits) {
+    const cell = solution.indexOf(d)
+    const other = (d % size) + 1
+    // 1つ消すと、その数字だけが未配置に戻る
+    expect(completedDigits(size, solution.with(cell, 0)).has(d)).toBe(false)
+    expect(completedDigits(size, solution.with(cell, 0)).size).toBe(size - 1)
+    // 別の数字に書き換えると、足りない数字も、多すぎる数字も未配置になる
+    const replaced = completedDigits(size, solution.with(cell, other))
+    expect([replaced.has(d), replaced.has(other)]).toEqual([false, false])
+    // 個数がちょうどでも、重複していれば未配置とする
+    const swapped = solution.with(cell, 0).with(solution.indexOf(other), d)
+    expect(swapped.filter((v) => v === d)).toHaveLength(size)
+    expect(completedDigits(size, swapped).has(d)).toBe(false)
+  }
 })
 
 test('解の個数を、0個・1個・2個以上で見分ける', () => {
@@ -65,6 +86,18 @@ test.each(kinds)('$size×$size $level:唯一解で、難易度の基準を満た
   }
   expect(seen.size).toBe(40)
 }, 60_000)
+
+test('9×9のやさしいは、最初の数字が50〜55個で、最初から多くのマスが決まる', () => {
+  expect(RULES[9].easy.clues).toEqual([50, 55])
+  const random = seeded(9)
+  for (let n = 0; n < 40; n++) {
+    const { givens } = createPuzzle(9, 'easy', random)
+    // 他のマスを埋めなくても、入る数字が1つに決まる空欄
+    const open = givens.flatMap((v, i) => (v ? [] : [i])).filter((i) =>
+      new Set(unitsOf(9).filter((u) => u.includes(i)).flatMap((u) => u.map((c) => givens[c])).filter(Boolean)).size === 8)
+    expect(open.length).toBeGreaterThanOrEqual(8)
+  }
+})
 
 test('難しくなるほど最初の数字が減り、必要な解き方が増える', () => {
   for (const size of SIZES) {

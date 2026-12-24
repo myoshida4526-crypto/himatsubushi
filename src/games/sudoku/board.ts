@@ -38,3 +38,11 @@ export function conflicts(size: Size, values: readonly number[]): Set<number> {
   }
   return found
 }
+
+/** 必要な個数(size 個)が重複なく置かれた数字 */
+export function completedDigits(size: Size, values: readonly number[]): Set<number> {
+  const clash = conflicts(size, values)
+  const counts = Array<number>(size + 1).fill(0)
+  values.forEach((digit, cell) => { if (!clash.has(cell)) counts[digit]++ })
+  return new Set(counts.flatMap((count, digit) => (digit && count === size ? [digit] : [])))
+}

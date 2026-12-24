@@ -24,7 +24,7 @@ export const RULES: Record<Size, Record<Level, Rule>> = {
     hard: { clues: [11, 13], method: 'line' },
   },
   9: {
-    easy: { clues: [40, 44], method: 'box' },
+    easy: { clues: [50, 55], method: 'box' },
     normal: { clues: [32, 36], method: 'line' },
     hard: { clues: [26, 30], method: 'cell', beyond: 'box' },
   },

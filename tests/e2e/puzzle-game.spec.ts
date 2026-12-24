@@ -1,6 +1,6 @@
 // 全パズル共通の流れを、3回押すとクリアになるテスト用ゲームで確かめる。
 import { chromium, expect, test } from '@playwright/test'
-import { HARNESS_URL, savedState, tap, taps, totals } from './harness.ts'
+import { HARNESS_URL, read, savedState, tap, taps, totals } from './harness.ts'
 
 test.skip(!!process.env.E2E_BASE_URL, 'テスト用ゲームは公開版に含まれない')
 
@@ -29,6 +29,48 @@ test('クリアすると時間と累計を示し、続けて次の問題へ進�
   await tap(page, 3)
   await expect(result).toContainText('2回')
   expect(await totals(page)).toEqual({ count: 2, byVariant: { easy: 2 } })
+})
+
+test('プレイ中に問題選択へ戻っても途中経過が残り、選択画面にいた時間は数えない', async ({ page }) => {
+  const button = (name: string | RegExp) => page.getByRole('button', { name })
+  await button('ふつう').click()
+  await expect(taps(page)).toHaveText('0')
+  await tap(page, 2)
+  await button('問題選択に戻る').click()
+  await expect(button('やさしい')).toBeVisible()
+  await expect(taps(page)).toHaveCount(0)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('テスト用ゲーム')
+  const before = (await read<{ playMs: number }>(page, 'sessions')).playMs
+  await page.waitForTimeout(1500)
+  await button(/続きから.*ふつう/).click()
+  await expect(taps(page)).toHaveText('2')
+  await button('問題選択に戻る').click()
+  await expect(button('やさしい')).toBeVisible()
+  expect((await read<{ playMs: number }>(page, 'sessions')).playMs - before).toBeLessThan(1400)
+
+  // 途中の問題があるので、別の難易度は確認してから始める
+  await button('やさしい').click()
+  await page.getByRole('dialog').getByRole('button', { name: '新しく始める' }).click()
+  await expect(taps(page)).toHaveText('0')
+  await button('問題選択に戻る').click()
+  await expect(button(/続きから.*やさしい/)).toBeVisible()
+})
+
+test('クリア後は3つの選択肢を示し、問題選択には「続きから」を出さない', async ({ page }) => {
+  await page.getByRole('button', { name: 'やさしい' }).click()
+  await tap(page, 3)
+  const result = page.getByRole('region', { name: 'クリア' })
+  await expect(result.locator('.stack > *')).toHaveText(['次の問題', '問題選択に戻る', 'ホームに戻る'])
+  await expect(page.getByRole('button', { name: '問題選択に戻る' })).toHaveCount(1)
+  await page.getByRole('button', { name: '問題選択に戻る' }).click()
+  await expect(page.getByRole('button', { name: 'やさしい' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '続きから' })).toHaveCount(0)
+  // 途中の問題はないので、確認なしで次を始められる
+  await page.getByRole('button', { name: 'ふつう' }).click()
+  await expect(taps(page)).toHaveText('0')
+  await tap(page, 3)
+  await expect(result).toContainText('1回')
+  expect(await totals(page)).toEqual({ count: 2, byVariant: { easy: 1, normal: 1 } })
 })
 
 test('クリア後に再読み込みしても二重に数えない', async ({ page }) => {

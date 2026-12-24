@@ -85,3 +85,43 @@ test('開き直しても失敗が続くときは、了承なしに前のクリ�
   await expect(taps(page)).toHaveText('0')
   expect(await totals(page)).toEqual({ count: 1, byVariant: { easy: 1 } })
 })
+
+test('失敗中に問題選択へ戻っても前のクリアを失わず、回復後に1回だけ記録する', async ({ page }) => {
+  await button(page, '問題選択に戻る').click()
+  await expect(button(page, 'ふつう')).toBeVisible()
+  await expect(page.getByRole('button', { name: '続きから' })).toHaveCount(0)
+  await expect(page.getByRole('alert')).toContainText('保存できません')
+  await button(page, 'ふつう').click()
+  await expect(page.getByRole('dialog')).toContainText('記録できていません')
+  await page.getByRole('dialog').getByRole('button', { name: 'やめる' }).click()
+  await setBroken(page, false)
+  await button(page, 'ふつう').click()
+  await expect(taps(page)).toHaveText('0')
+  await expect(page.getByRole('alert')).toHaveCount(0)
+  expect(await totals(page)).toEqual({ count: 1, byVariant: { easy: 1 } })
+})
+
+for (const [name, stashBroken] of [['', false], ['控えも残せないとき、', true]] as const) {
+  test(`${name}保存できないまま問題選択へ戻っても、途中の問題を続けられる`, async ({ page }) => {
+    await button(page, '次の問題').click()
+    await button(page, '記録せずに進む').click()
+    await expect(taps(page)).toHaveText('0')
+    if (stashBroken) await page.evaluate(() => { Storage.prototype.setItem = () => { throw new Error('使用不可') } })
+    await tap(page, 2)
+    await button(page, '問題選択に戻る').click()
+    await page.getByRole('button', { name: /続きから.*やさしい/ }).click()
+    await expect(taps(page)).toHaveText('2')
+    // 途中の問題を捨てて始めた後、捨てた問題が戻ってこない
+    await button(page, '問題選択に戻る').click()
+    await button(page, 'ふつう').click()
+    await expect(page.getByRole('dialog')).toContainText('途中の問題(やさしい)')
+    await page.getByRole('dialog').getByRole('button', { name: '新しく始める' }).click()
+    await expect(taps(page)).toHaveText('0')
+    await page.evaluate(() => sessionStorage.removeItem('broken'))
+    await tap(page)
+    await expect(page.getByRole('alert')).toHaveCount(0)
+    await page.reload()
+    await page.getByRole('button', { name: /続きから.*ふつう/ }).click()
+    await expect(taps(page)).toHaveText('1')
+  })
+}

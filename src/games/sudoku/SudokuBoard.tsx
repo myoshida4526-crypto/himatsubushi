@@ -1,6 +1,6 @@
 import { useRef, useState } from 'preact/hooks'
 import { playSound } from '../../sound.ts'
-import { boxOf, colOf, conflicts, related, rowOf } from './board.ts'
+import { boxOf, colOf, completedDigits, conflicts, related, rowOf } from './board.ts'
 import { enter, erase, hint, isSolved, toggleMemo, undo, type SudokuState } from './state.ts'
 import './sudoku.css'
 
@@ -19,6 +19,7 @@ export function SudokuBoard({ state, cleared, update }: Props) {
   const box = boxOf(size)
   const digits = Array.from({ length: size }, (_, i) => i + 1)
   const clash = conflicts(size, values)
+  const completed = completedDigits(size, values)
   const picked = selected === undefined ? 0 : values[selected]
   const memoOf = (cell: number) => digits.filter((d) => memos[cell] & (1 << (d - 1)))
 
@@ -42,6 +43,7 @@ export function SudokuBoard({ state, cleared, update }: Props) {
   }
 
   function press(digit: number) {
+    if (completed.has(digit)) return setGuide(`「${digit}」はすべて置かれています`)
     if (memoMode && selected !== undefined && !givens[selected] && values[selected]) {
       return setGuide('メモは空欄に書けます。先に数字を消してください')
     }
@@ -127,7 +129,10 @@ export function SudokuBoard({ state, cleared, update }: Props) {
             {guide || (clash.size > 0 ? '同じ数字が重なっています(赤いマス)' : '')}
           </p>
           <div class="digits" role="group" aria-label="数字" style={{ '--columns': size === 9 ? 5 : size }}>
-            {digits.map((d) => <button key={d} type="button" onClick={() => press(d)}>{d}</button>)}
+            {/* disabled にするとキーボード操作の位置が失われるため、aria-disabled で示し、press で止める */}
+            {digits.map((d) => (
+              <button key={d} type="button" aria-disabled={completed.has(d)} onClick={() => press(d)}>{d}</button>
+            ))}
           </div>
           <div class="tools" role="group" aria-label="操作">
             <button type="button" disabled={!state.history.length} onClick={back}>元に戻す</button>

@@ -52,6 +52,7 @@
 
 .digits { display: grid; grid-template-columns: repeat(var(--columns), 1fr); gap: 8px; }
 .digits button { min-height: 52px; padding: 0; font-size: 1.5rem; }
+.digits [aria-disabled='true'] { opacity: 0.35; filter: grayscale(1); cursor: default; }
 .tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .tools button { min-height: 52px; padding: 0 2px; font-size: 0.85rem; white-space: nowrap; }
 .tools [aria-pressed='true'] { border-color: var(--primary); color: var(--on-primary); background: var(--primary); }
