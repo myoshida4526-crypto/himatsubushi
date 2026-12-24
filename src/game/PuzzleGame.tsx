@@ -24,6 +24,8 @@ export type PuzzleDefinition<S> = {
   isCleared: (state: S) => boolean
   /** クリア後に示すゲーム固有の成績(移動回数など) */
   stats?: (state: S) => { label: string; value: string }[]
+  /** クリア後に「同じ問題に再挑戦」を出すか */
+  replayable?: boolean
   Board: (props: { state: S; cleared: boolean; update: (state: S) => void }) => ComponentChildren
 }
 
@@ -52,6 +54,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
 
   const groups = [...new Set(variants.map((v) => v.group))]
   const labelOf = (id: string) => variants.find((v) => v.id === id)?.label ?? ''
+  const resumeLabel = ({ variant, replay }: Session<S>) => `${labelOf(variant)}${replay ? '・再挑戦' : ''}`
 
   /** 前回の控えを取り込み、再開できる問題を読み込む */
   async function load() {
@@ -109,6 +112,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     onBoard.current = true
     if (!target.cleared && !document.hidden) timer.current.resume()
     setPhase('playing')
+    redraw()
     window.scrollTo(0, 0)
     // 新しい問題の開始と、前回記録できていなかったクリアを、ここで保存する。
     void flush()
@@ -154,7 +158,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   }
 
   const askWithoutRecord = (onAccept: () => void) => setConfirm({
-    message: '前のクリアをまだ記録できていません。記録を残さずに次の問題へ進みますか?',
+    message: '前のクリアをまだ記録できていません。記録を残さずに進みますか?',
     action: '記録せずに進む', run: onAccept,
   })
 
@@ -187,19 +191,23 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     }
     if (!found) return void start(variant)
     setConfirm({
-      message: `途中の問題(${labelOf(found.variant)})は消えます。新しく始めますか?`,
+      message: `途中の問題(${resumeLabel(found)})は消えます。新しく始めますか?`,
       action: '新しく始める', run: () => void start(variant),
     })
   })
 
-  /** クリアの記録が終わったことを確かめてから、次の問題へ進む */
-  const next = (current: GameSession<S>) => whileBusy(async () => {
-    const { variant } = current.saved
+  /** クリアの記録が終わったことを確かめてから、次の問題や再挑戦へ進む */
+  const proceed = (current: GameSession<S>, go: () => void) => whileBusy(async () => {
     await flush()
     if (!active.current) return
-    if (current.unsavedClear) return askWithoutRecord(() => { current.abandon(); void start(variant) })
-    void start(variant)
+    if (current.unsavedClear) return askWithoutRecord(() => { current.abandon(); go() })
+    go()
   })
+
+  /** 同じ初期配置から、移動回数・時間・履歴を白紙にして始める */
+  const replay = ({ saved }: GameSession<S>) => open({
+    ...saved, puzzleId: crypto.randomUUID(), state: saved.initial, playMs: 0, cleared: false, replay: true,
+  }, false)
 
   const current = phase === 'playing' ? session.current : undefined
   const clearCard = useRef<HTMLElement>(null)
@@ -230,7 +238,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
               type="button" class="primary" disabled={busy}
               onClick={() => (unfinished ? show(unfinished) : open(resumeTarget, true))}
             >
-              続きから({labelOf(resumeTarget.variant)})
+              続きから({resumeLabel(resumeTarget)})
             </button>
           )}
           {groups.map((group) => {
@@ -249,10 +257,10 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
 
       {current && (
         <>
-          <Board state={current.state} cleared={current.cleared} update={update} />
+          <Board key={current.saved.puzzleId} state={current.state} cleared={current.cleared} update={update} />
           {current.cleared ? (
             <section ref={clearCard} class="card clear" aria-label="クリア">
-              <h2>クリア!</h2>
+              <h2>クリア!{current.saved.replay && '(再挑戦)'}</h2>
               <dl>
                 {definition.stats?.(current.state).map(({ label, value }) => (
                   <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
@@ -268,8 +276,18 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
                   <button type="button" disabled={busy} onClick={() => void whileBusy(flush)}>もう一度保存する</button>
                 </div>
               )}
-              <div class="stack">
-                <button type="button" class="primary" disabled={busy} onClick={() => void next(current)}>次の問題</button>
+              <div class={definition.replayable ? 'stack paired' : 'stack'}>
+                <button
+                  type="button" class="primary" disabled={busy}
+                  onClick={() => void proceed(current, () => void start(current.saved.variant))}
+                >
+                  次の問題
+                </button>
+                {definition.replayable && (
+                  <button type="button" disabled={busy} onClick={() => void proceed(current, () => replay(current))}>
+                    同じ問題に再挑戦
+                  </button>
+                )}
                 <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>問題選択に戻る</button>
                 <a class="button" href="#/">ホームに戻る</a>
               </div>

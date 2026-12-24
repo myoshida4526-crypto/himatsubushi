@@ -136,6 +136,9 @@ dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 
 .clear { text-align: center; }
 .clear .stack { margin-top: 12px; }
+/* 選択肢が4つのときは2列に並べ、画面に収める */
+.clear .paired { display: grid; grid-template-columns: 1fr 1fr; }
+.clear .paired > * { padding: 4px; font-size: 0.9rem; }
 /* 背の低い画面でも、クリア時の演出が結果の上に見えるように詰める */
 @media (max-height: 700px) {
   .clear { padding-block: 8px; }

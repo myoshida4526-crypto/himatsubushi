@@ -76,7 +76,7 @@ for (const [level, id] of [['やさしい', 'easy'], ['ふつう', 'normal'], ['
     await expect(cleared(page)).toContainText(new RegExp(`最短手数\\s*${shortestEscape(s.lot, s.positions)}回`))
     await expect(cleared(page)).toContainText(/プレイ時間\s*\d+秒/)
     await expect(cleared(page)).toContainText(new RegExp(`累計クリア数\\(${level}\\)\\s*1回`))
-    await expect(cleared(page).locator('.stack > *')).toHaveText(['次の問題', '問題選択に戻る', 'ホームに戻る'])
+    await expect(cleared(page).locator('.stack > *')).toHaveText(['次の問題', '同じ問題に再挑戦', '問題選択に戻る', 'ホームに戻る'])
     const { puzzleId } = (await saved(page))!
     await button(page, '次の問題').click()
     await expect(cleared(page)).toHaveCount(0)
@@ -213,6 +213,106 @@ test('動きを減らす設定では、脱出の演出を省く', async ({ page 
   expect(await page.locator('.parking').evaluate((root) => root.getAnimations({ subtree: true }).length)).toBe(0)
 })
 
+type Saved = { state: ParkingState; puzzleId: string; playMs: number; replay?: boolean }
+const session = async (page: Page) => (await read<Saved>(page, 'sessions', 'parking'))
+const playMs = async (page: Page) => (await read<{ playMs: number }>(page, 'records', 'parking')).playMs
+/** クリア画面から再挑戦を始め、最初からの状態になったことを確かめる */
+async function replay(page: Page, s: ParkingState) {
+  const { puzzleId } = await session(page)
+  await button(page, '同じ問題に再挑戦').click()
+  await expect(cleared(page)).toHaveCount(0)
+  await expect.poll(async () => (await session(page)).puzzleId).not.toBe(puzzleId)
+  expect((await session(page)).state).toEqual(s)
+  expect((await session(page)).playMs).toBeLessThan(1000)
+  await expectShown(page, s, s.positions)
+  await expect(moves(page)).toHaveText('0')
+  await expect(button(page, '元に戻す')).toBeDisabled()
+  await expect(button(page, '最短手数を見る')).toBeVisible()
+}
+
+test('同じ問題に何度でも最初から再挑戦でき、クリア数は増えず、プレイ時間は累計に加わる', async ({ page }) => {
+  test.setTimeout(60_000)
+  await open(page)
+  const s = await start(page, 'やさしい')
+  await button(page, '最短手数を見る').click()
+  await solve(page, s)
+  await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+  await expect(cleared(page).getByRole('heading')).toHaveText('クリア!')
+  for (let n = 0; n < 3; n++) {
+    const before = await playMs(page)
+    await replay(page, s)
+    const count = await solve(page, s)
+    await expect(cleared(page).getByRole('heading')).toHaveText('クリア!(再挑戦)')
+    await expect(cleared(page)).toContainText(new RegExp(`移動回数\\s*${count}回`))
+    await expect(cleared(page)).toContainText(new RegExp(`最短手数\\s*${shortestEscape(s.lot, s.positions)}回`))
+    await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+    await expect(page.locator('.puff').first()).toBeAttached()
+    const spent = (await session(page)).playMs
+    expect(spent).toBeGreaterThan(0)
+    expect(Math.abs((await playMs(page)) - before - spent)).toBeLessThan(1)
+  }
+  expect(await totals(page, 'parking')).toEqual({ count: 1, byVariant: { easy: 1 } })
+  // 次の問題は、再挑戦ではなく通常どおり数える
+  const { puzzleId } = await session(page)
+  await button(page, '次の問題').click()
+  await expect.poll(async () => (await session(page)).puzzleId).not.toBe(puzzleId)
+  expect((await session(page)).replay).toBeFalsy()
+  await solve(page, await stateOf(page))
+  await expect(cleared(page)).toContainText(/累計クリア数.*2回/)
+  await expect(cleared(page).getByRole('heading')).toHaveText('クリア!')
+})
+
+test('再挑戦を中断して再開しても、再挑戦のまま続き、クリア数は増えない', async ({ page }) => {
+  await open(page)
+  const s = await start(page, 'ふつう')
+  await solve(page, s)
+  await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+  await replay(page, s)
+  const first = nextMove(s.lot, s.positions)!
+  await drag(page, s, first.car, first.to - s.positions[first.car])
+  const after = s.positions.with(first.car, first.to)
+  await waitPositions(page, after)
+  const resume = async () => {
+    await button(page, '続きから(ふつう・再挑戦)').click()
+    await expect(moves(page)).toHaveText('1')
+    await expectShown(page, s, after)
+  }
+  await button(page, '問題選択に戻る').click()
+  await resume()
+  await page.reload()
+  await resume()
+  await solve(page, { ...s, positions: after })
+  await expect(cleared(page).getByRole('heading')).toHaveText('クリア!(再挑戦)')
+  await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+  await page.reload()
+  await expect(button(page, 'ふつう')).toBeVisible()
+  await expect(button(page, /続きから/)).toHaveCount(0)
+  expect(await totals(page, 'parking')).toEqual({ count: 1, byVariant: { normal: 1 } })
+})
+
+test('最初のクリアを記録できていないときは、確認なしに再挑戦へ進まず、回復後に1回だけ記録する', async ({ page }) => {
+  await page.addInitScript(() => {
+    const put = IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put = function (...args) {
+      if (sessionStorage.getItem('broken')) throw new DOMException('容量不足', 'QuotaExceededError')
+      return put.apply(this, args)
+    }
+  })
+  await page.goto('./#/game/parking')
+  const s = await start(page, 'やさしい')
+  await page.evaluate(() => sessionStorage.setItem('broken', '1'))
+  await solve(page, s)
+  await expect(cleared(page).getByRole('alert')).toContainText('クリアを記録できませんでした')
+  await button(page, '同じ問題に再挑戦').click()
+  await expect(page.getByRole('dialog')).toContainText('記録できていません')
+  await page.getByRole('dialog').getByRole('button', { name: 'やめる' }).click()
+  await page.evaluate(() => sessionStorage.removeItem('broken'))
+  await replay(page, s)
+  expect(await totals(page, 'parking')).toEqual({ count: 1, byVariant: { easy: 1 } })
+  await solve(page, s)
+  await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+})
+
 test('何回でも元に戻せ、リセットで最初の配置に戻る', async ({ page }) => {
   await open(page)
   const s = await start(page, 'やさしい')
@@ -331,7 +431,7 @@ test('指でスライドしても画面は動かず、中断されると車が�
   expect(vertical).toBeGreaterThan(0)
 })
 
-test('小さな画面でも横にはみ出さず、クリア後すぐに3つの選択肢が見える', async ({ page }) => {
+test('小さな画面でも横にはみ出さず、クリア後すぐに4つの選択肢が見える', async ({ page }) => {
   for (const [width, height] of [[320, 568], [375, 667]]) {
     await page.setViewportSize({ width, height })
     await open(page)

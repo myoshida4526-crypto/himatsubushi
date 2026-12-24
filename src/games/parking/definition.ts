@@ -18,4 +18,5 @@ export const parking: PuzzleDefinition<ParkingState> = {
     { label: '最短手数', value: `${shortestFromStart(state)}回` },
   ],
   Board: ParkingBoard,
+  replayable: true,
 }

@@ -11,8 +11,10 @@ export type Session<S> = {
   state: S
   playMs: number
   cleared: boolean
+  /** 一度クリアした問題への再挑戦。プレイ時間だけを累計に加え、クリア数には数えない */
+  replay?: boolean
 }
-export type NewSession<S> = Pick<Session<S>, 'gameId' | 'puzzleId' | 'formatVersion' | 'variant' | 'initial'>
+export type NewSession<S> = Pick<Session<S>, 'gameId' | 'puzzleId' | 'formatVersion' | 'variant' | 'initial' | 'replay'>
 
 /** 1ゲーム分の累計。count はクリア数(クイズは正解数) */
 export type GameRecord = { count: number; byVariant: Record<string, number>; playMs: number }
@@ -132,7 +134,7 @@ export class Store {
 
   /**
    * 途中経過と累計を同時に更新する。クリア数は、保存済みの問題が未クリアのときだけ増やすため、
-   * 再起動・再送・複数タブがあっても二重に数えない。
+   * 再起動・再送・複数タブがあっても二重に数えない。再挑戦のクリアは数えない。
    */
   save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
     return this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
@@ -148,7 +150,7 @@ export class Store {
         session.playMs += addedMs
         session.cleared = progress.cleared
         record.playMs += addedMs
-        if (progress.cleared) {
+        if (progress.cleared && !session.replay) {
           record.count += 1
           record.byVariant[session.variant] = (record.byVariant[session.variant] ?? 0) + 1
         }

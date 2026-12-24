@@ -10,8 +10,8 @@ type Rule = { size: number; long: number; cars: readonly [number, number]; moves
 
 export const RULES: Record<Level, Rule> = {
   easy: { size: 5, long: 0.3, cars: [4, 6], moves: [3, 5] },
-  normal: { size: 6, long: 0.35, cars: [6, 8], moves: [5, 7] },
-  hard: { size: 6, long: 0.45, cars: [9, 11], moves: [8, 12] },
+  normal: { size: 6, long: 0.35, cars: [6, 8], moves: [6, 8] },
+  hard: { size: 6, long: 0.45, cars: [9, 11], moves: [9, 13] },
 }
 
 export type Puzzle = { lot: Lot; positions: Positions; moves: number }

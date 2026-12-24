@@ -43,6 +43,23 @@ test('同時にクリアが届いても1回だけ数える', async () => {
   expect((await store.record('sudoku')).count).toBe(1)
 })
 
+test('再挑戦のクリアは数えず、プレイ時間だけを累計に加え、開き直しても再挑戦のまま', async () => {
+  await save('p1', 9, 100, true)
+  for (const id of ['r1', 'r2']) {
+    await store.start({ gameId: 'sudoku', puzzleId: id, formatVersion: 1, variant: '4x4-easy', initial: { a: 0 }, replay: true })
+    await save(id, 1, 30)
+    store.close()
+    store = new Store(store.name)
+    expect(await store.session('sudoku')).toMatchObject({ puzzleId: id, replay: true, playMs: 30, cleared: false })
+    expect(await save(id, 9, 50, true)).toEqual({ status: 'saved', playMs: 50, variantCount: 1 })
+    expect(await save(id, 9, 50, true)).toMatchObject({ status: 'already-cleared', variantCount: 1 })
+  }
+  expect(await store.record('sudoku')).toEqual({ count: 1, byVariant: { '4x4-easy': 1 }, playMs: 200 })
+  // 次の新しい問題は、また数える
+  await store.start({ gameId: 'sudoku', puzzleId: 'p2', formatVersion: 1, variant: '4x4-easy', initial: { a: 0 } })
+  expect(await save('p2', 9, 10, true)).toMatchObject({ variantCount: 2 })
+})
+
 test('別の問題が始まった後に届いた古い保存は無視する', async () => {
   await store.start({ gameId: 'sudoku', puzzleId: 'p2', formatVersion: 1, variant: '9x9-hard', initial: { a: 0 } })
   expect(await save('p1', 9, 700, true)).toEqual({ status: 'stale' })
