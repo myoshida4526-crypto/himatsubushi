@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "genre": "food",
+  "questions": [
+    {
+      "id": "food-0001",
+      "question": "豆腐の主な原料はどれ?",
+      "choices": ["大豆", "小麦", "米", "そば"],
+      "answer": "大豆",
+      "explanation": "豆腐は、大豆から作る豆乳をにがりなどで固めた食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-24",
+      "sources": [
+        { "title": "(記入例)参照した資料の名称", "url": "https://example.com/source" }
+      ]
+    },
+    {
+      "id": "food-0002",
+      "question": "パスタの「ペンネ」はどんな形?",
+      "choices": ["筒の両端を斜めに切った形", "細長いひも状", "蝶の形", "貝殻の形"],
+      "answer": "筒の両端を斜めに切った形",
+      "explanation": "ペンネはペン先に似た、筒の両端を斜めに切った形のショートパスタです。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}
