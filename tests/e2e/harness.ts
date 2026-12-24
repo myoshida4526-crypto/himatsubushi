@@ -4,7 +4,7 @@ export const HARNESS_URL = 'http://localhost:4174/'
 
 export const tap = (page: Page, times = 1) => page.getByRole('button', { name: '押す' }).click({ clickCount: times })
 export const taps = (page: Page) => page.getByTestId('taps')
-const read = <T>(page: Page, name: 'records' | 'sessions') => page.evaluate(async (name) => {
+export const read = <T>(page: Page, name: 'records' | 'sessions') => page.evaluate(async (name) => {
   const db = await new Promise<IDBDatabase>((ok, ng) => {
     const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result); r.onerror = () => ng(r.error)
   })

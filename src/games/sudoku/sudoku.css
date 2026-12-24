@@ -1,0 +1,62 @@
+.sudoku { display: flex; flex-direction: column; gap: 10px; }
+
+.board {
+  --box-line: var(--muted);
+  width: max(288px, min(100% + 16px, 56svh));
+  align-self: center;
+  margin-inline: -8px;
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(var(--size), 1fr);
+  border: solid var(--box-line);
+  border-width: 0 3px 3px 0;
+  border-radius: 4px;
+}
+.board .cell {
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1;
+  padding: 0;
+  border: solid var(--line);
+  border-width: 1px 0 0 1px;
+  border-radius: 0;
+  font-size: calc(58cqw / var(--size));
+  font-weight: 500;
+  line-height: 1;
+  color: var(--entry);
+  opacity: 1;
+}
+.board .box-left { border-left: 3px solid var(--box-line); }
+.board .box-top { border-top: 3px solid var(--box-line); }
+.board .given { font-weight: 800; color: var(--text); }
+.board .hinted { color: var(--hinted); }
+.board .peer { background: var(--peer); }
+.board .same { background: var(--same); }
+.board .selected { background: var(--selected); box-shadow: inset 0 0 0 3px var(--primary); }
+.board .conflict { color: var(--danger); background: var(--danger-surface); text-decoration: underline; }
+.board .cell:focus-visible { outline-offset: -3px; }
+
+.memo {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(var(--memo-cols), 1fr);
+  grid-auto-rows: 1fr;
+  place-items: center;
+  font-size: calc(27cqw / var(--size));
+  font-weight: 700;
+  color: var(--text);
+}
+
+.guide { min-height: 1.5em; font-size: 0.85rem; line-height: 1.5; text-align: center; }
+
+.digits { display: grid; grid-template-columns: repeat(var(--columns), 1fr); gap: 8px; }
+.digits button { min-height: 52px; padding: 0; font-size: 1.5rem; }
+.tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.tools button { min-height: 52px; padding: 0 2px; font-size: 0.85rem; white-space: nowrap; }
+.tools [aria-pressed='true'] { border-color: var(--primary); color: var(--on-primary); background: var(--primary); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .solved { animation: solved 0.5s ease-out; }
+  @keyframes solved { 40% { transform: scale(1.03); } }
+}

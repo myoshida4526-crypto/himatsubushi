@@ -7,6 +7,13 @@
   --line: #c9b79c;
   --primary: #8a3b1c;
   --on-primary: #fff;
+  --entry: #1b5796;
+  --hinted: #2a6a30;
+  --peer: #f1e4cc;
+  --same: #f2cf8d;
+  --selected: #ffe9b8;
+  --danger: #a81c12;
+  --danger-surface: #fbd3cb;
   font-family: system-ui, -apple-system, 'Hiragino Sans', 'Yu Gothic UI', 'Noto Sans JP', sans-serif;
   font-size: 18px;
   color: var(--text);
@@ -21,6 +28,13 @@
   --line: #6b5747;
   --primary: #f0b45a;
   --on-primary: #2a1a0c;
+  --entry: #9fcbff;
+  --hinted: #a4dca0;
+  --peer: #3c3027;
+  --same: #6b4d1c;
+  --selected: #54432c;
+  --danger: #ffc2b8;
+  --danger-surface: #6d1f17;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
@@ -32,6 +46,13 @@
     --line: #6b5747;
     --primary: #f0b45a;
     --on-primary: #2a1a0c;
+    --entry: #9fcbff;
+    --hinted: #a4dca0;
+    --peer: #3c3027;
+    --same: #6b4d1c;
+    --selected: #54432c;
+    --danger: #ffc2b8;
+    --danger-surface: #6d1f17;
   }
 }
 
@@ -59,6 +80,9 @@ h1, h2, p, dl, dd { margin: 0; }
 .small { font-size: 0.85rem; color: var(--muted); }
 
 .stack { display: flex; flex-direction: column; gap: 12px; }
+.level-group h2 { margin-bottom: 6px; font-size: 1rem; }
+.level-group .actions { gap: 8px; }
+.level-group button { padding: 4px; font-size: 0.95rem; }
 .actions { display: flex; gap: 12px; }
 .actions > * { flex: 1; }
 

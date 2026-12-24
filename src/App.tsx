@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'preact/hooks'
+import { PuzzleGame } from './game/PuzzleGame.tsx'
 import { GAMES } from './games.ts'
+import { sudoku } from './games/sudoku/definition.ts'
+import { store } from './storage/app-store.ts'
 import { Home } from './ui/Home.tsx'
 import { RecordsScreen } from './ui/RecordsScreen.tsx'
 import { Screen } from './ui/Screen.tsx'
@@ -15,6 +18,7 @@ export function App() {
 
   if (hash === '#/settings') return <SettingsScreen />
   if (hash === '#/records') return <RecordsScreen />
+  if (hash === '#/game/sudoku') return <PuzzleGame definition={sudoku} store={store} />
   const game = GAMES.find((g) => hash === `#/game/${g.id}`)
   if (game) return <Screen title={game.name}><p>ただいま準備中です</p></Screen>
   return <Home />

@@ -18,7 +18,8 @@ export type PuzzleDefinition<S> = {
   title: string
   /** 状態の形を変えたら増やす。番号が違う途中経過は再開の対象にしない */
   formatVersion: number
-  variants: readonly { id: string; label: string }[]
+  /** group が同じものは、開始画面で見出しの下に横並びにし、short で表示する */
+  variants: readonly { id: string; label: string; group?: string; short?: string }[]
   create: (variant: string) => S | Promise<S>
   isCleared: (state: S) => boolean
   /** クリア後に示すゲーム固有の成績(移動回数など) */
@@ -42,6 +43,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   const timer = useRef(new PlayTimer())
   const active = useRef(true)
 
+  const groups = [...new Set(variants.map((v) => v.group))]
   const labelOf = (id: string) => variants.find((v) => v.id === id)?.label ?? ''
 
   /** 前回の控えを取り込み、再開できる問題を読み込む */
@@ -168,9 +170,14 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   })
 
   const current = phase === 'playing' ? session.current : undefined
+  const clearCard = useRef<HTMLElement>(null)
+  useEffect(() => {
+    // 盤面が大きいと結果が画面の外に出るため、続けて遊べる位置まで送る。
+    if (current?.cleared) clearCard.current?.scrollIntoView({ block: 'end' })
+  }, [current?.cleared])
   const result = current?.result
   return (
-    <Screen title={title}>
+    <Screen title={current ? `${title} ${labelOf(current.saved.variant)}` : title}>
       {(phase === 'menu' ? loadFailed : current?.failed && !current.cleared) && (
         <p class="notice" role="alert">
           記録を保存できませんでした。このまま遊べますが、続きや記録が残らないことがあります。
@@ -190,9 +197,16 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
               続きから({labelOf(resumable.variant)})
             </button>
           )}
-          {variants.map(({ id, label }) => (
-            <button key={id} type="button" disabled={busy} onClick={() => void choose(id)}>{label}</button>
-          ))}
+          {groups.map((group) => {
+            const buttons = variants.filter((v) => v.group === group).map(({ id, label, short }) => (
+              <button key={id} type="button" aria-label={label} disabled={busy} onClick={() => void choose(id)}>
+                {short ?? label}
+              </button>
+            ))
+            return group ? (
+              <section key={group} class="level-group"><h2>{group}</h2><div class="actions">{buttons}</div></section>
+            ) : buttons
+          })}
         </div>
       )}
       {phase === 'creating' && <p role="status">問題を作っています…</p>}
@@ -201,7 +215,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
         <>
           <Board state={current.state} cleared={current.cleared} update={update} />
           {current.cleared ? (
-            <section class="card clear" aria-label="クリア">
+            <section ref={clearCard} class="card clear" aria-label="クリア">
               <h2>クリア!</h2>
               <dl>
                 {definition.stats?.(current.state).map(({ label, value }) => (

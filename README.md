@@ -30,6 +30,7 @@ npm run dev
 | --- | --- |
 | `npm run check` | 型検査、単体テスト、問題データ検査、ビルド、画面テストをすべて実行 |
 | `npm run quiz:validate` | クイズ問題データの検査 |
+| `npm run sudoku:verify -- 1000` | 数独を種類ごとに指定数作り、唯一解と難易度を検査 |
 | `npm run icons` | `public/icon.svg` からPNGアイコンを作り直す |
 | `npm run build` のあと `npm run preview` | 公開版と同じ状態(オフライン機能を含む)を手元で確認 |
 
