@@ -1001,6 +1001,3006 @@
           "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine6_3.html"
         }
       ]
+    },
+    {
+      "id": "food-0051",
+      "question": "インドの「ギー」とは何を精製して作る油？",
+      "choices": [
+        "米油",
+        "オリーブ油",
+        "バター",
+        "ごま油"
+      ],
+      "answer": "バター",
+      "explanation": "バターの水分や乳由来の固形分を取り除いて作る油脂です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "インド共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/india/"
+        }
+      ]
+    },
+    {
+      "id": "food-0052",
+      "question": "メロウリッチという果物の品種は、何の仲間？",
+      "choices": [
+        "柿",
+        "ブドウ",
+        "リンゴ",
+        "西洋梨"
+      ],
+      "answer": "西洋梨",
+      "explanation": "山形県の試験場でラ・フランスなどを交配して育成された西洋梨です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "山形県「西洋なし品種紹介」",
+          "url": "https://www.pref.yamagata.jp/140032/sangyo/nourinsuisangyou/nogyo/nousambutsu/lafrance/rafuhinnsyusyoukai.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0053",
+      "question": "コーヒーの代表的な品種は、アラビカ種と何種？",
+      "choices": [
+        "インディカ種",
+        "ジャポニカ種",
+        "マスカット種",
+        "ロブスタ種"
+      ],
+      "answer": "ロブスタ種",
+      "explanation": "ロブスタ種はカネフォラ種とも呼ばれる、主要なコーヒーの品種です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "横浜税関「コーヒー生豆のミニ知識」",
+          "url": "https://www.customs.go.jp/yokohama/toukei/topics/data/202306coffee.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "id": "food-0054",
+      "question": "茶葉の酸化を途中で止めて作る、代表的な半発酵茶は？",
+      "choices": [
+        "紅茶",
+        "麦茶",
+        "緑茶",
+        "ウーロン茶"
+      ],
+      "answer": "ウーロン茶",
+      "explanation": "製造時の酸化を途中で止める方法で作られるため、半発酵茶といいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「味わいや香りもさまざまなお茶の種類」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2204/spe1_03.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0055",
+      "question": "ガーナのお祝い料理「ヤムケーキ」は、何に似た料理？",
+      "choices": [
+        "ショートケーキ",
+        "プリン",
+        "コロッケ",
+        "羊羹"
+      ],
+      "answer": "コロッケ",
+      "explanation": "ゆでてつぶしたヤムイモなどで作る、甘いケーキとは異なる料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ガーナ共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/ghana/"
+        }
+      ]
+    },
+    {
+      "id": "food-0056",
+      "question": "山陰地方の板わかめは、ワカメをどのように加工したもの？",
+      "choices": [
+        "粉にして発酵",
+        "砂糖で煮詰める",
+        "板状に並べて乾燥",
+        "油に漬ける"
+      ],
+      "answer": "板状に並べて乾燥",
+      "explanation": "採れたワカメを洗い、広げて乾燥させた食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「板わかめ、めのは」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/itawakame_menoha.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0057",
+      "question": "インドネシアのルンダンは、代表的には何を煮込んだ料理？",
+      "choices": [
+        "牛肉",
+        "アサリ",
+        "タコ",
+        "サツマイモ"
+      ],
+      "answer": "牛肉",
+      "explanation": "西スマトラのパダン料理で、香辛料を使い牛肉を長く煮込みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "インドネシア共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/indonesia/"
+        }
+      ]
+    },
+    {
+      "id": "food-0058",
+      "question": "愛知のきしめんの麺の形は？",
+      "choices": [
+        "細い筒状",
+        "らせん形",
+        "球形",
+        "幅広く平たい"
+      ],
+      "answer": "幅広く平たい",
+      "explanation": "薄くて幅がある麺は、つゆが絡みやすいのが特徴です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "きしめん…愛知県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_9.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0059",
+      "question": "米味噌を大豆から作るときに使う麹は？",
+      "choices": [
+        "醤油麹",
+        "豆麹",
+        "米麹",
+        "麦麹"
+      ],
+      "answer": "米麹",
+      "explanation": "大豆と米麹などを用いて発酵・熟成させる種類の味噌です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "北海道味噌醤油工業協同組合「味噌の種類と使い方」",
+          "url": "https://www.hokmisho.or.jp/kinds_miso.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0060",
+      "question": "シンガポールでも食べる「ナシレマ」の米を炊くときに使うものは？",
+      "choices": [
+        "緑茶",
+        "りんご果汁",
+        "ココナッツミルク",
+        "トマトピューレ"
+      ],
+      "answer": "ココナッツミルク",
+      "explanation": "マレー料理の一つで、ココナッツミルクなどの香りを米に移して炊きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "シンガポール共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/singapore/"
+        }
+      ]
+    },
+    {
+      "id": "food-0061",
+      "question": "ハンガリーには冷たいスープ「メッジレベシュ」がある。その材料の果物は？",
+      "choices": [
+        "サワーチェリー",
+        "ドリアン",
+        "モモ",
+        "パイナップル"
+      ],
+      "answer": "サワーチェリー",
+      "explanation": "夏の前菜として親しまれる、酸味のあるサクランボを使うスープです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ハンガリーってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/hungary/"
+        }
+      ]
+    },
+    {
+      "id": "food-0062",
+      "question": "インドネシアの調味料「ケチャップマニス」の味の特徴は？",
+      "choices": [
+        "甘い",
+        "無味",
+        "強い酸味",
+        "強い苦味"
+      ],
+      "answer": "甘い",
+      "explanation": "甘くとろみのある醤油に似た調味料で、炒めご飯などに使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "インドネシア共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/indonesia/"
+        }
+      ]
+    },
+    {
+      "id": "food-0063",
+      "question": "飛騨の朴葉ずしは、伝統的に農作業の区切りとなるどの季節のごちそう？",
+      "choices": [
+        "早春",
+        "真冬",
+        "晩秋",
+        "初夏"
+      ],
+      "answer": "初夏",
+      "explanation": "田植えなどを終えた頃に作られてきた、朴の葉で包むすしです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "朴葉（ほおば）ずし…岐阜県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_7.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0064",
+      "question": "奈良の柿の葉寿司は、どの種類のすしに分類される？",
+      "choices": [
+        "手巻きずし",
+        "ちらしずし",
+        "押しずし",
+        "いなりずし"
+      ],
+      "answer": "押しずし",
+      "explanation": "塩で締めた魚と酢飯を合わせ、柿の葉で包む押しずしです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "柿の葉寿司（かきのはずし）…奈良県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_6.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0065",
+      "question": "高知の「どろめのぬた」に使うどろめとは？",
+      "choices": [
+        "アワビの肝",
+        "イワシの稚魚",
+        "タコの卵",
+        "ホタルイカ"
+      ],
+      "answer": "イワシの稚魚",
+      "explanation": "イワシの稚魚を、ニンニクの葉を使った酢味噌などで味わいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "どろめのぬた…高知県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine6_4.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0066",
+      "question": "和三盆という伝統的な砂糖を作る際の、手で何度も練る工程の呼び名は？",
+      "choices": [
+        "焙煎",
+        "研ぎ",
+        "搾り",
+        "湯引き"
+      ],
+      "answer": "研ぎ",
+      "explanation": "和三盆の伝統製法では糖蜜を除きながら研ぎという工程を行います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「違いを知って料理をおいしく！砂糖の種類と製造方法」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2111/spe1_01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0067",
+      "question": "加熱するとホクホクする西洋カボチャの別名は？",
+      "choices": [
+        "モチカボチャ",
+        "ゴマカボチャ",
+        "クリカボチャ",
+        "ソバカボチャ"
+      ],
+      "answer": "クリカボチャ",
+      "explanation": "栗に似た食感からクリカボチャと呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「カボチャの品種について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0304/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0068",
+      "question": "こんにゃく芋の、こんにゃくを固めるもとになる成分は？",
+      "choices": [
+        "グルコマンナン",
+        "カフェイン",
+        "ショ糖",
+        "ペクチン"
+      ],
+      "answer": "グルコマンナン",
+      "explanation": "こんにゃく芋に含まれる水溶性の食物繊維です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本こんにゃく協会「一口知識」",
+          "url": "https://www.konnyaku.or.jp/know/memo/"
+        }
+      ]
+    },
+    {
+      "id": "food-0069",
+      "question": "島根などの「あご野焼き」の「あご」はどんな魚？",
+      "choices": [
+        "トビウオ",
+        "アユ",
+        "キンメダイ",
+        "ウナギ"
+      ],
+      "answer": "トビウオ",
+      "explanation": "トビウオのすり身を焼いた、ちくわに似た加工食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "あご野焼き…島根県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine5_2.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0070",
+      "question": "「カシューアップル」と呼ばれる部分は、産地で何に利用される？",
+      "choices": [
+        "茶葉",
+        "食器",
+        "ジュース",
+        "麺の打ち粉"
+      ],
+      "answer": "ジュース",
+      "explanation": "カシューナッツの果肉状の部分は傷みやすく、産地では飲料に利用します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ベトナム社会主義共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/vietnam/"
+        }
+      ]
+    },
+    {
+      "id": "food-0071",
+      "question": "ロシアの穀物のおかゆは一般に何と呼ばれる？",
+      "choices": [
+        "ブリヌイ",
+        "カーシャ",
+        "ペリメニ",
+        "ピロシキ"
+      ],
+      "answer": "カーシャ",
+      "explanation": "穀物や豆を煮て作るおかゆで、そばの実を使ったものも人気です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ロシア連邦ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/russia/"
+        }
+      ]
+    },
+    {
+      "id": "food-0072",
+      "question": "岡山名物のきびだんごが登場する昔話は？",
+      "choices": [
+        "浦島太郎",
+        "鶴の恩返し",
+        "花咲かじいさん",
+        "桃太郎"
+      ],
+      "answer": "桃太郎",
+      "explanation": "桃太郎が犬、猿、キジにきびだんごを分ける話で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "きびだんご…岡山県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine5_3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0073",
+      "question": "一般に深煎りコーヒーで強く感じやすい味は？",
+      "choices": [
+        "酸味",
+        "苦味",
+        "塩味",
+        "うま味"
+      ],
+      "answer": "苦味",
+      "explanation": "焙煎を深くするほど苦味が目立ち、浅煎りでは酸味が出やすい傾向があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "全日本コーヒー協会「焙煎・配合・粉砕」",
+          "url": "https://coffee.ajca.or.jp/column/4472/"
+        }
+      ]
+    },
+    {
+      "id": "food-0074",
+      "question": "オールスパイスの香りは、クローブ、ナツメッグ、何を合わせたような香り？",
+      "choices": [
+        "シソ",
+        "サフラン",
+        "ワサビ",
+        "シナモン"
+      ],
+      "answer": "シナモン",
+      "explanation": "オールスパイスという一種類の香辛料が、複数の香りを思わせる特徴を持っています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「オールスパイス」",
+          "url": "https://www.sbfoods.co.jp/spice-herb/spice/00004.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0075",
+      "question": "ナツメッグと同じ植物から採れる別の香辛料は？",
+      "choices": [
+        "マスタード",
+        "ローリエ",
+        "メース",
+        "クミン"
+      ],
+      "answer": "メース",
+      "explanation": "ナツメッグは種子の内部、メースは種子を覆う仮種皮を利用します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品 スパイス&ハーブ ガーデンミュージアム「ナツメッグ・メース」",
+          "url": "https://www.sbfoods.co.jp/museum/library/?spiceCode=00037"
+        }
+      ]
+    },
+    {
+      "id": "food-0076",
+      "question": "機械製の乾麺で、長径1.3mm以上1.7mm未満は何と区分される？",
+      "choices": [
+        "ひやむぎ",
+        "きしめん",
+        "そうめん",
+        "うどん"
+      ],
+      "answer": "ひやむぎ",
+      "explanation": "麺の長径によって区分され、ひやむぎはそうめんより太く、うどんより細いのが基準です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日清製粉ウェルナ「そば、うどん、そうめん他 よくいただくご質問」",
+          "url": "https://www.nisshin-seifun-welna.com/index/customer/faq/product08.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0077",
+      "question": "英国でスコーンにジャムとともに添える濃厚なクリームは？",
+      "choices": [
+        "サワークリーム",
+        "カスタードクリーム",
+        "クロテッドクリーム",
+        "メレンゲ"
+      ],
+      "answer": "クロテッドクリーム",
+      "explanation": "イングランド南西部の名物で、スコーンと一緒に楽しむのが定番です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "イギリスってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/uk/"
+        }
+      ]
+    },
+    {
+      "id": "food-0078",
+      "question": "メキシコの「ウエボス・ランチェロス」でトルティーヤにのせるものは？",
+      "choices": [
+        "焼きリンゴ",
+        "目玉焼き",
+        "ソフトクリーム",
+        "マシュマロ"
+      ],
+      "answer": "目玉焼き",
+      "explanation": "トルティーヤに卵やサルサを組み合わせる朝食の定番です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "メキシコ合衆国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/mexico/"
+        }
+      ]
+    },
+    {
+      "id": "food-0079",
+      "question": "ホワイトチョコレートに使われるカカオ由来の原料は？",
+      "choices": [
+        "ココアバター",
+        "ココアパウダー",
+        "カカオニブ",
+        "カカオマス"
+      ],
+      "answer": "ココアバター",
+      "explanation": "ホワイトチョコレートのカカオ原料は油脂であるココアバターです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本チョコレート工業協同組合「チョコレートの分類」",
+          "url": "https://chocolate.or.jp/chocolate/about/"
+        }
+      ]
+    },
+    {
+      "id": "food-0080",
+      "question": "白こしょうを製造する際、熟したこしょうの実から取り除く部分は？",
+      "choices": [
+        "種子の内部",
+        "花粉",
+        "果皮",
+        "根"
+      ],
+      "answer": "果皮",
+      "explanation": "果皮を水に浸して除去し、内部を乾燥させたものが白こしょうです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「ホワイトペッパー」",
+          "url": "https://www.sbfoods.co.jp/sbsoken/jiten/search/detail/00017.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0081",
+      "question": "香辛料のカルダモンは、アラブ諸国でどんな飲み物の香り付けにも使う？",
+      "choices": [
+        "トマトジュース",
+        "昆布茶",
+        "コーヒー",
+        "甘酒"
+      ],
+      "answer": "コーヒー",
+      "explanation": "客をもてなす際にカルダモンで風味を付けたコーヒーが供されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「カルダモン」",
+          "url": "https://www.sbfoods.co.jp/spice-herb/spice/00009.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0082",
+      "question": "徳島の郷土料理「茶ごめ」に入れる豆は？",
+      "choices": [
+        "カカオ豆",
+        "コーヒー豆",
+        "ソラマメ",
+        "レンズ豆"
+      ],
+      "answer": "ソラマメ",
+      "explanation": "炒めたソラマメとざらめを米と炊き、甘く仕上げる郷土料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "茶ごめ…徳島県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine6_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0083",
+      "question": "オージーミートパイの定番の中身に使う肉は？",
+      "choices": [
+        "馬肉",
+        "ウサギ肉",
+        "牛ひき肉",
+        "鴨の丸焼き"
+      ],
+      "answer": "牛ひき肉",
+      "explanation": "牛ひき肉と野菜などの煮込みをパイ生地に詰めて焼く、オーストラリアで親しまれる料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "オーストラリア連邦ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/australia/"
+        }
+      ]
+    },
+    {
+      "id": "food-0084",
+      "question": "岩手の郷土料理「ひっつみ」の名前の由来とされる動作は？",
+      "choices": [
+        "足で踏む",
+        "串に刺す",
+        "手でちぎる",
+        "棒で伸ばす"
+      ],
+      "answer": "手でちぎる",
+      "explanation": "小麦粉の生地を手でちぎって鍋に入れる料理で、方言の「ひっつまむ」が名の由来とされます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ひっつみ…岩手県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0085",
+      "question": "トルコのドネルケバブでは、大きな肉の塊をどのように焼く？",
+      "choices": [
+        "薄い生地に包む",
+        "土に埋める",
+        "水に浮かべる",
+        "回転させながら焼く"
+      ],
+      "answer": "回転させながら焼く",
+      "explanation": "重ねた肉を回しながら加熱し、焼けた表面を薄くそいで食べます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "トルコ共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/turkey/"
+        }
+      ]
+    },
+    {
+      "id": "food-0086",
+      "question": "英国のローストビーフに添える西洋ワサビは何と呼ばれる？",
+      "choices": [
+        "ディル",
+        "サフラン",
+        "バジル",
+        "ホースラディッシュ"
+      ],
+      "answer": "ホースラディッシュ",
+      "explanation": "ホースラディッシュには刺激的な辛味があり、肉料理に合わせます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "イギリスってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/uk/"
+        }
+      ]
+    },
+    {
+      "id": "food-0087",
+      "question": "メカブはどの海藻の一部分？",
+      "choices": [
+        "モズク",
+        "ワカメ",
+        "アオノリ",
+        "ヒジキ"
+      ],
+      "answer": "ワカメ",
+      "explanation": "ワカメの根元付近にできるひだ状の部分で、繁殖に関わる役割を持ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "宮城県 気仙沼水産漁港部だより 2023年2月「ワカメ（メカブ）」",
+          "url": "https://www.pref.miyagi.jp/documents/16731/feb_wakame.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "food-0088",
+      "question": "タイのスープ「トムヤムクン」の香り付けに使うハーブは？",
+      "choices": [
+        "レモングラス",
+        "ラベンダー",
+        "シソ",
+        "カモミール"
+      ],
+      "answer": "レモングラス",
+      "explanation": "レモンに似た香りを持つハーブで、スープの風味付けに使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "タイ王国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/thailand/"
+        }
+      ]
+    },
+    {
+      "id": "food-0089",
+      "question": "長野のおやきで、夏の具材として紹介される野菜は？",
+      "choices": [
+        "ナス",
+        "ユリ根",
+        "フキノトウ",
+        "レンコン"
+      ],
+      "answer": "ナス",
+      "explanation": "おやきには季節の食材を包みます。夏にはナスを入れるものがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "おやき…長野県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_6.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0090",
+      "question": "稲のもみから、もみ殻だけを取り除いた米は何と呼ぶ？",
+      "choices": [
+        "無洗米",
+        "玄米",
+        "白米",
+        "発芽玄米"
+      ],
+      "answer": "玄米",
+      "explanation": "もみ殻を除いた状態の米で、ぬか層と胚芽が残っています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「米と栄養」",
+          "url": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/03/health01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0091",
+      "question": "乳清を利用することで知られるイタリアのチーズは？",
+      "choices": [
+        "リコッタ",
+        "パルミジャーノ",
+        "ペコリーノ",
+        "ゴルゴンゾーラ"
+      ],
+      "answer": "リコッタ",
+      "explanation": "リコッタはチーズ製造で生じる乳清から作る食品として知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本乳業協会「フレッシュチーズとはどのようなものですか？」",
+          "url": "https://nyukyou.jp/dairyqa/2107_083_409/"
+        }
+      ]
+    },
+    {
+      "id": "food-0092",
+      "question": "安倍川もちの名前にある安倍川は何の名前？",
+      "choices": [
+        "川",
+        "湖",
+        "寺",
+        "山"
+      ],
+      "answer": "川",
+      "explanation": "静岡県を流れる安倍川にちなんだ名のもち菓子です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "安倍川（あべかわ）もち…静岡県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_8.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0093",
+      "question": "辛いトマトソースのパスタ「アラビアータ」の辛味を付けるものは？",
+      "choices": [
+        "ワサビ",
+        "からし",
+        "ショウガ",
+        "唐辛子"
+      ],
+      "answer": "唐辛子",
+      "explanation": "トマトのソースに唐辛子を加えたパスタです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "明治「世界の家庭料理を比べてみよう！」",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/cuisine/"
+        }
+      ]
+    },
+    {
+      "id": "food-0094",
+      "question": "ジンギスカン鍋の中央部分には、どんな特徴がある？",
+      "choices": [
+        "穴が開いている",
+        "深くくぼんでいる",
+        "平らになっている",
+        "盛り上がっている"
+      ],
+      "answer": "盛り上がっている",
+      "explanation": "中央で肉を焼くと、流れ出た肉汁で周囲の野菜にも味が付きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ジンギスカン…北海道：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0095",
+      "question": "落花生の実はどこで大きくなる？",
+      "choices": [
+        "水面",
+        "土の中",
+        "葉の上",
+        "枝の先"
+      ],
+      "answer": "土の中",
+      "explanation": "花が咲いた後に子房柄が伸びて地面に入り、その先で実が育ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "千葉市「落花生ができるまで」",
+          "url": "https://www.city.chiba.jp/keizainosei/nosei/nosei/howtoglowrakkasei.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0096",
+      "question": "市田柿などの干し柿の表面に出る白い粉の正体は？",
+      "choices": [
+        "食塩",
+        "ブドウ糖の結晶",
+        "重曹",
+        "小麦粉"
+      ],
+      "answer": "ブドウ糖の結晶",
+      "explanation": "果肉の糖が表面へ移動して結晶化すると白い粉として現れます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農研機構「干し柿『市田柿』の加工は適熟果を使用する」",
+          "url": "https://www.naro.go.jp/org/carc/seika/kanto17/05/17_05_07.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0097",
+      "question": "ペルーの「パチャマンカ」は伝統的にどこで調理する？",
+      "choices": [
+        "川の中",
+        "木の上",
+        "雪の上",
+        "地面に掘った穴"
+      ],
+      "answer": "地面に掘った穴",
+      "explanation": "熱した石を穴に入れ、肉や野菜などを蒸し焼きにする料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ペルー共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/peru/"
+        }
+      ]
+    },
+    {
+      "id": "food-0098",
+      "question": "カナダのすし「BCロール」のBCが指す州は？",
+      "choices": [
+        "ブリティッシュ・コロンビア州",
+        "アルバータ州",
+        "オンタリオ州",
+        "ケベック州"
+      ],
+      "answer": "ブリティッシュ・コロンビア州",
+      "explanation": "ブリティッシュ・コロンビア州の名を冠した、サケの皮などを使う巻きずしです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "カナダってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/canada/"
+        }
+      ]
+    },
+    {
+      "id": "food-0099",
+      "question": "トルコの「チョバン・サラタス」は日本語で何と呼ばれるサラダ？",
+      "choices": [
+        "王様のサラダ",
+        "羊飼いのサラダ",
+        "騎士のサラダ",
+        "漁師のサラダ"
+      ],
+      "answer": "羊飼いのサラダ",
+      "explanation": "羊の世話をする人々が野菜を持参して作ったことにちなむとされます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "トルコ共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/turkey/"
+        }
+      ]
+    },
+    {
+      "id": "food-0100",
+      "question": "茨城の伝統食「凍みこんにゃく」は、どのように作る？",
+      "choices": [
+        "凍結と解凍を繰り返す",
+        "酢に漬け続ける",
+        "煙でいぶし続ける",
+        "高温で揚げ続ける"
+      ],
+      "answer": "凍結と解凍を繰り返す",
+      "explanation": "冬の気温差を利用して凍らせたり溶かしたりすることで独特の食感になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "凍（し）みこんにゃく…茨城県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0101",
+      "question": "トウモロコシのひげは、何と一対一でつながっている？",
+      "choices": [
+        "葉",
+        "根",
+        "茎の節",
+        "実の粒"
+      ],
+      "answer": "実の粒",
+      "explanation": "ひげの一本一本が粒につながるため、ひげの数は粒の数に関係します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "JAるもい「とうもろこし」",
+          "url": "https://www.ja-rumoi.jp/products/26/"
+        }
+      ]
+    },
+    {
+      "id": "food-0102",
+      "question": "ネクタリンは、一般的な桃と比べて表面にどんな特徴がある？",
+      "choices": [
+        "厚い殻がある",
+        "毛がない",
+        "トゲがある",
+        "鱗がある"
+      ],
+      "answer": "毛がない",
+      "explanation": "皮がつるつるしていて、皮ごと食べられる桃の仲間です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省 aff 2019年5・6月号 ももの種類",
+          "url": "https://www.maff.go.jp/j/pr/aff/1905_06/pdf/aff1905_06_10.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "food-0103",
+      "question": "シンガポールの「ホーカーセンター」とは何の施設？",
+      "choices": [
+        "魚の養殖場",
+        "穀物倉庫",
+        "屋台が集まる施設",
+        "牛乳工場"
+      ],
+      "answer": "屋台が集まる施設",
+      "explanation": "さまざまな国の料理を提供する屋台がまとまっている場所です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "シンガポール共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/singapore/"
+        }
+      ]
+    },
+    {
+      "id": "food-0104",
+      "question": "ゼラチンのもとになる動物性のたんぱく質は？",
+      "choices": [
+        "グルテン",
+        "コラーゲン",
+        "アルブミン",
+        "カゼイン"
+      ],
+      "answer": "コラーゲン",
+      "explanation": "ゼラチンは動物の骨や腱などに含まれるコラーゲンを原料に作られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本こんにゃく協会「一口知識」",
+          "url": "https://www.konnyaku.or.jp/know/memo/"
+        }
+      ]
+    },
+    {
+      "id": "food-0105",
+      "question": "ギリシャの「ドルマダキア」は、何の葉で具を巻く？",
+      "choices": [
+        "イチジク",
+        "ブドウ",
+        "ヤシ",
+        "オリーブ"
+      ],
+      "answer": "ブドウ",
+      "explanation": "ブドウの葉で具を包んだ小皿料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ギリシャ共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/greece/"
+        }
+      ]
+    },
+    {
+      "id": "food-0106",
+      "question": "サトウキビと並ぶ砂糖の代表的な原料作物は？",
+      "choices": [
+        "キャッサバ",
+        "テンサイ",
+        "ダイコン",
+        "ソラマメ"
+      ],
+      "answer": "テンサイ",
+      "explanation": "テンサイは砂糖大根とも呼ばれる、砂糖を作るための作物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「砂糖の作り方」",
+          "url": "https://www.maff.go.jp/j/seisan/tokusan/kansho/kakudai/manabu/tukurikata.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0107",
+      "question": "菓子「パブロワ」の土台となるものは？",
+      "choices": [
+        "チョコレート板",
+        "パイ生地",
+        "蒸した米粉",
+        "焼いたメレンゲ"
+      ],
+      "answer": "焼いたメレンゲ",
+      "explanation": "卵白と砂糖などを泡立てて焼き、クリームや果物を飾ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "明治「世界の家庭料理を比べてみよう！」",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/cuisine/"
+        }
+      ]
+    },
+    {
+      "id": "food-0108",
+      "question": "福井などに伝わる「へしこ」によく使われる魚は？",
+      "choices": [
+        "フグ",
+        "タイ",
+        "カツオ",
+        "サバ"
+      ],
+      "answer": "サバ",
+      "explanation": "サバを塩漬けした後、ぬかに漬けて保存性を高めた食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "へしこ…福井県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_4.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0109",
+      "question": "生のワカメは褐色に見えることがある。加熱後は何色になる？",
+      "choices": [
+        "白色",
+        "赤色",
+        "紫色",
+        "緑色"
+      ],
+      "answer": "緑色",
+      "explanation": "ワカメの光合成色素の見え方が加熱で変わり、鮮やかな緑になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "宮城県 気仙沼水産漁港部だより 2023年2月「ワカメ（メカブ）」",
+          "url": "https://www.pref.miyagi.jp/documents/16731/feb_wakame.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "food-0110",
+      "question": "スペインの「ガスパチョ」はどんな料理？",
+      "choices": [
+        "揚げ菓子",
+        "魚の塩漬け",
+        "羊肉の串焼き",
+        "冷たい野菜スープ"
+      ],
+      "answer": "冷たい野菜スープ",
+      "explanation": "アンダルシア地方で夏に親しまれる冷製スープです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "スペイン王国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/spain/"
+        }
+      ]
+    },
+    {
+      "id": "food-0111",
+      "question": "きりたんぽを作るとき、つぶしたご飯を巻き付けるものは？",
+      "choices": [
+        "竹の葉",
+        "昆布",
+        "杉の棒",
+        "鉄の板"
+      ],
+      "answer": "杉の棒",
+      "explanation": "杉の棒にご飯を付け、表面を香ばしく焼いて作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "きりたんぽ…秋田県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_5.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0112",
+      "question": "パクチーの種子を乾燥させた香辛料は一般に何と呼ばれる？",
+      "choices": [
+        "フェンネル",
+        "クミン",
+        "コリアンダー",
+        "アニス"
+      ],
+      "answer": "コリアンダー",
+      "explanation": "パクチーとコリアンダーは同じ植物で、種子はカレーなどの香り付けに用います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「パクチー／香菜、コリアンダーのお話」",
+          "url": "https://www.sbfoods.co.jp/customer/blog/backnumber_19.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0113",
+      "question": "スターアニスという香辛料は、日本では何と呼ばれる？",
+      "choices": [
+        "山椒",
+        "花椒",
+        "八角",
+        "五香粉"
+      ],
+      "answer": "八角",
+      "explanation": "星のような形をした果実の香辛料で、中国料理の香り付けに使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「スターアニス／八角」",
+          "url": "https://www.sbfoods.co.jp/sbsoken/jiten/search/detail/00029.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0114",
+      "question": "ブラジル料理の「ファロッファ」の材料になる芋は？",
+      "choices": [
+        "ヤマノイモ",
+        "キャッサバ",
+        "キクイモ",
+        "サトイモ"
+      ],
+      "answer": "キャッサバ",
+      "explanation": "マンジョッカと呼ばれるキャッサバの粉を利用した料理で、豆やご飯に添えます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ブラジル連邦共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/brazil/"
+        }
+      ]
+    },
+    {
+      "id": "food-0115",
+      "question": "エジプトでよく食べる「フール」は、何をペーストにした料理？",
+      "choices": [
+        "ソラマメ",
+        "ジャガイモ",
+        "アーモンド",
+        "カボチャ"
+      ],
+      "answer": "ソラマメ",
+      "explanation": "エジプトの朝食にも登場する、ソラマメを使った料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エジプト・アラブ共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/egypt/"
+        }
+      ]
+    },
+    {
+      "id": "food-0116",
+      "question": "玄米を精白する工程で、胚芽とともに取り除く層は？",
+      "choices": [
+        "葉",
+        "根",
+        "ぬか層",
+        "もみ殻"
+      ],
+      "answer": "ぬか層",
+      "explanation": "すでにもみ殻を除いた玄米からぬか層と胚芽を削ることで精白米になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「栽培・収穫乾燥・籾摺り・精米加工と品質について」",
+          "url": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/02/charact_eristic_03.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0117",
+      "question": "寒天を作る代表的な海藻は？",
+      "choices": [
+        "テングサ",
+        "アオサ",
+        "ホンダワラ",
+        "アマモ"
+      ],
+      "answer": "テングサ",
+      "explanation": "テングサなどの海藻から得られる成分を固め、乾燥させて寒天を作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「寒天について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0109/06.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0118",
+      "question": "伊勢うどんの特徴として正しいものは？",
+      "choices": [
+        "極細で硬い麺",
+        "赤い麺",
+        "揚げた麺",
+        "太くて柔らかい麺"
+      ],
+      "answer": "太くて柔らかい麺",
+      "explanation": "太く柔らかくゆでた麺に、濃い色のたれを絡めて食べます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "伊勢（いせ）うどん…三重県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0119",
+      "question": "オランダの「ハーリング」は何の魚の塩漬け？",
+      "choices": [
+        "サケ",
+        "カレイ",
+        "ニシン",
+        "サンマ"
+      ],
+      "answer": "ニシン",
+      "explanation": "北海に面したオランダで親しまれているニシン料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "オランダ王国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/netherlands/"
+        }
+      ]
+    },
+    {
+      "id": "food-0120",
+      "question": "福岡の「がめ煮」は、一般に何という名前でも知られている？",
+      "choices": [
+        "土佐煮",
+        "筑前煮",
+        "含め煮",
+        "治部煮"
+      ],
+      "answer": "筑前煮",
+      "explanation": "筑前国にちなんで筑前煮とも呼ばれ、現在は鶏肉や根菜などを煮込みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "がめ煮（に）（筑前煮（ちくぜんに））…福岡県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0121",
+      "question": "中国の朝食に登場する「ヨウティアオ」とは？",
+      "choices": [
+        "冷やし麺",
+        "卵スープ",
+        "揚げパン",
+        "焼き魚"
+      ],
+      "answer": "揚げパン",
+      "explanation": "豆乳などとともに食べる揚げパンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "中華人民共和国ってどんな国？中国の食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/china/"
+        }
+      ]
+    },
+    {
+      "id": "food-0122",
+      "question": "フランス南西部の煮込み「カスレ」に使う代表的な豆は？",
+      "choices": [
+        "黒豆",
+        "白インゲン豆",
+        "小豆",
+        "緑豆"
+      ],
+      "answer": "白インゲン豆",
+      "explanation": "白インゲン豆を肉などと煮込んだ郷土料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "フランス共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/france/"
+        }
+      ]
+    },
+    {
+      "id": "food-0123",
+      "question": "珍味「からすみ」の代表的な原料となる魚は？",
+      "choices": [
+        "カレイ",
+        "マグロ",
+        "ボラ",
+        "アユ"
+      ],
+      "answer": "ボラ",
+      "explanation": "ボラの卵を塩漬けして乾燥させる加工食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本三大珍味といわれている『うに』『このわた』『からすみ』について」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1601/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0124",
+      "question": "食酢の酸味の主成分は？",
+      "choices": [
+        "酢酸",
+        "乳酸",
+        "クエン酸",
+        "グリシン"
+      ],
+      "answer": "酢酸",
+      "explanation": "食酢は酢酸による酸味を持つ調味料です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「食酢の種類について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/2008/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0125",
+      "question": "リエージュワッフルの生地に入れる粒状の甘い材料は？",
+      "choices": [
+        "ポップコーン",
+        "タピオカ",
+        "岩塩",
+        "パールシュガー"
+      ],
+      "answer": "パールシュガー",
+      "explanation": "粒状の砂糖が特徴で、外はカリッとした食感になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ベルギー王国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/belgium/"
+        }
+      ]
+    },
+    {
+      "id": "food-0126",
+      "question": "おせち料理の数の子は何の魚の卵？",
+      "choices": [
+        "シシャモ",
+        "サケ",
+        "スケトウダラ",
+        "ニシン"
+      ],
+      "answer": "ニシン",
+      "explanation": "ニシンの卵巣を加工した食品で、子孫繁栄を願う縁起物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「ニシン」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2003/spe2_02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0127",
+      "question": "ガーナの「クベケーキ」のクベが意味する食材は？",
+      "choices": [
+        "マンゴー",
+        "ピーナッツ",
+        "ココナッツ",
+        "カカオ"
+      ],
+      "answer": "ココナッツ",
+      "explanation": "ココナッツを砂糖などで甘く煮詰めて作る菓子です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ガーナ共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/ghana/"
+        }
+      ]
+    },
+    {
+      "id": "food-0128",
+      "question": "ズッキーニは何の仲間に分類される野菜？",
+      "choices": [
+        "ダイコン",
+        "カボチャ",
+        "ナス",
+        "ゴボウ"
+      ],
+      "answer": "カボチャ",
+      "explanation": "見た目はキュウリに似ていますが、ペポカボチャの仲間です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「カボチャの品種について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0304/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0129",
+      "question": "山形県で栽培される西洋梨のうち、1864年に発見された品種は？",
+      "choices": [
+        "メロウリッチ",
+        "ラ・フランス",
+        "バートレット",
+        "オーロラ"
+      ],
+      "answer": "ラ・フランス",
+      "explanation": "フランスで1864年に発見された西洋梨で、日本では山形県などで栽培されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "山形県「西洋なし品種紹介」",
+          "url": "https://www.pref.yamagata.jp/140032/sangyo/nourinsuisangyou/nogyo/nousambutsu/lafrance/rafuhinnsyusyoukai.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0130",
+      "question": "山形の芋煮で一般的に使われる芋は？",
+      "choices": [
+        "サトイモ",
+        "ナガイモ",
+        "ジャガイモ",
+        "サツマイモ"
+      ],
+      "answer": "サトイモ",
+      "explanation": "里芋を中心に肉やこんにゃくなどを煮込みます。地域によって肉や味付けが異なります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "いも煮（に）…山形県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_6.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0131",
+      "question": "緑茶・紅茶・ウーロン茶の原料で共通する植物の部分は？",
+      "choices": [
+        "茶樹の花",
+        "茶樹の根",
+        "茶樹の葉",
+        "茶樹の種子"
+      ],
+      "answer": "茶樹の葉",
+      "explanation": "基本的に同種の茶樹の葉から作り、酸化の度合いや製法で違いが生まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「味わいや香りもさまざまなお茶の種類」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2204/spe1_03.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0132",
+      "question": "ブラジルで「カフェジーニョ」と呼ばれる飲み物は？",
+      "choices": [
+        "濃いコーヒー",
+        "冷たい紅茶",
+        "フルーツ入り牛乳",
+        "豆乳"
+      ],
+      "answer": "濃いコーヒー",
+      "explanation": "小さなカップで供される濃いコーヒーで、砂糖を入れて飲む習慣もあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ブラジル連邦共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/brazil/"
+        }
+      ]
+    },
+    {
+      "id": "food-0133",
+      "question": "ペルーの魚介料理「セビーチェ」に酸味を付けるのは？",
+      "choices": [
+        "はちみつ",
+        "ごま油",
+        "レモンやライム",
+        "牛乳"
+      ],
+      "answer": "レモンやライム",
+      "explanation": "魚介類を柑橘の果汁や野菜などでマリネする料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ペルー共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/peru/"
+        }
+      ]
+    },
+    {
+      "id": "food-0134",
+      "question": "本みりんの主な原料の組み合わせは？",
+      "choices": [
+        "ソバとジャガイモ",
+        "小麦と牛乳",
+        "もち米と米麹",
+        "大麦と黒豆"
+      ],
+      "answer": "もち米と米麹",
+      "explanation": "もち米と米麹を主原料に熟成させた、料理に甘味や照りを付ける調味料です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "宝酒造「タカラ本みりん」",
+          "url": "https://www.takarashuzo.co.jp/tkr-shohin/cmn_p_list.php?p_BrandID=92"
+        }
+      ]
+    },
+    {
+      "id": "food-0135",
+      "question": "パン作りに使う小麦粉のうち、グルテンの力が最も強い種類は？",
+      "choices": [
+        "強力粉",
+        "準強力粉",
+        "薄力粉",
+        "中力粉"
+      ],
+      "answer": "強力粉",
+      "explanation": "パンの生地を伸びやすくするため、グルテンの力が強い強力粉が使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「小麦粉の種類について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1106/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0136",
+      "question": "ブルガリアの冷製スープ「タラトル」のベースは？",
+      "choices": [
+        "甘酒",
+        "トマトジュース",
+        "コンソメ",
+        "ヨーグルト"
+      ],
+      "answer": "ヨーグルト",
+      "explanation": "ヨーグルトにキュウリやクルミなどを合わせる冷たいスープです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ブルガリア共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/bulgaria/"
+        }
+      ]
+    },
+    {
+      "id": "food-0137",
+      "question": "近江八幡の赤こんにゃくの赤色に使われる成分は？",
+      "choices": [
+        "三二酸化鉄",
+        "カラメル",
+        "クロロフィル",
+        "カカオ"
+      ],
+      "answer": "三二酸化鉄",
+      "explanation": "鉄の酸化物である三二酸化鉄によって赤く色付けされています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "赤こんにゃく…滋賀県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_2.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0138",
+      "question": "スパゲッティに使う代表的な小麦の種類は？",
+      "choices": [
+        "オーツ麦",
+        "もち小麦",
+        "デュラム小麦",
+        "ライ麦"
+      ],
+      "answer": "デュラム小麦",
+      "explanation": "硬く歯切れがよく、ゆで伸びしにくい性質がパスタに適しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「デュラム小麦について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0101/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0139",
+      "question": "一般的なたらこや辛子明太子の原料に使う魚の卵は？",
+      "choices": [
+        "マス",
+        "ハタハタ",
+        "スケトウダラ",
+        "トビウオ"
+      ],
+      "answer": "スケトウダラ",
+      "explanation": "スケトウダラの卵巣はたらこや明太子に加工されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「スケトウダラ」",
+          "url": "https://www.mlit.go.jp/tagengo-db/common/001556691.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "food-0140",
+      "question": "カナダでメープルシロップは菓子以外に、何にも使われる？",
+      "choices": [
+        "肉のマリネ",
+        "麺の打ち粉",
+        "米の精米",
+        "コーヒー豆の焙煎"
+      ],
+      "answer": "肉のマリネ",
+      "explanation": "肉や魚のグリル用の漬けだれにも利用されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "カナダってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/canada/"
+        }
+      ]
+    },
+    {
+      "id": "food-0141",
+      "question": "バターの主な製造工程で、クリームを攪拌して集めるものは？",
+      "choices": [
+        "塩の結晶",
+        "脂肪粒",
+        "乳糖の結晶",
+        "水分"
+      ],
+      "answer": "脂肪粒",
+      "explanation": "クリームをかき混ぜて乳脂肪を集め、練り固めて作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "Jミルク「乳製品の種類と特徴」",
+          "url": "https://www.j-milk.jp/findnew/chapter3/0202.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0142",
+      "question": "千葉の太巻き祭りずしを切ると、断面に現れるものは？",
+      "choices": [
+        "氷の粒",
+        "絵や文字",
+        "空洞",
+        "焼き目"
+      ],
+      "answer": "絵や文字",
+      "explanation": "色の違う具材を組み合わせ、断面に花や動物などを表現します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "太巻（ま）き祭りずし（太巻（ま）きずし）…千葉県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_5.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0143",
+      "question": "フィンランドの「カラクッコ」は、パン生地に何を包む料理？",
+      "choices": [
+        "チョコレート",
+        "魚",
+        "リンゴ",
+        "ブドウ"
+      ],
+      "answer": "魚",
+      "explanation": "ライ麦のパン生地に小魚などを包んで焼く伝統料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "フィンランド共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/finland/"
+        }
+      ]
+    },
+    {
+      "id": "food-0144",
+      "question": "グラノーラに使われる代表的な材料の組み合わせは？",
+      "choices": [
+        "肉とチーズ",
+        "穀物とナッツ",
+        "卵と昆布",
+        "魚と海藻"
+      ],
+      "answer": "穀物とナッツ",
+      "explanation": "グラノーラには麦類などの穀物やナッツが使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "アメリカ合衆国｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/america/"
+        }
+      ]
+    },
+    {
+      "id": "food-0145",
+      "question": "チーズを作るときに分離する液体「ホエイ」の日本語名は？",
+      "choices": [
+        "乳清",
+        "乳糖",
+        "乳酸",
+        "乳脂肪"
+      ],
+      "answer": "乳清",
+      "explanation": "乳を固めてチーズのもととなる固形物を分離したときに残る液体です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "Jミルク「乳製品の種類と特徴」",
+          "url": "https://www.j-milk.jp/findnew/chapter3/0202.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0146",
+      "question": "長崎ちゃんぽんの伝統的な調理法で、麺はどうする？",
+      "choices": [
+        "油で揚げて盛る",
+        "冷水で締めて出す",
+        "蒸してから酢で和える",
+        "スープと一緒に煮込む"
+      ],
+      "answer": "スープと一緒に煮込む",
+      "explanation": "中華鍋で具材とスープを合わせ、麺も一緒に煮込みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ちゃんぽん…長崎県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0147",
+      "question": "アターイフという菓子がエジプトでよく食べられる時期は？",
+      "choices": [
+        "七夕",
+        "ラマダン",
+        "復活祭",
+        "春節"
+      ],
+      "answer": "ラマダン",
+      "explanation": "ラマダン中に食べる菓子の一つで、具を包んだ生地を揚げて甘く仕上げます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エジプト・アラブ共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/egypt/"
+        }
+      ]
+    },
+    {
+      "id": "food-0148",
+      "question": "フランス料理の「フォン・ド・ヴォー」は何から取るだし？",
+      "choices": [
+        "鯛",
+        "鶏",
+        "羊",
+        "子牛"
+      ],
+      "answer": "子牛",
+      "explanation": "子牛の骨や肉などから取るだしで、ソースの基礎に使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "フランス共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/france/"
+        }
+      ]
+    },
+    {
+      "id": "food-0149",
+      "question": "ニュージーランドで「クマラ」と呼ばれる芋は？",
+      "choices": [
+        "キクイモ",
+        "サトイモ",
+        "サツマイモ",
+        "ヤマノイモ"
+      ],
+      "answer": "サツマイモ",
+      "explanation": "マオリの人々が伝統的に栽培してきたサツマイモです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ニュージーランドってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/newzealand/"
+        }
+      ]
+    },
+    {
+      "id": "food-0150",
+      "question": "米黒酢と大麦黒酢が属する食酢の分類は？",
+      "choices": [
+        "果実酢",
+        "合成酢",
+        "ワインビネガー",
+        "穀物酢"
+      ],
+      "answer": "穀物酢",
+      "explanation": "米や大麦を原料に使う黒酢は、穀物酢の一種です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「食酢の種類について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/2008/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0151",
+      "question": "フィンランドのパン「ルイスレイパ」の主な原料は？",
+      "choices": [
+        "キビ",
+        "米",
+        "ヒエ",
+        "ライ麦"
+      ],
+      "answer": "ライ麦",
+      "explanation": "フィンランドで親しまれるライ麦パンの名称です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "フィンランド共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/finland/"
+        }
+      ]
+    },
+    {
+      "id": "food-0152",
+      "question": "ベトナム料理「チャーカー」の魚の味付けに使う香辛料は？",
+      "choices": [
+        "シナモン",
+        "クローブ",
+        "バニラ",
+        "ウコン"
+      ],
+      "answer": "ウコン",
+      "explanation": "北部の魚料理で、ウコンで色と風味を付けて焼いた魚を麺などと食べます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ベトナム社会主義共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/vietnam/"
+        }
+      ]
+    },
+    {
+      "id": "food-0153",
+      "question": "大阪の泉州水なすの特徴は？",
+      "choices": [
+        "強い苦味がある",
+        "皮が非常に硬い",
+        "果肉が乾燥している",
+        "水分が多い"
+      ],
+      "answer": "水分が多い",
+      "explanation": "皮が柔らかく水気が多いため、浅漬けなどで食感を楽しめます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "泉州（せんしゅう）水なすの浅漬け（あさづけ）…大阪府：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_4.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0154",
+      "question": "ベルギーのスペキュロスは、どんなお菓子？",
+      "choices": [
+        "フルーツゼリー",
+        "チーズスフレ",
+        "スパイス入りクッキー",
+        "米粉の団子"
+      ],
+      "answer": "スパイス入りクッキー",
+      "explanation": "シナモンやナツメグなどで香りを付けた焼き菓子です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ベルギー王国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/belgium/"
+        }
+      ]
+    },
+    {
+      "id": "food-0155",
+      "question": "伝統的な小田原かまぼこは、板に盛ったすり身をどう加熱する？",
+      "choices": [
+        "湯で泳がせる",
+        "直火で焼く",
+        "蒸す",
+        "油で揚げる"
+      ],
+      "answer": "蒸す",
+      "explanation": "蒸して仕上げることで、表面が滑らかで弾力のあるかまぼこになります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "小田原（おだわら）かまぼこ…神奈川県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_7.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0156",
+      "question": "韓国のサムゲタンで肉とともに煮込む穀物は？",
+      "choices": [
+        "もち米",
+        "ライ麦",
+        "ソバの実",
+        "オーツ麦"
+      ],
+      "answer": "もち米",
+      "explanation": "鶏肉ともち米、高麗人参などを煮込む伝統料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "大韓民国ってどんな国？韓国の食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/korea/"
+        }
+      ]
+    },
+    {
+      "id": "food-0157",
+      "question": "奄美の郷土料理「鶏飯」で、ご飯にかけるものは？",
+      "choices": [
+        "牛乳",
+        "鶏ガラスープ",
+        "トマトジュース",
+        "甘酒"
+      ],
+      "answer": "鶏ガラスープ",
+      "explanation": "ご飯にほぐした鶏肉や薬味をのせ、熱い鶏のスープを注ぎます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "鶏飯（けいはん）…鹿児島県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_7.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0158",
+      "question": "もんじゃ焼きの名物店が集まる東京の地区は？",
+      "choices": [
+        "神楽坂",
+        "巣鴨",
+        "浅草橋",
+        "月島"
+      ],
+      "answer": "月島",
+      "explanation": "月島にはもんじゃ焼きの店が並ぶ商店街があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "もんじゃ焼き…東京都：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_6.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0159",
+      "question": "納豆の粘りのもとになる成分の一つは？",
+      "choices": [
+        "クエン酸",
+        "カフェイン",
+        "ポリグルタミン酸",
+        "セルロース"
+      ],
+      "answer": "ポリグルタミン酸",
+      "explanation": "納豆菌が作るポリグルタミン酸やフルクタンによって、糸を引く性質が生じます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "タカノフーズ「納豆のQ&A」",
+          "url": "https://www.takanofoods.co.jp/contact/faq/product/natto.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0160",
+      "question": "八戸名物のせんべい汁に使うせんべいの主原料は？",
+      "choices": [
+        "そば粉",
+        "大豆粉",
+        "米粉",
+        "小麦粉"
+      ],
+      "answer": "小麦粉",
+      "explanation": "小麦粉で作ったせんべいを、肉や野菜の入った汁で煮込みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "せんべい汁…青森県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_2.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0161",
+      "question": "一般に熟成を行わないタイプのナチュラルチーズを何という？",
+      "choices": [
+        "フレッシュチーズ",
+        "ウォッシュチーズ",
+        "ハードチーズ",
+        "青カビチーズ"
+      ],
+      "answer": "フレッシュチーズ",
+      "explanation": "熟成させずに食べるタイプで、カッテージチーズなどが含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本乳業協会「フレッシュチーズとはどのようなものですか？」",
+          "url": "https://nyukyou.jp/dairyqa/2107_083_409/"
+        }
+      ]
+    },
+    {
+      "id": "food-0162",
+      "question": "ロシアで結婚式などのお祝いに登場する模様入りのパンは？",
+      "choices": [
+        "フォカッチャ",
+        "カラヴァイ",
+        "ピタ",
+        "バゲット"
+      ],
+      "answer": "カラヴァイ",
+      "explanation": "お祝いの席で供される、飾りのある伝統的なパンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ロシア連邦ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/russia/"
+        }
+      ]
+    },
+    {
+      "id": "food-0163",
+      "question": "シナモンとして使われる植物の部分は？",
+      "choices": [
+        "樹皮",
+        "種子",
+        "花びら",
+        "根"
+      ],
+      "answer": "樹皮",
+      "explanation": "幹や枝から取った皮を乾燥させた香辛料です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「シナモン」",
+          "url": "https://www.sbfoods.co.jp/sbsoken/jiten/search/detail/00026.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0164",
+      "question": "焙煎前のコーヒー豆は、コーヒーの実のどの部分？",
+      "choices": [
+        "花びら",
+        "種子",
+        "果肉",
+        "果皮"
+      ],
+      "answer": "種子",
+      "explanation": "コーヒーチェリーの果肉や皮を除くと種子が得られ、生豆になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "横浜税関「コーヒー生豆のミニ知識」",
+          "url": "https://www.customs.go.jp/yokohama/toukei/topics/data/202306coffee.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "id": "food-0165",
+      "question": "カカオマスから油脂の一部を除いて粉末にしたものは？",
+      "choices": [
+        "ココアパウダー",
+        "粉乳",
+        "抹茶",
+        "きな粉"
+      ],
+      "answer": "ココアパウダー",
+      "explanation": "カカオマスの油脂を部分的に取り除き、粉末化して作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "森永製菓「チョコレートとココアの違いは何ですか？」",
+          "url": "https://www.morinaga.co.jp/faq/faq_detail.html?category=&id=302&page=1"
+        }
+      ]
+    },
+    {
+      "id": "food-0166",
+      "question": "麻婆豆腐は中国のどの地方の料理として知られる？",
+      "choices": [
+        "上海",
+        "四川",
+        "広東",
+        "北京"
+      ],
+      "answer": "四川",
+      "explanation": "四川料理は唐辛子や山椒などを使う味付けで知られています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "中華人民共和国ってどんな国？中国の食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/china/"
+        }
+      ]
+    },
+    {
+      "id": "food-0167",
+      "question": "タケノコの中で、ネマガリダケとも呼ばれる種類は？",
+      "choices": [
+        "ハチク",
+        "モウソウチク",
+        "マダケ",
+        "チシマザサ"
+      ],
+      "answer": "チシマザサ",
+      "explanation": "寒冷地にも育つチシマザサの若い芽はネマガリダケと呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「たけのこ」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2003/spe2_03.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0168",
+      "question": "スペインの「ミガス」で利用する、固くなった食べ物は？",
+      "choices": [
+        "豆腐",
+        "パン",
+        "昆布",
+        "餅"
+      ],
+      "answer": "パン",
+      "explanation": "固くなったパンなどを活用する、スペインの家庭料理の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "スペイン王国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/spain/"
+        }
+      ]
+    },
+    {
+      "id": "food-0169",
+      "question": "ケーキ作りに一般的に向いている小麦粉は？",
+      "choices": [
+        "準強力粉",
+        "強力粉",
+        "中力粉",
+        "薄力粉"
+      ],
+      "answer": "薄力粉",
+      "explanation": "グルテンの量が比較的少なく、菓子類に使いやすい種類です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「小麦粉の種類について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1106/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0170",
+      "question": "山梨のかぼちゃ入りほうとうの代表的な味付けは？",
+      "choices": [
+        "バルサミコ酢",
+        "味噌",
+        "ケチャップ",
+        "マスタード"
+      ],
+      "answer": "味噌",
+      "explanation": "平たい麺と野菜を味噌仕立ての汁で煮込みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ほうとう…山梨県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_5.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0171",
+      "question": "イタリア料理で「ポモドーロ」といえば、どんな野菜のソース？",
+      "choices": [
+        "トマト",
+        "ビーツ",
+        "セロリ",
+        "ズッキーニ"
+      ],
+      "answer": "トマト",
+      "explanation": "トマトを使ったソースはイタリアの家庭料理で広く親しまれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "明治「世界の家庭料理を比べてみよう！」",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/cuisine/"
+        }
+      ]
+    },
+    {
+      "id": "food-0172",
+      "question": "麦味噌や米味噌を配合した味噌の分類名は？",
+      "choices": [
+        "麦味噌",
+        "米味噌",
+        "豆味噌",
+        "調合味噌"
+      ],
+      "answer": "調合味噌",
+      "explanation": "複数の種類の味噌を混ぜたものなどは調合味噌と呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "北海道味噌醤油工業協同組合「味噌の種類と使い方」",
+          "url": "https://www.hokmisho.or.jp/kinds_miso.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0173",
+      "question": "ハンガリーの「グヤーシュ」の赤い色と風味に使われる香辛料は？",
+      "choices": [
+        "パプリカパウダー",
+        "白こしょう",
+        "バニラ",
+        "カルダモン"
+      ],
+      "answer": "パプリカパウダー",
+      "explanation": "肉と野菜をパプリカの粉で煮込むスープです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ハンガリーってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/hungary/"
+        }
+      ]
+    },
+    {
+      "id": "food-0174",
+      "question": "沖縄そばの麺の主原料は？",
+      "choices": [
+        "もち米粉",
+        "小麦粉",
+        "トウモロコシ粉",
+        "そば粉"
+      ],
+      "answer": "小麦粉",
+      "explanation": "名前にそばとありますが、一般的な沖縄そばの麺は小麦粉で作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "沖縄（おきなわ）そば…沖縄県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_8.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0175",
+      "question": "福井の越前がには、何という種類のカニ？",
+      "choices": [
+        "ワタリガニ",
+        "毛ガニ",
+        "ズワイガニ",
+        "タラバガニ"
+      ],
+      "answer": "ズワイガニ",
+      "explanation": "越前がには福井県で水揚げされるズワイガニのブランドです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「第69号：越前がに」",
+          "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0069/index.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0176",
+      "question": "佐賀の昔ながらの小城ようかんの表面がシャリシャリする理由は？",
+      "choices": [
+        "寒天を焼くため",
+        "糖分が固まるため",
+        "塩をまぶすため",
+        "米粒を付けるため"
+      ],
+      "answer": "糖分が固まるため",
+      "explanation": "表面を糖分で固める切りようかんの製法による食感です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "小城（おぎ）ようかん…佐賀県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_2.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0177",
+      "question": "カツオのたたきの伝統的な加熱方法は？",
+      "choices": [
+        "油で長く揚げる",
+        "表面をさっとあぶる",
+        "中心まで煮込む",
+        "蒸し器で蒸す"
+      ],
+      "answer": "表面をさっとあぶる",
+      "explanation": "土佐のたたきは表面だけを焼く「焼き切り」と呼ばれる調理法で作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「カツオのたたき」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/katuonotataki.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0178",
+      "question": "明石焼を食べるときに、定番のつけ汁として使うものは？",
+      "choices": [
+        "ポタージュ",
+        "黒蜜",
+        "練乳",
+        "だし汁"
+      ],
+      "answer": "だし汁",
+      "explanation": "卵の多い柔らかな生地を、だしに浸して食べるのが特徴です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "明石焼（あかしやき）／玉子焼（たまごやき）…兵庫県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_5.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0179",
+      "question": "シャインマスカットの果皮の色は？",
+      "choices": [
+        "鮮紅色",
+        "黄緑色",
+        "濃紺色",
+        "黒紫色"
+      ],
+      "answer": "黄緑色",
+      "explanation": "食味の良い大粒のブドウで、果皮は黄緑色です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「シャインマスカットとは、どのような品種のぶどうなのか教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1610/02.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0180",
+      "question": "インドのタンドゥリーチキンを焼く「タンドゥール」はどんな道具？",
+      "choices": [
+        "圧力式の鍋",
+        "すり鉢",
+        "四角い蒸し器",
+        "つぼ形の窯"
+      ],
+      "answer": "つぼ形の窯",
+      "explanation": "ナーンや肉料理を焼くために用いる窯です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "インド共和国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/india/"
+        }
+      ]
+    },
+    {
+      "id": "food-0181",
+      "question": "オーストラリアで「バービー」と親しみを込めて呼ばれる食事は？",
+      "choices": [
+        "朝食ビュッフェ",
+        "立食パーティー",
+        "バーベキュー",
+        "アフタヌーンティー"
+      ],
+      "answer": "バーベキュー",
+      "explanation": "英語のBarbieは、オーストラリアでバーベキューの愛称として使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "オーストラリア連邦ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/australia/"
+        }
+      ]
+    },
+    {
+      "id": "food-0182",
+      "question": "英国の夏のデザート「サマープディング」で、ベリーを包む生地に使うものは？",
+      "choices": [
+        "春巻きの皮",
+        "パイ生地",
+        "食パン",
+        "カステラ"
+      ],
+      "answer": "食パン",
+      "explanation": "食パンで作った型にベリーを詰め、果汁をしみ込ませて作る冷たいデザートです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "明治「世界の家庭料理を比べてみよう！」",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/cuisine/"
+        }
+      ]
+    },
+    {
+      "id": "food-0183",
+      "question": "鶏卵の殻の内部にある気室は、一般に卵のどちら側にできる？",
+      "choices": [
+        "丸い側",
+        "中央",
+        "とがった側",
+        "殻の外側"
+      ],
+      "answer": "丸い側",
+      "explanation": "卵の丸い端の内側には、空気がたまる気室があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「18年9月号 文字情報」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1809/characterinformation.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0184",
+      "question": "ゴーダとエダムというチーズで知られる国は？",
+      "choices": [
+        "ポルトガル",
+        "ポーランド",
+        "オランダ",
+        "ノルウェー"
+      ],
+      "answer": "オランダ",
+      "explanation": "オランダではゴーダやエダムをはじめ多様なチーズが作られています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "オランダ王国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/netherlands/"
+        }
+      ]
+    },
+    {
+      "id": "food-0185",
+      "question": "サフランという香辛料に使う花の部分は？",
+      "choices": [
+        "めしべ",
+        "がく",
+        "花びら",
+        "おしべ"
+      ],
+      "answer": "めしべ",
+      "explanation": "花のめしべを取り出して乾燥させる香辛料で、料理の着色にも使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「サフラン」",
+          "url": "https://www.sbfoods.co.jp/spice-herb/spice/00024.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0186",
+      "question": "メキシコの食材「ノパル」とはどんな植物？",
+      "choices": [
+        "サボテン",
+        "海藻",
+        "シダ",
+        "竹"
+      ],
+      "answer": "サボテン",
+      "explanation": "トゲを取り除いて、煮たり焼いたりして食べる食用サボテンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "メキシコ合衆国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/mexico/"
+        }
+      ]
+    },
+    {
+      "id": "food-0187",
+      "question": "生卵を割ったとき、黄身の左右に見える白いひも状の部分の役割は？",
+      "choices": [
+        "黄身を着色する",
+        "黄身の位置を保つ",
+        "殻を厚くする",
+        "卵白を発泡させる"
+      ],
+      "answer": "黄身の位置を保つ",
+      "explanation": "カラザという部分が黄身を一定の位置に保つ働きをしています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「18年9月号 文字情報」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1809/characterinformation.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0188",
+      "question": "ラーメンに入れるメンマの原料になるタケノコの種類は？",
+      "choices": [
+        "ハチク",
+        "チシマザサ",
+        "マチク",
+        "モウソウチク"
+      ],
+      "answer": "マチク",
+      "explanation": "マチクのタケノコを乳酸発酵させて作るのがメンマです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「たけのこ」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2003/spe2_03.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0189",
+      "question": "ギリシャの「ザジキ」はヨーグルトと何を合わせるディップ？",
+      "choices": [
+        "キュウリ",
+        "サツマイモ",
+        "レンコン",
+        "ゴボウ"
+      ],
+      "answer": "キュウリ",
+      "explanation": "ヨーグルトにキュウリなどを合わせた、爽やかな味わいの料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ギリシャ共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/greece/"
+        }
+      ]
+    },
+    {
+      "id": "food-0190",
+      "question": "レンコンはハスのどの部分に当たる？",
+      "choices": [
+        "地下茎",
+        "種子",
+        "根毛",
+        "花"
+      ],
+      "answer": "地下茎",
+      "explanation": "泥の中で伸びる茎が肥大した部分を食用にします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "キッコーマン「れんこん」",
+          "url": "https://www.kikkoman.co.jp/homecook/series/renkon/detail.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0191",
+      "question": "米粒のうち、発芽すると根や葉になる部分は？",
+      "choices": [
+        "種皮",
+        "果皮",
+        "糊粉層",
+        "胚芽"
+      ],
+      "answer": "胚芽",
+      "explanation": "胚芽は新たな植物になる部分で、玄米に含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「米と栄養」",
+          "url": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/03/health01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0192",
+      "question": "「このわた」という珍味は、何の動物の内臓を使う？",
+      "choices": [
+        "ナマコ",
+        "タコ",
+        "クラゲ",
+        "ホヤ"
+      ],
+      "answer": "ナマコ",
+      "explanation": "ナマコの腸を加工した珍味で、日本三大珍味の一つに数えられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本三大珍味といわれている『うに』『このわた』『からすみ』について」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1601/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0193",
+      "question": "関西でいうハマチは、成長すると何と呼ばれる魚？",
+      "choices": [
+        "スズキ",
+        "ブリ",
+        "マダイ",
+        "サワラ"
+      ],
+      "answer": "ブリ",
+      "explanation": "ブリは成長段階で名前が変わる出世魚で、ハマチはその途中の呼称です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "環境省 せとうちネット「ハマチ」",
+          "url": "https://www.env.go.jp/water/heisa/heisa_net/setouchiNet/seto/g1/g1chapter1/ikimono/hamachi.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0194",
+      "question": "タイ料理「ソムタム」の代表的な材料は？",
+      "choices": [
+        "青いパパイヤ",
+        "熟したバナナ",
+        "青いリンゴ",
+        "パッションフルーツ"
+      ],
+      "answer": "青いパパイヤ",
+      "explanation": "未熟なパパイヤを使った、辛味や酸味のあるサラダです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "タイ王国ってどんな国？食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/thailand/"
+        }
+      ]
+    },
+    {
+      "id": "food-0195",
+      "question": "京都の伝統野菜「賀茂なす」の形は？",
+      "choices": [
+        "丸い",
+        "三角形",
+        "星形",
+        "細長い"
+      ],
+      "answer": "丸い",
+      "explanation": "丸みがあり、加熱しても形が崩れにくいので田楽などに使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "賀茂（かも）なすの田楽（でんがく）…京都府：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0196",
+      "question": "能登地方の調味料「いしる」は何を発酵させて作る？",
+      "choices": [
+        "黒豆",
+        "魚介類",
+        "米だけ",
+        "梅の実"
+      ],
+      "answer": "魚介類",
+      "explanation": "イワシやイカなどを利用した魚醤で、鍋料理などに使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "いしる煮（に）…石川県：農林水産省：農林水産省",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0197",
+      "question": "韓国の「ペチュキムチ」のペチュは何の野菜？",
+      "choices": [
+        "ゴボウ",
+        "キュウリ",
+        "ニラ",
+        "白菜"
+      ],
+      "answer": "白菜",
+      "explanation": "白菜を使うキムチで、韓国で広く食べられる種類です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "大韓民国ってどんな国？韓国の食べ物・料理｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/korea/"
+        }
+      ]
+    },
+    {
+      "id": "food-0198",
+      "question": "ブルガリアの白いチーズ「シレネ」を製造する際に漬ける液体は？",
+      "choices": [
+        "赤ワイン",
+        "酢",
+        "黒蜜",
+        "塩水"
+      ],
+      "answer": "塩水",
+      "explanation": "塩水で仕上げるチーズで、サラダにも使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ブルガリア共和国ってどんな国？料理・食べ物｜比べてみよう！世界の食と文化｜株式会社 明治 - Meiji Co., Ltd.",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/bulgaria/"
+        }
+      ]
+    },
+    {
+      "id": "food-0199",
+      "question": "丁子とも呼ばれるクローブに使う植物の部分は？",
+      "choices": [
+        "地下茎",
+        "葉",
+        "成熟した果肉",
+        "つぼみ"
+      ],
+      "answer": "つぼみ",
+      "explanation": "開花前に摘み取って乾燥させる、釘に似た形の香辛料です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「クローブ」",
+          "url": "https://www.sbfoods.co.jp/sbsoken/jiten/search/detail/00013.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0200",
+      "question": "ローリエは何の植物の葉？",
+      "choices": [
+        "月桂樹",
+        "クルミ",
+        "アカシア",
+        "桜"
+      ],
+      "answer": "月桂樹",
+      "explanation": "月桂樹の葉はローレルとも呼ばれ、煮込み料理に使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「ローレル」",
+          "url": "https://www.sbfoods.co.jp/sbsoken/jiten/search/detail/00050.html"
+        }
+      ]
     }
   ]
 }
