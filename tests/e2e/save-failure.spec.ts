@@ -59,7 +59,10 @@ test('了承すれば記録を残さず続けられ、回復後の問題は記�
   await expect(taps(page)).toHaveText('0')
   await expect(page.getByRole('alert')).toContainText('保存できません')
   await setBroken(page, false)
-  await tap(page, 3)
+  // 保存が回復すると注意書きが消えてボタンの位置がずれるため、消えてから続ける
+  await tap(page)
+  await expect(page.getByRole('alert')).toHaveCount(0)
+  await tap(page, 2)
   await expect(result(page)).toContainText(/累計クリア数.*1回/)
   await expect(page.getByRole('alert')).toHaveCount(0)
   expect(await totals(page)).toEqual({ count: 1, byVariant: { easy: 1 } })
