@@ -34,8 +34,15 @@ export type Progress<S> = { state: S; playMs: number; cleared: boolean }
 export type SaveResult =
   /** variantCount は遊んだ難易度の累計クリア数。クイズは正式な問題の累計正解数 */
   | { status: 'saved' | 'already-cleared'; playMs: number; variantCount: number }
-  /** 別のタブなどで新しい問題が始まっていた、または先へ進んでいた */
-  | { status: 'stale' }
+  /** 別のタブなどで新しい問題が始まっていた、または先へ進んでいた。replaced は、復元か初期化が行われていたとき */
+  | { status: 'stale'; replaced?: true }
+
+/**
+ * 復元・初期化のたびに増える番号。まだなければ 0。
+ * 途中経過を書くときに、読み込んだときの番号を添える。違っていれば、置き換える前の古い内容なので書かない。
+ * null は、番号をまだ読めていないこと。このときは照合しない。
+ */
+export type Epoch = number | null
 
 /** 保存しているものすべて */
 export type Contents = {
@@ -46,7 +53,12 @@ export type Contents = {
 
 /** メダルは、これまでの記録の形を変えないよう、同じ保存場所の別の項目に置く */
 const MEDALS = 'medals'
+const EPOCH = 'epoch'
 const DB_VERSION = 1
+/** 取り消せなかったため、書き込みが確定したかどうかがわからない */
+class UnknownOutcome extends Error {}
+
+const readEpoch = async (tx: IDBTransaction) => (await wait<number | undefined>(tx.objectStore('records').get(EPOCH))) ?? 0
 const emptyRecord = (): GameRecord => ({ count: 0, byVariant: {}, playMs: 0 })
 
 const wait = <T>(request: IDBRequest<T>) =>
@@ -59,6 +71,8 @@ export class Store {
   readonly name: string
   /** 新しいメダルを記録し終えたときに呼ぶ */
   onAward: ((award: Award) => void) | undefined
+  /** 途中の問題を最後に読み込んだときの番号 */
+  epoch: Epoch = null
   #db: Promise<IDBDatabase> | undefined
 
   #timeoutMs: number
@@ -104,7 +118,12 @@ export class Store {
     let tx: IDBTransaction | undefined
     let expired = false
     const abort = () => {
-      try { tx?.abort() } catch { /* すでに終了している */ }
+      try {
+        tx?.abort()
+        return true
+      } catch {
+        return false // すでに確定に入っているか、終了している
+      }
     }
     const run = async () => {
       const db = await this.#open()
@@ -126,9 +145,8 @@ export class Store {
     const timeout = new Promise<never>((_, reject) => {
       timer = setTimeout(() => {
         expired = true
-        if (tx) abort()
-        else this.#db = undefined // 次回は開き直す
-        reject(new Error('保存先が応答しません'))
+        if (!tx) this.#db = undefined // 次回は開き直す
+        reject(abort() ? new Error('保存先が応答しません') : new UnknownOutcome('保存先が応答しません'))
       }, this.#timeoutMs)
     })
     try {
@@ -139,7 +157,18 @@ export class Store {
   }
 
   session<S>(gameId: GameId): Promise<Session<S> | undefined> {
-    return this.#transaction('readonly', (tx) => wait<Session<S> | undefined>(tx.objectStore('sessions').get(gameId)))
+    return this.#transaction('readonly', async (tx) => {
+      const epoch = await readEpoch(tx)
+      const session = await wait<Session<S> | undefined>(tx.objectStore('sessions').get(gameId))
+      this.epoch = epoch
+      return session
+    })
+  }
+
+  /** epoch の後に、復元か初期化が行われたか。確かめられないときは false */
+  async replacedSince(epoch: Epoch): Promise<boolean> {
+    if (epoch === null) return false
+    return this.#transaction('readonly', async (tx) => (await readEpoch(tx)) !== epoch).catch(() => false)
   }
 
   record(gameId: GameId): Promise<GameRecord> {
@@ -182,16 +211,38 @@ export class Store {
     })
   }
 
-  /** すべてを消して contents に置き換える。途中で失敗したら、何も変わらない */
-  replaceAll({ records, sessions, medals }: Contents): Promise<void> {
-    return this.#transaction('readwrite', async (tx) => {
-      const [toRecords, toSessions] = [tx.objectStore('records'), tx.objectStore('sessions')]
-      toRecords.clear()
-      toSessions.clear()
-      for (const [id, record] of Object.entries(records)) toRecords.put(record, id)
-      for (const [id, session] of Object.entries(sessions)) toSessions.put(session, id)
-      if (Object.keys(medals).length) toRecords.put(medals, MEDALS)
-    })
+  /**
+   * すべてを消して contents に置き換える。途中で失敗したら、何も変わらない。
+   * beforeCommit は、すべて書き終えて確定する直前に呼ぶ。例外を投げると、書き込みを取り消す。
+   * 置き換わったかどうかを確かめられなければ 'unknown' を返す。
+   */
+  async replaceAll(contents: Contents, beforeCommit = () => {}): Promise<'replaced' | 'unknown'> {
+    let next = 0
+    try {
+      await this.#transaction('readwrite', async (tx) => {
+        next = (await readEpoch(tx)) + 1
+        await this.#replace(tx, contents, next)
+        beforeCommit()
+      })
+      return 'replaced'
+    } catch (error) {
+      if (!(error instanceof UnknownOutcome)) throw error
+      // 番号が進んでいれば、置き換えは確定している。
+      const now = await this.#transaction('readonly', readEpoch).catch(() => undefined)
+      if (now === undefined) return 'unknown'
+      if (now === next) return 'replaced'
+      throw error
+    }
+  }
+
+  async #replace(tx: IDBTransaction, { records, sessions, medals }: Contents, epoch: number) {
+    const [toRecords, toSessions] = [tx.objectStore('records'), tx.objectStore('sessions')]
+    toRecords.clear()
+    toSessions.clear()
+    for (const [id, record] of Object.entries(records)) toRecords.put(record, id)
+    for (const [id, session] of Object.entries(sessions)) toSessions.put(session, id)
+    if (Object.keys(medals).length) toRecords.put(medals, MEDALS)
+    await wait(toRecords.put(epoch, EPOCH))
   }
 
   /** 正式な問題が収録されたジャンルの、見本問題の成績と出題履歴を消す。ほかの記録は変えない */
@@ -203,9 +254,13 @@ export class Store {
     })
   }
 
-  async start<S>(input: NewSession<S>): Promise<Session<S>> {
+  /** 復元か初期化の前に作った問題なら、何も書かない。そのことは、続く save の結果でわかる */
+  async start<S>(input: NewSession<S>, epoch: Epoch = null): Promise<Session<S>> {
     const session: Session<S> = { ...input, state: input.initial, playMs: 0, cleared: false }
-    await this.#transaction('readwrite', (tx) => wait(tx.objectStore('sessions').put(session, input.gameId)))
+    await this.#transaction('readwrite', async (tx) => {
+      if (epoch !== null && (await readEpoch(tx)) !== epoch) return
+      await wait(tx.objectStore('sessions').put(session, input.gameId))
+    })
     return session
   }
 
@@ -215,11 +270,12 @@ export class Store {
    * クイズは、保存済みの内容の続きだけを受け付け、増えた回答だけを成績と出題履歴に加える。
    * 到達点に達したら、同じ処理単位でメダルも付ける。
    */
-  async save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
+  async save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>, epoch: Epoch = null): Promise<SaveResult> {
     let award: Award | undefined
     const result = await this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
       const sessions = tx.objectStore('sessions')
       const records = tx.objectStore('records')
+      if (epoch !== null && (await readEpoch(tx)) !== epoch) return { status: 'stale', replaced: true }
       const session = await wait<Session<S> | undefined>(sessions.get(gameId))
       if (session?.puzzleId !== puzzleId) return { status: 'stale' }
       const quiz = gameId === 'quiz' ? { before: session.state as QuizState, after: progress.state as QuizState } : undefined

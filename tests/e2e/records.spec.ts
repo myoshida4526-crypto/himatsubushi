@@ -47,6 +47,8 @@ async function solveWithHints(page: Page) {
   }
   await expect(region(page, 'クリア')).toBeVisible()
 }
+/** 保存先を選ぶ画面は自動操作できないため、ダウンロードの動作を確かめるときは外す */
+const withoutPicker = () => { delete (window as { showSaveFilePicker?: unknown }).showSaveFilePicker }
 const everything = async (page: Page) => ({
   records: await Promise.all(GAMES.map(({ id }) => read<GameRecord>(page, 'records', id))),
   sessions: await Promise.all(GAMES.map(({ id }) => read(page, 'sessions', id))),
@@ -158,6 +160,7 @@ for (const [from, to, names] of [[chromium, webkit, 'Android相当からiPhone�
     const [a, b] = await Promise.all([from.launch(), to.launch()])
     const source = await a.newContext({ baseURL, acceptDownloads: true })
     const page = await source.newPage()
+    await page.addInitScript(withoutPicker)
     await restore(page, backupOf({ sudoku: 9, parking: 30, 'water-sort': 1, quiz: 5 }))
     await page.getByText('ダーク', { exact: true }).click()
     await startSudoku(page)
@@ -175,7 +178,11 @@ for (const [from, to, names] of [[chromium, webkit, 'Android相当からiPhone�
     await source.setOffline(true)
     const [download] = await Promise.all([page.waitForEvent('download'), button(page, 'バックアップを保存').click()])
     expect(download.suggestedFilename()).toMatch(/^himatsubushi-backup-\d{8}-\d{4}\.json$/)
-    await expect(page.getByText('バックアップを出力しました。')).toBeVisible()
+    // 保存できたと利用者が確かめるまで、成功とは示さない
+    await expect(page.getByText('ダウンロードを始めました。保存できたかどうかは、アプリからは確認できません。')).toBeVisible()
+    await expect(region(page, 'データ')).toContainText(/最終バックアップ\s*2026\/2\/1 /)
+    await button(page, '保存できた').click()
+    await expect(region(page, 'データ')).toContainText(download.suggestedFilename())
     await expect(region(page, 'データ')).toContainText(new RegExp(`最終バックアップ\\s*${today()} \\d\\d:\\d\\d`))
     const file = await readFile(await download.path())
     const before = await settled(page)
@@ -248,7 +255,7 @@ test('復元や初期化の途中で保存に失敗しても、元の記録が�
   await page.evaluate(() => sessionStorage.setItem('broken', '1'))
   await choose(page, backupOf({ parking: 3, 'water-sort': 4 }))
   await dialog(page).getByRole('button', { name: '復元する' }).click()
-  await expect(page.getByRole('alert')).toContainText('復元できませんでした。今の記録は変わっていません')
+  await expect(page.getByRole('alert')).toContainText('復元できませんでした。今の記録と設定は変わっていません')
   expect(await everything(page)).toEqual(before)
   await page.evaluate(() => sessionStorage.removeItem('broken'))
   await restore(page, backupOf({ parking: 3, 'water-sort': 4 }))
@@ -283,30 +290,173 @@ test('初期化は確認してから行い、記録・途中の問題・メダ�
   expect((await read<GameRecord>(page, 'records', 'sudoku')).count).toBe(1)
 })
 
-test('iPhoneでは共有画面で保存先を選び、やめたときは出力日時を変えない', async ({ page }, info) => {
+test('iPhoneでは共有画面に渡し、保存できたと確かめるまでは成功とせず、探し方を示す', async ({ page }, info) => {
   test.skip(info.project.name !== 'iphone', 'iPhone向けの動作')
   await page.addInitScript(() => {
-    const w = window as unknown as { cancel: boolean; shared: string[] }
+    const w = window as unknown as { how: string; shared: string[] }
     w.shared = []
     navigator.canShare = () => true
     navigator.share = async (data) => {
-      if (w.cancel) throw new DOMException('やめた', 'AbortError')
+      if (w.how) throw new DOMException('共有できない', w.how)
       w.shared.push(`${data!.files![0].name} ${await data!.files![0].text()}`)
     }
   })
+  const how = (name: string) => page.evaluate((name) => { (window as unknown as { how: string }).how = name }, name)
+  const data = region(page, 'データ')
   await page.goto('./#/settings')
-  await page.evaluate(() => { (window as unknown as { cancel: boolean }).cancel = true })
+  await expect(data).toContainText('「“ファイル”に保存」を選ぶと、保存先のフォルダーを選べます')
+  await how('AbortError')
   await button(page, 'バックアップを保存').click()
-  await expect(button(page, 'バックアップを保存')).toBeEnabled()
-  await expect(region(page, 'データ')).toContainText('まだありません')
-  await page.evaluate(() => { (window as unknown as { cancel: boolean }).cancel = false })
+  await expect(page.getByText('保存をやめました。バックアップは保存されていません。')).toBeVisible()
+  await expect(data).toContainText('まだありません')
+  await how('')
   await button(page, 'バックアップを保存').click()
-  await expect(page.getByText('バックアップを出力しました。')).toBeVisible()
+  await expect(page.getByText('共有画面にファイルを渡しました。保存できたかどうかは、アプリからは確認できません。')).toBeVisible()
   const [shared] = await page.evaluate(() => (window as unknown as { shared: string[] }).shared)
   expect(shared).toMatch(/^himatsubushi-backup-\d{8}-\d{4}\.json \{"app":"himatsubushi"/)
+  const check = page.getByRole('group', { name: '保存の確認' })
+  await expect(check).toContainText(shared.split(' ')[0])
+  await expect(check).toContainText('保存先は、iPhone・iPadの制約でアプリからは確認できません')
+  await expect(check).toContainText('「ファイル」アプリの検索欄に himatsubushi と入力')
+  await button(page, 'できていない').click()
+  await expect(page.getByRole('alert')).toContainText('保存できていません')
+  await expect(data).toContainText('まだありません')
+  await button(page, 'バックアップを保存').click()
+  await button(page, '保存できた').click()
+  await expect(data).toContainText(new RegExp(`最終バックアップ\\s*${today()}`))
+  await expect(data).toContainText('共有画面で選んだ場所')
+  // 共有画面を開けないときは、別の方法を選べる
+  await how('NotAllowedError')
+  await button(page, 'バックアップを保存').click()
+  await expect(page.getByRole('alert')).toContainText('共有画面を開けませんでした')
+  await expect(button(page, 'ダウンロードとして保存')).toBeVisible()
 })
 
+/** 保存先を選ぶ画面の代わり。実際のファイル操作の仕組み(ブラウザ内の領域)に、利用者が変えた名前で書く */
+function fakePicker() {
+  const w = window as unknown as { how: string; suggested: string; showSaveFilePicker: unknown }
+  w.showSaveFilePicker = async (options: { suggestedName: string }) => {
+    w.suggested = options.suggestedName
+    if (w.how === 'cancel') throw new DOMException('やめた', 'AbortError')
+    if (w.how === 'blocked') throw new DOMException('開けない', 'SecurityError')
+    const handle = await (await navigator.storage.getDirectory()).getFileHandle('わたしの控え.json', { create: true })
+    if (w.how === 'write') Object.defineProperty(handle, 'createWritable', { value: async () => { throw new DOMException('書けない', 'NoModificationAllowedError') } })
+    if (w.how === 'broken') Object.defineProperty(handle, 'getFile', { value: async () => new File(['{"app"'], 'x') })
+    return handle
+  }
+}
+
+test('保存先を選べる端末では、選んだファイルを確かめてから成功とし、実際のファイル名と探し方を示す', async ({ page }, info) => {
+  test.skip(info.project.name === 'iphone', '保存先を選ぶ画面がないブラウザ')
+  await page.addInitScript(fakePicker)
+  await restore(page, backupOf({ sudoku: 7 }))
+  const how = (name: string) => page.evaluate((name) => { (window as unknown as { how: string }).how = name }, name)
+  const data = region(page, 'データ')
+  await expect(data).toContainText('押すと、保存先を選ぶ画面が開きます')
+  const restored = /最終バックアップ\s*2026\/2\/1 /
+  for (const [name, role, message] of [
+    ['cancel', 'status', '保存をやめました。バックアップは保存されていません。'], ['blocked', 'alert', '保存先を選ぶ画面を開けませんでした'],
+    ['write', 'alert', '選んだ場所に正しく保存できませんでした'], ['broken', 'alert', '選んだ場所に正しく保存できませんでした'],
+  ] as const) {
+    await how(name)
+    await button(page, 'バックアップを保存').click()
+    await expect(page.getByRole(role).filter({ hasText: message })).toBeVisible()
+    await expect(page.getByText('バックアップを保存しました。')).toHaveCount(0)
+    await expect(data).toContainText(restored)
+    await expect(data).not.toContainText('ファイル名')
+  }
+  // うまくいかないときは、ダウンロードも選べる
+  const [download] = await Promise.all([page.waitForEvent('download'), button(page, 'ダウンロードとして保存').click()])
+  expect(await readFile(await download.path(), 'utf8')).toContain('"app":"himatsubushi"')
+  await expect(page.getByRole('group', { name: '保存の確認' })).toContainText(info.project.name === 'android' ? '「Files」(または「ファイル」)アプリ' : 'ダウンロード一覧')
+
+  await how('')
+  await button(page, 'バックアップを保存').click()
+  await expect(page.getByRole('status').filter({ hasText: 'バックアップを保存しました。' })).toContainText(/ファイル名:わたしの控え\.json\s*保存先:保存画面で選んだ場所/)
+  await expect(button(page, 'ダウンロードとして保存')).toHaveCount(0)
+  expect(await page.evaluate(() => (window as unknown as { suggested: string }).suggested)).toMatch(/^himatsubushi-backup-\d{8}-\d{4}\.json$/)
+  for (const again of [false, true]) {
+    if (again) await page.reload()
+    await expect(data).toContainText(new RegExp(`最終バックアップ\\s*${today()}`))
+    await expect(data).toContainText(/ファイル名\s*わたしの控え\.json/)
+    await expect(data).toContainText(/保存先\s*保存画面で選んだ場所/)
+  }
+  await page.getByText('ファイルの探し方').click()
+  await expect(data).toContainText('フォルダーの名前は、ブラウザの制約でアプリからは確認できません')
+  const saved = await page.evaluate(async () => (await (await (await navigator.storage.getDirectory()).getFileHandle('わたしの控え.json')).getFile()).text())
+  await restore(page, saved)
+  expect((await read<GameRecord>(page, 'records', 'sudoku')).count).toBe(7)
+})
+
+test('設定の保存先が故障しているときは、復元も初期化も成功と示さず、記録も設定も変えない', async ({ page }) => {
+  await page.addInitScript(() => {
+    const methods = Storage.prototype as unknown as Record<string, (...args: string[]) => void>
+    for (const name of ['setItem', 'removeItem']) {
+      const real = methods[name]
+      methods[name] = function (this: Storage, ...args: string[]) {
+        if (this === localStorage && sessionStorage.getItem('broken')) throw new DOMException('故障', 'QuotaExceededError')
+        return real.apply(this, args)
+      }
+    }
+  })
+  await restore(page, backupOf({ sudoku: 35 }, { sound: true, theme: 'dark' }))
+  const before = await settled(page)
+  const broken = (on: boolean) => page.evaluate((on) => { sessionStorage.setItem('broken', on ? '1' : '') }, on)
+  await broken(true)
+  await choose(page, backupOf({ parking: 3 }))
+  await dialog(page).getByRole('button', { name: '復元する' }).click()
+  await expect(page.getByRole('alert')).toContainText('復元できませんでした。今の記録と設定は変わっていません')
+  await expect(page.getByText('復元しました。')).toHaveCount(0)
+  await button(page, 'データをすべて消す').click()
+  await dialog(page).getByRole('button', { name: 'すべて消す' }).click()
+  await expect(page.getByRole('alert')).toContainText('初期化できませんでした。今の記録と設定は変わっていません')
+  await expect(page.getByText('すべての記録を消しました。')).toHaveCount(0)
+  await expect(page.getByRole('radio', { name: 'ダーク' })).toBeChecked()
+  expect(await everything(page)).toEqual(before)
+  await broken(false)
+  await restore(page, backupOf({ parking: 3 }))
+  expect((await read<GameRecord>(page, 'records', 'parking')).count).toBe(3)
+})
+
+for (const action of ['復元', '初期化']) {
+  test(`${action}の後、別のタブに残った途中の問題は記録を変えず、選び直せば続きから遊べる`, async ({ page, context }) => {
+    await startSudoku(page)
+    const mine = backupOf({ sudoku: 20 }, { sound: false, theme: 'dark' })
+    // 途中の問題も入ったファイルを作る
+    const session = await read(page, 'sessions')
+    const file = JSON.parse(mine)
+    file.data.sessions.sudoku = session
+    const text = seal(file.data, file.createdAt)
+
+    const other = await context.newPage()
+    await other.goto('./#/settings')
+    if (action === '復元') await restore(other, text)
+    else {
+      await button(other, 'データをすべて消す').click()
+      await dialog(other).getByRole('button', { name: 'すべて消す' }).click()
+      await expect(other.getByText('すべての記録を消しました。')).toBeVisible()
+    }
+    const after = await everything(other)
+    await solveWithHints(page)
+    await expect(page.getByRole('alert')).toContainText('別の画面でデータの復元か初期化が行われたため、この問題は記録されません')
+    await expect(celebration(page)).toHaveCount(0)
+    expect(await everything(other)).toEqual(after)
+    // 次へ進もうとしても、復元した途中の問題を置き換えない
+    await button(page, '次の問題').click()
+    await expect(button(page, '4×4 やさしい')).toBeVisible()
+    await expect(button(page, '続きから(4×4 やさしい)')).toHaveCount(action === '復元' ? 1 : 0)
+    expect(await everything(other)).toEqual(after)
+    if (action === '復元') await button(page, '続きから(4×4 やさしい)').click()
+    else await button(page, '4×4 やさしい').click()
+    await expect(page.locator('[data-cell]')).toHaveCount(16)
+    await solveWithHints(page)
+    await expect.poll(async () => (await read<GameRecord>(other, 'records', 'sudoku')).count).toBe(action === '復元' ? 21 : 1)
+  })
+}
+
 test('幅320pxと暗い画面でも、横にはみ出さず、確認画面のボタンまで見える', async ({ page }) => {
+  await page.addInitScript(withoutPicker)
+  await page.addInitScript(() => { navigator.canShare = () => false })
   await page.emulateMedia({ colorScheme: 'dark' })
   await page.setViewportSize({ width: 320, height: 568 })
   const full = backupOf({ sudoku: 1234, parking: 1234, 'water-sort': 1234, quiz: 1234 })
@@ -322,6 +472,8 @@ test('幅320pxと暗い画面でも、横にはみ出さず、確認画面のボ
   }
   await dialog(page).getByRole('button', { name: '復元する' }).click()
   await expect(page.getByText('復元しました。')).toBeVisible()
+  await button(page, 'バックアップを保存').click()
+  await expect(page.getByRole('group', { name: '保存の確認' })).toBeVisible()
   for (const [hash, ready] of [['settings', '.danger'], ['records', '.level-table'], ['medals', '.titles .owned']]) {
     await page.goto(`./#/${hash}`)
     await expect(page.locator(ready).first()).toBeVisible()

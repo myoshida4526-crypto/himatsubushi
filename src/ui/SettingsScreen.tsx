@@ -1,4 +1,4 @@
-import { useState } from 'preact/hooks'
+import { useEffect, useState } from 'preact/hooks'
 import { playSound } from '../sound.ts'
 import { loadSettings, saveSettings, type Settings } from '../storage/settings.ts'
 import { DataSection } from './DataSection.tsx'
@@ -14,6 +14,16 @@ export function SettingsScreen() {
     saveSettings(next)
     setSettings(next)
   }
+  const reload = () => {
+    const next = loadSettings()
+    setSettings(next)
+    applyTheme(next.theme)
+  }
+  useEffect(() => {
+    // 別のタブで復元・初期化した設定を、この画面の古い設定で上書きしない。
+    window.addEventListener('storage', reload)
+    return () => window.removeEventListener('storage', reload)
+  }, [])
   return (
     <Screen title="設定">
       <fieldset>
@@ -37,11 +47,7 @@ export function SettingsScreen() {
           onChange={(e) => { change({ sound: e.currentTarget.checked }); playSound('tap') }}
         />
       </label>
-      <DataSection onReplaced={() => {
-        const next = loadSettings()
-        setSettings(next)
-        applyTheme(next.theme)
-      }} />
+      <DataSection onReplaced={reload} />
     </Screen>
   )
 }

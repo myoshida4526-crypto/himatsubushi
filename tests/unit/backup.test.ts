@@ -83,7 +83,7 @@ const contents = async (s = store) => ({
 test('別の端末で復元すると、累計・メダルと獲得日・出題履歴・4ゲームの途中経過・設定が同じになる', async () => {
   await play()
   const { text, createdAt } = await createBackup(store)
-  saveLastBackup(createdAt)
+  saveLastBackup({ at: createdAt })
   const before = await contents()
   expect(before.sessions.every((s) => s && !s.cleared)).toBe(true)
   expect(before.medals.sudoku?.[1]).toBeDefined()
@@ -91,7 +91,7 @@ test('別の端末で復元すると、累計・メダルと獲得日・出題�
   expect((await contents()).records[0].count).toBe(0)
   await restoreBackup(store, parseBackup(text))
   expect(await contents()).toEqual(before)
-  expect(loadLastBackup()).toBe(createdAt)
+  expect(loadLastBackup()).toEqual({ at: createdAt })
   // 復元した問題の続きを遊んでも、二重に数えない
   const session = (await store.session('sudoku'))!
   await store.save('sudoku', 's', { state: session.state, playMs: session.playMs, cleared: true })
@@ -208,7 +208,7 @@ test.each(['records', 'sessions'])('%s の書き込みが途中で失敗した�
     if (this.name === name && ++count === 3) throw new DOMException('容量不足', 'QuotaExceededError')
     return put.call(this, value, key)
   })
-  await expect(restoreBackup(store, parseBackup(text))).rejects.toThrow('容量不足')
+  await expect(restoreBackup(store, parseBackup(text))).rejects.toThrow('今の記録と設定は変わっていません')
   spy.mockRestore()
   expect(count).toBe(3)
   expect(await contents()).toEqual(before)
@@ -216,7 +216,7 @@ test.each(['records', 'sessions'])('%s の書き込みが途中で失敗した�
 
 test('初期化すると全記録・設定・控えが消え、同じ場所にある他のアプリの内容は残る', async () => {
   await play()
-  saveLastBackup(1)
+  saveLastBackup({ at: 1 })
   writeStash('quiz', { puzzleId: 'q', progress: { state: 0, playMs: 0, cleared: false } })
   await resetAll(store)
   const none = { count: 0, byVariant: {}, playMs: 0 }
@@ -232,7 +232,7 @@ test('初期化に失敗したら、記録も設定も残る', async () => {
   await play()
   const before = await contents()
   const spy = vi.spyOn(IDBObjectStore.prototype, 'clear').mockImplementation(() => { throw new Error('失敗') })
-  await expect(resetAll(store)).rejects.toThrow('失敗')
+  await expect(resetAll(store)).rejects.toThrow('今の記録と設定は変わっていません')
   spy.mockRestore()
   expect(await contents()).toEqual(before)
 })

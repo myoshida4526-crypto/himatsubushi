@@ -1,12 +1,15 @@
 import type { GameId } from '../games.ts'
-import type { Progress, Session, Store } from './store.ts'
+import type { Epoch, Progress, Session, Store } from './store.ts'
 
 // IndexedDBへの書き込みは、画面が閉じられると途中で捨てられたり、空き容量の不足で失敗したりする。
 // そのため、閉じる瞬間と保存に失敗したときの状態をlocalStorageへ控え、次に開いたとき取り込む。
-const keyOf = (gameId: GameId) => `himatsubushi:stash:${gameId}`
+export const STASH_PREFIX = 'himatsubushi:stash:'
+const keyOf = (gameId: GameId) => `${STASH_PREFIX}${gameId}`
 
 type Stash = {
   puzzleId: string
+  /** 復元・初期化の前の控えを見分ける番号。番号がなかった版の控えには付いていない */
+  epoch?: Epoch
   progress: Progress<unknown>
   /** 問題の開始自体をまだ保存できていないときの、開始時の内容 */
   unstarted?: Session<unknown>
@@ -49,10 +52,11 @@ export const hasStashedClear = (gameId: GameId) => readStash(gameId)?.progress.c
 export async function recoverStash(store: Store, gameId: GameId) {
   const stash = readStash(gameId)
   if (stash) {
+    const { epoch = 0 } = stash
     if (stash.unstarted && (await store.session(gameId))?.puzzleId !== stash.puzzleId) {
-      await store.start(stash.unstarted)
+      await store.start(stash.unstarted, epoch)
     }
-    await store.save(gameId, stash.puzzleId, stash.progress)
+    await store.save(gameId, stash.puzzleId, stash.progress, epoch)
   }
   clearStash(gameId)
 }

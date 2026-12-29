@@ -22,6 +22,7 @@ const WORDS = {
   replace: (label: string) => `途中の問題(${label})は消えます。新しく始めますか?`,
   unsaved: '前のクリアをまだ記録できていません。記録を残さずに進みますか?',
   unsavedNotice: 'クリアを記録できませんでした。',
+  replaced: '別の画面でデータの復元か初期化が行われたため、この問題は記録されません。「問題選択に戻る」から始め直してください。',
   stale: '別の画面で新しい問題が始まったため、この問題は記録されません。',
 }
 
@@ -182,7 +183,8 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   })
 
   /** 途中経過を保存して、問題選択に戻る */
-  const backToMenu = (current: GameSession<S>) => whileBusy(async () => {
+  const backToMenu = (current: GameSession<S>) => whileBusy(() => toMenu(current))
+  async function toMenu(current: GameSession<S>) {
     timer.current.pause()
     onBoard.current = false
     await flush()
@@ -192,7 +194,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     if (!active.current) return
     setPhase('menu')
     window.scrollTo(0, 0)
-  })
+  }
 
   const choose = (variant: string) => whileBusy(async () => {
     let found = kept ? unfinished?.saved : resumable
@@ -200,13 +202,16 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
       await flush()
       if (!active.current) return
       if (kept.unsavedClear || (scored && kept.failed)) return askWithoutRecord(() => { kept.abandon(); void start(variant) })
-    } else if (loadFailed) {
+      if (!kept.failed) session.current = undefined
+    }
+    if (!session.current) {
+      // 開いている間に別の画面で始めた問題や、復元した問題を、確認なしに置き換えない。
       const loaded = await load()
       if (!active.current) return
       if (!loaded.ok && (scored ? hasStash : hasStashedClear)(gameId)) {
         return askWithoutRecord(() => { clearStash(gameId); void start(variant) })
       }
-      found = loaded.found
+      if (loaded.ok) found = loaded.found
     }
     if (!found) return void start(variant)
     setConfirm({
@@ -220,6 +225,10 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     await flush()
     if (!active.current) return
     if (current.unsavedClear) return askWithoutRecord(() => { current.abandon(); go() })
+    // 復元か初期化の後は、復元した途中の問題を置き換えないよう、問題選択から選び直してもらう。
+    const replaced = await store.replacedSince(current.epoch)
+    if (!active.current) return
+    if (replaced) return toMenu(current)
     go()
   })
 
@@ -247,7 +256,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
         <p class="notice" role="alert">問題を作れませんでした。もう一度お試しください。</p>
       )}
       {result?.status === 'stale' && (
-        <p class="notice" role="alert">{words.stale}</p>
+        <p class="notice" role="alert">{result.replaced ? words.replaced : words.stale}</p>
       )}
 
       {phase === 'menu' && (

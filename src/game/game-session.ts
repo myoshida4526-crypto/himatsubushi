@@ -1,5 +1,5 @@
 import { clearStash, writeStash } from '../storage/stash.ts'
-import type { Progress, SaveResult, Session, Store } from '../storage/store.ts'
+import type { Epoch, Progress, SaveResult, Session, Store } from '../storage/store.ts'
 import type { PlayTimer } from './play-timer.ts'
 
 /** 1問分の状態を持ち、操作のたびに順番どおり保存する */
@@ -10,6 +10,8 @@ export class GameSession<S> {
   result: SaveResult | undefined
   /** 直前の保存に失敗した。flush() で再試行できる */
   failed = false
+  /** この問題を読み込んだか作ったときの番号。後から復元・初期化されていたら、この問題は書き込まない */
+  epoch: Epoch
   #store: Store
   #timer: PlayTimer
   #isCleared: (state: S) => boolean
@@ -28,6 +30,7 @@ export class GameSession<S> {
     this.#timer = timer
     this.#isCleared = isCleared
     this.#started = started
+    this.epoch = store.epoch
     this.saved = saved
     this.state = saved.state
     this.cleared = isCleared(saved.state)
@@ -61,6 +64,7 @@ export class GameSession<S> {
     if (this.#done) return
     writeStash(this.saved.gameId, {
       puzzleId: this.saved.puzzleId,
+      epoch: this.epoch,
       progress: this.#progress(),
       ...(this.#started ? {} : { unstarted: this.saved }),
     })
@@ -83,10 +87,10 @@ export class GameSession<S> {
         this.#requested = false
         const progress = this.#progress()
         if (!this.#started) {
-          await this.#store.start(this.saved)
+          await this.#store.start(this.saved, this.epoch)
           this.#started = true
         }
-        this.result = await this.#store.save(this.saved.gameId, this.saved.puzzleId, progress)
+        this.result = await this.#store.save(this.saved.gameId, this.saved.puzzleId, progress, this.epoch)
         this.failed = false
         this.#done ||= progress.cleared || this.result.status !== 'saved'
         if (this.#stashed && (this.#done || !this.#requested)) {
