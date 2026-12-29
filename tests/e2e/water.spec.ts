@@ -435,3 +435,41 @@ test('通信を切って再起動しても、出題・ヒント・再開がで�
   await solve(again.pages()[0], after)
   await again.close()
 })
+
+test('効果音がONのときだけ、流れ出す瞬間に合わせて注水の音が鳴り、続けて注ぐと前の音は止まる', async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { waves: { delay: number; seconds: number; peak: number; stopped: boolean }[] }
+    w.waves = []
+    if (!('AudioBufferSourceNode' in window)) return
+    const { start, stop } = AudioBufferSourceNode.prototype
+    const found = new Map<AudioBufferSourceNode, (typeof w.waves)[number]>()
+    AudioBufferSourceNode.prototype.start = function (at = 0) {
+      const wave = { delay: at - this.context.currentTime, seconds: this.buffer!.duration, peak: Math.max(...this.buffer!.getChannelData(0).map(Math.abs)), stopped: false }
+      w.waves.push(wave)
+      found.set(this, wave)
+      start.call(this, at)
+    }
+    AudioScheduledSourceNode.prototype.stop = function (at) { const wave = found.get(this as AudioBufferSourceNode); if (wave) wave.stopped = true; stop.call(this, at) }
+  })
+  const waves = () => page.evaluate(() => (window as unknown as { waves: { delay: number; seconds: number; peak: number; stopped: boolean }[] }).waves)
+  await open(page)
+  test.skip(!(await page.evaluate(() => 'AudioContext' in window)), 'このテスト用ブラウザは音声機能を持たない')
+  const { tubes } = await start(page, 'ふつう')
+  const [first, second, third] = pathOf(tubes)
+  await pour(page, first)
+  expect(await waves()).toEqual([])
+  await page.evaluate(() => localStorage.setItem('himatsubushi:settings', '{"sound":true}'))
+  await pour(page, second)
+  await expect.poll(async () => (await waves()).length).toBe(1)
+  await pour(page, third)
+  await expect.poll(async () => (await waves()).length).toBe(2)
+  const [a, b] = await waves()
+  for (const { delay, seconds, peak } of [a, b]) {
+    expect(delay).toBeCloseTo(0.21, 1)
+    expect(seconds).toBeGreaterThan(0.4)
+    expect(seconds).toBeLessThan(0.9)
+    expect(peak).toBeGreaterThan(0.1)
+    expect(peak).toBeLessThanOrEqual(0.25)
+  }
+  expect([a.stopped, b.stopped]).toEqual([true, false])
+})

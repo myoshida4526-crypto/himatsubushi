@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'preact/hooks'
-import { playSound } from '../../sound.ts'
+import { playSound, playWave } from '../../sound.ts'
 import { colorOf } from './colors.ts'
-import { layersOf, layoutOf, LIFT, pouringAt, pourTime, totalTime, TUBE_HEIGHT, type Pouring } from './pouring.ts'
+import { APPROACH, layersOf, layoutOf, LIFT, pouringAt, pourTime, totalTime, TUBE_HEIGHT, type Pouring } from './pouring.ts'
+import { pourSound, RATE } from './pour-sound.ts'
 import { addTube, advise, isCleared, MAX_ADDED, movesOf, pour, undo, type Advice, type WaterState } from './state.ts'
 import { TubeDefs, TubePicture } from './TubePicture.tsx'
 import { isComplete, type Pour } from './tubes.ts'
@@ -75,7 +76,8 @@ export function WaterBoard({ state, cleared, update }: Props) {
     setNow(time)
     setAction({ from, to, count, color: tubes[from].at(-1)!, source: tubes[from], target: tubes[to], result: next, started })
     if (!isCleared(next)) { // クリア時は共通画面がクリア音を鳴らす
-      playSound('pour')
+      const level = tubes[to].length
+      playWave(() => pourSound({ level, count }), RATE, calm() ? 0 : APPROACH / 1000)
       if (isComplete(next.tubes[to])) playSound('done', calm() ? 0 : pourTime(count) / 1000)
     }
     apply(next)

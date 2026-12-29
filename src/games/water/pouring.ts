@@ -8,10 +8,10 @@ export const UNIT = 34
 /** 選んだ試験管を持ち上げる高さ */
 export const LIFT = 14
 const LIP_GAP = 12
-const APPROACH = 210
+export const APPROACH = 210
 const RETURN = 210
-const FALL = 90
-const PER_UNIT = 120
+export const FALL = 90
+export const PER_UNIT = 120
 
 export type Layer = { color: number; top: number }
 export type Point = { x: number; y: number }

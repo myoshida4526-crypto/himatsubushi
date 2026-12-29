@@ -1,41 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
+  <!-- 木のおひつに盛った、ひつまぶし。maskable で丸く切り抜かれても欠けないよう、おひつは中心から半径205の円に収める -->
   <defs>
-    <clipPath id="rice"><circle cx="256" cy="256" r="150"/></clipPath>
-    <linearGradient id="glaze" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#b9602a"/><stop offset="1" stop-color="#7c3413"/>
-    </linearGradient>
+    <linearGradient id="wood" x1="0" x2="1"><stop offset="0" stop-color="#7d4219"/><stop offset=".3" stop-color="#bd7738"/><stop offset=".65" stop-color="#a5622b"/><stop offset="1" stop-color="#653311"/></linearGradient>
+    <linearGradient id="hoop" x1="0" x2="1"><stop offset="0" stop-color="#8a5a1c"/><stop offset=".3" stop-color="#ffdf8a"/><stop offset=".65" stop-color="#d9a441"/><stop offset="1" stop-color="#7a4c14"/></linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8672a"/><stop offset=".55" stop-color="#96431a"/><stop offset="1" stop-color="#6e2c10"/></linearGradient>
+    <clipPath id="mouth"><ellipse cx="256" cy="222" rx="160" ry="92"/><rect x="96" y="60" width="320" height="162"/></clipPath>
     <g id="eel">
-      <rect x="-62" y="-27" width="124" height="54" rx="13" fill="#4f2210"/>
-      <rect x="-62" y="-30" width="124" height="52" rx="13" fill="url(#glaze)"/>
-      <path d="M-34-26v44M-6-26v44M22-26v44" stroke="#5d270f" stroke-width="7" stroke-linecap="round"/>
-      <path d="M-50-19H46" stroke="#f0b070" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+      <path d="M-58-20Q0-34 58-20Q66-18 66-8V16Q66 27 55 28Q0 38-55 28Q-66 27-66 16V-8Q-66-18-58-20Z" fill="#46190a"/>
+      <path d="M-56-24Q0-38 56-24Q64-22 64-13V9Q64 19 54 20Q0 30-54 20Q-64 19-64 9V-13Q-64-22-56-24Z" fill="url(#glaze)"/>
+      <path d="M-36-22L-28 18M-4-26L4 20M28-24L36 18" stroke="#54200c" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+      <path d="M-50-19Q-20-26 10-26" stroke="#ffd59a" stroke-width="6" stroke-linecap="round" fill="none" opacity=".9"/>
     </g>
   </defs>
-  <rect id="bg" width="512" height="512" rx="104" fill="#e9b44c"/>
-  <circle cx="256" cy="268" r="190" fill="#b98324" opacity=".5"/>
-  <circle cx="256" cy="256" r="190" fill="#6b3a1e"/>
-  <circle cx="256" cy="256" r="182" fill="none" stroke="#c98f55" stroke-width="7"/>
-  <circle cx="256" cy="256" r="158" fill="#3a1d10"/>
-  <g clip-path="url(#rice)">
-    <circle cx="256" cy="256" r="150" fill="#fffaf0"/>
-    <g fill="#e8dcc4">
-      <ellipse cx="150" cy="208" rx="11" ry="5" transform="rotate(30 150 208)"/>
-      <ellipse cx="256" cy="124" rx="11" ry="5"/>
-      <ellipse cx="366" cy="300" rx="11" ry="5" transform="rotate(-40 366 300)"/>
-      <ellipse cx="140" cy="300" rx="11" ry="5" transform="rotate(60 140 300)"/>
-      <ellipse cx="262" cy="388" rx="11" ry="5" transform="rotate(10 262 388)"/>
-      <ellipse cx="372" cy="214" rx="11" ry="5" transform="rotate(70 372 214)"/>
-    </g>
-    <use xlink:href="#eel" transform="translate(200 178) rotate(-18)"/>
-    <use xlink:href="#eel" transform="translate(318 186) rotate(-18)"/>
-    <use xlink:href="#eel" transform="translate(196 262) rotate(-18)"/>
-    <use xlink:href="#eel" transform="translate(320 266) rotate(-18)"/>
-    <use xlink:href="#eel" transform="translate(206 344) rotate(-18)"/>
-    <use xlink:href="#eel" transform="translate(320 346) rotate(-18)"/>
-    <g fill="none" stroke="#5f9e3a" stroke-width="8">
-      <circle cx="254" cy="222" r="10"/><circle cx="280" cy="246" r="10"/>
-      <circle cx="236" cy="258" r="10"/><circle cx="264" cy="284" r="10"/>
-      <circle cx="292" cy="218" r="10"/>
-    </g>
+  <rect id="bg" width="512" height="512" rx="104" fill="#ffcb45"/>
+  <ellipse cx="256" cy="398" rx="150" ry="30" fill="#c07f10" opacity=".6"/>
+  <g transform="translate(0 -14)">
+  <path d="M76 222L98 350Q104 384 142 396Q256 424 370 396Q408 384 414 350L436 222Z" fill="url(#wood)"/>
+  <path d="M124 280L142 404" stroke="#4f260c" stroke-width="4" opacity=".55"/>
+  <path d="M170 280L182 404" stroke="#4f260c" stroke-width="4" opacity=".55"/>
+  <path d="M218 280L224 404" stroke="#4f260c" stroke-width="4" opacity=".55"/>
+  <path d="M294 280L288 404" stroke="#4f260c" stroke-width="4" opacity=".55"/>
+  <path d="M342 280L330 404" stroke="#4f260c" stroke-width="4" opacity=".55"/>
+  <path d="M388 280L370 404" stroke="#4f260c" stroke-width="4" opacity=".55"/>
+  <path d="M90 304Q256 374 422 304L417 334Q256 402 95 334Z" fill="url(#hoop)"/>
+  <ellipse cx="256" cy="222" rx="180" ry="108" fill="#efc083"/>
+  <ellipse cx="256" cy="222" rx="180" ry="108" fill="none" stroke="#6a3713" stroke-width="7"/>
+  <ellipse cx="256" cy="224" rx="160" ry="92" fill="#6b3a18"/>
+  <g clip-path="url(#mouth)">
+    <path d="M92 232Q104 150 256 140Q408 150 420 232V330H92Z" fill="#fffaf0"/>
+    <ellipse cx="116" cy="214" rx="12" ry="5.5" transform="rotate(60 116 214)" fill="#e3d3b4"/>
+    <ellipse cx="128" cy="244" rx="12" ry="5.5" transform="rotate(20 128 244)" fill="#e3d3b4"/>
+    <ellipse cx="396" cy="212" rx="12" ry="5.5" transform="rotate(-60 396 212)" fill="#e3d3b4"/>
+    <ellipse cx="384" cy="248" rx="12" ry="5.5" transform="rotate(-20 384 248)" fill="#e3d3b4"/>
+    <ellipse cx="160" cy="280" rx="12" ry="5.5" transform="rotate(30 160 280)" fill="#e3d3b4"/>
+    <ellipse cx="214" cy="300" rx="12" ry="5.5" transform="rotate(0 214 300)" fill="#e3d3b4"/>
+    <ellipse cx="300" cy="300" rx="12" ry="5.5" transform="rotate(10 300 300)" fill="#e3d3b4"/>
+    <ellipse cx="350" cy="278" rx="12" ry="5.5" transform="rotate(-35 350 278)" fill="#e3d3b4"/>
+    <ellipse cx="256" cy="306" rx="12" ry="5.5" transform="rotate(-8 256 306)" fill="#e3d3b4"/>
+    <ellipse cx="110" cy="236" rx="12" ry="5.5" transform="rotate(80 110 236)" fill="#e3d3b4"/>
+    <ellipse cx="404" cy="234" rx="12" ry="5.5" transform="rotate(100 404 234)" fill="#e3d3b4"/>
+    <use xlink:href="#eel" transform="translate(198 168) rotate(-14)"/>
+    <use xlink:href="#eel" transform="translate(318 170) rotate(-14)"/>
+    <use xlink:href="#eel" transform="translate(176 222) rotate(-14)"/>
+    <use xlink:href="#eel" transform="translate(304 226) rotate(-14)"/>
+    <use xlink:href="#eel" transform="translate(222 276) rotate(-14)"/>
+    <use xlink:href="#eel" transform="translate(338 274) rotate(-14)"/>
+  </g>
+  <rect x="207" y="186" width="42" height="8" rx="2" transform="rotate(24 228 190)" fill="#1f3326"/>
+  <rect x="241" y="172" width="42" height="8" rx="2" transform="rotate(-38 262 176)" fill="#1f3326"/>
+  <rect x="271" y="200" width="42" height="8" rx="2" transform="rotate(14 292 204)" fill="#1f3326"/>
+  <rect x="225" y="218" width="42" height="8" rx="2" transform="rotate(-20 246 222)" fill="#1f3326"/>
+  <rect x="263" y="228" width="42" height="8" rx="2" transform="rotate(50 284 232)" fill="#1f3326"/>
+  <rect x="191" y="208" width="42" height="8" rx="2" transform="rotate(-52 212 212)" fill="#1f3326"/>
+  <ellipse cx="244" cy="196" rx="14" ry="11.5" fill="#dff0b8" stroke="#4f9a2e" stroke-width="7"/>
+  <ellipse cx="276" cy="190" rx="14" ry="11.5" fill="#dff0b8" stroke="#4f9a2e" stroke-width="7"/>
+  <ellipse cx="262" cy="218" rx="14" ry="11.5" fill="#dff0b8" stroke="#4f9a2e" stroke-width="7"/>
+  <ellipse cx="230" cy="228" rx="14" ry="11.5" fill="#dff0b8" stroke="#4f9a2e" stroke-width="7"/>
+  <ellipse cx="296" cy="222" rx="14" ry="11.5" fill="#dff0b8" stroke="#4f9a2e" stroke-width="7"/>
   </g>
 </svg>

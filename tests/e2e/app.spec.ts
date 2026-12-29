@@ -137,3 +137,22 @@ test('起動した直後に移動しても、行き先の画面を表示する',
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
   }
 })
+
+test('どの画面でも外部と通信せず、登録・課金・個人情報の入力を求めない', async ({ page, baseURL }) => {
+  const outside: string[] = []
+  page.on('request', (r) => { if (/^(https?|wss?):/.test(r.url()) && new URL(r.url()).origin !== new URL(baseURL!).origin) outside.push(r.url()) })
+  const sent: string[] = []
+  page.on('request', (r) => { if (r.method() !== 'GET') sent.push(`${r.method()} ${r.url()}`) })
+  for (const [hash, start] of [['', ''], ['#/settings', ''], ['#/records', ''], ['#/medals', ''], ['#/records/quiz', ''],
+    ['#/game/sudoku', '4×4 やさしい'], ['#/game/parking', 'やさしい'], ['#/game/water-sort', 'やさしい'], ['#/game/quiz', '10問']]) {
+    await page.goto(`./${hash}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    if (start) await page.getByRole('button', { name: start, exact: true }).click()
+    await expect(page.locator('input:not([type=radio], [type=checkbox], [type=file]), textarea, iframe, form')).toHaveCount(0)
+    await expect(page.locator('a[href^="http"]')).toHaveCount(0)
+  }
+  await page.waitForLoadState('networkidle')
+  expect(outside).toEqual([])
+  expect(sent).toEqual([])
+  expect(await page.evaluate(() => document.cookie)).toBe('')
+})
