@@ -16,6 +16,7 @@ export function QuizBoard({ bank, state, cleared, update }: Props) {
   const resolved = isResolved(state)
   const result = resolved ? state.answers[state.at] : undefined
   const answeredAt = useRef(-Infinity)
+  const acted = useRef<QuizState | undefined>(undefined)
   const card = useRef<HTMLElement>(null)
   const forward = useRef<HTMLButtonElement>(null)
   const { correct, skipped } = scoreOf(state)
@@ -35,16 +36,22 @@ export function QuizBoard({ bank, state, cleared, update }: Props) {
 
   if (cleared || !question) return null
 
+  /** 描き直す前の連打で、同じ状態から別の回答を作らないよう、最初の操作だけを受け付ける */
+  function commit(after: QuizState) {
+    if (after === state || acted.current === state) return false
+    acted.current = state
+    update(after)
+    return true
+  }
   function choose(picked: string | undefined) {
     const after = answer(state, bank, picked)
-    if (after === state) return
+    if (!commit(after)) return
     answeredAt.current = performance.now()
     if (picked !== undefined) playSound(after.answers.at(-1)!.outcome === 'correct' ? 'done' : 'wrong')
-    update(after)
   }
   function proceed() {
     if (performance.now() - answeredAt.current < GUARD_MS) return
-    update(next(state, bank))
+    commit(next(state, bank))
   }
 
   return (
@@ -80,7 +87,7 @@ export function QuizBoard({ bank, state, cleared, update }: Props) {
           <button ref={forward} type="button" class="primary" onClick={proceed}>{isLast(state) ? '結果を見る' : '次へ'}</button>
         </>
       ) : <button type="button" onClick={() => choose(undefined)}>スキップして正解を見る</button>}
-      {state.length === null && <button type="button" onClick={() => update(finish(state))}>終了して結果を見る</button>}
+      {state.length === null && <button type="button" onClick={() => commit(finish(state))}>終了して結果を見る</button>}
     </div>
   )
 }

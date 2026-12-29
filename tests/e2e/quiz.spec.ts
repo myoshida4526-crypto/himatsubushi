@@ -3,7 +3,7 @@ import { chromium, expect, test, type Page } from '@playwright/test'
 import { loadBank } from '../../scripts/quiz-bank-plugin.ts'
 import type { QuizState } from '../../src/games/quiz/engine.ts'
 import type { GameRecord } from '../../src/storage/store.ts'
-import { GENRES } from '../../src/quiz/validate.ts'
+import { GENRES, isSample } from '../../src/quiz/validate.ts'
 import { read } from './harness.ts'
 
 const bank = loadBank()
@@ -17,6 +17,24 @@ const explained = (page: Page) => page.locator('.quiz-result')
 const forward = (page: Page) => button(page, /^(次へ|結果を見る)$/)
 const saved = (page: Page) => read<{ state: QuizState; puzzleId: string } | undefined>(page, 'sessions', 'quiz')
 const record = (page: Page) => read<GameRecord>(page, 'records', 'quiz')
+const sum = (values: Record<string, number>) => Object.values(values).reduce((a, b) => a + b, 0)
+/** 正式な問題と見本問題の成績を合わせたもの。見本が正式な問題に入れ替わっても、同じテストを使えるようにする */
+async function scores(page: Page) {
+  const { byVariant, count, quiz } = await record(page)
+  const { answered, history, samples } = quiz!
+  expect(count).toBe(sum(byVariant))
+  // 見本問題は、必ず別枠に入っている
+  for (const id of Object.keys(history)) expect(isSample(id) && !(id in samples.history)).toBe(false)
+  const add = (a: Record<string, number>, b: Record<string, number>) =>
+    Object.fromEntries([...new Set([...Object.keys(a), ...Object.keys(b)])].map((k) => [k, (a[k] ?? 0) + (b[k] ?? 0)]))
+  return { correct: add(byVariant, samples.correct), answered: add(answered, samples.answered), history: { ...history, ...samples.history } }
+}
+/** 結果画面の累計は、正式な問題の正解だけを数える */
+const expectTotal = async (page: Page, correct: number) => {
+  const { count, quiz } = await record(page)
+  expect(count + sum(quiz!.samples.correct)).toBe(correct)
+  await expect(result(page)).toContainText(new RegExp(`累計正解数(\\(見本を除く\\))?\\s*${count}問`))
+}
 const answersSaved = (page: Page, count: number) =>
   expect.poll(async () => (await saved(page))?.state.answers.length).toBe(count)
 
@@ -65,11 +83,11 @@ test('10問コースは、回答後に正解と解説を示し、10問で終わ�
   await expect(result(page)).toContainText(/回答数\s*8問/)
   await expect(result(page)).toContainText(/正解率\s*75%/)
   await expect(result(page)).toContainText(/スキップ\s*2問/)
-  await expect(result(page)).toContainText(/累計正解数\s*6問/)
+  await expectTotal(page, 6)
   await expect(result(page).locator('.stack > *')).toHaveText(['同じコースをもう一度', 'ジャンル選択に戻る', 'ホームに戻る'])
-  const totals = await record(page)
-  expect(totals).toMatchObject({ count: 6, byVariant: { food: 6 }, quiz: { answered: { food: 8 } } })
-  expect(Object.keys(totals.quiz!.history).sort()).toEqual([...asked].sort())
+  const totals = await scores(page)
+  expect(totals).toMatchObject({ correct: { food: 6 }, answered: { food: 8 } })
+  expect(Object.keys(totals.history).sort()).toEqual([...asked].sort())
   const { puzzleId } = (await saved(page))!
   await button(page, '同じコースをもう一度').click()
   await expect(page.locator('.quiz-progress')).toContainText('1 / 10問')
@@ -91,9 +109,7 @@ test('20問コースは20問で終わり、混合では複数のジャンルか�
   await expect(result(page)).toContainText(/正解数\s*20問/)
   expect(ids.size).toBe(20)
   expect(genres.size).toBeGreaterThan(3)
-  const totals = await record(page)
-  expect(totals.count).toBe(20)
-  expect(Object.values(totals.byVariant).reduce((a, b) => a + b, 0)).toBe(20)
+  expect(sum((await scores(page)).correct)).toBe(20)
 })
 
 test('エンドレスは終了を押すまで続き、間違えても終わらず、答えていない問題は数えない', async ({ page }) => {
@@ -107,7 +123,7 @@ test('エンドレスは終了を押すまで続き、間違えても終わら�
   await button(page, '終了して結果を見る').click()
   await expect(result(page)).toContainText(/正解数\s*1問/)
   await expect(result(page)).toContainText(/回答数\s*12問/)
-  expect(await record(page)).toMatchObject({ count: 1, quiz: { answered: { kanji: 12 } } })
+  expect(await scores(page)).toMatchObject({ correct: { kanji: 1 }, answered: { kanji: 12 } })
 })
 
 for (const { id, name } of GENRES) {
@@ -131,7 +147,8 @@ test('出題済みの問題を避け、残りを先に出す', async ({ page }) 
     const db = await new Promise<IDBDatabase>((ok) => { const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result) })
     const tx = db.transaction('records', 'readwrite')
     const history = Object.fromEntries(seen.map((id) => [id, { shown: 1, last: 'correct', at: 1 }]))
-    tx.objectStore('records').put({ count: 0, byVariant: {}, playMs: 0, quiz: { answered: {}, history } }, 'quiz')
+    const samples = { correct: {}, answered: {}, history, playMs: 0 }
+    tx.objectStore('records').put({ count: 0, byVariant: {}, playMs: 0, quiz: { answered: {}, history, samples } }, 'quiz')
     await new Promise((ok) => { tx.oncomplete = ok })
     db.close()
   }, ids.slice(0, -3))
@@ -149,6 +166,7 @@ test('連打しても1問に1回だけ数え、解説を飛ばさない', async 
   await start(page, 'スポーツ', 'エンドレス')
   for (let i = 0; i < 5; i++) {
     const before = await question(page).getAttribute('data-question')
+    const first = await choices(page).first().locator('span').textContent()
     await page.evaluate(() => {
       const press = (selector: string) => document.querySelectorAll<HTMLElement>(selector).forEach((e) => e.click())
       for (let n = 0; n < 5; n++) press('.quiz-choices button, .quiz > button:not(:last-child)')
@@ -157,12 +175,15 @@ test('連打しても1問に1回だけ数え、解説を飛ばさない', async 
     await page.evaluate(() => document.querySelectorAll<HTMLElement>('.quiz > .primary').forEach((e) => e.click()))
     expect(await question(page).getAttribute('data-question')).toBe(before)
     await answersSaved(page, i + 1)
+    // 最初に押した答えが残り、後の連打にすり替わらない
+    expect((await saved(page))!.state.answers[i].picked).toBe(first)
+    await expect(page.getByRole('alert')).toHaveCount(0)
     await advance(page)
     await expect(explained(page)).toHaveCount(0)
   }
-  const { quiz, count } = await record(page)
-  expect(Object.values(quiz!.history).reduce((sum, h) => sum + h.shown, 0)).toBe(5)
-  expect(count).toBeLessThanOrEqual(5)
+  const { history, correct } = await scores(page)
+  expect(Object.values(history).reduce((total, h) => total + h.shown, 0)).toBe(5)
+  expect(sum(correct)).toBeLessThanOrEqual(5)
   expect(failures).toEqual([])
 })
 
@@ -181,7 +202,7 @@ test('答えた直後・途中で閉じても同じ所から続き、正解を�
     expect(await choices(page).locator('span').allTextContents()).toEqual(order)
     await expect(explained(page)).toContainText('正解!')
     await choices(page).first().click({ force: true })
-    expect(await record(page)).toMatchObject({ count: 2, quiz: { answered: { 'japanese-history': 2 } } })
+    expect(await scores(page)).toMatchObject({ correct: { 'japanese-history': 2 }, answered: { 'japanese-history': 2 } })
   }
   await page.reload()
   await check()
@@ -220,13 +241,13 @@ test('途中のクイズをやめて新しく始めても、それまでの成�
   await expect(page.locator('.quiz-progress')).toContainText('1問目')
   await reply(page, 'correct')
   await button(page, '終了して結果を見る').click()
-  await expect(result(page)).toContainText(/累計正解数\s*2問/)
+  await expectTotal(page, 2)
   await button(page, 'ジャンル選択に戻る').click()
   await expect(button(page, /続きから/)).toHaveCount(0)
   await page.reload()
   await expect(button(page, '10問')).toBeVisible()
   await expect(button(page, /続きから/)).toHaveCount(0)
-  expect((await record(page)).count).toBe(2)
+  expect(sum((await scores(page)).correct)).toBe(2)
 })
 
 test('保存できない間の成績は、確認なしに捨てず、回復後に1回だけ記録する', async ({ page }) => {
@@ -256,7 +277,7 @@ test('保存できない間の成績は、確認なしに捨てず、回復後�
   await page.reload()
   await button(page, '続きから(一般雑学 10問)').click()
   await expect(explained(page)).toContainText('正解!')
-  expect((await record(page)).count).toBe(1)
+  expect(sum((await scores(page)).correct)).toBe(1)
 })
 
 test('プレイ記録に累計とジャンル別成績を示し、出題履歴で問題と正解を確かめられる', async ({ page }) => {
@@ -267,9 +288,10 @@ test('プレイ記録に累計とジャンル別成績を示し、出題履歴�
   await answersSaved(page, 4)
   await page.goto('./#/records')
   const card = page.getByRole('region', { name: 'クイズ' })
-  await expect(card).toContainText(/累計正解数\s*2問/)
-  await expect(card).toContainText(/累計回答数\s*3問/)
-  await expect(card).toContainText(/正解率\s*67%/)
+  const official = !bank.sampleGenres.includes('japanese-geography')
+  await expect(card).toContainText(official ? /累計正解数\s*2問/ : /累計正解数\s*0問/)
+  await expect(card).toContainText(official ? /累計回答数\s*3問/ : /累計回答数\s*0問/)
+  await expect(card.getByText('見本問題の成績は含みません')).toHaveCount(official ? 0 : 1)
   await card.getByRole('link', { name: 'ジャンル別成績・出題履歴' }).click()
   const all = bank.questions.filter((q) => q.genre === 'japanese-geography').length
   await expect(page.getByRole('row', { name: /日本地理/ })).toHaveText(new RegExp(`2/3\\s*67%\\s*4/${all}`))
@@ -315,6 +337,12 @@ test('小さな画面でも横にはみ出さず、答えるとすぐに解説�
   await page.setViewportSize({ width: 320, height: 568 })
   await expect(page.getByRole('listitem').first()).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+  // 数字の桁が増えても、成績表がカードからはみ出さない
+  expect(await page.locator('.quiz-table').evaluate((table) => {
+    table.querySelectorAll('tbody tr').forEach((tr) => ['1234/1500', '100%', '200/200'].forEach((t, i) => { tr.querySelectorAll('td')[i].textContent = t }))
+    const card = table.closest('.card')!
+    return table.getBoundingClientRect().right <= card.getBoundingClientRect().right - parseFloat(getComputedStyle(card).paddingRight) + 1
+  })).toBe(true)
 })
 
 test('キーボードだけでも、答えて次へ進める', async ({ page, isMobile }) => {
@@ -352,4 +380,135 @@ test('通信を切って再起動しても、出題と再開ができる', async
   await button(again.pages()[0], '続きから(世界地理 10問)').click()
   await expect(explained(again.pages()[0])).toContainText('正解!')
   await again.close()
+})
+
+test('2つの画面で同じ問題に違う答えをしても、保存内容と累計が一致し、記録された続きから再開できる', async ({ page, context }) => {
+  await open(page)
+  await start(page, '科学・自然', '10問')
+  await answersSaved(page, 0)
+  const other = await context.newPage()
+  await open(other)
+  await button(other, '続きから(科学・自然 10問)').click()
+  await expect(question(other)).toHaveText((await question(page).textContent())!)
+  const q = await reply(page, 'wrong')
+  await answersSaved(page, 1)
+  await reply(other, 'correct')
+  await expect(other.getByRole('alert')).toContainText('記録されません')
+  const { state } = (await saved(page))!
+  expect(state.answers.map((x) => x.outcome)).toEqual(['wrong'])
+  await other.goto('./#/records/quiz')
+  await expect(other.getByRole('row', { name: /科学・自然/ })).toContainText('0/1')
+  await open(other)
+  await button(other, '続きから(科学・自然 10問)').click()
+  await expect(explained(other).getByRole('heading')).toHaveText('残念!')
+  await expect(question(other)).toHaveText(q.question)
+  await advance(other)
+  await reply(other, 'correct')
+  await answersSaved(other, 2)
+  expect((await saved(page))!.state.answers.map((x) => x.outcome)).toEqual(['wrong', 'correct'])
+  // 先へ進んだ画面を、古いほうの画面の操作で戻さない
+  await advance(page)
+  await expect(page.getByRole('alert')).toContainText('記録されません')
+  await answersSaved(page, 2)
+  expect((await saved(page))!.state.at).toBe(1)
+})
+
+test.describe('見本問題から正式な問題への入れ替え', () => {
+  // 問題集の差し替えを再現するため、オフライン用の保存を使わない
+  test.use({ serviceWorkers: 'block' })
+  const official = (genre: string, count: number) => Array.from({ length: count }, (_, i) => ({
+    id: `${genre}-${String(i + 1).padStart(4, '0')}`, genre, question: `正式な問題${i + 1}`,
+    choices: ['正', '誤1', '誤2', '誤3'], answer: '正', explanation: '正式な解説',
+  }))
+  const samples = GENRES.flatMap(({ id }) => Array.from({ length: 10 }, (_, i) => ({ ...official(id, 10)[i], id: `${id}-${9001 + i}`, question: `見本${i + 1}` })))
+  const serve = (page: Page, released: string[]) => page.route('**/_virtual_quiz-bank*', (route) => route.fulfill({
+    contentType: 'text/javascript',
+    body: `export default ${JSON.stringify({
+      questions: [...released.flatMap((g) => official(g, 25)), ...samples.filter((q) => !released.includes(q.genre))],
+      sampleGenres: GENRES.map(({ id }) => id).filter((id) => !released.includes(id)),
+    })}`,
+  }))
+  const pick = async (page: Page, times: number) => {
+    for (let i = 0; i < times; i++) {
+      await choice(page, '正').click()
+      await expect(explained(page)).toBeVisible()
+      await advance(page)
+    }
+  }
+
+  test('1ジャンルずつ収録しても、見本の成績は混ざらずに消え、正式な成績とほかのゲームの記録は残る', async ({ page }) => {
+    test.setTimeout(60_000)
+    await serve(page, [])
+    await page.goto('./#/game/sudoku')
+    await button(page, '4×4 やさしい').click()
+    await expect(page.locator('[data-cell]')).toHaveCount(16)
+    await open(page)
+    // 分ける前の版で、見本問題を3問答えて2問正解していた端末
+    await expect(button(page, '10問')).toBeVisible()
+    await page.evaluate(async () => {
+      const db = await new Promise<IDBDatabase>((ok) => { const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result) })
+      const tx = db.transaction('records', 'readwrite')
+      const one = (last: string) => ({ shown: 1, last, at: 1 })
+      tx.objectStore('records').put({
+        count: 2, byVariant: { food: 1, kanji: 1 }, playMs: 60_000,
+        quiz: { answered: { food: 2, kanji: 1 }, history: { 'food-9001': one('correct'), 'food-9002': one('wrong'), 'kanji-9001': one('correct') } },
+      }, 'quiz')
+      tx.objectStore('records').put({ count: 7, byVariant: { '4x4-easy': 7 }, playMs: 1234 }, 'sudoku')
+      await new Promise((ok) => { tx.oncomplete = ok })
+      db.close()
+    })
+    const row = (name: string) => page.getByRole('row', { name: new RegExp(`^${name}`) })
+    await page.goto('./#/records')
+    const card = page.getByRole('region', { name: 'クイズ' })
+    await expect(card).toContainText(/累計正解数\s*0問/)
+    await expect(card).toContainText(/累計プレイ時間\s*0秒/)
+    await page.goto('./#/records/quiz')
+    await expect(row('食べ物')).toContainText(/見本.*1\/2\s*50%\s*2\/10/)
+
+    // 食べ物だけを正式な問題にする
+    await page.unroute('**/_virtual_quiz-bank*')
+    await serve(page, ['food'])
+    await page.reload()
+    await expect(row('食べ物')).toHaveText(/^食べ物\s*0\/0\s*—\s*0\/25$/)
+    await expect(row('難読漢字')).toContainText(/見本.*1\/1/)
+    await open(page)
+    await start(page, '食べ物', '10問')
+    await pick(page, 10)
+    await expect(result(page)).toContainText(/累計正解数\(見本を除く\)\s*10問/)
+    await button(page, 'ジャンル選択に戻る').click()
+    await start(page, '難読漢字', '10問')
+    await pick(page, 10)
+    await expect(result(page)).toContainText(/累計正解数\(見本を除く\)\s*10問/)
+
+    // すべて正式な問題にする
+    await page.unroute('**/_virtual_quiz-bank*')
+    await serve(page, GENRES.map(({ id }) => id))
+    await page.goto('./#/records')
+    await page.reload()
+    await expect(card).toContainText(/累計正解数\s*10問/)
+    await expect(card).toContainText(/累計回答数\s*10問/)
+    await expect(card).not.toContainText('見本')
+    await page.goto('./#/records/quiz')
+    await expect(row('食べ物')).toHaveText(/^食べ物\s*10\/10\s*100%\s*10\/25$/)
+    await expect(row('難読漢字')).toHaveText(/^難読漢字\s*0\/0\s*—\s*0\/25$/)
+    expect((await record(page)).quiz!.samples).toEqual({ correct: {}, answered: {}, history: {}, playMs: 0 })
+    expect(await read(page, 'records', 'sudoku')).toEqual({ count: 7, byVariant: { '4x4-easy': 7 }, playMs: 1234 })
+  })
+
+  test('見本問題の途中で正式な問題に入れ替わっても、続きから遊べ、正式な問題の分だけを累計に加える', async ({ page }) => {
+    await serve(page, [])
+    await open(page)
+    await start(page, 'スポーツ', '10問')
+    await pick(page, 3)
+    await answersSaved(page, 3)
+    await page.unroute('**/_virtual_quiz-bank*')
+    await serve(page, ['sports'])
+    await page.reload()
+    await button(page, '続きから(スポーツ 10問)').click()
+    await expect(page.locator('.quiz-progress')).toContainText('4 / 10問')
+    await expect(question(page)).toContainText('正式な問題')
+    await pick(page, 7)
+    await expect(result(page)).toContainText(/累計正解数\(見本を除く\)\s*7問/)
+    expect(await record(page)).toMatchObject({ count: 7, byVariant: { sports: 7 }, quiz: { answered: { sports: 7 }, samples: { correct: {}, answered: {} } } })
+  })
 })

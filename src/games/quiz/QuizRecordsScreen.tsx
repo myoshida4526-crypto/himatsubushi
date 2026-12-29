@@ -6,6 +6,7 @@ import type { GameRecord } from '../../storage/store.ts'
 import { Screen } from '../../ui/Screen.tsx'
 import { rateOf } from './engine.ts'
 import { genreName, useBank } from './load-bank.ts'
+import { historyOf } from './tally.ts'
 import './quiz.css'
 
 const PAGE = 30
@@ -26,7 +27,8 @@ export function QuizRecordsScreen() {
       </Screen>
     )
   }
-  const history = record.quiz?.history ?? {}
+  const history = historyOf(record)
+  const samples = record.quiz?.samples
   // 収録をやめた問題は、成績には残るが、問題文がないため一覧には出さない。
   const past = bank.questions.filter(({ id }) => history[id]).sort((a, b) => history[b.id].at - history[a.id].at)
   return (
@@ -37,17 +39,23 @@ export function QuizRecordsScreen() {
           <thead><tr><th>ジャンル</th><th>正解/回答</th><th>正解率</th><th>出題済み</th></tr></thead>
           <tbody>
             {GENRES.map(({ id, name }) => {
-              const [correct, answered] = [record.byVariant[id] ?? 0, record.quiz?.answered[id] ?? 0]
+              const sample = bank.sampleGenres.includes(id)
+              const [correct, answered] = sample
+                ? [samples?.correct[id] ?? 0, samples?.answered[id] ?? 0]
+                : [record.byVariant[id] ?? 0, record.quiz?.answered[id] ?? 0]
               const all = bank.questions.filter((q) => q.genre === id)
               return (
                 <tr key={id}>
-                  <th scope="row">{name}</th><td>{correct}/{answered}</td><td>{rateOf(correct, answered)}</td>
+                  <th scope="row">{name}{sample && <small>(見本)</small>}</th><td>{correct}/{answered}</td><td>{rateOf(correct, answered)}</td>
                   <td>{all.filter((q) => history[q.id]).length}/{all.length}</td>
                 </tr>
               )
             })}
           </tbody>
         </table>
+        {bank.sampleGenres.length > 0 && (
+          <p class="small">「見本」の成績は正式な成績に含めず、正式な問題の収録時に消えます。</p>
+        )}
       </section>
       <section class="card" aria-label="出題履歴">
         <h2>出題履歴</h2>

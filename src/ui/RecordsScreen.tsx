@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'preact/hooks'
 import { formatDuration } from '../game/format-duration.ts'
 import { rateOf } from '../games/quiz/engine.ts'
-import { answeredOf } from '../games/quiz/tally.ts'
+import { cleanSamples } from '../games/quiz/load-bank.ts'
+import { answeredOf, sampleAnswers } from '../games/quiz/tally.ts'
 import { GAMES } from '../games.ts'
 import { store } from '../storage/app-store.ts'
 import { recoverStash } from '../storage/stash.ts'
@@ -13,10 +14,10 @@ export function RecordsScreen() {
   const [records, setRecords] = useState<GameRecord[]>()
   const [failed, setFailed] = useState(false)
   useEffect(() => {
-    Promise.all(GAMES.map(async ({ id }) => {
+    void cleanSamples().then(() => Promise.all(GAMES.map(async ({ id }) => {
       await recoverStash(store, id)
       return store.record(id)
-    })).then(setRecords, () => setFailed(true))
+    }))).then(setRecords, () => setFailed(true))
   }, [])
   return (
     <Screen title="プレイ記録">
@@ -34,6 +35,7 @@ export function RecordsScreen() {
             )}
             <div><dt>累計プレイ時間</dt><dd>{formatDuration(records[i].playMs)}</dd></div>
           </dl>
+          {game.id === 'quiz' && sampleAnswers(records[i]) > 0 && <p class="small">見本問題の成績は含みません。</p>}
           {game.id === 'quiz' && <a class="button" href="#/records/quiz">ジャンル別成績・出題履歴</a>}
         </section>
       ))}

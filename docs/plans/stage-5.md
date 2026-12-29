@@ -8,7 +8,7 @@
 | 検査 | `src/quiz/validate.ts` | 形式の検査。番号の範囲の検査を追加 |
 | 問題集 | `src/quiz/bank.ts`、`scripts/quiz-bank-plugin.ts` | 収録する問題の選別と、ビルド時の変換 |
 | 出題 | `src/games/quiz/engine.ts` | 出題順、回答、スキップ、次へ、終了 |
-| 成績 | `src/games/quiz/tally.ts`、`src/storage/store.ts` | 答えた分だけを成績と出題履歴に加える |
+| 成績 | `src/games/quiz/tally.ts`、`src/storage/store.ts` | 保存済みの続きかを確かめ、答えた分だけを加える。見本問題は別枠にする |
 | 画面 | `src/games/quiz/QuizMenu.tsx`、`QuizBoard.tsx`、`QuizRecordsScreen.tsx` | 選択、出題、成績と履歴 |
 | 共通画面 | `src/game/PuzzleGame.tsx` | 選択画面と文言を差し替えられるようにする |
 

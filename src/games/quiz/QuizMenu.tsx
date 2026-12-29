@@ -34,7 +34,7 @@ export function QuizMenu({ bank, busy, choose }: { bank: Bank; busy: boolean; ch
       {bank.sampleGenres.length > 0 && (
         <p class="small">
           {bank.sampleGenres.length === GENRES.length ? 'すべてのジャンル' : bank.sampleGenres.map(genreName).join('・')}
-          は、動作確認用の見本問題です。
+          は、動作確認用の見本問題です。見本の成績は正式な成績に含めず、正式な問題の収録時に消えます。
         </p>
       )}
     </>

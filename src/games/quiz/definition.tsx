@@ -4,6 +4,7 @@ import { GENRES } from '../../quiz/validate.ts'
 import type { Store } from '../../storage/store.ts'
 import { COURSES, newQuiz, rateOf, scoreOf, type GenreChoice, type QuizState } from './engine.ts'
 import { genreName } from './load-bank.ts'
+import { historyOf } from './tally.ts'
 import { QuizBoard } from './QuizBoard.tsx'
 import { QuizMenu } from './QuizMenu.tsx'
 
@@ -15,7 +16,7 @@ export const quizDefinition = (bank: Bank, store: Store): PuzzleDefinition<QuizS
   create: async (variant) => {
     const [genre, course] = variant.split(':')
     // 出題履歴を読めなくても遊べる。その場合は、出題済みの問題も混ざる。
-    const history = await store.record('quiz').then((r) => r.quiz?.history ?? {}, () => ({}))
+    const history = await store.record('quiz').then(historyOf, () => ({}))
     const shown = Object.fromEntries(Object.entries(history).map(([id, h]) => [id, h.shown]))
     return newQuiz(bank, genre as GenreChoice, COURSES.find(({ id }) => id === course)!.length, shown)
   },
@@ -30,10 +31,11 @@ export const quizDefinition = (bank: Bank, store: Store): PuzzleDefinition<QuizS
   },
   words: {
     cleared: 'おつかれさまでした!', next: '同じコースをもう一度', back: 'ジャンル選択に戻る',
-    total: () => '累計正解数', unit: '問',
+    total: () => (bank.sampleGenres.length ? '累計正解数(見本を除く)' : '累計正解数'), unit: '問',
     replace: (label) => `途中のクイズ(${label})を終わりにして、新しく始めますか? ここまでの成績は残ります。`,
     unsaved: '前のクイズの成績をまだ記録できていません。記録を残さずに進みますか?',
     unsavedNotice: '成績を記録できませんでした。',
+    stale: '別の画面でこのクイズが進んだか、新しいクイズが始まったため、ここからの回答は記録されません。ジャンル選択に戻ると、記録済みの続きから遊べます。',
   },
   Menu: (props) => <QuizMenu {...props} bank={bank} />,
   Board: (props) => <QuizBoard {...props} bank={bank} />,

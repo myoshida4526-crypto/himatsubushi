@@ -22,6 +22,7 @@ const WORDS = {
   replace: (label: string) => `途中の問題(${label})は消えます。新しく始めますか?`,
   unsaved: '前のクリアをまだ記録できていません。記録を残さずに進みますか?',
   unsavedNotice: 'クリアを記録できませんでした。',
+  stale: '別の画面で新しい問題が始まったため、この問題は記録されません。',
 }
 
 /** パズル1種類の定義。画面の流れ・保存・計測は PuzzleGame が受け持つ */
@@ -246,7 +247,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
         <p class="notice" role="alert">問題を作れませんでした。もう一度お試しください。</p>
       )}
       {result?.status === 'stale' && (
-        <p class="notice" role="alert">別の画面で新しい問題が始まったため、この問題は記録されません。</p>
+        <p class="notice" role="alert">{words.stale}</p>
       )}
 
       {phase === 'menu' && (

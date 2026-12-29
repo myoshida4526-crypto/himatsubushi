@@ -1,5 +1,5 @@
 import type { QuizState } from '../games/quiz/engine.ts'
-import { continues, tally, type QuizRecord } from '../games/quiz/tally.ts'
+import { continues, dropSamples, isSameProgress, separateSamples, tally, type QuizRecord } from '../games/quiz/tally.ts'
 import type { GameId } from '../games.ts'
 
 /** 1ゲームにつき1件だけ持つ、途中経過 */
@@ -18,7 +18,7 @@ export type Session<S> = {
 }
 export type NewSession<S> = Pick<Session<S>, 'gameId' | 'puzzleId' | 'formatVersion' | 'variant' | 'initial' | 'replay'>
 
-/** 1ゲーム分の累計。count はクリア数(クイズは正解数)、byVariant はその難易度別(クイズはジャンル別)の内訳 */
+/** 1ゲーム分の累計。count はクリア数(クイズは正式な問題の正解数)、byVariant はその難易度別(クイズはジャンル別)の内訳 */
 export type GameRecord = {
   count: number
   byVariant: Record<string, number>
@@ -31,7 +31,7 @@ export type GameRecord = {
 export type Progress<S> = { state: S; playMs: number; cleared: boolean }
 
 export type SaveResult =
-  /** variantCount は遊んだ難易度の累計クリア数。クイズは全ジャンルの累計正解数 */
+  /** variantCount は遊んだ難易度の累計クリア数。クイズは正式な問題の累計正解数 */
   | { status: 'saved' | 'already-cleared'; playMs: number; variantCount: number }
   /** 別のタブなどで新しい問題が始まっていた、または先へ進んでいた */
   | { status: 'stale' }
@@ -132,7 +132,20 @@ export class Store {
 
   record(gameId: GameId): Promise<GameRecord> {
     return this.#transaction('readonly', async (tx) =>
-      (await wait<GameRecord | undefined>(tx.objectStore('records').get(gameId))) ?? emptyRecord())
+      this.#read(gameId, await wait<GameRecord | undefined>(tx.objectStore('records').get(gameId))))
+  }
+
+  #read(gameId: GameId, record = emptyRecord()): GameRecord {
+    return gameId === 'quiz' ? separateSamples(record) : record
+  }
+
+  /** 正式な問題が収録されたジャンルの、見本問題の成績と出題履歴を消す。ほかの記録は変えない */
+  dropQuizSamples(genres: readonly string[]): Promise<void> {
+    return this.#transaction('readwrite', async (tx) => {
+      const records = tx.objectStore('records')
+      const record = await wait<GameRecord | undefined>(records.get('quiz'))
+      if (record) records.put(dropSamples(separateSamples(record), genres), 'quiz')
+    })
   }
 
   async start<S>(input: NewSession<S>): Promise<Session<S>> {
@@ -144,7 +157,7 @@ export class Store {
   /**
    * 途中経過と累計を同時に更新する。クリア数は、保存済みの問題が未クリアのときだけ増やすため、
    * 再起動・再送・複数タブがあっても二重に数えない。再挑戦のクリアは数えない。
-   * クイズは、保存済みの回答より後に増えた分だけを成績と出題履歴に加える。
+   * クイズは、保存済みの内容の続きだけを受け付け、増えた回答だけを成績と出題履歴に加える。
    */
   save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
     return this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
@@ -153,17 +166,17 @@ export class Store {
       const session = await wait<Session<S> | undefined>(sessions.get(gameId))
       if (session?.puzzleId !== puzzleId) return { status: 'stale' }
       const quiz = gameId === 'quiz' ? { before: session.state as QuizState, after: progress.state as QuizState } : undefined
-      if (quiz && !session.cleared && !continues(quiz.before, quiz.after)) return { status: 'stale' }
-      const record = (await wait<GameRecord | undefined>(records.get(gameId))) ?? emptyRecord()
+      if (quiz && !(session.cleared ? isSameProgress : continues)(quiz.before, quiz.after)) return { status: 'stale' }
+      const record = this.#read(gameId, await wait<GameRecord | undefined>(records.get(gameId)))
       const status = session.cleared ? 'already-cleared' : 'saved'
       if (!session.cleared) {
         const addedMs = Math.max(0, progress.playMs - session.playMs)
         session.state = progress.state
         session.playMs += addedMs
         session.cleared = progress.cleared
-        record.playMs += addedMs
-        if (quiz) tally(record, quiz.before, quiz.after)
-        else if (progress.cleared && !session.replay) {
+        if (quiz) tally(record, quiz.before, quiz.after, addedMs)
+        else record.playMs += addedMs
+        if (!quiz && progress.cleared && !session.replay) {
           record.count += 1
           record.byVariant[session.variant] = (record.byVariant[session.variant] ?? 0) + 1
         }
