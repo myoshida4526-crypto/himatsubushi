@@ -1,6 +1,7 @@
 import type { QuizState } from '../games/quiz/engine.ts'
 import { continues, dropSamples, isSameProgress, separateSamples, tally, type QuizRecord } from '../games/quiz/tally.ts'
-import type { GameId } from '../games.ts'
+import { GAMES, type GameId } from '../games.ts'
+import { TITLE_GOAL, grant, masterMedal, missing, type Award, type Medals } from '../medals/medals.ts'
 
 /** 1ゲームにつき1件だけ持つ、途中経過 */
 export type Session<S> = {
@@ -36,6 +37,15 @@ export type SaveResult =
   /** 別のタブなどで新しい問題が始まっていた、または先へ進んでいた */
   | { status: 'stale' }
 
+/** 保存しているものすべて */
+export type Contents = {
+  records: Partial<Record<GameId, GameRecord>>
+  sessions: Partial<Record<GameId, Session<unknown>>>
+  medals: Medals
+}
+
+/** メダルは、これまでの記録の形を変えないよう、同じ保存場所の別の項目に置く */
+const MEDALS = 'medals'
 const DB_VERSION = 1
 const emptyRecord = (): GameRecord => ({ count: 0, byVariant: {}, playMs: 0 })
 
@@ -47,6 +57,8 @@ const wait = <T>(request: IDBRequest<T>) =>
 
 export class Store {
   readonly name: string
+  /** 新しいメダルを記録し終えたときに呼ぶ */
+  onAward: ((award: Award) => void) | undefined
   #db: Promise<IDBDatabase> | undefined
 
   #timeoutMs: number
@@ -139,6 +151,49 @@ export class Store {
     return gameId === 'quiz' ? separateSamples(record) : record
   }
 
+  /** 獲得済みのメダル。メダルがなかった版の記録に、到達済みのものがあれば付ける */
+  medals(): Promise<Medals> {
+    return this.#transaction('readwrite', (tx) => this.#settle(tx))
+  }
+
+  async #settle(tx: IDBTransaction): Promise<Medals> {
+    const store = tx.objectStore('records')
+    const before = (await wait<Medals | undefined>(store.get(MEDALS))) ?? {}
+    let medals = before
+    for (const { id } of GAMES) {
+      const { count } = this.#read(id, await wait<GameRecord | undefined>(store.get(id)))
+      medals = grant(medals, id, missing(medals[id], count), { at: Date.now(), before: true })
+    }
+    if (medals !== before) store.put(medals, MEDALS)
+    return medals
+  }
+
+  /** ある1時点の、保存しているものすべて */
+  contents(): Promise<Contents> {
+    return this.#transaction('readwrite', async (tx) => {
+      const contents: Contents = { records: {}, sessions: {}, medals: await this.#settle(tx) }
+      for (const { id } of GAMES) {
+        const record = await wait<GameRecord | undefined>(tx.objectStore('records').get(id))
+        const session = await wait<Session<unknown> | undefined>(tx.objectStore('sessions').get(id))
+        if (record) contents.records[id] = this.#read(id, record)
+        if (session) contents.sessions[id] = session
+      }
+      return contents
+    })
+  }
+
+  /** すべてを消して contents に置き換える。途中で失敗したら、何も変わらない */
+  replaceAll({ records, sessions, medals }: Contents): Promise<void> {
+    return this.#transaction('readwrite', async (tx) => {
+      const [toRecords, toSessions] = [tx.objectStore('records'), tx.objectStore('sessions')]
+      toRecords.clear()
+      toSessions.clear()
+      for (const [id, record] of Object.entries(records)) toRecords.put(record, id)
+      for (const [id, session] of Object.entries(sessions)) toSessions.put(session, id)
+      if (Object.keys(medals).length) toRecords.put(medals, MEDALS)
+    })
+  }
+
   /** 正式な問題が収録されたジャンルの、見本問題の成績と出題履歴を消す。ほかの記録は変えない */
   dropQuizSamples(genres: readonly string[]): Promise<void> {
     return this.#transaction('readwrite', async (tx) => {
@@ -158,9 +213,11 @@ export class Store {
    * 途中経過と累計を同時に更新する。クリア数は、保存済みの問題が未クリアのときだけ増やすため、
    * 再起動・再送・複数タブがあっても二重に数えない。再挑戦のクリアは数えない。
    * クイズは、保存済みの内容の続きだけを受け付け、増えた回答だけを成績と出題履歴に加える。
+   * 到達点に達したら、同じ処理単位でメダルも付ける。
    */
-  save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
-    return this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
+  async save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
+    let award: Award | undefined
+    const result = await this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
       const sessions = tx.objectStore('sessions')
       const records = tx.objectStore('records')
       const session = await wait<Session<S> | undefined>(sessions.get(gameId))
@@ -170,6 +227,7 @@ export class Store {
       const record = this.#read(gameId, await wait<GameRecord | undefined>(records.get(gameId)))
       const status = session.cleared ? 'already-cleared' : 'saved'
       if (!session.cleared) {
+        const countBefore = record.count
         const addedMs = Math.max(0, progress.playMs - session.playMs)
         session.state = progress.state
         session.playMs += addedMs
@@ -182,8 +240,23 @@ export class Store {
         }
         sessions.put(session, gameId)
         records.put(record, gameId)
+        if (record.count > countBefore) award = await this.#award(records, gameId, countBefore, record.count)
       }
       return { status, playMs: session.playMs, variantCount: quiz ? record.count : record.byVariant[session.variant] ?? 0 }
     })
+    if (award) this.onAward?.(award)
+    return result
+  }
+
+  async #award(records: IDBObjectStore, gameId: GameId, countBefore: number, count: number): Promise<Award | undefined> {
+    const at = Date.now()
+    const stored = (await wait<Medals | undefined>(records.get(MEDALS))) ?? {}
+    const past = grant(stored, gameId, missing(stored[gameId], countBefore), { at, before: true })
+    const goals = missing(past[gameId], count)
+    const medals = grant(past, gameId, goals, { at })
+    if (medals !== stored) records.put(medals, MEDALS)
+    if (!goals.length) return undefined
+    const title = goals.includes(TITLE_GOAL)
+    return { gameId, goals, title, master: title && masterMedal(medals) !== undefined }
   }
 }

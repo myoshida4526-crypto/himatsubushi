@@ -3,7 +3,7 @@ import type { Puzzle } from './generator.ts'
 
 type Cell = { value: number; memo: number; hinted: boolean }
 
-/** 形を変えるときは、definition.ts の formatVersion を増やす */
+/** 形を変えるときは、games.ts の STATE_FORMATS を増やし、storage/check.ts の検査も直す */
 export type SudokuState = {
   size: Size
   givens: number[]

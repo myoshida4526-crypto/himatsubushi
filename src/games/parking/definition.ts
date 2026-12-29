@@ -1,4 +1,5 @@
 import type { PuzzleDefinition } from '../../game/PuzzleGame.tsx'
+import { STATE_FORMATS } from '../../games.ts'
 import { createSupply } from '../../game/supply.ts'
 import { createPuzzle, type Level, type Puzzle } from './generator.ts'
 import { ParkingBoard } from './ParkingBoard.tsx'
@@ -14,7 +15,7 @@ const VARIANTS: { id: Level; label: string }[] = [
 ]
 
 export const parking: PuzzleDefinition<ParkingState> = {
-  gameId: 'parking', title: '駐車場脱出パズル', formatVersion: 1, variants: VARIANTS,
+  gameId: 'parking', title: '駐車場脱出パズル', formatVersion: STATE_FORMATS.parking, variants: VARIANTS,
   create: async (variant) => newGame(await nextPuzzle(variant as Level)),
   isCleared,
   stats: (state) => [

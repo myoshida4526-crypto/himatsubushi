@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks'
 import { playSound } from '../sound.ts'
 import { loadSettings, saveSettings, type Settings } from '../storage/settings.ts'
+import { DataSection } from './DataSection.tsx'
 import { Screen } from './Screen.tsx'
 import { applyTheme, deviceTheme } from './theme.ts'
 
@@ -36,6 +37,11 @@ export function SettingsScreen() {
           onChange={(e) => { change({ sound: e.currentTarget.checked }); playSound('tap') }}
         />
       </label>
+      <DataSection onReplaced={() => {
+        const next = loadSettings()
+        setSettings(next)
+        applyTheme(next.theme)
+      }} />
     </Screen>
   )
 }

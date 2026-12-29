@@ -16,7 +16,7 @@ export const RULES: Record<Level, Rule> = {
 
 export type Puzzle = { lot: Lot; positions: Positions; moves: number }
 
-const COLORS = ['blue', 'green', 'yellow', 'white', 'silver', 'teal', 'purple', 'navy', 'brown', 'lime']
+export const COLORS = ['blue', 'green', 'yellow', 'white', 'silver', 'teal', 'purple', 'navy', 'brown', 'lime']
 const EXIT_ROW = 2
 /** 行き着ける配置がこれより多い駐車場は使わない。スマートフォンでもヒントをすぐ出せるようにする */
 export const MAX_STATES = 3000

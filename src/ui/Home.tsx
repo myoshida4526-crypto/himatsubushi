@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import { useRegisterSW } from 'virtual:pwa-register/preact'
 import { GAMES } from '../games.ts'
+import { isIos } from './platform.ts'
 
 export function Home() {
   const { needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW()
@@ -36,9 +37,7 @@ export function Home() {
 
 /** iPhoneでは、ブラウザとホーム画面のアプリとで記録が別々に保存される */
 function isIosBrowser() {
-  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent)
-    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
-  return ios && !window.matchMedia('(display-mode: standalone)').matches
+  return isIos() && !window.matchMedia('(display-mode: standalone)').matches
 }
 
 function useOfflineStatus() {

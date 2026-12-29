@@ -131,7 +131,7 @@ dialog {
   color: var(--text);
   background: var(--surface);
 }
-dialog p { margin-bottom: 16px; }
+dialog p { margin-bottom: 16px; white-space: pre-line; }
 dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 
 .clear { text-align: center; }
@@ -151,3 +151,15 @@ dialog::backdrop { background: rgb(0 0 0 / 0.5); }
   .clear { animation: appear 0.3s ease-out; }
   @keyframes appear { from { opacity: 0; transform: translateY(12px); } }
 }
+
+.card > .button { margin-top: 12px; width: 100%; }
+.stack > dl { margin: 0; }
+.stack > dl dt { white-space: nowrap; }
+.stack > dl dd { white-space: normal; text-align: right; }
+.danger { border-color: var(--danger); color: var(--danger); }
+.line { display: block; text-align: right; white-space: normal; }
+
+.level-table { width: 100%; margin-top: 8px; border-collapse: collapse; table-layout: fixed; font-size: 0.8rem; text-align: center; }
+.level-table th, .level-table td { padding: 6px 2px; border-top: 1px solid var(--line); }
+.level-table thead th { font-weight: normal; color: var(--muted); }
+.level-table td { font-weight: 700; }

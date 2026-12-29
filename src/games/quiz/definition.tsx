@@ -1,4 +1,5 @@
 import type { PuzzleDefinition } from '../../game/PuzzleGame.tsx'
+import { STATE_FORMATS } from '../../games.ts'
 import type { Bank } from '../../quiz/bank.ts'
 import { GENRES } from '../../quiz/validate.ts'
 import type { Store } from '../../storage/store.ts'
@@ -11,7 +12,7 @@ import { QuizMenu } from './QuizMenu.tsx'
 const CHOICES: GenreChoice[] = ['mix', ...GENRES.map(({ id }) => id)]
 
 export const quizDefinition = (bank: Bank, store: Store): PuzzleDefinition<QuizState> => ({
-  gameId: 'quiz', title: 'クイズ', formatVersion: 1, scored: true,
+  gameId: 'quiz', title: 'クイズ', formatVersion: STATE_FORMATS.quiz, scored: true,
   variants: CHOICES.flatMap((genre) => COURSES.map(({ id, label }) => ({ id: `${genre}:${id}`, label: `${genreName(genre)} ${label}` }))),
   create: async (variant) => {
     const [genre, course] = variant.split(':')

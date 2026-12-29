@@ -12,7 +12,7 @@ export type Answer = {
   at: number
 }
 
-/** 形を変えるときは、definition.tsx の formatVersion を増やす */
+/** 形を変えるときは、games.ts の STATE_FORMATS を増やし、storage/check.ts の検査も直す */
 export type QuizState = {
   genre: GenreChoice
   /** 問題数。null はエンドレス */

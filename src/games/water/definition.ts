@@ -1,4 +1,5 @@
 import type { PuzzleDefinition } from '../../game/PuzzleGame.tsx'
+import { STATE_FORMATS } from '../../games.ts'
 import { createSupply } from '../../game/supply.ts'
 import { createPuzzle, type Level } from './generator.ts'
 import { isCleared, movesOf, newGame, type WaterState } from './state.ts'
@@ -15,7 +16,7 @@ const VARIANTS: { id: Level; label: string }[] = [
 ]
 
 export const waterSort: PuzzleDefinition<WaterState> = {
-  gameId: 'water-sort', title: 'ウォーターソートパズル', formatVersion: 1, variants: VARIANTS,
+  gameId: 'water-sort', title: 'ウォーターソートパズル', formatVersion: STATE_FORMATS['water-sort'], variants: VARIANTS,
   create: async (variant) => newGame(await nextPuzzle(variant as Level)),
   isCleared,
   stats: (state) => [{ label: '移動回数', value: `${movesOf(state)}回` }],

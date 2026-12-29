@@ -7,6 +7,7 @@ const SOUNDS = {
   done: [[784, 0], [1047, 0.1]],
   wrong: [[330, 0], [262, 0.12]],
   clear: [[523, 0], [659, 0.12], [784, 0.24]],
+  medal: [[784, 0], [988, 0.1], [1175, 0.2], [1568, 0.32]],
 } as const
 
 let context: AudioContext | undefined

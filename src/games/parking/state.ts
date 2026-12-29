@@ -1,7 +1,7 @@
 import { isEscaped, rangeOf, type Lot, type Positions } from './lot.ts'
 import { shortestMoves } from './solver.ts'
 
-/** 形を変えるときは、definition.ts の formatVersion を増やす */
+/** 形を変えるときは、games.ts の STATE_FORMATS を増やし、storage/check.ts の検査も直す */
 export type ParkingState = {
   lot: Lot
   positions: Positions

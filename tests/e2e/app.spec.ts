@@ -128,3 +128,12 @@ test('ボタンは指で押しやすい大きさで、暗い画面でも横に�
     }
   }
 })
+
+test('起動した直後に移動しても、行き先の画面を表示する', async ({ page }) => {
+  await page.goto('./#/settings')
+  for (const [hash, title] of [['#/records', 'プレイ記録'], ['#/settings', '設定'], ['#/medals', 'メダル・称号']]) {
+    await page.reload()
+    await page.evaluate((to) => { location.hash = to }, hash)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(title)
+  }
+})

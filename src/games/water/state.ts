@@ -3,7 +3,7 @@ import { isSorted, move, pourable, type Pour, type Tube } from './tubes.ts'
 
 export const MAX_ADDED = 2
 
-/** 形を変えるときは、definition.ts の formatVersion を増やす */
+/** 形を変えるときは、games.ts の STATE_FORMATS を増やし、storage/check.ts の検査も直す */
 export type WaterState = {
   tubes: readonly Tube[]
   /** 追加した空の試験管の数。追加した試験管は末尾に並ぶ */
