@@ -1,6 +1,6 @@
 // クリアの保存に失敗したときの流れを、テスト用ゲームで確かめる。
 import { expect, test, type Page } from '@playwright/test'
-import { HARNESS_URL, tap, taps, totals } from './harness.ts'
+import { HARNESS_URL, savedState, tap, taps, totals } from './harness.ts'
 
 test.skip(!!process.env.E2E_BASE_URL, 'テスト用ゲームは公開版に含まれない')
 
@@ -120,6 +120,8 @@ for (const [name, stashBroken] of [['', false], ['控えも残せないとき、
     await page.evaluate(() => sessionStorage.removeItem('broken'))
     await tap(page)
     await expect(page.getByRole('alert')).toHaveCount(0)
+    // 控えが使えないため、保存が終わる前に閉じると最後の操作は残らない
+    await expect.poll(() => savedState(page)).toBe(1)
     await page.reload()
     await page.getByRole('button', { name: /続きから.*ふつう/ }).click()
     await expect(taps(page)).toHaveText('1')
