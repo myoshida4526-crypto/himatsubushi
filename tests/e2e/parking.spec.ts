@@ -26,6 +26,11 @@ async function start(page: Page, level: string) {
   await expect.poll(async () => (await saved(page))?.puzzleId ?? before).not.toBe(before)
   return stateOf(page)
 }
+/** 動かせる車を1台選ぶ。まれに赤い車(0番)しか動けない配置があるため、そのときは赤い車にする */
+function movable({ lot }: ParkingState, positions: readonly number[]) {
+  const free = lot.cars.flatMap((_, i) => { const [min, max] = rangeOf(lot, positions, i); return max > min ? [i] : [] })
+  return free.find((i) => i > 0) ?? free[0]
+}
 const unitOf = async (page: Page) => (await page.locator('.area').boundingBox())!.width
 /** 車の中央を押さえ、マスの数だけ前後に動かして離す */
 async function drag(page: Page, s: ParkingState, index: number, cells: number, sideways = 0) {
@@ -135,7 +140,7 @@ test('車は前後にだけ動き、壁や他の車で止まり、半マス未�
   }
   const used = s.lot.cars.flatMap((_, i) => cellsOf(s.lot, positions, i))
   expect(new Set(used).size).toBe(used.length)
-  const free = s.lot.cars.findIndex((_, i) => { const [min, max] = rangeOf(s.lot, positions, i); return i > 0 && max > min })
+  const free = movable(s, positions)
   const [min] = rangeOf(s.lot, positions, free)
   await drag(page, s, free, positions[free] > min ? -0.4 : 0.4)
   await expectShown(page, s, positions)
@@ -151,7 +156,7 @@ test('最短手数は押すまで見えず、動かした後も初期配置か�
   const shown = page.locator('.parking').getByText(/最短手数\s*\d+回/)
   await expect(shown).toHaveCount(0)
   // 遠回りになる往復を2回加える
-  const i = s.lot.cars.findIndex((_, n) => { const [min, max] = rangeOf(s.lot, s.positions, n); return n > 0 && max > min })
+  const i = movable(s, s.positions)
   const [min, max] = rangeOf(s.lot, s.positions, i)
   const far = s.positions[i] === max ? min : max
   await drag(page, s, i, far - s.positions[i])
@@ -327,7 +332,7 @@ test('最初のクリアを記録できていないときは、確認なしに�
 test('何回でも元に戻せ、リセットで最初の配置に戻る', async ({ page }) => {
   await open(page)
   const s = await start(page, 'やさしい')
-  const i = s.lot.cars.findIndex((_, n) => { const [min, max] = rangeOf(s.lot, s.positions, n); return n > 0 && max > min })
+  const i = movable(s, s.positions)
   const [min, max] = rangeOf(s.lot, s.positions, i)
   const far = s.positions[i] === max ? min : max
   await expect(button(page, '元に戻す')).toBeDisabled()
@@ -484,7 +489,7 @@ test('キーボードの矢印でも、車を1マスずつ動かせる', async (
   test.skip(isMobile, 'PC向けの操作')
   await open(page)
   const s = await start(page, 'ふつう')
-  const i = s.lot.cars.findIndex((_, n) => { const [min, max] = rangeOf(s.lot, s.positions, n); return n > 0 && max > min })
+  const i = movable(s, s.positions)
   const step = rangeOf(s.lot, s.positions, i)[1] > s.positions[i] ? 1 : -1
   const { vertical } = s.lot.cars[i]
   await car(page, i).focus()
