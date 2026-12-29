@@ -337,12 +337,13 @@ test('小さな画面でも横にはみ出さず、答えるとすぐに解説�
   await page.setViewportSize({ width: 320, height: 568 })
   await expect(page.getByRole('listitem').first()).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
-  // 数字の桁が増えても、成績表がカードからはみ出さない
-  expect(await page.locator('.quiz-table').evaluate((table) => {
+  // 数字の桁が増えても、文字の幅が広い書体の端末でも、成績表がカードからはみ出さない
+  for (const font of ['', 'Verdana, "DejaVu Sans"']) expect(await page.locator('.quiz-table').evaluate((table: HTMLElement, font) => {
+    table.style.fontFamily = font
     table.querySelectorAll('tbody tr').forEach((tr) => ['1234/1500', '100%', '200/200'].forEach((t, i) => { tr.querySelectorAll('td')[i].textContent = t }))
     const card = table.closest('.card')!
     return table.getBoundingClientRect().right <= card.getBoundingClientRect().right - parseFloat(getComputedStyle(card).paddingRight) + 1
-  })).toBe(true)
+  }, font)).toBe(true)
 })
 
 test('キーボードだけでも、答えて次へ進める', async ({ page, isMobile }) => {

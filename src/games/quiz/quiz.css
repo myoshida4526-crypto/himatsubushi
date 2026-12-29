@@ -27,7 +27,7 @@
 .quiz-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
 .quiz-table th, .quiz-table td { padding: 6px 2px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
 .quiz-table th:first-child { text-align: left; }
-.quiz-table thead th { white-space: normal; }
+.quiz-table thead th, .quiz-table th:first-child { white-space: normal; }
 .quiz-table small { display: block; font-weight: normal; }
 .quiz-table + .small { margin-top: 8px; }
 .quiz-history { margin: 0; padding: 0; list-style: none; line-height: 1.5; }
