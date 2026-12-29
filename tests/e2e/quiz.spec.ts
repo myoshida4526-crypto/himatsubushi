@@ -3,6 +3,7 @@ import { chromium, expect, test, type Page } from '@playwright/test'
 import { loadBank } from '../../scripts/quiz-bank-plugin.ts'
 import type { QuizState } from '../../src/games/quiz/engine.ts'
 import type { GameRecord } from '../../src/storage/store.ts'
+import { GOALS } from '../../src/medals/medals.ts'
 import { GENRES, isSample } from '../../src/quiz/validate.ts'
 import { read } from './harness.ts'
 
@@ -513,3 +514,28 @@ test.describe('見本問題から正式な問題への入れ替え', () => {
     expect(await record(page)).toMatchObject({ count: 7, byVariant: { sports: 7 }, quiz: { answered: { sports: 7 }, samples: { correct: {}, answered: {} } } })
   })
 })
+
+for (const { id, name } of GENRES.filter((g) => !bank.sampleGenres.includes(g.id))) {
+  test(`正式な問題(${name})を続けて解くと、重複なく出題され、正解と解説が正しく示され、正式な成績だけに加わる`, async ({ page }) => {
+    test.setTimeout(120_000)
+    const count = Math.min(50, bank.questions.filter((q) => q.genre === id).length)
+    await page.setViewportSize({ width: 320, height: 640 })
+    await open(page)
+    await start(page, name, 'エンドレス')
+    const asked = new Set<string>()
+    for (let n = 1; n <= count; n++) {
+      const q = await reply(page, 'correct')
+      expect(isSample(q.id)).toBe(false)
+      asked.add(q.id)
+      await expect(explained(page)).toContainText('正解!')
+      await expect(choices(page)).toHaveCount(4)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), q.id).toBe(true)
+      if (n < count) await advance(page)
+    }
+    expect(asked.size).toBe(count)
+    await expect.poll(async () => (await record(page)).count).toBe(count)
+    expect(await record(page)).toMatchObject({ byVariant: { [id]: count }, quiz: { answered: { [id]: count }, samples: { correct: {}, answered: {}, history: {} } } })
+    await page.goto('./#/medals')
+    await expect(page.getByRole('region', { name: 'クイズのメダル' })).toContainText(`${GOALS.filter((g) => g <= count).length} / 11枚`)
+  })
+}

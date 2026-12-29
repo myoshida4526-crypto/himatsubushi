@@ -1,5 +1,1006 @@
 {
   "schemaVersion": 1,
   "genre": "food",
-  "questions": []
+  "questions": [
+    {
+      "id": "food-0001",
+      "question": "「ひつまぶし」が郷土食として知られている県は？",
+      "choices": [
+        "静岡県",
+        "愛知県",
+        "三重県",
+        "岐阜県"
+      ],
+      "answer": "愛知県",
+      "explanation": "名古屋を中心とした愛知県の名物で、うなぎを使った料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の郷土食」",
+          "url": "https://www.maff.go.jp/j/shokusan/gaisyoku/attach/pdf/inbound30-16.pdf"
+        }
+      ]
+    },
+    {
+      "id": "food-0002",
+      "question": "一般的に市販されている片栗粉の原料は何？",
+      "choices": [
+        "ジャガイモ",
+        "サツマイモ",
+        "小麦",
+        "米"
+      ],
+      "answer": "ジャガイモ",
+      "explanation": "主にジャガイモのでんぷんから作られます。かつてはカタクリの地下部から採取したでんぷんを使いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「片栗粉」に関する質問",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0207/03.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0003",
+      "question": "ベトナム料理の「フォー」の麺は何から作る？",
+      "choices": [
+        "大麦",
+        "そば",
+        "大豆",
+        "米"
+      ],
+      "answer": "米",
+      "explanation": "フォーは米粉を使った麺で、牛肉や鶏肉入りのスープと合わせて食べられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ベトナム観光「絶品ベトナム料理21品」",
+          "url": "https://vietnam.travel/jp/things-to-do/21-must-try-vietnamese-dishes/"
+        }
+      ]
+    },
+    {
+      "id": "food-0004",
+      "question": "宮城県の「ずんだ餅」に使う緑色のあんの主な材料は？",
+      "choices": [
+        "そら豆",
+        "抹茶",
+        "枝豆",
+        "ほうれん草"
+      ],
+      "answer": "枝豆",
+      "explanation": "枝豆をすりつぶし、甘く味付けしたあんを餅に合わせます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うちの郷土料理 宮城県」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/miyagi.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0005",
+      "question": "豆乳を加熱したときに表面にできる膜を使った食品は？",
+      "choices": [
+        "おから",
+        "湯葉",
+        "高野豆腐",
+        "油揚げ"
+      ],
+      "answer": "湯葉",
+      "explanation": "豆乳の表面に浮かぶ膜を引き上げて作るのが湯葉です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「大豆イソフラボンに関するQ&A」",
+          "url": "https://www.maff.go.jp/j/syouan/seisaku/kakou/pdf/isoflavon_qa.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "food-0006",
+      "question": "スペインのバレンシア地方を代表する米料理はどれ？",
+      "choices": [
+        "パエリア",
+        "リゾット",
+        "ピラフ",
+        "ビビンバ"
+      ],
+      "answer": "パエリア",
+      "explanation": "パエリアは米を中心に野菜、肉や魚介などを組み合わせる料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "スペイン政府観光局「What tapas to order in Spain?」",
+          "url": "https://www.spain.info/en/top/recommended-popular-spanish-tapas/"
+        }
+      ]
+    },
+    {
+      "id": "food-0007",
+      "question": "北海道の「チャンチャン焼き」で代表的に使われる魚は？",
+      "choices": [
+        "アジ",
+        "フグ",
+        "カツオ",
+        "サケ"
+      ],
+      "answer": "サケ",
+      "explanation": "サケと野菜を焼き、みそなどで味を付ける北海道の郷土料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うちの郷土料理 北海道」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/hokkaido.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0008",
+      "question": "「碾茶（てんちゃ）」を細かく挽くと何になる？",
+      "choices": [
+        "番茶",
+        "玄米茶",
+        "抹茶",
+        "ほうじ茶"
+      ],
+      "answer": "抹茶",
+      "explanation": "碾茶を石臼などで粉末にしたものが抹茶です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「緑茶の種類について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1404/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0009",
+      "question": "富山県の郷土料理として親しまれている押し寿司は？",
+      "choices": [
+        "柿の葉寿司",
+        "ます寿司",
+        "朴葉ずし",
+        "めはりずし"
+      ],
+      "answer": "ます寿司",
+      "explanation": "富山の名物で、マスを使った寿司です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「中部ブロック」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0010",
+      "question": "メキシコ料理の「ワカモレ」の主役となる食材は？",
+      "choices": [
+        "アボカド",
+        "カボチャ",
+        "ピーマン",
+        "キウイ"
+      ],
+      "answer": "アボカド",
+      "explanation": "つぶしたアボカドをベースに、ライムの汁などを加えるディップです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "明治「ワカモレ（メキシコ合衆国）」",
+          "url": "https://www.meiji.co.jp/meiji-shokuiku/worldculture/recipe/mexico1/"
+        }
+      ]
+    },
+    {
+      "id": "food-0011",
+      "question": "きな粉を作るときに焙煎する豆は？",
+      "choices": [
+        "小豆",
+        "いんげん豆",
+        "コーヒー豆",
+        "大豆"
+      ],
+      "answer": "大豆",
+      "explanation": "大豆を炒ってから粉末にしたもので、餅や和菓子によく使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「きな粉のつくり方を教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0110/06.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0012",
+      "question": "埼玉県行田市の「ゼリーフライ」で、ジャガイモとともに使う主な材料は？",
+      "choices": [
+        "寒天",
+        "ゼラチン",
+        "おから",
+        "白玉粉"
+      ],
+      "answer": "おから",
+      "explanation": "ジャガイモとおからを使った衣のないコロッケのような料理です。名前は小判の形にちなむという説があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「ゼリーフライ」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_4.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0013",
+      "question": "昆布だしに多く含まれるうま味成分は？",
+      "choices": [
+        "イノシン酸",
+        "グルタミン酸",
+        "グアニル酸",
+        "クエン酸"
+      ],
+      "answer": "グルタミン酸",
+      "explanation": "昆布のうま味を代表する成分はグルタミン酸です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「今こそ、おさらい だしの基本」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0014",
+      "question": "中東で親しまれる「フムス」に使う代表的な豆は？",
+      "choices": [
+        "ひよこ豆",
+        "黒豆",
+        "小豆",
+        "枝豆"
+      ],
+      "answer": "ひよこ豆",
+      "explanation": "ゆでたひよこ豆をペーストにし、練りごまなどを合わせる料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "エスビー食品「フムス」",
+          "url": "https://www.sbfoods.co.jp/recipe/detail/06338.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0015",
+      "question": "新潟の「へぎそば」のつなぎに使う海藻は？",
+      "choices": [
+        "ヒジキ",
+        "アオサ",
+        "モズク",
+        "布海苔（ふのり）"
+      ],
+      "answer": "布海苔（ふのり）",
+      "explanation": "布海苔を使うことで、独特のなめらかさや歯ごたえが生まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「へぎそば」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0016",
+      "question": "枝豆は成熟する前の何という豆？",
+      "choices": [
+        "小豆",
+        "落花生",
+        "大豆",
+        "ひよこ豆"
+      ],
+      "answer": "大豆",
+      "explanation": "大豆が十分に熟す前に収穫して食べるのが枝豆です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「変幻自在！大豆ファミリー」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1606/pdf/1606_05.pdf"
+        }
+      ]
+    },
+    {
+      "id": "food-0017",
+      "question": "乳酸発酵させたキャベツの漬物といえば？",
+      "choices": [
+        "ピクルス",
+        "ザワークラウト",
+        "タブレ",
+        "ガスパチョ"
+      ],
+      "answer": "ザワークラウト",
+      "explanation": "キャベツを乳酸発酵させて酸味を出した食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "三菱食品「ザワークラウト」",
+          "url": "https://www.mitsubishi-shokuhin.com/processedfoods/hengstenberg/20220811087304.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0018",
+      "question": "「しもつかれ」が郷土料理として紹介されている県は？",
+      "choices": [
+        "栃木県",
+        "神奈川県",
+        "東京都",
+        "千葉県"
+      ],
+      "answer": "栃木県",
+      "explanation": "正月の鮭の頭や節分の豆などを、大根やニンジン、酒かすとともに煮込む伝統料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「しもつかれ」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_2.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0019",
+      "question": "農林水産省の作況調査で、果実的野菜に分類されるのは？",
+      "choices": [
+        "リンゴ",
+        "クリ",
+        "ウメ",
+        "スイカ"
+      ],
+      "answer": "スイカ",
+      "explanation": "スイカは果物のように食べますが、農林水産省の作況調査では野菜の仲間です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「野菜と果物の違い」に関する質問",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1205/05a.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0020",
+      "question": "北海道の「いももち」の主な材料は？",
+      "choices": [
+        "長芋",
+        "サトイモ",
+        "ジャガイモ",
+        "サツマイモ"
+      ],
+      "answer": "ジャガイモ",
+      "explanation": "ゆでたジャガイモをつぶして作る、北海道で親しまれる料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うちの郷土料理 北海道」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/hokkaido.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0021",
+      "question": "乾燥させたシイタケのだしを特徴付けるうま味成分は？",
+      "choices": [
+        "イノシン酸",
+        "グアニル酸",
+        "クエン酸",
+        "乳酸"
+      ],
+      "answer": "グアニル酸",
+      "explanation": "干しシイタケにはうま味成分のグアニル酸が含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「今こそ、おさらい だしの基本」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0022",
+      "question": "クスクスの代表的な原料は？",
+      "choices": [
+        "デュラム小麦",
+        "大豆",
+        "そば",
+        "ライ麦"
+      ],
+      "answer": "デュラム小麦",
+      "explanation": "北アフリカなどで親しまれる粒状の食品で、デュラム小麦がよく使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農研機構「中央農業総合研究センター研究報告 第11号」",
+          "url": "https://www.naro.go.jp/english/laboratory/carc/files/Bull_NARC_11_1.pdf#page=104"
+        }
+      ]
+    },
+    {
+      "id": "food-0023",
+      "question": "「瓦そば」が郷土料理として知られている県は？",
+      "choices": [
+        "鳥取県",
+        "広島県",
+        "岡山県",
+        "山口県"
+      ],
+      "answer": "山口県",
+      "explanation": "下関市の川棚温泉で生まれた料理で、熱した瓦の上に茶そばや錦糸卵、牛肉などを盛ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「瓦そば」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine5_5.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0024",
+      "question": "油揚げは、一般に何を揚げて作る？",
+      "choices": [
+        "こんにゃく",
+        "湯葉",
+        "豆腐",
+        "おから"
+      ],
+      "answer": "豆腐",
+      "explanation": "薄く切った豆腐を水切りし、油で揚げて作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「大豆イソフラボンに関するQ&A」",
+          "url": "https://www.maff.go.jp/j/syouan/seisaku/kakou/pdf/isoflavon_qa.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "food-0025",
+      "question": "ピザのマルゲリータに使う代表的なチーズは？",
+      "choices": [
+        "ゴルゴンゾーラ",
+        "モッツァレラ",
+        "カマンベール",
+        "チェダー"
+      ],
+      "answer": "モッツァレラ",
+      "explanation": "トマトとモッツァレラ、バジルの組み合わせが代表的です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "森永乳業「フレッシュ マルゲリータ」",
+          "url": "https://www.morinagamilk.co.jp/products/brand/mozzarella/mochi-toron/recipe_mochi-toron05.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0026",
+      "question": "「おきりこみ」という郷土料理が知られる県は？",
+      "choices": [
+        "群馬県",
+        "茨城県",
+        "神奈川県",
+        "東京都"
+      ],
+      "answer": "群馬県",
+      "explanation": "幅の広い生麺を、野菜やキノコと一緒に鍋で煮込む料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「おきりこみ」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine2_3.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0027",
+      "question": "煎茶や番茶を焙煎して香ばしくしたお茶は？",
+      "choices": [
+        "玉露",
+        "紅茶",
+        "抹茶",
+        "ほうじ茶"
+      ],
+      "answer": "ほうじ茶",
+      "explanation": "緑茶の茶葉を焙じて独特の香りを出したものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「お茶大国、ニッポン。」",
+          "url": "https://www.maff.go.jp/j/seisan/tokusan/cha/cha2024.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0028",
+      "question": "北海道で「ルイベ」と呼ばれる料理はどれ？",
+      "choices": [
+        "魚をみそで煮込んだ料理",
+        "魚を丸ごと燻製にした料理",
+        "凍らせた魚を刺身のように食べる料理",
+        "魚のすり身を揚げた料理"
+      ],
+      "answer": "凍らせた魚を刺身のように食べる料理",
+      "explanation": "サケやマスなどを凍らせ、薄く切って独特の食感を楽しみます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うちの郷土料理 北海道」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/hokkaido.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0029",
+      "question": "白玉粉の原料として代表的なものは？",
+      "choices": [
+        "うるち米",
+        "もち米",
+        "小麦",
+        "大麦"
+      ],
+      "answer": "もち米",
+      "explanation": "白玉粉はもち米を原料にします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うるち米ともち米」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0503/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0030",
+      "question": "南九州の郷土料理「がね」の名前は、形が何に似ていることに由来するとされる？",
+      "choices": [
+        "カニ",
+        "エビ",
+        "タコ",
+        "イカ"
+      ],
+      "answer": "カニ",
+      "explanation": "細く切ったサツマイモを揚げる料理です。がねは南九州の方言でカニを意味します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「がね」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_6.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0031",
+      "question": "本醸造のこいくちしょうゆで使われる主要な穀物は、大豆と何？",
+      "choices": [
+        "とうもろこし",
+        "そば",
+        "もち米",
+        "小麦"
+      ],
+      "answer": "小麦",
+      "explanation": "大豆と小麦で麹を作り、食塩水を加えて発酵・熟成させます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「しょうゆ」",
+          "url": "https://www.maff.go.jp/j/syouan/seisaku/c_propanol/soysauce.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0032",
+      "question": "スペインのガリシア地方で親しまれる「プルポ・ア・ラ・ガジェガ」の主な材料は？",
+      "choices": [
+        "エビ",
+        "イカ",
+        "タコ",
+        "ムール貝"
+      ],
+      "answer": "タコ",
+      "explanation": "ゆでたタコに塩やパプリカ、オリーブオイルなどを合わせた料理です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "スペイン政府観光局「What tapas to order in Spain?」",
+          "url": "https://www.spain.info/en/top/recommended-popular-spanish-tapas/"
+        }
+      ]
+    },
+    {
+      "id": "food-0033",
+      "question": "北海道の松前漬に使う代表的な乾物の組み合わせは？",
+      "choices": [
+        "煮干しと干しエビ",
+        "スルメと昆布",
+        "干しシイタケとワカメ",
+        "ひじきと切り干し大根"
+      ],
+      "answer": "スルメと昆布",
+      "explanation": "スルメや昆布を漬け込む北海道の保存食として知られています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うちの郷土料理 北海道」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/hokkaido.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0034",
+      "question": "玉露を作る茶葉は、収穫前に一般的にどう育てる？",
+      "choices": [
+        "日光を遮って育てる",
+        "常に強い光を当てる",
+        "葉を水中に沈める",
+        "収穫前に葉を乾燥させる"
+      ],
+      "answer": "日光を遮って育てる",
+      "explanation": "収穫前の約20日間、茶樹を覆って光を制限することで、うま味が豊かな茶葉になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「緑茶の種類について教えてください」",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1404/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0035",
+      "question": "「とうふちくわ」が郷土料理として紹介されている県は？",
+      "choices": [
+        "島根県",
+        "岡山県",
+        "広島県",
+        "鳥取県"
+      ],
+      "answer": "鳥取県",
+      "explanation": "木綿豆腐と白身魚を組み合わせて作る、やわらかな食感のちくわです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「とうふちくわ」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine5_1.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0036",
+      "question": "「もち麦」は、もち性を持つ何の仲間？",
+      "choices": [
+        "米",
+        "とうもろこし",
+        "大麦",
+        "小麦"
+      ],
+      "answer": "大麦",
+      "explanation": "もち麦は大麦のうち、もち性を持つ品種を指します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「もち麦」に関する質問",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1505/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0037",
+      "question": "香川県の郷土料理「しょうゆ豆」に使う代表的な豆は？",
+      "choices": [
+        "小豆",
+        "そら豆",
+        "ひよこ豆",
+        "落花生"
+      ],
+      "answer": "そら豆",
+      "explanation": "炒ったそら豆をしょうゆや砂糖などで作った調味液に漬けます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「しょうゆ豆」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine6_2.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0038",
+      "question": "かんぴょうを作るときに使う植物は？",
+      "choices": [
+        "ユウガオ",
+        "ヘチマ",
+        "ゴーヤ",
+        "ズッキーニ"
+      ],
+      "answer": "ユウガオ",
+      "explanation": "ユウガオの実の果肉を細長く削り、乾燥させたものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「おいしい地元の食べ方入門～東日本編～」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2401/spe1_01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0039",
+      "question": "「めはりずし」は塩漬けにした何でおにぎりを包む？",
+      "choices": [
+        "白菜",
+        "大葉",
+        "キャベツ",
+        "高菜"
+      ],
+      "answer": "高菜",
+      "explanation": "和歌山県などで食べられる郷土料理で、山仕事や漁の合間の弁当として親しまれてきました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「めはりずし」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine4_7.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0040",
+      "question": "カツオ節のだしを特徴付けるうま味成分は？",
+      "choices": [
+        "グルタミン酸",
+        "グアニル酸",
+        "イノシン酸",
+        "酒石酸"
+      ],
+      "answer": "イノシン酸",
+      "explanation": "カツオ節のだしにはイノシン酸が多く含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「今こそ、おさらい だしの基本」",
+          "url": "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0041",
+      "question": "「やせうま」が郷土料理として紹介されている県は？",
+      "choices": [
+        "福岡県",
+        "大分県",
+        "長崎県",
+        "鹿児島県"
+      ],
+      "answer": "大分県",
+      "explanation": "平らに伸ばしてゆでた小麦粉の生地に、きな粉や砂糖をまぶす昔ながらのおやつです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「やせうま」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_5.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0042",
+      "question": "農林水産省の作況調査で、葉茎菜類に含まれるのはどれ？",
+      "choices": [
+        "タマネギ",
+        "カブ",
+        "ナス",
+        "ゴボウ"
+      ],
+      "answer": "タマネギ",
+      "explanation": "タマネギは葉茎菜類、カブとゴボウは根菜類、ナスは果菜類として扱われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「野菜と果物の違い」に関する質問",
+          "url": "https://www.maff.go.jp/j/heya/sodan/1205/05a.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0043",
+      "question": "「こづゆ」という郷土料理が知られている県は？",
+      "choices": [
+        "青森県",
+        "宮城県",
+        "秋田県",
+        "福島県"
+      ],
+      "answer": "福島県",
+      "explanation": "会津地方で祝いの席などに出される汁物です。貝柱や山菜、里芋などを使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「こづゆ」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_7.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0044",
+      "question": "北海道で「たち」と呼ばれている食材は何？",
+      "choices": [
+        "サケの卵",
+        "イカの足",
+        "タラの白子",
+        "ホタテの貝柱"
+      ],
+      "answer": "タラの白子",
+      "explanation": "北海道ではタラの白子をたちと呼び、料理に使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うちの郷土料理 北海道」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/hokkaido.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0045",
+      "question": "一般的に「上新粉」の原料となるのはどれ？",
+      "choices": [
+        "もち米",
+        "うるち米",
+        "大麦",
+        "そば"
+      ],
+      "answer": "うるち米",
+      "explanation": "普段のご飯に使われるうるち米を粉にしたものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うるち米ともち米」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0503/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0046",
+      "question": "広島県福山市の郷土料理「うずみ」は、どのように盛り付ける？",
+      "choices": [
+        "ご飯の下に具を隠す",
+        "ご飯の上に卵をのせる",
+        "ご飯を海苔で巻く",
+        "ご飯を竹の皮で包む"
+      ],
+      "answer": "ご飯の下に具を隠す",
+      "explanation": "白いご飯の下から、エビやタイ、里芋などの具を掘り出しながら食べます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うずみ」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine5_4.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0047",
+      "question": "高野豆腐の伝統的な加工方法は？",
+      "choices": [
+        "塩水に漬ける",
+        "油で揚げる",
+        "炭火で焼く",
+        "凍らせて乾燥させる"
+      ],
+      "answer": "凍らせて乾燥させる",
+      "explanation": "豆腐を凍らせたあと乾燥させる加工によって保存性を高めた食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本食文化資料」",
+          "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/attach/pdf/haifu-9.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "food-0048",
+      "question": "「いきなり団子」が郷土料理として知られる県は？",
+      "choices": [
+        "佐賀県",
+        "宮崎県",
+        "熊本県",
+        "沖縄県"
+      ],
+      "answer": "熊本県",
+      "explanation": "輪切りのサツマイモとあんを生地で包んで蒸す、熊本の名物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「いきなり団子」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine7_4.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0049",
+      "question": "米の加工食品のうち、もち米から作られる代表的なものは？",
+      "choices": [
+        "上新粉",
+        "あられ",
+        "食パン",
+        "きな粉"
+      ],
+      "answer": "あられ",
+      "explanation": "もち米を使って作る米菓の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「うるち米ともち米」",
+          "url": "https://www.maff.go.jp/j/heya/kodomo_sodan/0503/01.html"
+        }
+      ]
+    },
+    {
+      "id": "food-0050",
+      "question": "「じゃこ天」が郷土料理として知られる県は？",
+      "choices": [
+        "愛媛県",
+        "香川県",
+        "徳島県",
+        "高知県"
+      ],
+      "answer": "愛媛県",
+      "explanation": "宇和海などでとれた小魚を皮や骨ごとすり身にして揚げる食品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「じゃこ天」",
+          "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine6_3.html"
+        }
+      ]
+    }
+  ]
 }

@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises'
 import { chromium, expect, test, webkit, type Page } from '@playwright/test'
 import { loadBank } from '../../scripts/quiz-bank-plugin.ts'
 import { GAMES, type GameId } from '../../src/games.ts'
+import { GENRES } from '../../src/quiz/validate.ts'
 import { GOALS, type Medals } from '../../src/medals/medals.ts'
 import { seal, type BackupData } from '../../src/storage/backup.ts'
 import type { GameRecord } from '../../src/storage/store.ts'
@@ -139,9 +140,11 @@ test('4部門目の1,000問で、ダイヤモンド・部門の称号・総合�
 
 test('見本問題に正解しても、メダルは付かない', async ({ page }) => {
   const bank = loadBank()
-  test.skip(!bank.sampleGenres.includes('food'), '食べ物は正式な問題に入れ替わっている')
+  // 正式な問題に入れ替わったジャンルを避け、見本が残っているジャンルで確かめる
+  const genre = GENRES.find(({ id }) => bank.sampleGenres.includes(id))
+  test.skip(!genre, 'すべて正式な問題に入れ替わっている')
   await page.goto('./#/game/quiz')
-  await button(page, '食べ物').click()
+  await button(page, genre!.name).click()
   await button(page, '10問').click()
   const id = await page.locator('[data-question]').getAttribute('data-question')
   const { answer } = bank.questions.find((q) => q.id === id)!
