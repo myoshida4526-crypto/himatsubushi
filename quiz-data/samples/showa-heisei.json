@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "showa-heisei",
+  "questions": [
+    {
+      "id": "showa-heisei-9001",
+      "question": "平成元年は西暦何年?",
+      "choices": ["1989年", "1985年", "1991年", "1993年"],
+      "answer": "1989年",
+      "explanation": "1989年1月8日に、昭和から平成に改められました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9002",
+      "question": "1964年に夏のオリンピックが開かれた日本の都市はどこ?",
+      "choices": ["東京", "大阪", "札幌", "名古屋"],
+      "answer": "東京",
+      "explanation": "アジアで初めて開かれたオリンピックでした。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9003",
+      "question": "1970年に日本万国博覧会が開かれた都道府県はどこ?",
+      "choices": ["大阪府", "愛知県", "兵庫県", "茨城県"],
+      "answer": "大阪府",
+      "explanation": "吹田市の千里丘陵で開かれ、太陽の塔がつくられました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9004",
+      "question": "昭和30年代に「三種の神器」と呼ばれた家電に、含まれないものはどれ?",
+      "choices": ["エアコン", "白黒テレビ", "電気洗濯機", "電気冷蔵庫"],
+      "answer": "エアコン",
+      "explanation": "白黒テレビ・電気洗濯機・電気冷蔵庫の3つがあこがれの家電でした。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9005",
+      "question": "1983年に任天堂が発売した家庭用ゲーム機はどれ?",
+      "choices": ["ファミリーコンピュータ", "メガドライブ", "プレイステーション", "セガサターン"],
+      "answer": "ファミリーコンピュータ",
+      "explanation": "「ファミコン」の愛称で親しまれました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9006",
+      "question": "東京タワーが完成したのは何年?",
+      "choices": ["1958年", "1945年", "1970年", "1985年"],
+      "answer": "1958年",
+      "explanation": "昭和33年に完成した、高さ333メートルの電波塔です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9007",
+      "question": "1964年に開業した東海道新幹線は、東京とどの駅を結んだ?",
+      "choices": ["新大阪", "名古屋", "仙台", "博多"],
+      "answer": "新大阪",
+      "explanation": "オリンピックの開幕直前の10月1日に開業しました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9008",
+      "question": "1989年に消費税が導入されたとき、税率は何%だった?",
+      "choices": ["3%", "5%", "8%", "10%"],
+      "answer": "3%",
+      "explanation": "1997年に5%、2014年に8%へ引き上げられました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9009",
+      "question": "1996年にバンダイが発売した、卵形の携帯育成ゲームはどれ?",
+      "choices": ["たまごっち", "ファービー", "ルービックキューブ", "ゲームボーイ"],
+      "answer": "たまごっち",
+      "explanation": "画面の中のキャラクターを育てる遊びが、社会現象になりました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "showa-heisei-9010",
+      "question": "平成は何年まで続いた?",
+      "choices": ["平成31年", "平成29年", "平成30年", "平成33年"],
+      "answer": "平成31年",
+      "explanation": "2019年4月30日で終わり、翌日から令和になりました。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

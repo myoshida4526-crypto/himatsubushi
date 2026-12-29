@@ -1,0 +1,38 @@
+.quiz { display: flex; flex-direction: column; gap: 10px; }
+.quiz-genres { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.quiz-genres button { min-height: 50px; }
+.quiz-genres button:first-child { grid-column: 1 / -1; }
+.quiz-genres [aria-pressed='true'] { border-color: var(--primary); background: var(--selected); box-shadow: 0 0 0 1px var(--primary); }
+
+.quiz-progress { display: flex; justify-content: space-between; }
+.quiz-progress strong { font-size: 1.2rem; }
+.quiz > .primary { scroll-margin-block: 12px; }
+.quiz-question { min-height: 7em; line-height: 1.6; }
+.quiz-question:focus { outline: none; }
+.quiz-question [data-question] { font-size: 1.1rem; font-weight: 700; }
+
+.quiz-choices { display: grid; gap: 8px; }
+.quiz-choices button { justify-content: space-between; gap: 8px; text-align: left; line-height: 1.4; }
+.quiz-choices b { font-size: 1.5rem; line-height: 1; }
+.quiz-choices [aria-disabled='true'] { cursor: default; }
+.quiz-choices .right { border-color: var(--hinted); color: var(--hinted); box-shadow: 0 0 0 1px var(--hinted); }
+.quiz-choices .miss { border-color: var(--danger); color: var(--danger); background: var(--danger-surface); }
+.quiz-choices .rest { opacity: 0.65; }
+
+.quiz-result { padding-block: 10px; line-height: 1.6; }
+.quiz-result h2 { margin-bottom: 2px; }
+.quiz-result.correct { border-color: var(--hinted); }
+.quiz-result.correct h2 { color: var(--hinted); }
+
+.quiz-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.quiz-table th, .quiz-table td { padding: 6px 2px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.quiz-table th:first-child { text-align: left; }
+.quiz-history { margin: 0; padding: 0; list-style: none; line-height: 1.5; }
+.quiz-history li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.card > .button, .card > ol + button { margin-top: 12px; width: 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-result { animation: appear 0.2s ease-out; }
+  .quiz-choices .right b { animation: stamp 0.3s ease-out; }
+  @keyframes stamp { from { opacity: 0; transform: scale(2); } }
+}

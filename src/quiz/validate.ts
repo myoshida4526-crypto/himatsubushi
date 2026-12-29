@@ -2,6 +2,8 @@
 
 export const SCHEMA_VERSION = 1
 export const TARGET_PER_GENRE = 200
+/** この番号より大きいIDは、テスト用の見本問題に使う */
+export const LAST_NUMBER = 9000
 export const LIMITS = { question: 100, choice: 30, explanation: 150 } as const
 
 export const GENRES = [
@@ -74,7 +76,8 @@ function similarity(a: Set<string>, b: Set<string>): number {
   return (2 * shared) / (small.size + large.size)
 }
 
-export function validateQuizFiles(files: QuizInput[]): QuizReport {
+/** samples は見本問題の検査。正式な問題と出題履歴が混ざらないよう、番号の範囲を分ける */
+export function validateQuizFiles(files: QuizInput[], samples = false): QuizReport {
   const report: QuizReport = { errors: [], warnings: [], counts: {} }
   const ids = new Map<string, string>()
   const checked: Checked[] = []
@@ -118,6 +121,8 @@ export function validateQuizFiles(files: QuizInput[]): QuizReport {
 
     if (typeof q.id !== 'string' || !new RegExp(`^${genre}-\\d{4}$`).test(q.id)) {
       error('invalid-id', where, `IDは「${genre}-4桁の数字」とします`)
+    } else if ((Number(q.id.slice(-4)) > LAST_NUMBER) !== samples) {
+      error('reserved-id', where, samples ? `見本問題の番号は${LAST_NUMBER + 1}〜9999とします` : `番号は0001〜${LAST_NUMBER}とします(${LAST_NUMBER + 1}以降は見本問題用)`)
     } else if (ids.has(q.id)) {
       error('duplicate-id', where, `IDが ${ids.get(q.id)} と重複しています`)
     } else {

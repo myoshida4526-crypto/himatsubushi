@@ -36,6 +36,9 @@ export function clearStash(gameId: GameId) {
   }
 }
 
+/** まだ保存していない途中経過やクリアが控えに残っているか */
+export const hasStash = (gameId: GameId) => readStash(gameId) !== null
+
 /** まだ記録していないクリアが控えに残っているか */
 export const hasStashedClear = (gameId: GameId) => readStash(gameId)?.progress.cleared === true
 

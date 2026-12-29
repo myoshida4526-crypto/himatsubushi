@@ -24,6 +24,7 @@ jobs:
       - run: npm test
       - run: npm run quiz:validate
       - run: npm run quiz:validate -- quiz-data/examples
+      - run: npm run quiz:validate -- quiz-data/samples
 
   e2e:
     runs-on: ubuntu-latest

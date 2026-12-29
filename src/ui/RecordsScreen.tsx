@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import { formatDuration } from '../game/format-duration.ts'
+import { rateOf } from '../games/quiz/engine.ts'
+import { answeredOf } from '../games/quiz/tally.ts'
 import { GAMES } from '../games.ts'
 import { store } from '../storage/app-store.ts'
 import { recoverStash } from '../storage/stash.ts'
@@ -24,8 +26,15 @@ export function RecordsScreen() {
           <h2>{game.name}</h2>
           <dl>
             <div><dt>{game.id === 'quiz' ? '累計正解数' : '累計クリア数'}</dt><dd>{records[i].count}{game.id === 'quiz' ? '問' : '回'}</dd></div>
+            {game.id === 'quiz' && (
+              <>
+                <div><dt>累計回答数</dt><dd>{answeredOf(records[i])}問</dd></div>
+                <div><dt>正解率</dt><dd>{rateOf(records[i].count, answeredOf(records[i]))}</dd></div>
+              </>
+            )}
             <div><dt>累計プレイ時間</dt><dd>{formatDuration(records[i].playMs)}</dd></div>
           </dl>
+          {game.id === 'quiz' && <a class="button" href="#/records/quiz">ジャンル別成績・出題履歴</a>}
         </section>
       ))}
     </Screen>

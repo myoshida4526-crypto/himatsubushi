@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "japanese-history",
+  "questions": [
+    {
+      "id": "japanese-history-9001",
+      "question": "鎌倉幕府を開いた人物は誰?",
+      "choices": ["源頼朝", "足利尊氏", "徳川家康", "平清盛"],
+      "answer": "源頼朝",
+      "explanation": "源頼朝は平氏を破り、鎌倉に武家の政権を開きました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9002",
+      "question": "関ヶ原の戦いが起きたのは何年?",
+      "choices": ["1600年", "1467年", "1582年", "1615年"],
+      "answer": "1600年",
+      "explanation": "徳川家康の東軍が、石田三成らの西軍に勝ちました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9003",
+      "question": "法隆寺を建てたと伝えられる人物は誰?",
+      "choices": ["聖徳太子", "聖武天皇", "空海", "藤原道長"],
+      "answer": "聖徳太子",
+      "explanation": "法隆寺は、聖徳太子が建てたと伝えられる奈良県の寺院です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9004",
+      "question": "「源氏物語」の作者は誰?",
+      "choices": ["紫式部", "清少納言", "小野小町", "和泉式部"],
+      "answer": "紫式部",
+      "explanation": "平安時代に紫式部が書いた長編の物語です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9005",
+      "question": "1853年に黒船を率いて浦賀に来航した人物は誰?",
+      "choices": ["ペリー", "ハリス", "ザビエル", "シーボルト"],
+      "answer": "ペリー",
+      "explanation": "アメリカのペリーが来航し、日本に開国を求めました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9006",
+      "question": "本能寺の変で織田信長を襲った武将は誰?",
+      "choices": ["明智光秀", "豊臣秀吉", "石田三成", "柴田勝家"],
+      "answer": "明智光秀",
+      "explanation": "1582年、家臣の明智光秀が京都の本能寺で信長を襲いました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9007",
+      "question": "江戸幕府の最後の将軍は誰?",
+      "choices": ["徳川慶喜", "徳川家茂", "徳川吉宗", "徳川家光"],
+      "answer": "徳川慶喜",
+      "explanation": "15代将軍の徳川慶喜が、1867年に大政奉還を行いました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9008",
+      "question": "京都の東山に銀閣を建てた将軍は誰?",
+      "choices": ["足利義政", "足利義満", "足利尊氏", "足利義昭"],
+      "answer": "足利義政",
+      "explanation": "室町幕府8代将軍の足利義政です。金閣は3代将軍の足利義満が建てました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9009",
+      "question": "魏に使いを送った、邪馬台国の女王は誰?",
+      "choices": ["卑弥呼", "推古天皇", "持統天皇", "北条政子"],
+      "answer": "卑弥呼",
+      "explanation": "中国の歴史書「魏志」倭人伝に記されています。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-history-9010",
+      "question": "日本の初代内閣総理大臣は誰?",
+      "choices": ["伊藤博文", "大久保利通", "板垣退助", "大隈重信"],
+      "answer": "伊藤博文",
+      "explanation": "1885年に内閣制度ができ、伊藤博文が就任しました。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

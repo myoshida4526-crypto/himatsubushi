@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitest/config'
 import { VitePWA } from 'vite-plugin-pwa'
+import { quizBankPlugin } from './scripts/quiz-bank-plugin.ts'
 
 // GitHub Pages の公開先パス。リポジトリ名を変えるときはここも変える。
 const base = '/himatsubushi/'
@@ -7,6 +8,7 @@ const base = '/himatsubushi/'
 export default defineConfig({
   base,
   plugins: [
+    quizBankPlugin(),
     VitePWA({
       // 遊んでいる途中で勝手に再読み込みしないよう、更新は利用者の操作で適用する。
       registerType: 'prompt',

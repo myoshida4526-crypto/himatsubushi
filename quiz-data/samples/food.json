@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "food",
+  "questions": [
+    {
+      "id": "food-9001",
+      "question": "味噌の主な原料となる豆はどれ?",
+      "choices": ["大豆", "小豆", "そら豆", "えんどう豆"],
+      "answer": "大豆",
+      "explanation": "蒸した大豆に、麹と塩を加えて発酵させます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9002",
+      "question": "米を魚介などと炊き込む料理「パエリア」は、どこの国の料理?",
+      "choices": ["スペイン", "イタリア", "フランス", "ポルトガル"],
+      "answer": "スペイン",
+      "explanation": "スペイン東部のバレンシア地方が発祥とされます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9003",
+      "question": "脂質が多いことから「森のバター」と呼ばれる果物はどれ?",
+      "choices": ["アボカド", "マンゴー", "バナナ", "パパイヤ"],
+      "answer": "アボカド",
+      "explanation": "クスノキ科の果物で、サラダなどに使われます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9004",
+      "question": "酸味と辛味のあるスープ「トムヤムクン」は、どこの国の料理?",
+      "choices": ["タイ", "ベトナム", "インドネシア", "インド"],
+      "answer": "タイ",
+      "explanation": "「クン」はタイ語でエビを意味します。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9005",
+      "question": "おせち料理に使う「数の子」は、何の魚の卵?",
+      "choices": ["ニシン", "サケ", "タラ", "ボラ"],
+      "answer": "ニシン",
+      "explanation": "卵の数が多いことから、子孫繁栄の願いを込めて食べられます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9006",
+      "question": "バジルを主な材料とする緑色のパスタソースはどれ?",
+      "choices": ["ジェノベーゼ", "ボロネーゼ", "カルボナーラ", "アラビアータ"],
+      "answer": "ジェノベーゼ",
+      "explanation": "イタリアのジェノバに由来し、松の実やチーズも加えます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9007",
+      "question": "うどんの主な原料はどれ?",
+      "choices": ["小麦粉", "そば粉", "米粉", "片栗粉"],
+      "answer": "小麦粉",
+      "explanation": "小麦粉に塩水を加えてこね、細長く切って作ります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9008",
+      "question": "つぶしたご飯を棒に巻いて焼く「きりたんぽ」は、どの県の郷土料理?",
+      "choices": ["秋田県", "新潟県", "長野県", "石川県"],
+      "answer": "秋田県",
+      "explanation": "比内地鶏のだしで煮込む、きりたんぽ鍋が有名です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9009",
+      "question": "カカオ豆を原料とする食べ物はどれ?",
+      "choices": ["チョコレート", "キャラメル", "マシュマロ", "ゼリー"],
+      "answer": "チョコレート",
+      "explanation": "カカオ豆をすりつぶし、砂糖などを加えて作ります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "food-9010",
+      "question": "すりおろして使うわさびは、主に植物のどの部分?",
+      "choices": ["根茎", "葉", "花", "種"],
+      "answer": "根茎",
+      "explanation": "地下にある茎の部分で、すりおろすと辛味が出ます。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

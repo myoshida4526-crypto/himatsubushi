@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "world-history",
+  "questions": [
+    {
+      "id": "world-history-9001",
+      "question": "フランス革命が始まったのは何年?",
+      "choices": ["1789年", "1689年", "1815年", "1848年"],
+      "answer": "1789年",
+      "explanation": "1789年、バスティーユ牢獄の襲撃をきっかけに広がりました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9002",
+      "question": "アメリカ合衆国の初代大統領は誰?",
+      "choices": ["ワシントン", "リンカーン", "ジェファーソン", "ルーズベルト"],
+      "answer": "ワシントン",
+      "explanation": "独立戦争の司令官だったジョージ・ワシントンです。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9003",
+      "question": "紀元前221年に中国を統一した人物は誰?",
+      "choices": ["始皇帝", "武帝", "煬帝", "洪武帝"],
+      "answer": "始皇帝",
+      "explanation": "秦の王が中国を統一し、始皇帝を名乗りました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9004",
+      "question": "絵画「最後の晩餐」を描いた人物は誰?",
+      "choices": ["レオナルド・ダ・ヴィンチ", "ミケランジェロ", "ラファエロ", "ボッティチェリ"],
+      "answer": "レオナルド・ダ・ヴィンチ",
+      "explanation": "ミラノの修道院の食堂に描かれた壁画です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9005",
+      "question": "ギザの三大ピラミッドを築いた文明はどれ?",
+      "choices": ["エジプト文明", "メソポタミア文明", "インダス文明", "マヤ文明"],
+      "answer": "エジプト文明",
+      "explanation": "古代エジプトの王の墓とされています。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9006",
+      "question": "1492年に大西洋を横断し、カリブ海の島に着いた人物は誰?",
+      "choices": ["コロンブス", "マゼラン", "ヴァスコ・ダ・ガマ", "クック"],
+      "answer": "コロンブス",
+      "explanation": "スペインの援助を受けて航海しました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9007",
+      "question": "ベルリンの壁が崩壊したのは何年?",
+      "choices": ["1989年", "1979年", "1985年", "1995年"],
+      "answer": "1989年",
+      "explanation": "1989年11月に往来が自由になり、翌年に東西ドイツが統一されました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9008",
+      "question": "ルビコン川を渡るとき「賽は投げられた」と言ったとされる人物は誰?",
+      "choices": ["カエサル", "アウグストゥス", "ネロ", "ハンニバル"],
+      "answer": "カエサル",
+      "explanation": "古代ローマのカエサルが、軍を率いて進む決断をした場面の言葉です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9009",
+      "question": "1517年に「95か条の論題」を発表した人物は誰?",
+      "choices": ["ルター", "カルヴァン", "エラスムス", "ザビエル"],
+      "answer": "ルター",
+      "explanation": "ドイツのルターが教会を批判し、宗教改革の始まりとなりました。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-history-9010",
+      "question": "18世紀に、世界で最初に産業革命が始まった国はどこ?",
+      "choices": ["イギリス", "フランス", "ドイツ", "アメリカ"],
+      "answer": "イギリス",
+      "explanation": "綿工業の機械化や蒸気機関の改良により、工業が発展しました。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

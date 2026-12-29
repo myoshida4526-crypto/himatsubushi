@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "kanji",
+  "questions": [
+    {
+      "id": "kanji-9001",
+      "question": "「向日葵」の読み方はどれ?",
+      "choices": ["ひまわり", "あじさい", "あさがお", "すみれ"],
+      "answer": "ひまわり",
+      "explanation": "夏に大きな黄色い花を咲かせる植物です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9002",
+      "question": "「紫陽花」の読み方はどれ?",
+      "choices": ["あじさい", "つつじ", "さざんか", "しゃくなげ"],
+      "answer": "あじさい",
+      "explanation": "梅雨のころに咲く花です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9003",
+      "question": "「海豚」の読み方はどれ?",
+      "choices": ["いるか", "ふぐ", "あざらし", "とど"],
+      "answer": "いるか",
+      "explanation": "クジラの仲間の哺乳類です。ふぐは「河豚」と書きます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9004",
+      "question": "「土筆」の読み方はどれ?",
+      "choices": ["つくし", "わらび", "ぜんまい", "ふき"],
+      "answer": "つくし",
+      "explanation": "スギナの胞子をつける茎で、春に見られます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9005",
+      "question": "「案山子」の読み方はどれ?",
+      "choices": ["かかし", "やまびこ", "だるま", "てんぐ"],
+      "answer": "かかし",
+      "explanation": "田畑に立てて、鳥などを追い払う人形です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9006",
+      "question": "「五月雨」の読み方はどれ?",
+      "choices": ["さみだれ", "ゆうだち", "はるさめ", "きりさめ"],
+      "answer": "さみだれ",
+      "explanation": "旧暦の5月ごろに降る長雨、つまり梅雨の雨のことです。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9007",
+      "question": "「団栗」の読み方はどれ?",
+      "choices": ["どんぐり", "くるみ", "ぎんなん", "まつぼっくり"],
+      "answer": "どんぐり",
+      "explanation": "カシやナラなどの木の実をまとめた呼び名です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9008",
+      "question": "「欠伸」の読み方はどれ?",
+      "choices": ["あくび", "くしゃみ", "せき", "いびき"],
+      "answer": "あくび",
+      "explanation": "眠いときや退屈なときに出る、大きな呼吸のことです。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9009",
+      "question": "「蒲公英」の読み方はどれ?",
+      "choices": ["たんぽぽ", "なずな", "よもぎ", "れんげ"],
+      "answer": "たんぽぽ",
+      "explanation": "春に黄色い花を咲かせ、綿毛で種を飛ばします。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "kanji-9010",
+      "question": "「時雨」の読み方はどれ?",
+      "choices": ["しぐれ", "みぞれ", "ひょう", "つゆ"],
+      "answer": "しぐれ",
+      "explanation": "秋の終わりから冬の初めに、降ったりやんだりする雨です。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

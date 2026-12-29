@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "japanese-geography",
+  "questions": [
+    {
+      "id": "japanese-geography-9001",
+      "question": "日本で最も長い川はどれ?",
+      "choices": ["信濃川", "利根川", "石狩川", "天塩川"],
+      "answer": "信濃川",
+      "explanation": "長さ367キロメートルで、長野県では千曲川と呼ばれます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9002",
+      "question": "日本で最も面積の大きい湖はどれ?",
+      "choices": ["琵琶湖", "霞ヶ浦", "サロマ湖", "猪苗代湖"],
+      "answer": "琵琶湖",
+      "explanation": "滋賀県にあり、県の面積の約6分の1を占めます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9003",
+      "question": "次のうち、海に面していない県はどこ?",
+      "choices": ["長野県", "静岡県", "福島県", "三重県"],
+      "answer": "長野県",
+      "explanation": "海に面していない県は、長野県を含めて全国に8つあります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9004",
+      "question": "桜島がある県はどこ?",
+      "choices": ["鹿児島県", "熊本県", "宮崎県", "長崎県"],
+      "answer": "鹿児島県",
+      "explanation": "鹿児島湾にある活火山です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9005",
+      "question": "海に立つ大鳥居で知られる厳島神社は、どの県にある?",
+      "choices": ["広島県", "山口県", "岡山県", "島根県"],
+      "answer": "広島県",
+      "explanation": "広島県の宮島にあり、世界文化遺産に登録されています。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9006",
+      "question": "香川県の県庁所在地はどこ?",
+      "choices": ["高松市", "松山市", "徳島市", "高知市"],
+      "answer": "高松市",
+      "explanation": "高松市は瀬戸内海に面しています。松山市は愛媛県の県庁所在地です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9007",
+      "question": "うず潮で有名な鳴門海峡は、四国とどの島の間にある?",
+      "choices": ["淡路島", "小豆島", "対馬", "佐渡島"],
+      "answer": "淡路島",
+      "explanation": "徳島県鳴門市と、兵庫県の淡路島の間にあります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9008",
+      "question": "湯畑で知られる草津温泉は、どの県にある?",
+      "choices": ["群馬県", "栃木県", "大分県", "兵庫県"],
+      "answer": "群馬県",
+      "explanation": "群馬県草津町にあり、湯畑は町の中心にあります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9009",
+      "question": "金色堂で知られる中尊寺は、どの県にある?",
+      "choices": ["岩手県", "宮城県", "秋田県", "青森県"],
+      "answer": "岩手県",
+      "explanation": "岩手県平泉町にあり、奥州藤原氏ゆかりの寺院です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "japanese-geography-9010",
+      "question": "日本の有人島のうち、最も南にある島はどれ?",
+      "choices": ["波照間島", "与那国島", "石垣島", "宮古島"],
+      "answer": "波照間島",
+      "explanation": "沖縄県竹富町にあります。与那国島は日本の最西端の島です。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

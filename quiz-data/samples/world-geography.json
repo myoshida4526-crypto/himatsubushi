@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "world-geography",
+  "questions": [
+    {
+      "id": "world-geography-9001",
+      "question": "オーストラリアの首都はどこ?",
+      "choices": ["キャンベラ", "シドニー", "メルボルン", "パース"],
+      "answer": "キャンベラ",
+      "explanation": "シドニーとメルボルンの間に、計画的につくられた都市です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9002",
+      "question": "世界で最も面積の大きい国はどこ?",
+      "choices": ["ロシア", "カナダ", "中国", "アメリカ"],
+      "answer": "ロシア",
+      "explanation": "日本の約45倍の面積があります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9003",
+      "question": "遺跡「マチュ・ピチュ」がある国はどこ?",
+      "choices": ["ペルー", "メキシコ", "チリ", "ボリビア"],
+      "answer": "ペルー",
+      "explanation": "アンデス山中にあるインカ帝国の遺跡です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9004",
+      "question": "世界で最も標高の高い山はどれ?",
+      "choices": ["エベレスト", "K2", "キリマンジャロ", "モンブラン"],
+      "answer": "エベレスト",
+      "explanation": "ネパールと中国の国境にあり、標高は約8,849メートルです。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9005",
+      "question": "カナダの首都はどこ?",
+      "choices": ["オタワ", "トロント", "モントリオール", "バンクーバー"],
+      "answer": "オタワ",
+      "explanation": "オンタリオ州にあります。人口はトロントのほうが多い都市です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9006",
+      "question": "スエズ運河が地中海と結んでいる海はどれ?",
+      "choices": ["紅海", "黒海", "カスピ海", "バルト海"],
+      "answer": "紅海",
+      "explanation": "エジプトにあり、ヨーロッパとアジアを結ぶ重要な航路です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9007",
+      "question": "ブラジルの公用語はどれ?",
+      "choices": ["ポルトガル語", "スペイン語", "英語", "フランス語"],
+      "answer": "ポルトガル語",
+      "explanation": "かつてポルトガルの植民地だったためです。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9008",
+      "question": "サハラ砂漠がある大陸はどれ?",
+      "choices": ["アフリカ大陸", "ユーラシア大陸", "南アメリカ大陸", "オーストラリア大陸"],
+      "answer": "アフリカ大陸",
+      "explanation": "北部に広がる、熱帯・亜熱帯で最も広い砂漠です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9009",
+      "question": "トルコの首都はどこ?",
+      "choices": ["アンカラ", "イスタンブール", "イズミル", "アンタルヤ"],
+      "answer": "アンカラ",
+      "explanation": "1923年に首都となりました。人口はイスタンブールのほうが多い都市です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "world-geography-9010",
+      "question": "世界で最も面積の小さい国はどこ?",
+      "choices": ["バチカン市国", "モナコ", "サンマリノ", "ナウル"],
+      "answer": "バチカン市国",
+      "explanation": "イタリアのローマ市内にあり、面積は約0.44平方キロメートルです。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

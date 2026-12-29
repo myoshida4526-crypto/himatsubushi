@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "science",
+  "questions": [
+    {
+      "id": "science-9001",
+      "question": "植物が光合成をするとき、取り入れる気体はどれ?",
+      "choices": ["二酸化炭素", "酸素", "窒素", "水素"],
+      "answer": "二酸化炭素",
+      "explanation": "二酸化炭素と水から養分を作り、酸素を出します。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9002",
+      "question": "太陽系で最も大きい惑星はどれ?",
+      "choices": ["木星", "土星", "地球", "海王星"],
+      "answer": "木星",
+      "explanation": "直径は地球の約11倍あります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9003",
+      "question": "水を表す化学式はどれ?",
+      "choices": ["H2O", "CO2", "O2", "NaCl"],
+      "answer": "H2O",
+      "explanation": "水素原子2個と酸素原子1個からできています。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9004",
+      "question": "クモの足は何本?",
+      "choices": ["8本", "6本", "10本", "12本"],
+      "answer": "8本",
+      "explanation": "クモは昆虫ではなく、足は8本です。昆虫の足は6本です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9005",
+      "question": "血液を全身に送り出す臓器はどれ?",
+      "choices": ["心臓", "肺", "肝臓", "腎臓"],
+      "answer": "心臓",
+      "explanation": "筋肉でできた臓器で、縮んだり広がったりして血液を送ります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9006",
+      "question": "太陽に最も近い惑星はどれ?",
+      "choices": ["水星", "金星", "火星", "地球"],
+      "answer": "水星",
+      "explanation": "太陽系で最も小さい惑星でもあります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9007",
+      "question": "ペンギンは、次のどの仲間?",
+      "choices": ["鳥類", "哺乳類", "魚類", "爬虫類"],
+      "answer": "鳥類",
+      "explanation": "空は飛べませんが、羽毛とくちばしを持ち、卵を産む鳥の仲間です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9008",
+      "question": "次のうち、音が伝わらないのはどこ?",
+      "choices": ["真空中", "水中", "鉄の中", "空気中"],
+      "answer": "真空中",
+      "explanation": "音は物の振動で伝わるため、伝えるものがない真空中では聞こえません。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9009",
+      "question": "元素記号「Fe」が表す元素はどれ?",
+      "choices": ["鉄", "銅", "銀", "金"],
+      "answer": "鉄",
+      "explanation": "ラテン語で鉄を表す「ferrum」に由来します。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "science-9010",
+      "question": "親知らずを除いた、大人の永久歯は通常何本?",
+      "choices": ["28本", "20本", "24本", "36本"],
+      "answer": "28本",
+      "explanation": "親知らず4本を含めると32本になります。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

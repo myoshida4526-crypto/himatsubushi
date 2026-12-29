@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "sports",
+  "questions": [
+    {
+      "id": "sports-9001",
+      "question": "サッカーで、試合開始時に出場する1チームの人数は?",
+      "choices": ["11人", "7人", "9人", "15人"],
+      "answer": "11人",
+      "explanation": "ゴールキーパー1人を含む11人です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9002",
+      "question": "野球で、守備につく1チームの人数は?",
+      "choices": ["9人", "8人", "10人", "11人"],
+      "answer": "9人",
+      "explanation": "投手、捕手、内野手4人、外野手3人の合計9人です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9003",
+      "question": "大相撲の番付で、最も高い地位はどれ?",
+      "choices": ["横綱", "大関", "関脇", "小結"],
+      "answer": "横綱",
+      "explanation": "横綱の下に、大関、関脇、小結と続きます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9004",
+      "question": "ボウリングで、1フレームの初めに並ぶピンは何本?",
+      "choices": ["10本", "8本", "9本", "12本"],
+      "answer": "10本",
+      "explanation": "三角形に10本並びます。1投目ですべて倒すとストライクです。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9005",
+      "question": "テニスで、0点のことを何と呼ぶ?",
+      "choices": ["ラブ", "ゼロ", "ナッシング", "エース"],
+      "answer": "ラブ",
+      "explanation": "得点は、ラブ、15、30、40と数えます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9006",
+      "question": "15人制ラグビーで、トライの得点は何点?",
+      "choices": ["5点", "3点", "4点", "7点"],
+      "answer": "5点",
+      "explanation": "トライの後のコンバージョンキックが決まると、さらに2点入ります。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9007",
+      "question": "オリンピックのシンボルマークの輪はいくつ?",
+      "choices": ["5つ", "4つ", "6つ", "7つ"],
+      "answer": "5つ",
+      "explanation": "5つの輪は、世界の5つの大陸の結びつきを表します。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9008",
+      "question": "マラソンの正式な距離はどれ?",
+      "choices": ["42.195km", "40km", "41.195km", "45km"],
+      "answer": "42.195km",
+      "explanation": "1908年のロンドン大会の距離がもとになっています。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9009",
+      "question": "バスケットボールで、コートに立つ1チームの人数は?",
+      "choices": ["5人", "4人", "6人", "7人"],
+      "answer": "5人",
+      "explanation": "5人制では、選手は何度でも交代できます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "sports-9010",
+      "question": "ゴルフで、規定打数より1打少なくホールを終えることを何と呼ぶ?",
+      "choices": ["バーディー", "ボギー", "イーグル", "アルバトロス"],
+      "answer": "バーディー",
+      "explanation": "2打少ないとイーグル、1打多いとボギーです。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}

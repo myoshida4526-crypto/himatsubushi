@@ -124,3 +124,15 @@ describe('警告(人による確認を促す)', () => {
     expect(warnings(file([{ ...base, status: 'retired', question: '現在、大豆製品は?' }]))).toEqual([])
   })
 })
+
+test('見本問題と正式な問題は、IDの番号の範囲を分ける', () => {
+  const file = (number: string) => [{ name: 'food.json', text: JSON.stringify({ schemaVersion: 1, genre: 'food', questions: [{
+    id: `food-${number}`, question: '問題', choices: ['ア', 'イ', 'ウ', 'エ'], answer: 'ア', explanation: '解説', status: 'draft', sources: [],
+  }] }) }]
+  const codes = (number: string, samples?: boolean) => validateQuizFiles(file(number), samples).errors.map((e) => e.code)
+  expect(codes('0001')).toEqual([])
+  expect(codes('9000')).toEqual([])
+  expect(codes('9001')).toEqual(['reserved-id'])
+  expect(codes('9001', true)).toEqual([])
+  expect(codes('9000', true)).toEqual(['reserved-id'])
+})

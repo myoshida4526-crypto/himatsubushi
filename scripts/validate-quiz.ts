@@ -1,13 +1,15 @@
 // 使い方: npm run quiz:validate [-- フォルダ]
 // 指定したフォルダ(省略時は quiz-data/questions)の全JSONを検査する。エラーがあれば終了コード1。
+// フォルダ名が samples のときは、見本問題として番号の範囲を検査する。
 import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { basename, join } from 'node:path'
 import { GENRES, TARGET_PER_GENRE, validateQuizFiles, type Issue } from '../src/quiz/validate.ts'
 
 const dir = process.argv[2] ?? 'quiz-data/questions'
 const names = readdirSync(dir).filter((n) => n.endsWith('.json')).sort()
 const { errors, warnings, counts } = validateQuizFiles(
   names.map((name) => ({ name, text: readFileSync(join(dir, name), 'utf8') })),
+  basename(dir) === 'samples',
 )
 
 const print = (label: string, issues: Issue[]) =>

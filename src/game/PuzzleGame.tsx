@@ -2,7 +2,7 @@ import type { ComponentChildren } from 'preact'
 import { useEffect, useReducer, useRef, useState } from 'preact/hooks'
 import type { GameId } from '../games.ts'
 import { playSound } from '../sound.ts'
-import { clearStash, hasStashedClear, recoverStash } from '../storage/stash.ts'
+import { clearStash, hasStash, hasStashedClear, recoverStash } from '../storage/stash.ts'
 import type { Session, Store } from '../storage/store.ts'
 import { ConfirmDialog } from '../ui/ConfirmDialog.tsx'
 import { Screen } from '../ui/Screen.tsx'
@@ -11,6 +11,18 @@ import { GameSession } from './game-session.ts'
 import { PlayTimer } from './play-timer.ts'
 
 const AUTOSAVE_MS = 10_000
+
+/** ゲームによって変える文言 */
+const WORDS = {
+  cleared: 'クリア!',
+  next: '次の問題',
+  back: '問題選択に戻る',
+  total: (label: string) => `累計クリア数(${label})`,
+  unit: '回',
+  replace: (label: string) => `途中の問題(${label})は消えます。新しく始めますか?`,
+  unsaved: '前のクリアをまだ記録できていません。記録を残さずに進みますか?',
+  unsavedNotice: 'クリアを記録できませんでした。',
+}
 
 /** パズル1種類の定義。画面の流れ・保存・計測は PuzzleGame が受け持つ */
 export type PuzzleDefinition<S> = {
@@ -26,6 +38,11 @@ export type PuzzleDefinition<S> = {
   stats?: (state: S) => { label: string; value: string }[]
   /** クリア後に「同じ問題に再挑戦」を出すか */
   replayable?: boolean
+  /** 途中の操作ごとに成績を記録するゲームか。リセットを出さず、未保存の成績は確認なしに捨てない */
+  scored?: boolean
+  words?: Partial<typeof WORDS>
+  /** 開始画面の選択肢を、難易度の一覧の代わりに表示する */
+  Menu?: (props: { busy: boolean; choose: (variant: string) => void }) => ComponentChildren
   Board: (props: { state: S; cleared: boolean; update: (state: S) => void }) => ComponentChildren
 }
 
@@ -33,7 +50,8 @@ type Phase = 'loading' | 'menu' | 'creating' | 'playing'
 type Confirm = { message: string; action: string; run: () => void }
 
 export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinition<S>; store: Store }) {
-  const { gameId, title, variants, Board } = definition
+  const { gameId, title, variants, scored, Board, Menu } = definition
+  const words = { ...WORDS, ...definition.words }
   const [phase, setPhase] = useState<Phase>('loading')
   const [resumable, setResumable] = useState<Session<S>>()
   const [loadFailed, setLoadFailed] = useState(false)
@@ -158,7 +176,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   }
 
   const askWithoutRecord = (onAccept: () => void) => setConfirm({
-    message: '前のクリアをまだ記録できていません。記録を残さずに進みますか?',
+    message: words.unsaved,
     action: '記録せずに進む', run: onAccept,
   })
 
@@ -180,18 +198,18 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     if (kept) {
       await flush()
       if (!active.current) return
-      if (kept.unsavedClear) return askWithoutRecord(() => { kept.abandon(); void start(variant) })
+      if (kept.unsavedClear || (scored && kept.failed)) return askWithoutRecord(() => { kept.abandon(); void start(variant) })
     } else if (loadFailed) {
       const loaded = await load()
       if (!active.current) return
-      if (!loaded.ok && hasStashedClear(gameId)) {
+      if (!loaded.ok && (scored ? hasStash : hasStashedClear)(gameId)) {
         return askWithoutRecord(() => { clearStash(gameId); void start(variant) })
       }
       found = loaded.found
     }
     if (!found) return void start(variant)
     setConfirm({
-      message: `途中の問題(${resumeLabel(found)})は消えます。新しく始めますか?`,
+      message: words.replace(resumeLabel(found)),
       action: '新しく始める', run: () => void start(variant),
     })
   })
@@ -241,7 +259,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
               続きから({resumeLabel(resumeTarget)})
             </button>
           )}
-          {groups.map((group) => {
+          {Menu ? <Menu busy={busy} choose={(id) => void choose(id)} /> : groups.map((group) => {
             const buttons = variants.filter((v) => v.group === group).map(({ id, label, short }) => (
               <button key={id} type="button" aria-label={label} disabled={busy} onClick={() => void choose(id)}>
                 {short ?? label}
@@ -260,19 +278,19 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
           <Board key={current.saved.puzzleId} state={current.state} cleared={current.cleared} update={update} />
           {current.cleared ? (
             <section ref={clearCard} class="card clear" aria-label="クリア">
-              <h2>クリア!{current.saved.replay && '(再挑戦)'}</h2>
+              <h2>{words.cleared}{current.saved.replay && '(再挑戦)'}</h2>
               <dl>
                 {definition.stats?.(current.state).map(({ label, value }) => (
                   <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
                 ))}
                 <div><dt>プレイ時間</dt><dd>{formatDuration(current.playMs)}</dd></div>
                 {!current.unsavedClear && result && result.status !== 'stale' && (
-                  <div><dt>累計クリア数({labelOf(current.saved.variant)})</dt><dd>{result.variantCount}回</dd></div>
+                  <div><dt>{words.total(labelOf(current.saved.variant))}</dt><dd>{result.variantCount}{words.unit}</dd></div>
                 )}
               </dl>
               {current.unsavedClear && current.failed && (
                 <div class="notice stack" role="alert">
-                  <p>クリアを記録できませんでした。</p>
+                  <p>{words.unsavedNotice}</p>
                   <button type="button" disabled={busy} onClick={() => void whileBusy(flush)}>もう一度保存する</button>
                 </div>
               )}
@@ -281,29 +299,31 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
                   type="button" class="primary" disabled={busy}
                   onClick={() => void proceed(current, () => void start(current.saved.variant))}
                 >
-                  次の問題
+                  {words.next}
                 </button>
                 {definition.replayable && (
                   <button type="button" disabled={busy} onClick={() => void proceed(current, () => replay(current))}>
                     同じ問題に再挑戦
                   </button>
                 )}
-                <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>問題選択に戻る</button>
+                <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>{words.back}</button>
                 <a class="button" href="#/">ホームに戻る</a>
               </div>
             </section>
           ) : (
             <div class="actions">
-              <button
-                type="button"
-                onClick={() => setConfirm({
-                  message: 'この問題を最初の状態に戻しますか?', action: '最初に戻す',
-                  run: () => update(current.saved.initial),
-                })}
-              >
-                リセット
-              </button>
-              <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>問題選択に戻る</button>
+              {!scored && (
+                <button
+                  type="button"
+                  onClick={() => setConfirm({
+                    message: 'この問題を最初の状態に戻しますか?', action: '最初に戻す',
+                    run: () => update(current.saved.initial),
+                  })}
+                >
+                  リセット
+                </button>
+              )}
+              <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>{words.back}</button>
             </div>
           )}
         </>

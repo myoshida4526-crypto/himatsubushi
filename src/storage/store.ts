@@ -1,3 +1,5 @@
+import type { QuizState } from '../games/quiz/engine.ts'
+import { continues, tally, type QuizRecord } from '../games/quiz/tally.ts'
 import type { GameId } from '../games.ts'
 
 /** 1ゲームにつき1件だけ持つ、途中経過 */
@@ -16,15 +18,22 @@ export type Session<S> = {
 }
 export type NewSession<S> = Pick<Session<S>, 'gameId' | 'puzzleId' | 'formatVersion' | 'variant' | 'initial' | 'replay'>
 
-/** 1ゲーム分の累計。count はクリア数(クイズは正解数) */
-export type GameRecord = { count: number; byVariant: Record<string, number>; playMs: number }
+/** 1ゲーム分の累計。count はクリア数(クイズは正解数)、byVariant はその難易度別(クイズはジャンル別)の内訳 */
+export type GameRecord = {
+  count: number
+  byVariant: Record<string, number>
+  playMs: number
+  /** クイズだけが持つ、回答数と出題履歴 */
+  quiz?: QuizRecord
+}
 
 /** ある時点の状態と、その問題を始めてからの合計プレイ時間 */
 export type Progress<S> = { state: S; playMs: number; cleared: boolean }
 
 export type SaveResult =
+  /** variantCount は遊んだ難易度の累計クリア数。クイズは全ジャンルの累計正解数 */
   | { status: 'saved' | 'already-cleared'; playMs: number; variantCount: number }
-  /** 別のタブなどで新しい問題が始まっていた */
+  /** 別のタブなどで新しい問題が始まっていた、または先へ進んでいた */
   | { status: 'stale' }
 
 const DB_VERSION = 1
@@ -135,6 +144,7 @@ export class Store {
   /**
    * 途中経過と累計を同時に更新する。クリア数は、保存済みの問題が未クリアのときだけ増やすため、
    * 再起動・再送・複数タブがあっても二重に数えない。再挑戦のクリアは数えない。
+   * クイズは、保存済みの回答より後に増えた分だけを成績と出題履歴に加える。
    */
   save<S>(gameId: GameId, puzzleId: string, progress: Progress<S>): Promise<SaveResult> {
     return this.#transaction('readwrite', async (tx): Promise<SaveResult> => {
@@ -142,6 +152,8 @@ export class Store {
       const records = tx.objectStore('records')
       const session = await wait<Session<S> | undefined>(sessions.get(gameId))
       if (session?.puzzleId !== puzzleId) return { status: 'stale' }
+      const quiz = gameId === 'quiz' ? { before: session.state as QuizState, after: progress.state as QuizState } : undefined
+      if (quiz && !session.cleared && !continues(quiz.before, quiz.after)) return { status: 'stale' }
       const record = (await wait<GameRecord | undefined>(records.get(gameId))) ?? emptyRecord()
       const status = session.cleared ? 'already-cleared' : 'saved'
       if (!session.cleared) {
@@ -150,14 +162,15 @@ export class Store {
         session.playMs += addedMs
         session.cleared = progress.cleared
         record.playMs += addedMs
-        if (progress.cleared && !session.replay) {
+        if (quiz) tally(record, quiz.before, quiz.after)
+        else if (progress.cleared && !session.replay) {
           record.count += 1
           record.byVariant[session.variant] = (record.byVariant[session.variant] ?? 0) + 1
         }
         sessions.put(session, gameId)
         records.put(record, gameId)
       }
-      return { status, playMs: session.playMs, variantCount: record.byVariant[session.variant] ?? 0 }
+      return { status, playMs: session.playMs, variantCount: quiz ? record.count : record.byVariant[session.variant] ?? 0 }
     })
   }
 }

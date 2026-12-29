@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "genre": "general",
+  "questions": [
+    {
+      "id": "general-9001",
+      "question": "1ダースは何個?",
+      "choices": ["12個", "10個", "16個", "20個"],
+      "answer": "12個",
+      "explanation": "1ダースは12個です。12ダースをまとめて1グロスと呼びます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9002",
+      "question": "トランプのマークは、ジョーカーを除いて何種類?",
+      "choices": ["4種類", "3種類", "5種類", "6種類"],
+      "answer": "4種類",
+      "explanation": "スペード、ハート、ダイヤ、クラブの4種類です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9003",
+      "question": "日本で、虹は一般に何色といわれる?",
+      "choices": ["7色", "5色", "6色", "8色"],
+      "answer": "7色",
+      "explanation": "赤・橙・黄・緑・青・藍・紫の7色とするのが一般的です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9004",
+      "question": "十二支で「子」の次はどれ?",
+      "choices": ["丑", "寅", "卯", "辰"],
+      "answer": "丑",
+      "explanation": "十二支は、子・丑・寅・卯・辰・巳と続きます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9005",
+      "question": "還暦は、満何歳のお祝い?",
+      "choices": ["60歳", "70歳", "77歳", "88歳"],
+      "answer": "60歳",
+      "explanation": "生まれた年の干支に戻ることから、満60歳を還暦と呼びます。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9006",
+      "question": "一般的なピアノの鍵盤は、白と黒を合わせていくつ?",
+      "choices": ["88", "61", "76", "100"],
+      "answer": "88",
+      "explanation": "白鍵52と黒鍵36を合わせて88鍵です。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9007",
+      "question": "五円硬貨に描かれている植物はどれ?",
+      "choices": ["稲穂", "桜", "菊", "桐"],
+      "answer": "稲穂",
+      "explanation": "五円硬貨には、稲穂・歯車・水が描かれています。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9008",
+      "question": "「米寿」は何歳のお祝い?",
+      "choices": ["88歳", "77歳", "80歳", "99歳"],
+      "answer": "88歳",
+      "explanation": "「米」の字を分けると「八十八」になることに由来します。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9009",
+      "question": "将棋で、成ると「と金」になる駒はどれ?",
+      "choices": ["歩兵", "香車", "桂馬", "銀将"],
+      "answer": "歩兵",
+      "explanation": "歩兵が成ると「と金」になり、金将と同じ動きをします。",
+      "status": "draft",
+      "sources": []
+    },
+    {
+      "id": "general-9010",
+      "question": "1マイルは、およそ何キロメートル?",
+      "choices": ["約1.6km", "約0.9km", "約2.5km", "約3.2km"],
+      "answer": "約1.6km",
+      "explanation": "1マイルは約1.609キロメートルです。",
+      "status": "draft",
+      "sources": []
+    }
+  ]
+}
