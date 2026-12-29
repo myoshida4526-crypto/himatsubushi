@@ -8,7 +8,7 @@
 | 駐車場 | `src/games/parking/lot.ts` | 車の位置、動ける範囲、脱出の判定 |
 | 解法 | `src/games/parking/solver.ts` | 行き着ける全配置の探索、最短の移動回数、ヒント |
 | 生成 | `src/games/parking/generator.ts` | 3つの難易度の基準と問題作り |
-| 準備 | `src/games/parking/supply.ts`、`worker.ts` | 裏側での生成と、次の問題の用意 |
+| 準備 | `src/game/supply.ts`、`src/games/parking/worker.ts` | 裏側での生成と、次の問題の用意 |
 | 操作 | `src/games/parking/state.ts` | スライド、元に戻す、移動回数、クリア判定 |
 | 画面 | `src/games/parking/ParkingBoard.tsx`、`CarPicture.tsx` | スライド操作、ヒントの表示、車の絵 |
 | 大量検証 | `scripts/verify-parking.ts` | 多数の問題を作り、別の解法でも確かめる |

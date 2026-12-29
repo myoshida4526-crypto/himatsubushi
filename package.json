@@ -17,6 +17,7 @@
     "quiz:validate": "node scripts/validate-quiz.ts",
     "parking:verify": "node scripts/verify-parking.ts",
     "sudoku:verify": "node scripts/verify-sudoku.ts",
+    "water:verify": "node scripts/verify-water.ts",
     "icons": "node scripts/generate-icons.ts",
     "check": "npm run typecheck && npm test && npm run quiz:validate && npm run build && npm run test:e2e"
   },
