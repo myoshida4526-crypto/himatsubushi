@@ -8,22 +8,14 @@
 @media (max-width: 359px) { .water-tools button { font-size: 0.8rem; padding: 4px 0; } }
 .water-tools .suggested { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary); }
 
-/* 落ち着いた木目の板。明暗で色の深さだけを変える */
+/* 落ち着いた木目の板。木目は画像(scripts/generate-wood.ts で作る)、明暗で板の色だけを変える */
 .wood {
   --plank: #7d5a3c;
-  --grain: rgb(58 34 16 / 0.2);
-  --seam: rgb(40 22 10 / 0.5);
   margin-inline: -8px;
   border-radius: 14px;
   display: flex;
   justify-content: center;
-  background:
-    repeating-linear-gradient(to bottom, var(--seam) 0 2px, transparent 2px 72px),
-    repeating-linear-gradient(1.2deg, var(--grain) 0 1px, transparent 1px 7px, var(--grain) 7px 9px, transparent 9px 19px),
-    radial-gradient(ellipse 60% 14% at 24% 30%, var(--grain), transparent),
-    radial-gradient(ellipse 50% 10% at 78% 71%, var(--grain), transparent),
-    var(--plank);
-  box-shadow: inset 0 0 26px rgb(30 15 5 / 0.4);
+  background: url('./wood.webp') center / 100% 100% var(--plank);
 }
 :root[data-theme='dark'] .wood { --plank: #533b28; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme]) .wood { --plank: #533b28; } }

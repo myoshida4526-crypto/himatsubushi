@@ -29,7 +29,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{html,js,css,svg,png,json,webmanifest}'],
+        globPatterns: ['**/*.{html,js,css,svg,png,webp,json,webmanifest}'],
         cleanupOutdatedCaches: true,
       },
     }),

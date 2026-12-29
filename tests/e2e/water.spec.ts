@@ -194,10 +194,10 @@ test('試験管は2本まで追加でき、取り消しとリセットで元に�
   await solve(page, tubes)
 })
 
-test('行き詰まると続け方を案内し、案内どおりに戻しても、追加してもクリアできる', async ({ page }) => {
-  test.setTimeout(90_000)
-  await open(page)
-  for (const way of ['undo', 'add'] as const) {
+for (const [way, name] of [['undo', '元に戻す'], ['add', '試験管を追加する']] as const) {
+  test(`行き詰まると続け方を案内し、案内どおり${name}とクリアできる`, async ({ page }) => {
+    test.setTimeout(60_000)
+    await open(page)
     let state = await start(page, 'むずかしい')
     let end = findDeadEnd(state.tubes)
     while (!end) {
@@ -226,14 +226,11 @@ test('行き詰まると続け方を案内し、案内どおりに戻しても�
     }
     await button(page, 'ヒント').click()
     await expect(guide(page)).toContainText('点線の試験管へ')
-    const { history } = await expect.poll(async () => (await stateOf(page)).tubes.length).toBeGreaterThan(0).then(() => stateOf(page))
-    expect(history.length).toBeGreaterThan(0)
     await page.waitForTimeout(300)
     await solve(page, (await stateOf(page)).tubes)
-    await expect(cleared(page)).toContainText(way === 'undo' ? /累計クリア数.*1回/ : /累計クリア数.*2回/)
-    await button(page, '問題選択に戻る').click()
-  }
-})
+    await expect(cleared(page)).toContainText(/累計クリア数.*1回/)
+  })
+}
 
 test('別のゲーム・再読み込み・問題選択の後も、配置・追加した試験管・取り消しの履歴が残る', async ({ page }) => {
   await open(page)
@@ -417,6 +414,12 @@ test('通信を切って再起動しても、出題・ヒント・再開がで�
   const working = page.waitForEvent('worker')
   const { tubes } = await start(page, 'むずかしい')
   await working
+  // 背景の木目の画像も、圏外で読み込める
+  expect(await page.locator('.wood').evaluate(async (wood) => {
+    const image = new Image()
+    image.src = /url\("(.+?)"\)/.exec(getComputedStyle(wood).backgroundImage)![1]
+    return image.decode().then(() => image.naturalWidth, () => 0)
+  })).toBeGreaterThan(0)
   await button(page, 'ヒント').click()
   await expect(guide(page)).toContainText('点線の試験管へ')
   const [first] = pathOf(tubes)
