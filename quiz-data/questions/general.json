@@ -1,5 +1,4006 @@
 {
   "schemaVersion": 1,
   "genre": "general",
-  "questions": []
+  "questions": [
+    {
+      "id": "general-0001",
+      "question": "QRコードを開発した企業はどれ？",
+      "choices": [
+        "キヤノン",
+        "デンソーウェーブ",
+        "ヤマハ",
+        "任天堂"
+      ],
+      "answer": "デンソーウェーブ",
+      "explanation": "デンソーウェーブの技術として特許庁の発明紹介に掲載されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "特許庁「QRコード」",
+          "url": "https://www.jpo.go.jp/news/koho/innovation/01_qrcode.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0002",
+      "question": "バレエで軸足を中心に回転する動きは？",
+      "choices": [
+        "ピルエット",
+        "ポール・ド・ブラ",
+        "プリエ",
+        "タンデュ"
+      ],
+      "answer": "ピルエット",
+      "explanation": "旋回を意味するバレエ用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "千代田バレエスタジオ「バレエ用語集」",
+          "url": "https://www.studiomarty-tokyo-chiyoda.com/%E3%83%90%E3%83%AC%E3%82%A8%E6%83%85%E5%A0%B1/%E3%83%90%E3%83%AC%E3%82%A8%E7%94%A8%E8%AA%9E%E9%9B%86/"
+        }
+      ]
+    },
+    {
+      "id": "general-0003",
+      "question": "衣類の洗濯表示で正方形を基本とする記号は？",
+      "choices": [
+        "漂白",
+        "アイロン",
+        "家庭洗濯",
+        "乾燥"
+      ],
+      "answer": "乾燥",
+      "explanation": "四角を基本に、干し方や乾燥方法を示します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "消費者庁「新しい洗濯表示」",
+          "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/pdf/laundry_symbols_161006_0002.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "general-0004",
+      "question": "道路標識のうち、カーブや踏切などの注意を促すものの分類は？",
+      "choices": [
+        "警戒標識",
+        "規制標識",
+        "案内標識",
+        "指示標識"
+      ],
+      "answer": "警戒標識",
+      "explanation": "道路の危険箇所などを知らせるための分類です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「道路標識」",
+          "url": "https://www.mlit.go.jp/road/soudan/soudan_04a_01.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0005",
+      "question": "将棋の飛車が成ると何という駒になる？",
+      "choices": [
+        "金将",
+        "竜王",
+        "竜馬",
+        "と金"
+      ],
+      "answer": "竜王",
+      "explanation": "成る前の縦横の動きに加えて、斜めに一歩動けるようになります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本将棋連盟「駒の動きと特徴」",
+          "url": "https://www.shogi.or.jp/knowledge/shogi/03.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0006",
+      "question": "和室で掛け軸や生け花を飾るための場所は？",
+      "choices": [
+        "床の間",
+        "縁側",
+        "土間",
+        "押し入れ"
+      ],
+      "answer": "床の間",
+      "explanation": "客間などを飾るための空間で、書院造の構成要素の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "奈良市「床の間（旧田中家住宅）」",
+          "url": "https://www.city.nara.lg.jp/site/bunkazai/196339.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0007",
+      "question": "ひな祭りに当たる3月3日の節句を、五節句の呼び名で何という？",
+      "choices": [
+        "重陽",
+        "上巳",
+        "七夕",
+        "人日"
+      ],
+      "answer": "上巳",
+      "explanation": "3月3日は五節句の一つで、桃の節句とも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「節句」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C0E1B6E7.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0008",
+      "question": "歌舞伎の舞台や花道の下に広がる空間を何という？",
+      "choices": [
+        "桟敷",
+        "奈落",
+        "高座",
+        "上手"
+      ],
+      "answer": "奈落",
+      "explanation": "舞台装置などが設けられる舞台下の空間です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「歌舞伎の舞台」",
+          "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/stage/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0009",
+      "question": "紫水晶とも呼ばれる、2月の誕生石の一つは？",
+      "choices": [
+        "エメラルド",
+        "ルビー",
+        "アメシスト",
+        "ガーネット"
+      ],
+      "answer": "アメシスト",
+      "explanation": "紫色の水晶の名称です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本ジュエリー協会「誕生石」",
+          "url": "https://jja.ne.jp/lib/aboutjewellery/pdf/birthstones2.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0010",
+      "question": "返信用の部分と往信用の部分が一体となった郵便はがきは？",
+      "choices": [
+        "往復はがき",
+        "暑中見舞いはがき",
+        "年賀はがき",
+        "絵はがき"
+      ],
+      "answer": "往復はがき",
+      "explanation": "相手に返信用のはがきも一緒に届けられる形式です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「はがきの種類」",
+          "url": "https://www.post.japanpost.jp/service/send/domestic/mail/postcard/"
+        }
+      ]
+    },
+    {
+      "id": "general-0011",
+      "question": "チェスでキングとルークを一度に動かす特別な手は？",
+      "choices": [
+        "チェックメイト",
+        "ステイルメイト",
+        "キャスリング",
+        "アンパッサン"
+      ],
+      "answer": "キャスリング",
+      "explanation": "条件を満たすとキングとルークを同時に移動できます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "FIDE「Laws of Chess」",
+          "url": "https://handbook.fide.com/chapter/E012023"
+        }
+      ]
+    },
+    {
+      "id": "general-0012",
+      "question": "次のうち日本の祝日として実際に定められているものは？",
+      "choices": [
+        "空の日",
+        "山の日",
+        "森の日",
+        "川の日"
+      ],
+      "answer": "山の日",
+      "explanation": "山の日は国民の祝日の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「国民の祝日」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/faq/holiday.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0013",
+      "question": "カメラのレンズで光の通り道の広さを調整する仕組みは？",
+      "choices": [
+        "三脚",
+        "ストラップ",
+        "ファインダー",
+        "絞り"
+      ],
+      "answer": "絞り",
+      "explanation": "開口部を調整して光の量を変え、背景のぼけ方にも影響します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本カメラ博物館「絞りの魔法」",
+          "url": "https://www.jcii-cameramuseum.jp/kids/photomagic/magic-diaphragm/"
+        }
+      ]
+    },
+    {
+      "id": "general-0014",
+      "question": "童話「おじいさんのランプ」を書いた作家は？",
+      "choices": [
+        "島崎藤村",
+        "夏目漱石",
+        "新美南吉",
+        "森鴎外"
+      ],
+      "answer": "新美南吉",
+      "explanation": "1942年に刊行された南吉の童話集の題名にもなっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国際子ども図書館「児童文学者コーナー 新美南吉」",
+          "url": "https://www.kodomo.go.jp/jcl/person/niimi.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0015",
+      "question": "十二支で方角を表したとき、真東を示すものは？",
+      "choices": [
+        "子",
+        "卯",
+        "午",
+        "酉"
+      ],
+      "answer": "卯",
+      "explanation": "子を北、午を南とし、卯は東に当たります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「十二支」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BDBDC6F3BBD9.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0016",
+      "question": "次のうちオーケストラの弦楽器は？",
+      "choices": [
+        "オーボエ",
+        "ホルン",
+        "ティンパニ",
+        "ビオラ"
+      ],
+      "answer": "ビオラ",
+      "explanation": "ビオラはバイオリンやチェロなどと同じ弦楽器です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ヤマハ「オーケストラの楽器編成」",
+          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0017",
+      "question": "機械式時計とクオーツ時計の仕組みを融合したセイコーの機構名は？",
+      "choices": [
+        "オーバードライブ",
+        "ハーモニックドライブ",
+        "ダイレクトドライブ",
+        "スプリングドライブ"
+      ],
+      "answer": "スプリングドライブ",
+      "explanation": "ぜんまいを動力とし、クオーツで精度を制御する機構です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "セイコーミュージアム銀座「スプリングドライブ」",
+          "url": "https://museum.seiko.co.jp/seiko_history/milestone/7f09daa36ee9bdeb7bacacd0eb26654ed1641799/"
+        }
+      ]
+    },
+    {
+      "id": "general-0018",
+      "question": "雅楽で円形の金属を木枠に吊るし打って鳴らす楽器は？",
+      "choices": [
+        "笙",
+        "琵琶",
+        "高麗笛",
+        "鉦鼓"
+      ],
+      "answer": "鉦鼓",
+      "explanation": "雅楽の打楽器の一つで、金属製の鉦を使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「雅楽の楽器」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/bugaku/sa2.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0019",
+      "question": "道路標識のうち、行き先や方面を示すものの分類は？",
+      "choices": [
+        "案内標識",
+        "警戒標識",
+        "指示標識",
+        "規制標識"
+      ],
+      "answer": "案内標識",
+      "explanation": "地名や進む方面などを知らせる標識です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「道路標識」",
+          "url": "https://www.mlit.go.jp/road/soudan/soudan_04a_01.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0020",
+      "question": "昭和42年から発行されている100円硬貨の表の花の図柄は？",
+      "choices": [
+        "藤",
+        "菊",
+        "桜",
+        "梅"
+      ],
+      "answer": "桜",
+      "explanation": "100円白銅貨の図柄には桜が使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本銀行「貨幣一覧（参考資料）」",
+          "url": "https://www5.boj.or.jp/hakken/kanjouten/kanjoutensanko.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0021",
+      "question": "チェスの盤面にあるマスは全部でいくつ？",
+      "choices": [
+        "64",
+        "36",
+        "81",
+        "100"
+      ],
+      "answer": "64",
+      "explanation": "8×8の明暗のマスを使って対局します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "FIDE「Laws of Chess」",
+          "url": "https://handbook.fide.com/chapter/E012023"
+        }
+      ]
+    },
+    {
+      "id": "general-0022",
+      "question": "短編小説「鼻」の作者である近代日本の作家は？",
+      "choices": [
+        "森鴎外",
+        "芥川龍之介",
+        "泉鏡花",
+        "二葉亭四迷"
+      ],
+      "answer": "芥川龍之介",
+      "explanation": "同人雑誌に発表したこの作品は夏目漱石にも評価されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "青空文庫「芥川龍之介」",
+          "url": "https://www.aozora.gr.jp/index_pages/person15.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0023",
+      "question": "次のうち一般的な音声ファイル形式の拡張子は？",
+      "choices": [
+        ".jpg",
+        ".gif",
+        ".wav",
+        ".png"
+      ],
+      "answer": ".wav",
+      "explanation": "WAVは音声データを記録する形式です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "京都産業大学「ファイルとディレクトリの概念」",
+          "url": "https://www.cc.kyoto-su.ac.jp/~hirai/text/files.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0024",
+      "question": "標準的な現代のピアノの鍵盤は白鍵と黒鍵を合わせていくつ？",
+      "choices": [
+        "100鍵",
+        "88鍵",
+        "76鍵",
+        "61鍵"
+      ],
+      "answer": "88鍵",
+      "explanation": "一般的なアコースティックピアノは88鍵で構成されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ヤマハ「鍵盤楽器」",
+          "url": "https://jp.yamaha.com/services/k-onb/keyboards-howto/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0025",
+      "question": "建仁寺に伝わる俵屋宗達の風神雷神図を忠実に模した絵を制作したのは？",
+      "choices": [
+        "尾形光琳",
+        "雪舟",
+        "狩野永徳",
+        "葛飾北斎"
+      ],
+      "answer": "尾形光琳",
+      "explanation": "琳派の系譜を象徴する作品で、後の画家も同じ図様を描きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文化庁「国指定文化財等データベース」",
+          "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/965"
+        }
+      ]
+    },
+    {
+      "id": "general-0026",
+      "question": "正式な19路の碁盤に石を置ける交点はいくつ？",
+      "choices": [
+        "361",
+        "171",
+        "324",
+        "400"
+      ],
+      "answer": "361",
+      "explanation": "縦横に19本ずつの線があり、19×19の交点ができます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本棋院「囲碁の基本：囲碁の道具」",
+          "url": "https://www.nihonkiin.or.jp/teach/lesson/school/kigu.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0027",
+      "question": "同じマークの連続した数字を7を中心に並べるトランプ遊びは？",
+      "choices": [
+        "ババ抜き",
+        "七並べ",
+        "ブラックジャック",
+        "神経衰弱"
+      ],
+      "answer": "七並べ",
+      "explanation": "各マークの7を起点に、隣り合う数字をつなげます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本高血圧学会「トランプの一般的な遊び方」",
+          "url": "https://www.jpnsh.jp/data/natokari_trump_01.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0028",
+      "question": "縦長の封筒で郵便切手を貼る基本の位置は？",
+      "choices": [
+        "中央",
+        "右下",
+        "左下",
+        "左上"
+      ],
+      "answer": "左上",
+      "explanation": "郵便物の機械による仕分けが円滑になる位置です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「切手のマナー」",
+          "url": "https://www.post.japanpost.jp/enjoy/culture/howto/stamp/"
+        }
+      ]
+    },
+    {
+      "id": "general-0029",
+      "question": "商品などのデザインを保護する産業財産権は？",
+      "choices": [
+        "特許権",
+        "意匠権",
+        "実用新案権",
+        "商標権"
+      ],
+      "answer": "意匠権",
+      "explanation": "物品などのデザインに関する権利です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "特許庁「知的財産権の比較」",
+          "url": "https://www.jpo.go.jp/news/shinchaku/event/seminer/document/2025_chizai-setsumeikai/seidogaiyo.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "general-0030",
+      "question": "将棋で成っていない状態で縦横に何マスでも進める駒は？",
+      "choices": [
+        "角行",
+        "香車",
+        "桂馬",
+        "飛車"
+      ],
+      "answer": "飛車",
+      "explanation": "進む途中に他の駒がない場合、縦横方向に長く移動できます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本将棋連盟「駒の動きと特徴」",
+          "url": "https://www.shogi.or.jp/knowledge/shogi/03.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0031",
+      "question": "ピアノの名曲「別れの曲」の作曲者は？",
+      "choices": [
+        "ハイドン",
+        "ショパン",
+        "バッハ",
+        "ヘンデル"
+      ],
+      "answer": "ショパン",
+      "explanation": "ショパンの代表的なピアノ曲の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本音楽協会「クラシック音楽」",
+          "url": "https://classicmusic.tokyo/classic/"
+        }
+      ]
+    },
+    {
+      "id": "general-0032",
+      "question": "柔らかく垂れ下がった時計が描かれた絵画「記憶の固執」の作者は？",
+      "choices": [
+        "ダリ",
+        "モネ",
+        "ミレー",
+        "ピカソ"
+      ],
+      "answer": "ダリ",
+      "explanation": "現実にはあり得ない光景を描いたシュルレアリスムの代表的作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ニューヨーク近代美術館「The Persistence of Memory」",
+          "url": "https://www.moma.org/collection/works/79018/"
+        }
+      ]
+    },
+    {
+      "id": "general-0033",
+      "question": "オペラの始まりに演奏され、作品の雰囲気を伝える器楽曲は？",
+      "choices": [
+        "序曲",
+        "終曲",
+        "間奏曲",
+        "変奏曲"
+      ],
+      "answer": "序曲",
+      "explanation": "幕が開く前などに演奏され、劇の導入となります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "札幌市民交流プラザ「オペラ用語解説」",
+          "url": "https://www.sapporo-community-plaza.jp/upimg/creative-opera-mix_vol3.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "general-0034",
+      "question": "三味線のもとになったとされる琉球の楽器は？",
+      "choices": [
+        "龍笛",
+        "箏",
+        "三線",
+        "尺八"
+      ],
+      "answer": "三線",
+      "explanation": "琉球から伝わった楽器を日本風に改良して成立したとされています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「楽器図鑑・細棹三味線」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/231_hosozao.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0035",
+      "question": "風呂敷などに見られる、植物のつるを思わせる伝統文様は？",
+      "choices": [
+        "市松",
+        "霞",
+        "鹿の子",
+        "唐草"
+      ],
+      "answer": "唐草",
+      "explanation": "植物を図案化したもので、風呂敷の柄としても親しまれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の伝統文様」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0036",
+      "question": "手紙を「拝啓」で書き始めた場合、一般的な結びの言葉は？",
+      "choices": [
+        "前略",
+        "拝復",
+        "敬具",
+        "謹啓"
+      ],
+      "answer": "敬具",
+      "explanation": "手紙の冒頭と結びの挨拶には対応する組み合わせがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「手紙の基本形式」",
+          "url": "https://www.post.japanpost.jp/enjoy/culture/howto/navi/mame_knowledge.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0037",
+      "question": "寄席で出演中の落語家の名前を示す紙の札を何という？",
+      "choices": [
+        "見台",
+        "木戸",
+        "のれん",
+        "めくり"
+      ],
+      "answer": "めくり",
+      "explanation": "出演者名の札で、独特の寄席文字で書かれることがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "京都市観光協会「落語入門の入門」",
+          "url": "https://ja.kyoto.travel/traditionalculture/rakugo.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0038",
+      "question": "PDFのPは何という英単語の頭文字？",
+      "choices": [
+        "Portable",
+        "Personal",
+        "Print",
+        "Paper"
+      ],
+      "answer": "Portable",
+      "explanation": "正式名称はPortable Document Formatです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "Adobe「PDFとは？」",
+          "url": "https://www.adobe.com/jp/acrobat/roc/blog/about-pdf.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0039",
+      "question": "ファイル名の末尾で、ファイルの種類を識別するために用いる部分は？",
+      "choices": [
+        "タスクバー",
+        "カーソル",
+        "拡張子",
+        "フォルダー"
+      ],
+      "answer": "拡張子",
+      "explanation": "通常はピリオドの後に記され、ファイルの形式を示します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "Microsoft「Windowsの一般的なファイル名拡張子」",
+          "url": "https://support.microsoft.com/ja-jp/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows"
+        }
+      ]
+    },
+    {
+      "id": "general-0040",
+      "question": "十二支の並びでウサギの次に来る動物は？",
+      "choices": [
+        "寅",
+        "巳",
+        "辰",
+        "午"
+      ],
+      "answer": "辰",
+      "explanation": "十二支は子、丑、寅、卯、辰という順に続きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「十二支」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BDBDC6F3BBD9.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0041",
+      "question": "船の操舵装置や計器がある指揮所は何と呼ばれる？",
+      "choices": [
+        "機関室",
+        "船倉",
+        "船尾",
+        "船橋"
+      ],
+      "answer": "船橋",
+      "explanation": "英語ではブリッジと呼ばれる、操船の中心となる場所です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「船舶の主な各部の名称」",
+          "url": "https://www.mlit.go.jp/maritime/content/001585434.pdf#page=54"
+        }
+      ]
+    },
+    {
+      "id": "general-0042",
+      "question": "碁盤の中央にある星には何という名称がある？",
+      "choices": [
+        "中央宮",
+        "天元",
+        "本丸",
+        "王座"
+      ],
+      "answer": "天元",
+      "explanation": "19路の碁盤にある9個の星のうち中心の点を指します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本棋院「囲碁の基本：囲碁の道具」",
+          "url": "https://www.nihonkiin.or.jp/teach/lesson/school/kigu.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0043",
+      "question": "印刷で用いられるCMYKの4色に含まれない色は？",
+      "choices": [
+        "グリーン",
+        "イエロー",
+        "シアン",
+        "マゼンタ"
+      ],
+      "answer": "グリーン",
+      "explanation": "CMYKはシアン、マゼンタ、イエロー、ブラックの4色です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "Adobe「特定色域の選択」",
+          "url": "https://blog.adobe.com/jp/publish/2017/08/02/photo-retouch-details-selective-color"
+        }
+      ]
+    },
+    {
+      "id": "general-0044",
+      "question": "文楽で物語や登場人物のせりふを語る役割は？",
+      "choices": [
+        "太夫",
+        "木戸番",
+        "人形遣い",
+        "狂言方"
+      ],
+      "answer": "太夫",
+      "explanation": "人物のせりふから情景描写までを語り分けます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「文楽・どんな役割？」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0045",
+      "question": "神社の祭典で参拝者が自ら手に取り神前に供えて拝礼するものは？",
+      "choices": [
+        "絵馬",
+        "鳥居",
+        "御朱印",
+        "玉串"
+      ],
+      "answer": "玉串",
+      "explanation": "祭典で神への敬意を示して捧げるものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "神社本庁「玉串の意味」",
+          "url": "https://www.jinjahoncho.or.jp/omairi/tamagushi/"
+        }
+      ]
+    },
+    {
+      "id": "general-0046",
+      "question": "箏曲の基礎を築いたとされる江戸時代初期の音楽家は？",
+      "choices": [
+        "八橋検校",
+        "紀貫之",
+        "近松門左衛門",
+        "世阿弥"
+      ],
+      "answer": "八橋検校",
+      "explanation": "箏の調弦法などを工夫し、箏曲の発展に寄与しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「楽器図鑑・箏」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/101_koto_sp.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0047",
+      "question": "昭和34年から発行されている10円硬貨の表に描かれた建物は？",
+      "choices": [
+        "国会議事堂",
+        "東京駅",
+        "平等院鳳凰堂",
+        "金閣寺"
+      ],
+      "answer": "平等院鳳凰堂",
+      "explanation": "青銅製の10円硬貨には平等院鳳凰堂の図柄が使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本銀行「貨幣一覧（参考資料）」",
+          "url": "https://www5.boj.or.jp/hakken/kanjouten/kanjoutensanko.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0048",
+      "question": "寄席で出演者交代時に座布団を返すなど高座を整える係は？",
+      "choices": [
+        "木戸番",
+        "お茶子",
+        "鳴物方",
+        "後見"
+      ],
+      "answer": "お茶子",
+      "explanation": "次の演者のために座布団やめくりを整える役です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "立命館大学「落語研究会」",
+          "url": "https://www.ritsumei.ac.jp/features/culture/rakugo/"
+        }
+      ]
+    },
+    {
+      "id": "general-0049",
+      "question": "洗濯表示の基本記号に大きなバツ印が付くと何を意味する？",
+      "choices": [
+        "処理時間を半分にする",
+        "その処理は禁止",
+        "その処理を推奨",
+        "処理時間を2倍にする"
+      ],
+      "answer": "その処理は禁止",
+      "explanation": "バツ印はその方法を行えないことを示します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "消費者庁「新しい洗濯表示」",
+          "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/pdf/laundry_symbols_161006_0002.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "general-0050",
+      "question": "5月5日の節句の伝統的な呼び名は？",
+      "choices": [
+        "上巳",
+        "重陽",
+        "人日",
+        "端午"
+      ],
+      "answer": "端午",
+      "explanation": "五節句では5月5日に当たります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「節句」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C0E1B6E7.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0051",
+      "question": "動物の子の背にある斑点をもとにした伝統文様は？",
+      "choices": [
+        "鹿の子",
+        "七宝",
+        "千鳥",
+        "唐草"
+      ],
+      "answer": "鹿の子",
+      "explanation": "子ジカの背中の白い斑点を図案化した文様です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の伝統文様」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0052",
+      "question": "商品やサービスのマークを保護する産業財産権は？",
+      "choices": [
+        "商標権",
+        "特許権",
+        "著作権",
+        "意匠権"
+      ],
+      "answer": "商標権",
+      "explanation": "商品やサービスを識別する標識に関わる権利です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "特許庁「知的財産権の比較」",
+          "url": "https://www.jpo.go.jp/news/shinchaku/event/seminer/document/2025_chizai-setsumeikai/seidogaiyo.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "general-0053",
+      "question": "定型の短歌は合計何音で構成される？",
+      "choices": [
+        "36音",
+        "31音",
+        "24音",
+        "17音"
+      ],
+      "answer": "31音",
+      "explanation": "五・七・五・七・七が短歌の基本形です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "龍郷町「短歌・俳句・川柳それぞれの違い」",
+          "url": "https://www.town.tatsugo.lg.jp/ryugakukan/documents/tigai.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0054",
+      "question": "落語で財布や本などの代わりにも使う布製の小道具は？",
+      "choices": [
+        "手ぬぐい",
+        "風呂敷",
+        "のれん",
+        "座布団"
+      ],
+      "answer": "手ぬぐい",
+      "explanation": "折ったり丸めたりして、話の中の物に見立てます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "京都市観光協会「落語入門の入門」",
+          "url": "https://ja.kyoto.travel/traditionalculture/rakugo.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0055",
+      "question": "若い女性の晴れ着として親しまれる、袖丈の長い着物は？",
+      "choices": [
+        "振袖",
+        "羽織",
+        "留袖",
+        "甚平"
+      ],
+      "answer": "振袖",
+      "explanation": "長く垂れる袖が特徴の着物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ジャパンサーチ「振袖」",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JmZ6lqgvRD4"
+        }
+      ]
+    },
+    {
+      "id": "general-0056",
+      "question": "歌舞伎で舞台から客席を通って延びている通路は？",
+      "choices": [
+        "袖",
+        "花道",
+        "奈落",
+        "楽屋"
+      ],
+      "answer": "花道",
+      "explanation": "役者の登退場などに使う、客席内を通る道です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「歌舞伎の舞台」",
+          "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/stage/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0057",
+      "question": "一般的なトランプでジョーカーを除くと、カードは全部で何枚？",
+      "choices": [
+        "54枚",
+        "48枚",
+        "52枚",
+        "60枚"
+      ],
+      "answer": "52枚",
+      "explanation": "4種類のマークそれぞれに13枚の札があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文部科学省「乗法定理の簡単な例」",
+          "url": "https://www.mext.go.jp/content/20260706-mxt_syogai01-000046146_4.pdf#page=53"
+        }
+      ]
+    },
+    {
+      "id": "general-0058",
+      "question": "雅楽の管楽器で、竹管を束ねたような形をして和音を奏でるものは？",
+      "choices": [
+        "笙",
+        "篳篥",
+        "龍笛",
+        "鞨鼓"
+      ],
+      "answer": "笙",
+      "explanation": "鳥が翼を休めたような形を持つ管楽器です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「雅楽の楽器」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/bugaku/sa2.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0059",
+      "question": "年の最初の日である1月1日の祝日の正式名称は？",
+      "choices": [
+        "元日",
+        "新年の日",
+        "元旦",
+        "正月"
+      ],
+      "answer": "元日",
+      "explanation": "祝日法で定められている名称は元日です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "内閣府「国民の祝日について」",
+          "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0060",
+      "question": "次のうち和紙の主要な原料として使われる植物は？",
+      "choices": [
+        "アサガオ",
+        "ヒマワリ",
+        "ススキ",
+        "楮"
+      ],
+      "answer": "楮",
+      "explanation": "楮の皮の繊維は長く強いため、丈夫な和紙を作るのに適します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「和紙の主な原料」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0061",
+      "question": "自宅の池に咲く睡蓮を繰り返し描いた画家は？",
+      "choices": [
+        "ルノワール",
+        "ミレー",
+        "ゴッホ",
+        "モネ"
+      ],
+      "answer": "モネ",
+      "explanation": "モネは自宅の庭と池を題材に多くの絵を制作しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立西洋美術館「睡蓮」",
+          "url": "https://collection.nmwa.go.jp/P.1959-0151.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0062",
+      "question": "図書館で本の分類に用いる日本十進分類法の略称は？",
+      "choices": [
+        "ISSN",
+        "ISBN",
+        "NDC",
+        "JAN"
+      ],
+      "answer": "NDC",
+      "explanation": "0から9までの分類を基に、内容に応じて細分化します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国際子ども図書館「図書館での本の探し方」",
+          "url": "https://www.kodomo.go.jp/file/use/room/teens/panel_basics.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "general-0063",
+      "question": "入学祝いなど、何度あってもうれしいお祝いに使う水引の結び方は？",
+      "choices": [
+        "こぶ結び",
+        "蝶結び",
+        "もやい結び",
+        "結び切り"
+      ],
+      "answer": "蝶結び",
+      "explanation": "ほどいて結び直せることから、繰り返してよいお祝いに用いられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文化庁「生活者としての外国人のための日本語教育」",
+          "url": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/seikatsusha/h24_nihongo_program_a/pdf/a_26_1.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "id": "general-0064",
+      "question": "カメの甲羅を思わせる伝統文様は？",
+      "choices": [
+        "唐草",
+        "亀甲",
+        "流水",
+        "七宝"
+      ],
+      "answer": "亀甲",
+      "explanation": "六角形を重ねた柄で、長寿を願う吉祥文様として用いられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の伝統文様」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0065",
+      "question": "書籍を識別する国際標準図書番号をアルファベット4文字でいうと？",
+      "choices": [
+        "ISSN",
+        "ISBN",
+        "HTML",
+        "JPEG"
+      ],
+      "answer": "ISBN",
+      "explanation": "図書の識別に用いる国際的な番号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「よくあるご質問：ISSN」",
+          "url": "https://www.ndl.go.jp/help/issn"
+        }
+      ]
+    },
+    {
+      "id": "general-0066",
+      "question": "「ブレーメンの音楽隊」が収録されている有名な童話集は？",
+      "choices": [
+        "アンデルセン童話",
+        "グリム童話",
+        "千夜一夜物語",
+        "イソップ寓話"
+      ],
+      "answer": "グリム童話",
+      "explanation": "ドイツのグリム兄弟による童話集で知られる物語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国際子ども図書館「なんだか怖い、でも見たい」",
+          "url": "https://www.kodomo.go.jp/file/event/exhibition/data_backnumber/fear.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0067",
+      "question": "トランプのJ、Q、Kのうち女王を表すものは？",
+      "choices": [
+        "J",
+        "K",
+        "A",
+        "Q"
+      ],
+      "answer": "Q",
+      "explanation": "QはQueenの頭文字で、女王の絵札です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "東京工科大学「大貧民のルール」",
+          "url": "https://www2.teu.ac.jp/gamelab/research/StudentThesis/Graduation/thesis2012_yagai.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "general-0068",
+      "question": "伝統的な木製人形のこけしを作る職人は何と呼ばれる？",
+      "choices": [
+        "表具師",
+        "木地師",
+        "石工",
+        "鋳物師"
+      ],
+      "answer": "木地師",
+      "explanation": "ろくろで木を加工し、各地の特色を持つ人形を作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "人形ミュージアム「こけし」",
+          "url": "https://www.dollsmuseum.jp/gallery/%E3%81%93%E3%81%91%E3%81%97/"
+        }
+      ]
+    },
+    {
+      "id": "general-0069",
+      "question": "歌舞伎で顔に鮮やかな線などを描く特徴的な化粧を何という？",
+      "choices": [
+        "白描",
+        "面打ち",
+        "型染め",
+        "隈取"
+      ],
+      "answer": "隈取",
+      "explanation": "役柄の性格や特徴を視覚的に伝える歌舞伎の化粧です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「はじめての歌舞伎・役柄と化粧」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc25/jp/kumadori-makeup/stock-characters.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0070",
+      "question": "交響曲第9番に合唱を取り入れた作曲家は？",
+      "choices": [
+        "ヴィヴァルディ",
+        "ラヴェル",
+        "ベートーヴェン",
+        "ショパン"
+      ],
+      "answer": "ベートーヴェン",
+      "explanation": "第9交響曲は合唱付きの作品として知られています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本音楽協会「クラシック音楽」",
+          "url": "https://classicmusic.tokyo/classic/"
+        }
+      ]
+    },
+    {
+      "id": "general-0071",
+      "question": "日本語の一般的な点字では、ひらがなとカタカナをどう区別する？",
+      "choices": [
+        "区別しない",
+        "点の色で区別する",
+        "文字の大きさで区別する",
+        "読み方向で区別する"
+      ],
+      "answer": "区別しない",
+      "explanation": "一般的な日本語点字では、両者は同じかな文字体系で表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本点字図書館「点字の歴史としくみ」",
+          "url": "https://www.nittento.or.jp/about/scene/braille.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0072",
+      "question": "人物を撮る際、他の条件が同じなら背景をぼかすためにどうする？",
+      "choices": [
+        "ズームを固定する",
+        "ストラップを外す",
+        "絞りを開く",
+        "絞りを絞る"
+      ],
+      "answer": "絞りを開く",
+      "explanation": "絞りを開くとピントの合う範囲が浅くなりやすくなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本カメラ博物館「絞りの魔法」",
+          "url": "https://www.jcii-cameramuseum.jp/kids/photomagic/magic-diaphragm/"
+        }
+      ]
+    },
+    {
+      "id": "general-0073",
+      "question": "和紙の主な原料のうち、枝が3つに分かれることからその名がついた植物は？",
+      "choices": [
+        "三椏",
+        "雁皮",
+        "楮",
+        "杉"
+      ],
+      "answer": "三椏",
+      "explanation": "三椏は紙幣などにも利用される和紙の原料です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「和紙の主な原料」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0074",
+      "question": "多くの人が同じ旋律を一緒に歌う演奏形態は？",
+      "choices": [
+        "重唱",
+        "斉唱",
+        "独唱",
+        "輪唱"
+      ],
+      "answer": "斉唱",
+      "explanation": "異なる声部に分かれず、同じ旋律を歌う形です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本図書館協会「日本目録規則」",
+          "url": "https://www.jla.or.jp/wp/wp-content/uploads/2025/04/ncr2018_b1_201812.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "general-0075",
+      "question": "一般的なQRコードの大きな位置検出用の四角い模様は何隅にある？",
+      "choices": [
+        "3隅",
+        "1隅",
+        "4隅",
+        "2隅"
+      ],
+      "answer": "3隅",
+      "explanation": "3か所の特徴的な模様から読み取り機がコードの位置や向きを認識します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "特許庁「QRコード」",
+          "url": "https://www.jpo.go.jp/news/koho/innovation/01_qrcode.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0076",
+      "question": "2024年に発行が始まった五千円札の表面の肖像は？",
+      "choices": [
+        "北里柴三郎",
+        "津田梅子",
+        "与謝野晶子",
+        "樋口一葉"
+      ],
+      "answer": "津田梅子",
+      "explanation": "女子高等教育の発展に尽力した人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立印刷局「新しいお札の紹介」",
+          "url": "https://www.npb.go.jp/museum/archive/kako/r05/r050719_kaisatu.files/tenji_r05_kaisatu_booklet.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "general-0077",
+      "question": "祝日法で1月の第2月曜日と定められている祝日は？",
+      "choices": [
+        "勤労感謝の日",
+        "成人の日",
+        "敬老の日",
+        "文化の日"
+      ],
+      "answer": "成人の日",
+      "explanation": "成人を迎えた若者を祝福する趣旨の祝日です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "内閣府「国民の祝日について」",
+          "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0078",
+      "question": "クラシックバレエで2人のダンサーによる踊りは？",
+      "choices": [
+        "プリエ",
+        "アラベスク",
+        "ピルエット",
+        "パ・ド・ドゥ"
+      ],
+      "answer": "パ・ド・ドゥ",
+      "explanation": "通常は男女2人で踊る形を指すバレエ用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "劇団四季「クラシックバレエ入門」",
+          "url": "https://cms.shiki.jp/applause/aaip/learn_more/ballet.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0079",
+      "question": "駅や空港で言語に頼らず情報を図形で伝える記号の呼び名は？",
+      "choices": [
+        "ピクトグラム",
+        "アナグラム",
+        "プログラム",
+        "ホログラム"
+      ],
+      "answer": "ピクトグラム",
+      "explanation": "さまざまな言語の利用者にも情報を伝えやすい案内記号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「案内用図記号」",
+          "url": "https://www.mlit.go.jp/sogoseisaku/barrierfree/sosei_barrierfree_tk_000145.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0080",
+      "question": "手紙の冒頭の「拝復」はどんな手紙に使う頭語？",
+      "choices": [
+        "お見舞いのみ",
+        "返信",
+        "初対面の挨拶",
+        "年賀状のみ"
+      ],
+      "answer": "返信",
+      "explanation": "受け取った手紙に返事を書く場合に用いる頭語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「頭語と結語」",
+          "url": "https://www.post.japanpost.jp/enjoy/culture/howto/navi/mame_dear.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0081",
+      "question": "鉄道で何本ものレールを溶接して長くつないだものは？",
+      "choices": [
+        "モノレール",
+        "ラックレール",
+        "ロングレール",
+        "ガードレール"
+      ],
+      "answer": "ロングレール",
+      "explanation": "継ぎ目を減らして騒音を抑え、走行安定性を高めます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "鉄道・運輸機構「北陸新幹線軌道工事」",
+          "url": "https://www.jrtt.go.jp/project/asset/pdf/hokuriku/PamphletOrbit.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0082",
+      "question": "空港で滑走路や駐機場などを結ぶ航空機の通り道は？",
+      "choices": [
+        "航路",
+        "誘導路",
+        "ターミナル",
+        "管制塔"
+      ],
+      "answer": "誘導路",
+      "explanation": "航空機が地上で移動するために用いる経路です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省近畿地方整備局「誘導路」",
+          "url": "https://www.pa.kkr.mlit.go.jp/osakaport/sky/project/equipment/area3.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0083",
+      "question": "貝殻の光沢を利用して工芸品を飾る技法は？",
+      "choices": [
+        "織部",
+        "型染め",
+        "蒔絵",
+        "螺鈿"
+      ],
+      "answer": "螺鈿",
+      "explanation": "貝を用いる装飾で、漆芸ではほかの技法と組み合わせることもあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文化庁「蒔絵」",
+          "url": "https://online.bunka.go.jp/heritages/detail/204253"
+        }
+      ]
+    },
+    {
+      "id": "general-0084",
+      "question": "高崎だるまの顔の眉には、縁起のよい何の動物が表現されている？",
+      "choices": [
+        "虎",
+        "鳳凰",
+        "鶴",
+        "鯉"
+      ],
+      "answer": "鶴",
+      "explanation": "眉には鶴、ひげには亀が表されているのが特徴です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "高崎市「高崎だるまについて」",
+          "url": "https://www.city.takasaki.gunma.jp/site/sightseeing/3052.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0085",
+      "question": "能舞台の正面奥の鏡板に伝統的に描かれる木は？",
+      "choices": [
+        "松",
+        "梅",
+        "竹",
+        "柳"
+      ],
+      "answer": "松",
+      "explanation": "正面の背景には松の絵が描かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「能の舞台の特色」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/kouzou/stage/tokusyoku.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0086",
+      "question": "神社の境内で石製などの像が一対で置かれることが多い動物像は？",
+      "choices": [
+        "招き猫",
+        "こけし",
+        "達磨",
+        "狛犬"
+      ],
+      "answer": "狛犬",
+      "explanation": "神社の境内でよく見られる像で、木製や陶製の例もあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "神社本庁「狛犬について」",
+          "url": "https://www.jinjahoncho.or.jp/omairi/komainu/"
+        }
+      ]
+    },
+    {
+      "id": "general-0087",
+      "question": "一眼レフの仕組みなどを見せるため、内部が見えるように切った展示模型は？",
+      "choices": [
+        "レプリカ",
+        "ジオラマ",
+        "シルエット",
+        "カットモデル"
+      ],
+      "answer": "カットモデル",
+      "explanation": "断面を見せて、内部のつくりを説明する模型です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本カメラ博物館「カメラのしくみ」",
+          "url": "https://www.jcii-cameramuseum.jp/kids/2005/01/01/7570/"
+        }
+      ]
+    },
+    {
+      "id": "general-0088",
+      "question": "バレエ用語のプリエはどんな動き？",
+      "choices": [
+        "膝を曲げる",
+        "拍手する",
+        "頭を左右に振る",
+        "後ろ向きに歩く"
+      ],
+      "answer": "膝を曲げる",
+      "explanation": "膝を曲げる基本動作を表す用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "千代田バレエスタジオ「バレエ用語集」",
+          "url": "https://www.studiomarty-tokyo-chiyoda.com/%E3%83%90%E3%83%AC%E3%82%A8%E6%83%85%E5%A0%B1/%E3%83%90%E3%83%AC%E3%82%A8%E7%94%A8%E8%AA%9E%E9%9B%86/"
+        }
+      ]
+    },
+    {
+      "id": "general-0089",
+      "question": "Suicaを最初に導入した鉄道事業者は？",
+      "choices": [
+        "JR西日本",
+        "JR北海道",
+        "JR九州",
+        "JR東日本"
+      ],
+      "answer": "JR東日本",
+      "explanation": "JR東日本が2001年にサービスを開始しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「Suica」",
+          "url": "https://www.mlit.go.jp/tetudo/iccard/jreast.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0090",
+      "question": "日本十進分類法で、最初の分類番号が9の本は何の分野？",
+      "choices": [
+        "歴史",
+        "文学",
+        "芸術",
+        "自然科学"
+      ],
+      "answer": "文学",
+      "explanation": "図書館で文学作品を探す際の目安となる番号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国際子ども図書館「図書館での本の探し方」",
+          "url": "https://www.kodomo.go.jp/file/use/room/teens/panel_basics.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "general-0091",
+      "question": "将棋盤は全部でいくつの升目に分かれている？",
+      "choices": [
+        "81",
+        "64",
+        "100",
+        "90"
+      ],
+      "answer": "81",
+      "explanation": "縦9マス、横9マスの盤面です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本将棋連盟「対局規則」",
+          "url": "https://www.shogi.or.jp/match/taikyoku_rules/taikyoku_rules.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "general-0092",
+      "question": "歌舞伎役者の衣装に由来する名を持つ格子文様は？",
+      "choices": [
+        "青海波",
+        "鹿の子",
+        "市松",
+        "霞"
+      ],
+      "answer": "市松",
+      "explanation": "正方形などを交互に並べた柄で、歌舞伎役者の衣装からその名が広まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の伝統文様」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0093",
+      "question": "「三四郎」「門」「明暗」を書いた作家は？",
+      "choices": [
+        "島崎藤村",
+        "森鴎外",
+        "永井荷風",
+        "夏目漱石"
+      ],
+      "answer": "夏目漱石",
+      "explanation": "漱石は近代日本文学を代表する小説家の一人です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「夏目漱石」",
+          "url": "https://www.ndl.go.jp/portrait/datas/307/"
+        }
+      ]
+    },
+    {
+      "id": "general-0094",
+      "question": "絵画「モナ・リザ」の作者は？",
+      "choices": [
+        "レオナルド・ダ・ヴィンチ",
+        "ボッティチェッリ",
+        "ラファエロ",
+        "ミケランジェロ"
+      ],
+      "answer": "レオナルド・ダ・ヴィンチ",
+      "explanation": "ルネサンスを代表するレオナルドの肖像画です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ルーヴル美術館「The Mona Lisa」",
+          "url": "https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-mona-lisa"
+        }
+      ]
+    },
+    {
+      "id": "general-0095",
+      "question": "囲碁で同じ形の石の取り合いを繰り返さないためのルールは？",
+      "choices": [
+        "コウ",
+        "セキ",
+        "ダメ",
+        "コミ"
+      ],
+      "answer": "コウ",
+      "explanation": "すぐに取り返さず、いったん別の場所に着手する決まりがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本棋院「囲碁ってなあに？」",
+          "url": "https://www.nihonkiin.or.jp/teach/gakkouigo/aboutigo.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0096",
+      "question": "十干と十二支を順に組み合わせた暦の周期は何年？",
+      "choices": [
+        "120年",
+        "60年",
+        "30年",
+        "12年"
+      ],
+      "answer": "60年",
+      "explanation": "十干と十二支の組み合わせは60通りで一巡します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「六十干支のよみ方」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/faq/60kansi.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0097",
+      "question": "洗濯表示の三角形の記号は何に関する表示？",
+      "choices": [
+        "乾燥",
+        "家庭洗濯",
+        "アイロン",
+        "漂白"
+      ],
+      "answer": "漂白",
+      "explanation": "漂白剤による処理が可能かどうかなどを表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "消費者庁「新しい洗濯表示」",
+          "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/pdf/laundry_symbols_161006_0002.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "general-0098",
+      "question": "「アイネ・クライネ・ナハトムジーク」を作曲したのは？",
+      "choices": [
+        "ブラームス",
+        "モーツァルト",
+        "ドビュッシー",
+        "シューマン"
+      ],
+      "answer": "モーツァルト",
+      "explanation": "モーツァルトの代表的な作品の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本音楽協会「クラシック音楽」",
+          "url": "https://classicmusic.tokyo/classic/"
+        }
+      ]
+    },
+    {
+      "id": "general-0099",
+      "question": "矢羽を図案化した、着物にも用いられる文様は？",
+      "choices": [
+        "亀甲",
+        "青海波",
+        "矢絣",
+        "流水"
+      ],
+      "answer": "矢絣",
+      "explanation": "矢の羽根をかたどった柄で、婚礼にまつわる縁起物にも使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の伝統文様」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0100",
+      "question": "将棋で周囲8方向に1マスずつ進め、成ることができない駒は？",
+      "choices": [
+        "銀将",
+        "飛車",
+        "角行",
+        "玉将"
+      ],
+      "answer": "玉将",
+      "explanation": "対局の中心となる駒で、王将も同じ動きをします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本将棋連盟「駒の動きと特徴」",
+          "url": "https://www.shogi.or.jp/knowledge/shogi/03.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0101",
+      "question": "「ミロのヴィーナス」はどの種類の美術作品？",
+      "choices": [
+        "モザイク画",
+        "水墨画",
+        "古代ギリシャ彫刻",
+        "油彩画"
+      ],
+      "answer": "古代ギリシャ彫刻",
+      "explanation": "ルーヴル美術館を代表する古代ギリシャの彫刻です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ルーヴル美術館「Ideal Greek Beauty」",
+          "url": "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty"
+        }
+      ]
+    },
+    {
+      "id": "general-0102",
+      "question": "オペラで登場人物の感情を歌い上げる独唱曲を何という？",
+      "choices": [
+        "フーガ",
+        "コーダ",
+        "アリア",
+        "カノン"
+      ],
+      "answer": "アリア",
+      "explanation": "登場人物の心情を表現する、劇中の重要な聴きどころです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「図書館員のための音楽知識」",
+          "url": "https://www.ndl.go.jp/file/en/library/training/remote/music_knowledge/siryo_remote_music_knowledge.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "general-0103",
+      "question": "人間や世の中をユーモラスに表現することが多い五・七・五の文芸は？",
+      "choices": [
+        "短歌",
+        "川柳",
+        "連歌",
+        "長歌"
+      ],
+      "answer": "川柳",
+      "explanation": "川柳は季語を必須とせず、世相や人間を題材とすることが多い文芸です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "龍郷町「短歌・俳句・川柳それぞれの違い」",
+          "url": "https://www.town.tatsugo.lg.jp/ryugakukan/documents/tigai.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0104",
+      "question": "花札では各月に対応する札が何枚ずつある？",
+      "choices": [
+        "2枚",
+        "4枚",
+        "6枚",
+        "3枚"
+      ],
+      "answer": "4枚",
+      "explanation": "季節ごとの花や草木などが各月の4枚に描かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "任天堂「花札の歴史・遊びかた」",
+          "url": "https://www.nintendo.com/jp/others/hanafuda_kabufuda/howtoplay/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0105",
+      "question": "歌舞伎の花道の端にあり、役者が出入りするときに開閉される幕は？",
+      "choices": [
+        "揚幕",
+        "定式幕",
+        "緞帳",
+        "黒御簾"
+      ],
+      "answer": "揚幕",
+      "explanation": "花道の奥にある出入口の幕です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「歌舞伎の舞台」",
+          "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/stage/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0106",
+      "question": "折り紙の基本的な折り目の種類のうち、山折りと対になるものは？",
+      "choices": [
+        "袋折り",
+        "巻き折り",
+        "返し折り",
+        "谷折り"
+      ],
+      "answer": "谷折り",
+      "explanation": "折り目の方向に応じて、山と谷の二種類に分けられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "東京大学「平面折り紙の基本定理」",
+          "url": "https://www.ms.u-tokyo.ac.jp/tambara/docs/mc4h2018handout.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0107",
+      "question": "次のうち木管楽器の仲間はどれ？",
+      "choices": [
+        "クラリネット",
+        "トランペット",
+        "トロンボーン",
+        "チューバ"
+      ],
+      "answer": "クラリネット",
+      "explanation": "クラリネットは木管楽器に分類されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ヤマハ「オーケストラの楽器編成」",
+          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0108",
+      "question": "囲碁は通常、どちらの色の石から打ち始める？",
+      "choices": [
+        "赤",
+        "白",
+        "黒",
+        "青"
+      ],
+      "answer": "黒",
+      "explanation": "黒が最初の一手を打ち、白と交互に石を置きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本棋院「囲碁の基本：囲碁の道具」",
+          "url": "https://www.nihonkiin.or.jp/teach/lesson/school/kigu.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0109",
+      "question": "江戸時代に尺八を吹きながら各地を回ったことで知られる僧は？",
+      "choices": [
+        "山伏",
+        "比丘尼",
+        "虚無僧",
+        "雲水"
+      ],
+      "answer": "虚無僧",
+      "explanation": "虚無僧は尺八をお経の代わりとして吹く伝統で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「楽器図鑑・尺八」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/501_shakuhachi_sp.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0110",
+      "question": "五節句のうち、9月9日に当たるものは？",
+      "choices": [
+        "人日",
+        "上巳",
+        "端午",
+        "重陽"
+      ],
+      "answer": "重陽",
+      "explanation": "五節句は1月7日、3月3日、5月5日、7月7日、9月9日に対応します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「節句」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C0E1B6E7.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0111",
+      "question": "伝統的な文楽で主要な人形1体を操る基本の人数は？",
+      "choices": [
+        "2人",
+        "5人",
+        "3人",
+        "1人"
+      ],
+      "answer": "3人",
+      "explanation": "主遣い、左遣い、足遣いの3人が協力して動かします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「文楽・どんな役割？」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0112",
+      "question": "船首の方向を向いて左側の舷を英語で何という？",
+      "choices": [
+        "Port",
+        "Starboard",
+        "Bow",
+        "Stern"
+      ],
+      "answer": "Port",
+      "explanation": "左舷はPort、右舷はStarboardという呼び方が使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「船舶の主な各部の名称」",
+          "url": "https://www.mlit.go.jp/maritime/content/001585434.pdf#page=54"
+        }
+      ]
+    },
+    {
+      "id": "general-0113",
+      "question": "衣類の洗濯表示で、たらいの形の記号が示すものは？",
+      "choices": [
+        "アイロン",
+        "商業クリーニング",
+        "家庭洗濯",
+        "漂白"
+      ],
+      "answer": "家庭洗濯",
+      "explanation": "家庭での洗い方を示す基本記号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "消費者庁「新しい洗濯表示」",
+          "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/pdf/laundry_symbols_161006_0002.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "general-0114",
+      "question": "将棋で前方に二つ、横に一つずれた位置に跳ぶ駒は？",
+      "choices": [
+        "金将",
+        "桂馬",
+        "銀将",
+        "香車"
+      ],
+      "answer": "桂馬",
+      "explanation": "成る前の状態では前方の2か所へ跳んで移動する駒です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本将棋連盟「対局規則」",
+          "url": "https://www.shogi.or.jp/match/taikyoku_rules/taikyoku_rules.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "general-0115",
+      "question": "歌舞伎の舞台で、地下から役者をせり上げる花道の装置は？",
+      "choices": [
+        "ハナミチ",
+        "スッポン",
+        "カゲロウ",
+        "ドンチョウ"
+      ],
+      "answer": "スッポン",
+      "explanation": "花道に設けた小型のせりで、役者が下から現れる演出に使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「歌舞伎の舞台」",
+          "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/stage/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0116",
+      "question": "飲料用などのPETボトル識別マークに示される数字は？",
+      "choices": [
+        "5",
+        "2",
+        "1",
+        "7"
+      ],
+      "answer": "1",
+      "explanation": "PETボトルの識別マークには数字の1が記されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "環境省「容器包装識別表示」",
+          "url": "https://www.env.go.jp/council/03recycle/y034-15/900419398.pdf#page=27"
+        }
+      ]
+    },
+    {
+      "id": "general-0117",
+      "question": "ISSNは通常、チェック用の文字を含めて何桁？",
+      "choices": [
+        "5桁",
+        "8桁",
+        "13桁",
+        "10桁"
+      ],
+      "answer": "8桁",
+      "explanation": "7桁の数字に、数字またはXからなる確認用の1文字が続きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「ISSNについて」",
+          "url": "https://www.ndl.go.jp/data/issn/about_issn"
+        }
+      ]
+    },
+    {
+      "id": "general-0118",
+      "question": "カメラで光を取り込む時間を制御するのは？",
+      "choices": [
+        "F値",
+        "焦点距離",
+        "シャッター速度",
+        "画像の縦横比"
+      ],
+      "answer": "シャッター速度",
+      "explanation": "シャッターを開く時間の長さが露光時間に関係します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本カメラ博物館「絞りの魔法」",
+          "url": "https://www.jcii-cameramuseum.jp/kids/photomagic/magic-diaphragm/"
+        }
+      ]
+    },
+    {
+      "id": "general-0119",
+      "question": "一般的な点字の一マスは最大いくつの点の組み合わせでできている？",
+      "choices": [
+        "10個",
+        "6個",
+        "4個",
+        "8個"
+      ],
+      "answer": "6個",
+      "explanation": "縦3点を横2列に並べた構成です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本点字図書館「点字の歴史としくみ」",
+          "url": "https://www.nittento.or.jp/about/scene/braille.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0120",
+      "question": "丸い輪の模様を特徴とする伝統的な和傘は？",
+      "choices": [
+        "洋傘",
+        "提灯傘",
+        "番傘",
+        "蛇の目傘"
+      ],
+      "answer": "蛇の目傘",
+      "explanation": "輪の模様はヘビの目をかたどったものとされています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "政府広報オンライン「京都の和傘屋」",
+          "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202306/202306_02_jp.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0121",
+      "question": "童話「ごん狐」の作者は誰？",
+      "choices": [
+        "新美南吉",
+        "小川未明",
+        "坪田譲治",
+        "宮沢賢治"
+      ],
+      "answer": "新美南吉",
+      "explanation": "新美南吉は児童雑誌への投稿などを通して童話を書きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国際子ども図書館「児童文学者コーナー 新美南吉」",
+          "url": "https://www.kodomo.go.jp/jcl/person/niimi.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0122",
+      "question": "次のうち合成繊維に分類される素材は？",
+      "choices": [
+        "麻",
+        "羊毛",
+        "ポリエステル",
+        "綿"
+      ],
+      "answer": "ポリエステル",
+      "explanation": "ポリエステルは衣服などに広く使用される化学繊維です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "関税中央分析所「織物の分析」",
+          "url": "https://www.customs.go.jp/ccl/etc/3.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0123",
+      "question": "能舞台で本舞台と鏡の間をつなぐ通路は？",
+      "choices": [
+        "花道",
+        "橋掛かり",
+        "渡り廊下",
+        "廻り舞台"
+      ],
+      "answer": "橋掛かり",
+      "explanation": "役者が舞台に出入りする通路で、演技の場にもなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「能の舞台の特色」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/kouzou/stage/tokusyoku.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0124",
+      "question": "日本の一般的な郵便番号はハイフンを除いて何桁？",
+      "choices": [
+        "7桁",
+        "5桁",
+        "8桁",
+        "6桁"
+      ],
+      "answer": "7桁",
+      "explanation": "通常は3桁と4桁に区切った7桁の番号を使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「郵便番号マニュアル」",
+          "url": "https://www.post.japanpost.jp/service/search/zipcode/zipmanual/p04.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0125",
+      "question": "一般的な尺八の指孔は表と裏を合わせていくつ？",
+      "choices": [
+        "5個",
+        "3個",
+        "8個",
+        "10個"
+      ],
+      "answer": "5個",
+      "explanation": "基本形は表に4個、裏に1個の指孔があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「楽器図鑑・尺八」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/501_shakuhachi_sp.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0126",
+      "question": "奈良時代の遺跡から出土した竹とんぼに似た玩具は、何の木でできていた？",
+      "choices": [
+        "ケヤキ",
+        "ブナ",
+        "ヒノキ",
+        "カエデ"
+      ],
+      "answer": "ヒノキ",
+      "explanation": "竹ではないため、研究者によって木とんぼと名付けられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "奈良文化財研究所「木とんぼとコマ」",
+          "url": "https://www.nabunken.go.jp/nabunkenblog/2014/10/tanken55.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0127",
+      "question": "船の上部で人が歩く床部分を指す言葉は？",
+      "choices": [
+        "船首",
+        "船倉",
+        "甲板",
+        "船底"
+      ],
+      "answer": "甲板",
+      "explanation": "英語のデッキに当たる部分です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「船舶の主な各部の名称」",
+          "url": "https://www.mlit.go.jp/maritime/content/001585434.pdf#page=54"
+        }
+      ]
+    },
+    {
+      "id": "general-0128",
+      "question": "天然繊維を薬品処理して作る再生繊維に分類されるのは？",
+      "choices": [
+        "羊毛",
+        "レーヨン",
+        "ナイロン",
+        "麻"
+      ],
+      "answer": "レーヨン",
+      "explanation": "レーヨンは天然素材を化学的に処理して作る再生繊維です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "関税中央分析所「織物の分析」",
+          "url": "https://www.customs.go.jp/ccl/etc/3.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0129",
+      "question": "競技かるたでは何が勝敗を決める？",
+      "choices": [
+        "自分の持札を最後まで残す",
+        "読札を多く集める",
+        "自分の持札を先になくす",
+        "相手より早く読み終える"
+      ],
+      "answer": "自分の持札を先になくす",
+      "explanation": "取りや送り札によって自陣の札を減らしていく競技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "全日本かるた協会「ルール詳細」",
+          "url": "https://www.karuta.or.jp/karuta/rule/"
+        }
+      ]
+    },
+    {
+      "id": "general-0130",
+      "question": "チェスで最初に指すのは通常どちらの駒を持つ側？",
+      "choices": [
+        "黒",
+        "赤",
+        "白",
+        "青"
+      ],
+      "answer": "白",
+      "explanation": "白が先手で、黒と交互に駒を動かします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "FIDE「Laws of Chess」",
+          "url": "https://handbook.fide.com/chapter/E012023"
+        }
+      ]
+    },
+    {
+      "id": "general-0131",
+      "question": "昔の十二支による時刻の表し方で、正午の時間帯に当たるのは？",
+      "choices": [
+        "酉の刻",
+        "子の刻",
+        "卯の刻",
+        "午の刻"
+      ],
+      "answer": "午の刻",
+      "explanation": "定時法ではおおよそ11時から13時に対応します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「十二支」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BDBDC6F3BBD9.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0132",
+      "question": "小説「走れメロス」の作者は？",
+      "choices": [
+        "太宰治",
+        "志賀直哉",
+        "川端康成",
+        "梶井基次郎"
+      ],
+      "answer": "太宰治",
+      "explanation": "太宰治による短編小説です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "青空文庫「走れメロス」",
+          "url": "https://www.aozora.gr.jp/cards/000035/card1567.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0133",
+      "question": "一般的なモニターの色表現に使われる3色の方式は？",
+      "choices": [
+        "RGB",
+        "ISBN",
+        "CMYK",
+        "GPS"
+      ],
+      "answer": "RGB",
+      "explanation": "モニターの色は光の3色によるRGB方式で表現されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "DI Palette「高色域印刷」",
+          "url": "https://www.dip.co.jp/service/printingsolution/finecolor_plus/"
+        }
+      ]
+    },
+    {
+      "id": "general-0134",
+      "question": "カメラでF5.6などと表される値は何に関するもの？",
+      "choices": [
+        "画像の縦横比",
+        "絞り",
+        "バッテリー残量",
+        "撮影枚数"
+      ],
+      "answer": "絞り",
+      "explanation": "F値はレンズの絞りに関わる数値です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本カメラ博物館「絞りの魔法」",
+          "url": "https://www.jcii-cameramuseum.jp/kids/photomagic/magic-diaphragm/"
+        }
+      ]
+    },
+    {
+      "id": "general-0135",
+      "question": "穏やかな波が幾重にも重なる日本の伝統文様はどれ？",
+      "choices": [
+        "亀甲",
+        "市松",
+        "青海波",
+        "矢絣"
+      ],
+      "answer": "青海波",
+      "explanation": "半円状の波を繰り返す文様で、長く続く平穏への願いが込められています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農林水産省「日本の伝統文様」",
+          "url": "https://www.maff.go.jp/j/pr/aff/1802/pdf/1802_06.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0136",
+      "question": "次のうち植物由来の天然繊維はどれ？",
+      "choices": [
+        "綿",
+        "絹",
+        "ナイロン",
+        "羊毛"
+      ],
+      "answer": "綿",
+      "explanation": "綿は植物由来の繊維で、主成分はセルロースです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "関税中央分析所「織物の分析」",
+          "url": "https://www.customs.go.jp/ccl/etc/3.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0137",
+      "question": "「人魚姫」「みにくいあひるの子」を書いた童話作家は？",
+      "choices": [
+        "イソップ",
+        "ペロー",
+        "アンデルセン",
+        "グリム兄弟"
+      ],
+      "answer": "アンデルセン",
+      "explanation": "創作童話の世界的な名作を多数残した作家です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土社「アンデルセン童話集」",
+          "url": "https://www.kokudosha.co.jp/search/info.php?isbn=9784337204201"
+        }
+      ]
+    },
+    {
+      "id": "general-0138",
+      "question": "郵便物に貼る切手について、異なる額面の切手を組み合わせる場合の決まりは？",
+      "choices": [
+        "最大2枚まで",
+        "同じ額面のみ可能",
+        "枚数の制限なし",
+        "切手は必ず1枚"
+      ],
+      "answer": "枚数の制限なし",
+      "explanation": "切手の枚数には制限がなく、合計で必要な料金を満たせます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「切手のマナー」",
+          "url": "https://www.post.japanpost.jp/enjoy/culture/howto/stamp/"
+        }
+      ]
+    },
+    {
+      "id": "general-0139",
+      "question": "詩集「春と修羅」を生前に刊行した詩人は？",
+      "choices": [
+        "宮沢賢治",
+        "石川啄木",
+        "北原白秋",
+        "高村光太郎"
+      ],
+      "answer": "宮沢賢治",
+      "explanation": "宮沢賢治が自費で出版した詩集です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国際子ども図書館「日本の児童文学者たち」",
+          "url": "https://www.kodomo.go.jp/file/about/publications/trans/2010/ohsachi.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0140",
+      "question": "和室の襖の上などに設けられる装飾的な仕切りは？",
+      "choices": [
+        "畳",
+        "床柱",
+        "欄間",
+        "敷居"
+      ],
+      "answer": "欄間",
+      "explanation": "部屋を区切りながら、空間のつながりも感じさせる建築要素です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "コトバンク「住宅」",
+          "url": "https://kotobank.jp/word/%E4%BD%8F%E5%AE%85-77155"
+        }
+      ]
+    },
+    {
+      "id": "general-0141",
+      "question": "短歌の作品を数えるときに一般的に用いる助数詞は？",
+      "choices": [
+        "首",
+        "話",
+        "幕",
+        "巻"
+      ],
+      "answer": "首",
+      "explanation": "短歌は一首、二首と数えます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "龍郷町「短歌・俳句・川柳それぞれの違い」",
+          "url": "https://www.town.tatsugo.lg.jp/ryugakukan/documents/tigai.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0142",
+      "question": "日本語の一般的な点字を読む方向は？",
+      "choices": [
+        "縦書きで上から下",
+        "横書きで左から右",
+        "縦書きで下から上",
+        "横書きで右から左"
+      ],
+      "answer": "横書きで左から右",
+      "explanation": "指で盛り上がった点をたどり、左から右へ読み進めます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本点字図書館「点字の歴史としくみ」",
+          "url": "https://www.nittento.or.jp/about/scene/braille.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0143",
+      "question": "三味線の弦を弾く道具の一般的な呼び名は？",
+      "choices": [
+        "弓",
+        "リード",
+        "鍵盤",
+        "撥"
+      ],
+      "answer": "撥",
+      "explanation": "手に持って弦をはじき、音を鳴らす道具です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「楽器図鑑・細棹三味線」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/231_hosozao.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0144",
+      "question": "文書に印章を押したときに紙に残る印の跡を何という？",
+      "choices": [
+        "印影",
+        "捨印",
+        "朱肉",
+        "押型"
+      ],
+      "answer": "印影",
+      "explanation": "印章そのものではなく、押した結果として残る形を指します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農研機構「印鑑」",
+          "url": "https://www.naro.go.jp/introduction/iro/foreigner/knowledge/seal.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0145",
+      "question": "私製はがきに郵便番号用の赤い枠を印刷することは必須？",
+      "choices": [
+        "必須ではない",
+        "郵便番号がある場合は必須",
+        "7枠すべて必須",
+        "最初の3枠だけ必須"
+      ],
+      "answer": "必須ではない",
+      "explanation": "自作のはがきに郵便番号枠がなくても差し支えありません。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「自分でつくったはがき」",
+          "url": "https://www.post.japanpost.jp/question/46.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0146",
+      "question": "合成樹脂製の容器包装の分別に用いられる代表的な識別文字は？",
+      "choices": [
+        "ガラス",
+        "プラ",
+        "木",
+        "メタル"
+      ],
+      "answer": "プラ",
+      "explanation": "分別の目安となる素材別の識別マークです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "環境省「容器包装識別表示」",
+          "url": "https://www.env.go.jp/council/03recycle/y034-15/900419398.pdf#page=27"
+        }
+      ]
+    },
+    {
+      "id": "general-0147",
+      "question": "昭和30年から発行されている1円硬貨1枚の重さは？",
+      "choices": [
+        "1g",
+        "5g",
+        "2g",
+        "3g"
+      ],
+      "answer": "1g",
+      "explanation": "アルミニウム製で、額面と同じ1という数字で重さを覚えられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本銀行「貨幣一覧（参考資料）」",
+          "url": "https://www5.boj.or.jp/hakken/kanjouten/kanjoutensanko.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0148",
+      "question": "日本の商品に用いられる標準タイプのJANコードは何桁？",
+      "choices": [
+        "7桁",
+        "10桁",
+        "13桁",
+        "16桁"
+      ],
+      "answer": "13桁",
+      "explanation": "GTIN-13とも呼ばれる商品を識別する番号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "GS1 Japan「JANシンボル」",
+          "url": "https://www.gs1jp.org/standard/barcode/jan_symbol.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0149",
+      "question": "チェスで相手のキングが逃れられない王手を何という？",
+      "choices": [
+        "ステイルメイト",
+        "キャスリング",
+        "プロモーション",
+        "チェックメイト"
+      ],
+      "answer": "チェックメイト",
+      "explanation": "この状態になると、王手を受けた側の負けです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "FIDE「Laws of Chess」",
+          "url": "https://handbook.fide.com/chapter/E012023"
+        }
+      ]
+    },
+    {
+      "id": "general-0150",
+      "question": "次のうち金管楽器に分類されるものは？",
+      "choices": [
+        "フルート",
+        "ファゴット",
+        "オーボエ",
+        "ホルン"
+      ],
+      "answer": "ホルン",
+      "explanation": "ホルンはオーケストラに使われる金管楽器の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ヤマハ「オーケストラの楽器編成」",
+          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0151",
+      "question": "伏せたトランプから同じ数字のカード2枚を見つける遊びは？",
+      "choices": [
+        "神経衰弱",
+        "スピード",
+        "七並べ",
+        "大富豪"
+      ],
+      "answer": "神経衰弱",
+      "explanation": "カードの位置を覚えながら同じ数字の組を集める遊びです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本高血圧学会「トランプの一般的な遊び方」",
+          "url": "https://www.jpnsh.jp/data/natokari_trump_01.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0152",
+      "question": "洗濯表示で円形を基本とする記号は何の処理を示す？",
+      "choices": [
+        "家庭洗濯",
+        "アイロン",
+        "漂白",
+        "商業クリーニング"
+      ],
+      "answer": "商業クリーニング",
+      "explanation": "専門業者によるドライクリーニングやウェットクリーニングに関する記号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "消費者庁「新しい洗濯表示」",
+          "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/pdf/laundry_symbols_161006_0002.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "general-0153",
+      "question": "船の前端に当たる部分は何という？",
+      "choices": [
+        "甲板",
+        "船尾",
+        "船首",
+        "船橋"
+      ],
+      "answer": "船首",
+      "explanation": "船の前方の端に当たる部位で、英語ではBowといいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国土交通省「船舶の主な各部の名称」",
+          "url": "https://www.mlit.go.jp/maritime/content/001585434.pdf#page=54"
+        }
+      ]
+    },
+    {
+      "id": "general-0154",
+      "question": "時候の挨拶などを省く手紙の頭語「前略」に対応する代表的な結語は？",
+      "choices": [
+        "拝啓",
+        "草々",
+        "謹啓",
+        "再啓"
+      ],
+      "answer": "草々",
+      "explanation": "前文を省略した手紙の結びに用いられる表現です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本郵便「手紙の基本形式」",
+          "url": "https://www.post.japanpost.jp/enjoy/culture/howto/navi/mame_knowledge.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0155",
+      "question": "本で発行元などの出版情報を記載した部分は？",
+      "choices": [
+        "目次",
+        "帯",
+        "序文",
+        "奥付"
+      ],
+      "answer": "奥付",
+      "explanation": "出版物の出所を示すための部分です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本図書コード管理センター「ISBNの手引き」",
+          "url": "https://isbn.jpo.or.jp/doc/ISBN_jp2025.pdf#page=30"
+        }
+      ]
+    },
+    {
+      "id": "general-0156",
+      "question": "小倉百人一首の競技かるたで、対戦開始時の各選手の持札は何枚？",
+      "choices": [
+        "20枚",
+        "50枚",
+        "30枚",
+        "25枚"
+      ],
+      "answer": "25枚",
+      "explanation": "100枚の取札から各自が25枚を選び、対座して競います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "全日本かるた協会「ルール詳細」",
+          "url": "https://www.karuta.or.jp/karuta/rule/"
+        }
+      ]
+    },
+    {
+      "id": "general-0157",
+      "question": "小説「舞姫」「高瀬舟」を著した作家は？",
+      "choices": [
+        "谷崎潤一郎",
+        "夏目漱石",
+        "森鴎外",
+        "芥川龍之介"
+      ],
+      "answer": "森鴎外",
+      "explanation": "鴎外は小説や翻訳など幅広い文学活動を行いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「森鴎外」",
+          "url": "https://www.ndl.go.jp/portrait/datas/342?cat=27"
+        }
+      ]
+    },
+    {
+      "id": "general-0158",
+      "question": "昭和42年から発行されている50円硬貨の表に描かれている花は？",
+      "choices": [
+        "梅",
+        "桜",
+        "菊",
+        "椿"
+      ],
+      "answer": "菊",
+      "explanation": "中央に穴が開いた50円白銅貨には菊が描かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本銀行「貨幣一覧（参考資料）」",
+          "url": "https://www5.boj.or.jp/hakken/kanjouten/kanjoutensanko.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0159",
+      "question": "能の本舞台の基本的な形は？",
+      "choices": [
+        "三角形",
+        "円形",
+        "半円形",
+        "正方形"
+      ],
+      "answer": "正方形",
+      "explanation": "伝統的な本舞台は四角い形をしており、四隅に柱があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「能の舞台の特色」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/kouzou/stage/tokusyoku.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0160",
+      "question": "夏目漱石の本名は？",
+      "choices": [
+        "夏目辰之助",
+        "夏目金之助",
+        "夏目林太郎",
+        "夏目正八"
+      ],
+      "answer": "夏目金之助",
+      "explanation": "漱石は筆名で、本名は金之助です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「夏目漱石」",
+          "url": "https://www.ndl.go.jp/portrait/datas/307/"
+        }
+      ]
+    },
+    {
+      "id": "general-0161",
+      "question": "「おっしゃる」は何という種類の敬語？",
+      "choices": [
+        "謙譲語",
+        "丁寧語",
+        "尊敬語",
+        "美化語"
+      ],
+      "answer": "尊敬語",
+      "explanation": "相手などの行為を高めて表す表現です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文化庁「敬語の指針」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/keigo_tosin.pdf?rd=1#page=16"
+        }
+      ]
+    },
+    {
+      "id": "general-0162",
+      "question": "2枚のリードを振動させて音を出す木管楽器はどれ？",
+      "choices": [
+        "ティンパニ",
+        "トランペット",
+        "オーボエ",
+        "フルート"
+      ],
+      "answer": "オーボエ",
+      "explanation": "オーボエはダブルリードを使用する楽器です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ヤマハ「オーボエ」",
+          "url": "https://retailing.jp.yamaha.com/shop/ginza/special/start_wind_instruments/oboe"
+        }
+      ]
+    },
+    {
+      "id": "general-0163",
+      "question": "森鴎外が文学活動のかたわら就いていた職業は？",
+      "choices": [
+        "裁判官",
+        "画家",
+        "建築家",
+        "医師"
+      ],
+      "answer": "医師",
+      "explanation": "医学を学び、陸軍の軍医としても活動しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「森鴎外」",
+          "url": "https://www.ndl.go.jp/portrait/datas/342?cat=27"
+        }
+      ]
+    },
+    {
+      "id": "general-0164",
+      "question": "一般的な混声合唱で女声の高音パートは？",
+      "choices": [
+        "テノール",
+        "ソプラノ",
+        "バス",
+        "アルト"
+      ],
+      "answer": "ソプラノ",
+      "explanation": "女声の高い音域を担当するパートです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本図書館協会「日本目録規則」",
+          "url": "https://www.jla.or.jp/wp/wp-content/uploads/2025/04/ncr2018_b1_201812.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "general-0165",
+      "question": "チェスで斜め方向に、途中に駒がなければ何マスでも進める駒は？",
+      "choices": [
+        "ナイト",
+        "ルーク",
+        "ポーン",
+        "ビショップ"
+      ],
+      "answer": "ビショップ",
+      "explanation": "ビショップは同じ色のマスに沿って斜めに移動します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "FIDE「Laws of Chess」",
+          "url": "https://handbook.fide.com/chapter/E012023"
+        }
+      ]
+    },
+    {
+      "id": "general-0166",
+      "question": "日本標準時は協定世界時より何時間進んでいる？",
+      "choices": [
+        "12時間",
+        "6時間",
+        "8時間",
+        "9時間"
+      ],
+      "answer": "9時間",
+      "explanation": "UTCに9時間を足した時刻が日本標準時です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "情報通信研究機構「日本標準時」",
+          "url": "https://www.nict.go.jp/sts/jst.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0167",
+      "question": "オペラで作品名と同じ名前を持つ登場人物の役を何という？",
+      "choices": [
+        "コロラトゥーラ",
+        "カーテンコール",
+        "タイトル・ロール",
+        "アンダースタディ"
+      ],
+      "answer": "タイトル・ロール",
+      "explanation": "たとえば「カルメン」のカルメン役がこれに当たります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "札幌市民交流プラザ「オペラ用語解説」",
+          "url": "https://www.sapporo-community-plaza.jp/upimg/creative-opera-mix_vol3.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "general-0168",
+      "question": "寄席で終演を知らせる太鼓を何という？",
+      "choices": [
+        "二番太鼓",
+        "一番太鼓",
+        "出囃子",
+        "追い出し"
+      ],
+      "answer": "追い出し",
+      "explanation": "終演時に打つ太鼓にはこの呼び名があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "立命館大学「落語研究会」",
+          "url": "https://www.ritsumei.ac.jp/features/culture/rakugo/"
+        }
+      ]
+    },
+    {
+      "id": "general-0169",
+      "question": "令和3年に発行が始まった500円硬貨の表に描かれている植物は？",
+      "choices": [
+        "梅",
+        "松",
+        "菊",
+        "桐"
+      ],
+      "answer": "桐",
+      "explanation": "バイカラーの500円硬貨にも、桐の図柄が使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "財務省「通常貨幣一覧」",
+          "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0170",
+      "question": "漆で描いた文様の上に金粉などをまいて飾る工芸技法は？",
+      "choices": [
+        "染付",
+        "蒔絵",
+        "螺鈿",
+        "七宝"
+      ],
+      "answer": "蒔絵",
+      "explanation": "漆芸の代表的な装飾技法の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文化庁「蒔絵」",
+          "url": "https://online.bunka.go.jp/heritages/detail/204253"
+        }
+      ]
+    },
+    {
+      "id": "general-0171",
+      "question": "Microsoft Wordの標準的な現行文書ファイルの拡張子は？",
+      "choices": [
+        ".pptx",
+        ".docx",
+        ".xlsx",
+        ".wav"
+      ],
+      "answer": ".docx",
+      "explanation": "Word文書によく用いられる拡張子です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "Microsoft「Windowsの一般的なファイル名拡張子」",
+          "url": "https://support.microsoft.com/ja-jp/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows"
+        }
+      ]
+    },
+    {
+      "id": "general-0172",
+      "question": "雅楽の唐楽などで主旋律を担当する管楽器は？",
+      "choices": [
+        "琵琶",
+        "鉦鼓",
+        "太鼓",
+        "篳篥"
+      ],
+      "answer": "篳篥",
+      "explanation": "音域はおよそ1オクターブで、旋律を中心的に担います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「雅楽・楽器ごとに異なる唱歌」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/butai/column.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0173",
+      "question": "一般的な弦楽四重奏で2人が担当する楽器は？",
+      "choices": [
+        "ビオラ",
+        "バイオリン",
+        "チェロ",
+        "コントラバス"
+      ],
+      "answer": "バイオリン",
+      "explanation": "バイオリン2人、ビオラとチェロが1人ずつで編成されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "ヤマハ「オーケストラの楽器編成」",
+          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0174",
+      "question": "オルゴールの種類で、円筒状の部品を使うものは何式？",
+      "choices": [
+        "シリンダー式",
+        "弓奏式",
+        "ディスク式",
+        "鍵盤式"
+      ],
+      "answer": "シリンダー式",
+      "explanation": "円筒を用いるタイプで、円盤を使うディスク式とは異なります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "那須オルゴール美術館「那須オルゴール美術館について」",
+          "url": "https://www.nasuorgel.jp/museum.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0175",
+      "question": "A3用紙を長辺の中央で二等分すると、各紙は何判になる？",
+      "choices": [
+        "A2",
+        "A5",
+        "B4",
+        "A4"
+      ],
+      "answer": "A4",
+      "explanation": "A判は長辺を半分にすると一つ番号が大きいサイズになります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "プリンパ「用紙サイズ一覧表」",
+          "url": "https://www.prinpa.net/print/technical/foundation/papersize"
+        }
+      ]
+    },
+    {
+      "id": "general-0176",
+      "question": "船の速さを表す単位で1時間に1海里進む速さを何という？",
+      "choices": [
+        "パスカル",
+        "マッハ",
+        "カンデラ",
+        "ノット"
+      ],
+      "answer": "ノット",
+      "explanation": "航海では距離に海里、速さにノットが用いられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "海難審判所「海の知識」",
+          "url": "https://www.mlit.go.jp/jmat/monoshiri/houki/houkinyumon/umichisiki.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0177",
+      "question": "「真珠の耳飾りの少女」を描いた画家は？",
+      "choices": [
+        "セザンヌ",
+        "フェルメール",
+        "ゴーギャン",
+        "レンブラント"
+      ],
+      "answer": "フェルメール",
+      "explanation": "17世紀のオランダ絵画を代表する画家の有名な作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "マウリッツハイス美術館「真珠の耳飾りの少女」",
+          "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
+        }
+      ]
+    },
+    {
+      "id": "general-0178",
+      "question": "トランプのクラブで使われるマークはどれ？",
+      "choices": [
+        "♣",
+        "♥",
+        "♦",
+        "♠"
+      ],
+      "answer": "♣",
+      "explanation": "クローバーのような形の黒いマークです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "東京工科大学「大貧民のルール」",
+          "url": "https://www2.teu.ac.jp/gamelab/research/StudentThesis/Graduation/thesis2012_yagai.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "general-0179",
+      "question": "男声のテノールとバスの中間に当たる声域は？",
+      "choices": [
+        "アルト",
+        "メゾソプラノ",
+        "バリトン",
+        "ソプラノ"
+      ],
+      "answer": "バリトン",
+      "explanation": "男声の中間域を指す名称で、独唱などでも使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本図書館協会「日本目録規則」",
+          "url": "https://www.jla.or.jp/wp/wp-content/uploads/2025/04/ncr2018_b1_201812.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "general-0180",
+      "question": "落語で箸や筆などに見立てて使われる代表的な小道具は？",
+      "choices": [
+        "扇子",
+        "すずり",
+        "うちわ",
+        "三味線"
+      ],
+      "answer": "扇子",
+      "explanation": "開いたり閉じたりでき、さまざまな物を表現するのに役立ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "京都市観光協会「落語入門の入門」",
+          "url": "https://ja.kyoto.travel/traditionalculture/rakugo.php"
+        }
+      ]
+    },
+    {
+      "id": "general-0181",
+      "question": "香道では香木の香りを鑑賞することを一般に何と表現する？",
+      "choices": [
+        "香を舞う",
+        "香を読む",
+        "香を打つ",
+        "香を聞く"
+      ],
+      "answer": "香を聞く",
+      "explanation": "香りを嗅ぐことを、香道ならではの表現で聞くといいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本香堂「香りのエピソード」",
+          "url": "https://www.nipponkodo.co.jp//iyashi/episode/"
+        }
+      ]
+    },
+    {
+      "id": "general-0182",
+      "question": "歌舞伎で、舞台の一部を回転させて場面を変える仕組みは？",
+      "choices": [
+        "揚幕",
+        "花道",
+        "すだれ",
+        "廻り舞台"
+      ],
+      "answer": "廻り舞台",
+      "explanation": "舞台を回転させることで、背景や大道具を切り替えられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「歌舞伎の舞台」",
+          "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/stage/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0183",
+      "question": "日本ジュエリー協会の誕生石一覧で、1月の宝石は？",
+      "choices": [
+        "アメシスト",
+        "ダイヤモンド",
+        "ガーネット",
+        "アクアマリン"
+      ],
+      "answer": "ガーネット",
+      "explanation": "赤色がよく知られていますが、ほかの色の種類もあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本ジュエリー協会「誕生石」",
+          "url": "https://jja.ne.jp/lib/aboutjewellery/pdf/birthstones2.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0184",
+      "question": "A4用紙の寸法はどれ？",
+      "choices": [
+        "182×257mm",
+        "148×210mm",
+        "297×420mm",
+        "210×297mm"
+      ],
+      "answer": "210×297mm",
+      "explanation": "事務書類などに使われるA4判の寸法です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "プリンパ「用紙サイズ一覧表」",
+          "url": "https://www.prinpa.net/print/technical/foundation/papersize"
+        }
+      ]
+    },
+    {
+      "id": "general-0185",
+      "question": "一般的な鉄道の線路で枕木の下に敷く砕石を何という？",
+      "choices": [
+        "バラスト",
+        "パンタグラフ",
+        "カプラー",
+        "スパイク"
+      ],
+      "answer": "バラスト",
+      "explanation": "列車の荷重を支える線路の構造に使われる砕石です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "鉄道・運輸機構「北陸新幹線軌道工事」",
+          "url": "https://www.jrtt.go.jp/project/asset/pdf/hokuriku/PamphletOrbit.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "general-0186",
+      "question": "「です」「ます」は何という種類の敬語？",
+      "choices": [
+        "尊敬語",
+        "美化語",
+        "謙譲語",
+        "丁寧語"
+      ],
+      "answer": "丁寧語",
+      "explanation": "聞き手に対して丁寧さを表す言葉です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "文化庁「敬語の指針」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/keigo_tosin.pdf?rd=1#page=16"
+        }
+      ]
+    },
+    {
+      "id": "general-0187",
+      "question": "五節句のうち、1月7日の節句の名称は？",
+      "choices": [
+        "上巳",
+        "人日",
+        "重陽",
+        "端午"
+      ],
+      "answer": "人日",
+      "explanation": "年の初めの節句で、ほかの四つとは異なり月と日が同じ数字ではありません。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立天文台「節句」",
+          "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C0E1B6E7.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0188",
+      "question": "1海里は何メートル？",
+      "choices": [
+        "1000m",
+        "1852m",
+        "2000m",
+        "1609m"
+      ],
+      "answer": "1852m",
+      "explanation": "陸上の1マイルとは長さが異なる航海などの単位です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "海難審判所「海の知識」",
+          "url": "https://www.mlit.go.jp/jmat/monoshiri/houki/houkinyumon/umichisiki.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0189",
+      "question": "蚕の繭から得られる天然繊維の名称は？",
+      "choices": [
+        "綿",
+        "アクリル",
+        "麻",
+        "絹"
+      ],
+      "answer": "絹",
+      "explanation": "絹は動物由来の繊維で、たんぱく質を主成分とします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "関税中央分析所「織物の分析」",
+          "url": "https://www.customs.go.jp/ccl/etc/3.htm"
+        }
+      ]
+    },
+    {
+      "id": "general-0190",
+      "question": "昭和34年から発行されている5円硬貨の図柄に含まれる機械部品は？",
+      "choices": [
+        "ばね",
+        "ねじ",
+        "歯車",
+        "滑車"
+      ],
+      "answer": "歯車",
+      "explanation": "稲穂や水のほか、歯車が図案に使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本銀行「貨幣一覧（参考資料）」",
+          "url": "https://www5.boj.or.jp/hakken/kanjouten/kanjoutensanko.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "general-0191",
+      "question": "オペラで会話を語るように歌う部分を指す用語は？",
+      "choices": [
+        "アリア",
+        "フィナーレ",
+        "序曲",
+        "レチタティーヴォ"
+      ],
+      "answer": "レチタティーヴォ",
+      "explanation": "物語を進めるせりふを音楽に乗せる叙唱です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「図書館員のための音楽知識」",
+          "url": "https://www.ndl.go.jp/file/en/library/training/remote/music_knowledge/siryo_remote_music_knowledge.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "general-0192",
+      "question": "文楽で太夫の語りに伴奏する代表的な楽器は？",
+      "choices": [
+        "琵琶",
+        "尺八",
+        "三味線",
+        "箏"
+      ],
+      "answer": "三味線",
+      "explanation": "太夫の語りに合わせて情景や人物の感情を表現します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「文楽への誘い」",
+          "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/performer/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0193",
+      "question": "雑誌など継続して刊行される資料を識別する国際的な番号は？",
+      "choices": [
+        "ISBN",
+        "USB",
+        "ISSN",
+        "URL"
+      ],
+      "answer": "ISSN",
+      "explanation": "継続刊行物の特定に用いる国際標準番号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "国立国会図書館「ISSNについて」",
+          "url": "https://www.ndl.go.jp/data/issn/about_issn"
+        }
+      ]
+    },
+    {
+      "id": "general-0194",
+      "question": "浮世絵「神奈川沖浪裏」を制作した絵師は誰？",
+      "choices": [
+        "東洲斎写楽",
+        "喜多川歌麿",
+        "葛飾北斎",
+        "歌川広重"
+      ],
+      "answer": "葛飾北斎",
+      "explanation": "大波と富士山を描いた冨嶽三十六景の一作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "メトロポリタン美術館「The Great Wave」",
+          "url": "https://www.metmuseum.org/essays/hokusai-great-wave"
+        }
+      ]
+    },
+    {
+      "id": "general-0195",
+      "question": "歌舞伎などで観客から見て右側の舞台を何という？",
+      "choices": [
+        "奈落",
+        "上手",
+        "下手",
+        "花道"
+      ],
+      "answer": "上手",
+      "explanation": "観客席から見た右側を上手、左側を下手と呼びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会「はじめての歌舞伎・FAQ」",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc25/jp/faq/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0196",
+      "question": "日本の一般的な文庫判に相当するA判のサイズは？",
+      "choices": [
+        "A4",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "answer": "A6",
+      "explanation": "文庫判は105×148mmで、A6判と同じ寸法です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "プリンパ「用紙サイズ一覧表」",
+          "url": "https://www.prinpa.net/print/technical/foundation/papersize"
+        }
+      ]
+    },
+    {
+      "id": "general-0197",
+      "question": "一般的な花札は全部で何枚？",
+      "choices": [
+        "60枚",
+        "52枚",
+        "48枚",
+        "36枚"
+      ],
+      "answer": "48枚",
+      "explanation": "12か月に対応した札で構成される日本のかるたの一種です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "任天堂「花札の歴史・遊びかた」",
+          "url": "https://www.nintendo.com/jp/others/hanafuda_kabufuda/howtoplay/index.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0198",
+      "question": "点字で言葉の間に空白を設ける書き方は？",
+      "choices": [
+        "分かち書き",
+        "袋とじ",
+        "ルビ",
+        "縦書き"
+      ],
+      "answer": "分かち書き",
+      "explanation": "言葉のまとまりが分かるよう、空きマスで区切ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "日本点字図書館「点字の歴史としくみ」",
+          "url": "https://www.nittento.or.jp/about/scene/braille.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0199",
+      "question": "伝統的な和傘の骨組みに一般的に使われる素材は？",
+      "choices": [
+        "竹",
+        "綿",
+        "ガラス",
+        "陶器"
+      ],
+      "answer": "竹",
+      "explanation": "竹で骨組みをつくり、和紙を張って仕上げます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "政府広報オンライン「京都の和傘屋」",
+          "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202306/202306_02_jp.html"
+        }
+      ]
+    },
+    {
+      "id": "general-0200",
+      "question": "日常の受け取り確認などに一般的に使われる、三文判とも呼ばれる印は？",
+      "choices": [
+        "実印",
+        "契印",
+        "認印",
+        "銀行印"
+      ],
+      "answer": "認印",
+      "explanation": "日常生活の確認などに用いられる印の呼び名です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-29",
+      "sources": [
+        {
+          "title": "農研機構「印鑑」",
+          "url": "https://www.naro.go.jp/introduction/iro/foreigner/knowledge/seal.html"
+        }
+      ]
+    }
+  ]
 }
