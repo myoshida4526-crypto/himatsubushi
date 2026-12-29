@@ -200,7 +200,18 @@ test('脱出の演出は1〜1.5秒で、排気煙は消え、待たずに次の�
   await expect.poll(async () => (await saved(page))!.state.history.length).toBe(0)
   const { puzzleId } = (await saved(page))!
   await solve(page, await stateOf(page))
-  await button(page, '次の問題').click({ timeout: 900 })
+  // 演出がまだ動いている間に、画面に見えていて他のものに隠れていないボタンを押す。
+  // 混み合った環境では描画が遅くなるため、経過時間ではなく演出の状態で確かめる。
+  const pressed = await page.waitForFunction(() => {
+    const next = [...document.querySelectorAll('button')].find((b) => b.textContent === '次の問題')
+    if (!next || next.disabled) return undefined
+    const { x, y, width, height } = next.getBoundingClientRect()
+    if (document.elementFromPoint(x + width / 2, y + height / 2) !== next) return undefined
+    const running = document.getAnimations().filter((a) => a instanceof CSSAnimation && a.animationName === 'escape' && a.playState === 'running').length
+    next.click()
+    return { running }
+  })
+  expect(await pressed.jsonValue()).toEqual({ running: 1 })
   await expect.poll(async () => (await saved(page))!.puzzleId).not.toBe(puzzleId)
   await expect(cleared(page)).toHaveCount(0)
 })
