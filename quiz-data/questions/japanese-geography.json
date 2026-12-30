@@ -827,8 +827,8 @@
       "verifiedAt": "2026-12-30",
       "sources": [
         {
-          "title": "ちびむすドリル「日本の地理」学習ポスター",
-          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+          "title": "コトバンク「鹿児島湾」",
+          "url": "https://kotobank.jp/word/%E9%B9%BF%E5%85%90%E5%B3%B6%E6%B9%BE-44032"
         }
       ]
     },
@@ -1133,6 +1133,10 @@
         {
           "title": "ちびむすドリル「日本の地理」学習ポスター",
           "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        },
+        {
+          "title": "国土交通省 大隅河川国道事務所「桜島の歴史」",
+          "url": "https://www.qsr.mlit.go.jp/osumi/contents/jigyo/sand/history.html"
         }
       ]
     },
@@ -3669,7 +3673,7 @@
     },
     {
       "id": "japanese-geography-0182",
-      "question": "2024年3月に北陸新幹線が金沢から延伸した先の駅は？",
+      "question": "2024年3月に金沢から延伸した北陸新幹線の、新しい終点の駅は？",
       "choices": [
         "敦賀駅",
         "米原駅",
