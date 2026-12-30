@@ -588,7 +588,7 @@
     },
     {
       "id": "world-history-0030",
-      "question": "アレクサンドロス大王が王となった国は？",
+      "question": "アレクサンドロス大王が父の後を継いで王となった国は？",
       "choices": [
         "スパルタ",
         "マケドニア",
@@ -2168,7 +2168,7 @@
     },
     {
       "id": "world-history-0109",
-      "question": "「キリストの変容」などを描いたルネサンス期の画家は？",
+      "question": "バチカン美術館にある「キリストの変容」を描いた画家は？",
       "choices": [
         "ボッティチェリ",
         "ラファエロ",
@@ -2181,8 +2181,8 @@
       "verifiedAt": "2026-12-30",
       "sources": [
         {
-          "title": "阪急交通社「イタリアの芸術」",
-          "url": "https://www.hankyu-travel.com/guide/italy/art.php"
+          "title": "バチカン美術館「Raffaello Sanzio, The Transfiguration」(作品紹介)",
+          "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/la-pinacoteca/sala-viii---secolo-xvi/raffaello-sanzio--trasfigurazione.html"
         }
       ]
     },
