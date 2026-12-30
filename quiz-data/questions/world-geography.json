@@ -1,5 +1,4019 @@
 {
   "schemaVersion": 1,
   "genre": "world-geography",
-  "questions": []
+  "questions": [
+    {
+      "id": "world-geography-0001",
+      "question": "ナイアガラの滝はエリー湖とどの湖の間にある？",
+      "choices": [
+        "ミシガン湖",
+        "オンタリオ湖",
+        "スペリオル湖",
+        "ヒューロン湖"
+      ],
+      "answer": "オンタリオ湖",
+      "explanation": "ナイアガラの滝はエリー湖とオンタリオ湖を結ぶ川にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「五大湖」",
+          "url": "https://kotobank.jp/word/%E4%BA%94%E5%A4%A7%E6%B9%96-65037"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0002",
+      "question": "メテオラの修道院群がある国は？",
+      "choices": [
+        "フランス",
+        "ブルガリア",
+        "ギリシャ",
+        "イタリア"
+      ],
+      "answer": "ギリシャ",
+      "explanation": "メテオラはギリシャにある世界複合遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0003",
+      "question": "スイスの主要言語に含まれないものは？",
+      "choices": [
+        "ロマンシュ語",
+        "フランス語",
+        "スペイン語",
+        "ドイツ語"
+      ],
+      "answer": "スペイン語",
+      "explanation": "スイスの国語はドイツ語、フランス語、イタリア語、ロマンシュ語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0004",
+      "question": "メコン川が大きな三角州をつくって海に注ぐ国は？",
+      "choices": [
+        "マレーシア",
+        "ベトナム",
+        "タイ",
+        "ミャンマー"
+      ],
+      "answer": "ベトナム",
+      "explanation": "メコン川はベトナム南部で広い三角州を形成します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「メコン川」",
+          "url": "https://kotobank.jp/word/%E3%82%81%E3%81%93%E3%82%93%E5%B7%9D-3172837"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0005",
+      "question": "流域面積が世界最大とされる河川は？",
+      "choices": [
+        "アマゾン川",
+        "ミシシッピ川",
+        "コンゴ川",
+        "長江"
+      ],
+      "answer": "アマゾン川",
+      "explanation": "アマゾン川の流域は広大で、熱帯雨林が広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "中学基礎学習ノート「世界の地形」",
+          "url": "https://www.bohmander.tokyo/studynote-c/shakai/chiri/sekai-chikei-1/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0006",
+      "question": "チリの首都を選ぶと？",
+      "choices": [
+        "リマ",
+        "サンティアゴ",
+        "アスンシオン",
+        "キト"
+      ],
+      "answer": "サンティアゴ",
+      "explanation": "チリの首都はサンティアゴです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0007",
+      "question": "ロス・グラシアレス国立公園が位置する国家は？",
+      "choices": [
+        "アルゼンチン",
+        "エクアドル",
+        "コロンビア",
+        "ブラジル"
+      ],
+      "answer": "アルゼンチン",
+      "explanation": "ロス・グラシアレスはアルゼンチンの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0008",
+      "question": "五大湖の水運はセントローレンス水路を経てどの大洋につながる？",
+      "choices": [
+        "太平洋",
+        "インド洋",
+        "南極海",
+        "大西洋"
+      ],
+      "answer": "大西洋",
+      "explanation": "五大湖はセントローレンス水路で大西洋へつながります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「五大湖」",
+          "url": "https://kotobank.jp/word/%E4%BA%94%E5%A4%A7%E6%B9%96-65037"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0009",
+      "question": "紅海の南側の出入口にある海峡は？",
+      "choices": [
+        "ベーリング海峡",
+        "ドーバー海峡",
+        "バブ・エル・マンデブ海峡",
+        "ジブラルタル海峡"
+      ],
+      "answer": "バブ・エル・マンデブ海峡",
+      "explanation": "紅海の南側ではアフリカとアラビア半島の間を通ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0010",
+      "question": "エチオピアで広く使われる言語の一つは？",
+      "choices": [
+        "アムハラ語",
+        "クメール語",
+        "ハンガリー語",
+        "ポーランド語"
+      ],
+      "answer": "アムハラ語",
+      "explanation": "アムハラ語はエチオピアの主要言語の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0011",
+      "question": "アレキパの歴史地区がある国は？",
+      "choices": [
+        "ポルトガル",
+        "メキシコ",
+        "ペルー",
+        "ベネズエラ"
+      ],
+      "answer": "ペルー",
+      "explanation": "アレキパはペルーの世界文化遺産に登録された都市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0012",
+      "question": "ウガンダの首都を選ぶと？",
+      "choices": [
+        "ナイロビ",
+        "カンパラ",
+        "キガリ",
+        "ジュバ"
+      ],
+      "answer": "カンパラ",
+      "explanation": "ウガンダの首都はカンパラです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0013",
+      "question": "ウクライナの首都はどこ？",
+      "choices": [
+        "キーウ",
+        "ミンスク",
+        "ワルシャワ",
+        "ブカレスト"
+      ],
+      "answer": "キーウ",
+      "explanation": "ウクライナの首都はキーウです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0014",
+      "question": "モロッコの公用語はアラビア語と何語？",
+      "choices": [
+        "ギリシャ語",
+        "ヒンディー語",
+        "ベルベル語",
+        "ロシア語"
+      ],
+      "answer": "ベルベル語",
+      "explanation": "モロッコの公用語にはベルベル語も含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0015",
+      "question": "スラウェシ島がある国は？",
+      "choices": [
+        "バングラデシュ",
+        "インドネシア",
+        "フィリピン",
+        "ベトナム"
+      ],
+      "answer": "インドネシア",
+      "explanation": "スラウェシ島はインドネシアに属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0016",
+      "question": "東南アジアの次の国のうち、海に面していないのは？",
+      "choices": [
+        "ベトナム",
+        "ラオス",
+        "タイ",
+        "カンボジア"
+      ],
+      "answer": "ラオス",
+      "explanation": "ラオスは海岸線を持たない内陸国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0017",
+      "question": "「ネパール」の首都に当たる都市は？",
+      "choices": [
+        "ニューデリー",
+        "ダッカ",
+        "ティンプー",
+        "カトマンズ"
+      ],
+      "answer": "カトマンズ",
+      "explanation": "ネパールの首都はカトマンズです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0018",
+      "question": "「ウズベキスタン」の首都に当たる都市は？",
+      "choices": [
+        "アスタナ",
+        "タシケント",
+        "ビシュケク",
+        "ドゥシャンベ"
+      ],
+      "answer": "タシケント",
+      "explanation": "ウズベキスタンの首都はタシケントです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0019",
+      "question": "カナダの公用語は英語と何語？",
+      "choices": [
+        "ポルトガル語",
+        "フランス語",
+        "ドイツ語",
+        "スペイン語"
+      ],
+      "answer": "フランス語",
+      "explanation": "カナダでは英語とフランス語が公用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0020",
+      "question": "コンゴ民主共和国の首都を選ぶと？",
+      "choices": [
+        "キンシャサ",
+        "ルアンダ",
+        "ヤウンデ",
+        "ブラザビル"
+      ],
+      "answer": "キンシャサ",
+      "explanation": "コンゴ民主共和国の首都はキンシャサです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0021",
+      "question": "コンゴ川はどの大陸を流れる？",
+      "choices": [
+        "オーストラリア大陸",
+        "北アメリカ大陸",
+        "アフリカ大陸",
+        "南アメリカ大陸"
+      ],
+      "answer": "アフリカ大陸",
+      "explanation": "コンゴ川はアフリカの大河です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の長い川」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/river.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0022",
+      "question": "ウルルとカタ・ジュタがあるのはどの国？",
+      "choices": [
+        "チリ",
+        "モンゴル",
+        "オーストラリア",
+        "南アフリカ"
+      ],
+      "answer": "オーストラリア",
+      "explanation": "ウルル・カタジュタ国立公園はオーストラリアにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0023",
+      "question": "ルアン・パバンの町はどの国の世界遺産？",
+      "choices": [
+        "ラオス",
+        "カンボジア",
+        "タイ",
+        "ベトナム"
+      ],
+      "answer": "ラオス",
+      "explanation": "ルアン・パバンの町はラオスの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0024",
+      "question": "次のうち北アメリカ大陸の砂漠は？",
+      "choices": [
+        "モハーベ砂漠",
+        "ゴビ砂漠",
+        "カラハリ砂漠",
+        "サハラ砂漠"
+      ],
+      "answer": "モハーベ砂漠",
+      "explanation": "モハーベ砂漠は北アメリカの砂漠です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「砂漠」日本大百科全書",
+          "url": "https://kotobank.jp/word/%E7%A0%82%E6%BC%A0-69475"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0025",
+      "question": "「アルバニア」の首都に当たる都市は？",
+      "choices": [
+        "ザグレブ",
+        "ソフィア",
+        "ティラナ",
+        "アテネ"
+      ],
+      "answer": "ティラナ",
+      "explanation": "アルバニアの首都はティラナです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0026",
+      "question": "アルゼンチンやウルグアイに広がる農牧地帯の平原は？",
+      "choices": [
+        "サハラ",
+        "ツンドラ",
+        "パンパ",
+        "タイガ"
+      ],
+      "answer": "パンパ",
+      "explanation": "パンパは南米の重要な農牧地帯です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「パンパ」",
+          "url": "https://kotobank.jp/word/%E3%81%B1%E3%82%93%E3%81%B1-3165125"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0027",
+      "question": "面積約760万平方キロメートルの大陸は？",
+      "choices": [
+        "北アメリカ大陸",
+        "オーストラリア大陸",
+        "南極大陸",
+        "アフリカ大陸"
+      ],
+      "answer": "オーストラリア大陸",
+      "explanation": "オーストラリア大陸の面積は約760万平方キロです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0028",
+      "question": "シドニーの世界遺産に登録されている劇場は？",
+      "choices": [
+        "ミラノ・スカラ座",
+        "オペラハウス",
+        "ボリショイ劇場",
+        "コロン劇場"
+      ],
+      "answer": "オペラハウス",
+      "explanation": "シドニー・オペラハウスはオーストラリアの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0029",
+      "question": "ラリベラの岩窟教会群はどの国にある？",
+      "choices": [
+        "ナイジェリア",
+        "エチオピア",
+        "ケニア",
+        "ガーナ"
+      ],
+      "answer": "エチオピア",
+      "explanation": "ラリベラの岩窟教会群はエチオピアの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0030",
+      "question": "モンゴル南部から中国北部にかけて広がる砂漠は？",
+      "choices": [
+        "ゴビ砂漠",
+        "ナミブ砂漠",
+        "サハラ砂漠",
+        "アタカマ砂漠"
+      ],
+      "answer": "ゴビ砂漠",
+      "explanation": "ゴビ砂漠はモンゴルと中国にまたがっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ゴビ砂漠」",
+          "url": "https://kotobank.jp/word/%E3%81%94%E3%81%B3%E7%A0%82%E6%BC%A0-3152554"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0031",
+      "question": "米国にある巨大な峡谷で知られる国立公園は？",
+      "choices": [
+        "コモド国立公園",
+        "シミエン国立公園",
+        "グランドキャニオン国立公園",
+        "カカドゥ国立公園"
+      ],
+      "answer": "グランドキャニオン国立公園",
+      "explanation": "グランドキャニオンは米国の世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0032",
+      "question": "オーストリアの首都を選ぶと？",
+      "choices": [
+        "ベルリン",
+        "ウィーン",
+        "プラハ",
+        "ベルン"
+      ],
+      "answer": "ウィーン",
+      "explanation": "オーストリアの首都はウィーンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0033",
+      "question": "シベリアにあり、世界で最も深い湖は？",
+      "choices": [
+        "カスピ海",
+        "バイカル湖",
+        "ビクトリア湖",
+        "スペリオル湖"
+      ],
+      "answer": "バイカル湖",
+      "explanation": "バイカル湖はロシアにあり、最大水深は約1600mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「バイカル湖」",
+          "url": "https://whc.unesco.org/ja/list/754"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0034",
+      "question": "タンガニーカ湖があるのはどの大陸？",
+      "choices": [
+        "南アメリカ",
+        "アフリカ",
+        "オーストラリア",
+        "北アメリカ"
+      ],
+      "answer": "アフリカ",
+      "explanation": "タンガニーカ湖はアフリカ東部の湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の広い湖」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/lake.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0035",
+      "question": "グリニッジを基準とする経度0度の線は？",
+      "choices": [
+        "本初子午線",
+        "北回帰線",
+        "赤道",
+        "南回帰線"
+      ],
+      "answer": "本初子午線",
+      "explanation": "本初子午線は経度を測る基準です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0036",
+      "question": "エクアドルの首都はどこ？",
+      "choices": [
+        "ボゴタ",
+        "カラカス",
+        "リマ",
+        "キト"
+      ],
+      "answer": "キト",
+      "explanation": "エクアドルの首都はキトです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0037",
+      "question": "ノルウェーとスウェーデンの大部分が位置する半島は？",
+      "choices": [
+        "スカンジナビア半島",
+        "イベリア半島",
+        "アラビア半島",
+        "バルカン半島"
+      ],
+      "answer": "スカンジナビア半島",
+      "explanation": "スカンジナビア半島はヨーロッパ北部にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「スカンジナビア半島」",
+          "url": "https://kotobank.jp/word/%E3%81%99%E3%81%8B%E3%82%93%E3%81%98%E3%81%AA%E3%81%B3%E3%81%82%E5%8D%8A%E5%B3%B6-3156049"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0038",
+      "question": "イラクの首都を選ぶと？",
+      "choices": [
+        "バグダッド",
+        "テヘラン",
+        "アンマン",
+        "ダマスカス"
+      ],
+      "answer": "バグダッド",
+      "explanation": "イラクの首都はバグダッドです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0039",
+      "question": "ラオスとタイの国境の一部を流れる大河は？",
+      "choices": [
+        "長江",
+        "メコン川",
+        "インダス川",
+        "黄河"
+      ],
+      "answer": "メコン川",
+      "explanation": "メコン川は東南アジアの複数の国を通っています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「メコン川」",
+          "url": "https://kotobank.jp/word/%E3%82%81%E3%81%93%E3%82%93%E5%B7%9D-3172837"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0040",
+      "question": "ヨーロッパ大陸の西端に当たるポルトガルの岬は？",
+      "choices": [
+        "ノールカップ",
+        "ロカ岬",
+        "喜望峰",
+        "ホーン岬"
+      ],
+      "answer": "ロカ岬",
+      "explanation": "ロカ岬はポルトガルのリスボンから西にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「イベリア半島」",
+          "url": "https://kotobank.jp/word/%E3%81%84%E3%81%B9%E3%82%8A%E3%81%82%E5%8D%8A%E5%B3%B6-3143342"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0041",
+      "question": "スイスの首都を選ぶと？",
+      "choices": [
+        "ベルン",
+        "ジュネーブ",
+        "ローザンヌ",
+        "チューリヒ"
+      ],
+      "answer": "ベルン",
+      "explanation": "スイスの首都はベルンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0042",
+      "question": "ウィーン、ブダペストを流れる大河は？",
+      "choices": [
+        "ライン川",
+        "ドナウ川",
+        "セーヌ川",
+        "テムズ川"
+      ],
+      "answer": "ドナウ川",
+      "explanation": "ドナウ川はヨーロッパの複数の国を通る河川です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ドナウ」",
+          "url": "https://kotobank.jp/word/%E3%81%A9%E3%81%AA%E3%81%86-856040"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0043",
+      "question": "モンゴルの地理的特徴として正しいものは？",
+      "choices": [
+        "南極大陸にある",
+        "島国である",
+        "地中海に面する",
+        "内陸国である"
+      ],
+      "answer": "内陸国である",
+      "explanation": "モンゴルには海に面する国境がありません。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0044",
+      "question": "次の河川のうち南米にあるのは？",
+      "choices": [
+        "パラナ川",
+        "オビ川",
+        "黄河",
+        "コンゴ川"
+      ],
+      "answer": "パラナ川",
+      "explanation": "パラナ川は南アメリカを流れる大河です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の長い川」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/river.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0045",
+      "question": "ガラパゴス諸島と同じ国にある世界遺産の都市は？",
+      "choices": [
+        "リマ",
+        "ボゴタ",
+        "クスコ",
+        "キト"
+      ],
+      "answer": "キト",
+      "explanation": "キトの市街はエクアドルの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0046",
+      "question": "「アラブ首長国連邦」の首都に当たる都市は？",
+      "choices": [
+        "ドーハ",
+        "ドバイ",
+        "マスカット",
+        "アブダビ"
+      ],
+      "answer": "アブダビ",
+      "explanation": "アラブ首長国連邦の首都はアブダビです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0047",
+      "question": "ケッペンの気候区分で夏季少雨を表す小文字は？",
+      "choices": [
+        "s",
+        "f",
+        "w",
+        "m"
+      ],
+      "answer": "s",
+      "explanation": "sは夏の降水が少ないことを表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0048",
+      "question": "「中国」の首都に当たる都市は？",
+      "choices": [
+        "北京",
+        "上海",
+        "南京",
+        "広州"
+      ],
+      "answer": "北京",
+      "explanation": "中国の首都は北京です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0049",
+      "question": "イランで使われる主要言語として挙げられるのは？",
+      "choices": [
+        "スワヒリ語",
+        "クメール語",
+        "ペルシャ語",
+        "フィンランド語"
+      ],
+      "answer": "ペルシャ語",
+      "explanation": "ペルシャ語はイランの主要言語の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0050",
+      "question": "「海」と呼ばれるが、外洋と自然の海峡でつながらない湖は？",
+      "choices": [
+        "カスピ海",
+        "紅海",
+        "地中海",
+        "黒海"
+      ],
+      "answer": "カスピ海",
+      "explanation": "カスピ海は外洋とつながっていない大きな湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の広い湖」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/lake.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0051",
+      "question": "ヨーロッパにある代表的な山脈はどれ？",
+      "choices": [
+        "アルプス山脈",
+        "ヒマラヤ山脈",
+        "アンデス山脈",
+        "ロッキー山脈"
+      ],
+      "answer": "アルプス山脈",
+      "explanation": "アルプス山脈はヨーロッパの山脈です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "Try IT「世界の山脈」",
+          "url": "https://www.try-it.jp/chapters-2354/lessons-2369/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0052",
+      "question": "長江と黄河が流れる大陸は？",
+      "choices": [
+        "北アメリカ大陸",
+        "アフリカ大陸",
+        "ユーラシア大陸",
+        "南アメリカ大陸"
+      ],
+      "answer": "ユーラシア大陸",
+      "explanation": "長江と黄河は中国を流れる河川です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の長い川」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/river.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0053",
+      "question": "ナミブ砂漠がある大陸は？",
+      "choices": [
+        "南アメリカ大陸",
+        "北アメリカ大陸",
+        "アフリカ大陸",
+        "オーストラリア大陸"
+      ],
+      "answer": "アフリカ大陸",
+      "explanation": "ナミブ砂漠はアフリカにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「砂漠」日本大百科全書",
+          "url": "https://kotobank.jp/word/%E7%A0%82%E6%BC%A0-69475"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0054",
+      "question": "「モロッコ」の首都に当たる都市は？",
+      "choices": [
+        "ラバト",
+        "カサブランカ",
+        "マラケシュ",
+        "フェズ"
+      ],
+      "answer": "ラバト",
+      "explanation": "モロッコの首都はラバトです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0055",
+      "question": "ケッペンの気候区分で「B」が示す気候帯は？",
+      "choices": [
+        "温帯",
+        "寒帯",
+        "熱帯",
+        "乾燥帯"
+      ],
+      "answer": "乾燥帯",
+      "explanation": "Bは乾燥気候を表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0056",
+      "question": "スウェーデンの首都はどこ？",
+      "choices": [
+        "ストックホルム",
+        "オスロ",
+        "コペンハーゲン",
+        "ヘルシンキ"
+      ],
+      "answer": "ストックホルム",
+      "explanation": "スウェーデンの首都はストックホルムです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0057",
+      "question": "別名を「揚子江」ともいう中国の河川は？",
+      "choices": [
+        "ガンジス川",
+        "長江",
+        "黄河",
+        "メコン川"
+      ],
+      "answer": "長江",
+      "explanation": "長江は揚子江とも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "中学基礎学習ノート「世界の地形」",
+          "url": "https://www.bohmander.tokyo/studynote-c/shakai/chiri/sekai-chikei-1/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0058",
+      "question": "ペトラ遺跡のある国は？",
+      "choices": [
+        "イラク",
+        "サウジアラビア",
+        "オマーン",
+        "ヨルダン"
+      ],
+      "answer": "ヨルダン",
+      "explanation": "ペトラはヨルダンの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0059",
+      "question": "ドナウ川が注ぐ海は？",
+      "choices": [
+        "北海",
+        "バルト海",
+        "紅海",
+        "黒海"
+      ],
+      "answer": "黒海",
+      "explanation": "ドナウ川の河口は黒海にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ドナウ」",
+          "url": "https://kotobank.jp/word/%E3%81%A9%E3%81%AA%E3%81%86-856040"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0060",
+      "question": "次のうち中央アジアにある内陸国は？",
+      "choices": [
+        "ミャンマー",
+        "バングラデシュ",
+        "キルギス",
+        "スリランカ"
+      ],
+      "answer": "キルギス",
+      "explanation": "キルギスは海に面しない国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0061",
+      "question": "アフリカのアンゴラで公用語になっているヨーロッパの言語は？",
+      "choices": [
+        "ポルトガル語",
+        "オランダ語",
+        "ドイツ語",
+        "イタリア語"
+      ],
+      "answer": "ポルトガル語",
+      "explanation": "アンゴラではポルトガル語が公用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0062",
+      "question": "中央アメリカにある主要な国際運河は？",
+      "choices": [
+        "ミディ運河",
+        "スエズ運河",
+        "パナマ運河",
+        "キール運河"
+      ],
+      "answer": "パナマ運河",
+      "explanation": "パナマ運河は中央アメリカのパナマにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0063",
+      "question": "ケニアの首都はどこ？",
+      "choices": [
+        "キガリ",
+        "アディスアベバ",
+        "カンパラ",
+        "ナイロビ"
+      ],
+      "answer": "ナイロビ",
+      "explanation": "ケニアの首都はナイロビです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0064",
+      "question": "アムル川がある地域は？",
+      "choices": [
+        "アジア",
+        "オセアニア",
+        "中南米",
+        "アフリカ"
+      ],
+      "answer": "アジア",
+      "explanation": "アムル川はアジアを流れます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の長い川」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/river.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0065",
+      "question": "次の島のうち面積が最も広いのは？",
+      "choices": [
+        "アイスランド島",
+        "スラウェシ島",
+        "ジャワ島",
+        "グリーンランド"
+      ],
+      "answer": "グリーンランド",
+      "explanation": "グリーンランドは約218万平方キロメートルの島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0066",
+      "question": "ヴィンソン・マシフがあるのはどの大陸？",
+      "choices": [
+        "ユーラシア大陸",
+        "アフリカ大陸",
+        "南アメリカ大陸",
+        "南極大陸"
+      ],
+      "answer": "南極大陸",
+      "explanation": "ヴィンソン・マシフは南極大陸の最高峰です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省「高等学校卒業程度認定試験 地理」七大陸最高峰の資料",
+          "url": "https://www.mext.go.jp/content/20200322-mxtsyogai02-10001418_3.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0067",
+      "question": "ラトビアの首都はどこ？",
+      "choices": [
+        "リーガ",
+        "タリン",
+        "ビリニュス",
+        "ワルシャワ"
+      ],
+      "answer": "リーガ",
+      "explanation": "ラトビアの首都はリーガ（リガ）です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「ラトビア基礎データ」",
+          "url": "https://www.mofa.go.jp/mofaj/area/latvia/data.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0068",
+      "question": "エチオピアの首都はどこ？",
+      "choices": [
+        "アディスアベバ",
+        "ハラレ",
+        "ナイロビ",
+        "アスマラ"
+      ],
+      "answer": "アディスアベバ",
+      "explanation": "エチオピアの首都はアディスアベバです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0069",
+      "question": "2026年のインドの通貨単位は？",
+      "choices": [
+        "バーツ",
+        "ルピー",
+        "ドン",
+        "ウォン"
+      ],
+      "answer": "ルピー",
+      "explanation": "インドの通貨単位はルピーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0070",
+      "question": "ハバナ旧市街はどの国の世界遺産？",
+      "choices": [
+        "メキシコ",
+        "ジャマイカ",
+        "パナマ",
+        "キューバ"
+      ],
+      "answer": "キューバ",
+      "explanation": "ハバナ旧市街はキューバの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0071",
+      "question": "イエローストーン国立公園がある国は？",
+      "choices": [
+        "カナダ",
+        "アメリカ合衆国",
+        "メキシコ",
+        "オーストラリア"
+      ],
+      "answer": "アメリカ合衆国",
+      "explanation": "イエローストーンは米国にある世界遺産の国立公園です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0072",
+      "question": "カンチェンジュンガはどの山脈にある？",
+      "choices": [
+        "アンデス山脈",
+        "アトラス山脈",
+        "ヒマラヤ山脈",
+        "ウラル山脈"
+      ],
+      "answer": "ヒマラヤ山脈",
+      "explanation": "カンチェンジュンガはヒマラヤの8000m峰の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の高い山」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0073",
+      "question": "「オランダ」の首都に当たる都市は？",
+      "choices": [
+        "アイントホーフェン",
+        "アムステルダム",
+        "ユトレヒト",
+        "ロッテルダム"
+      ],
+      "answer": "アムステルダム",
+      "explanation": "オランダの首都はアムステルダムです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0074",
+      "question": "ポタラ宮がある都市は？",
+      "choices": [
+        "北京",
+        "ラサ",
+        "広州",
+        "上海"
+      ],
+      "answer": "ラサ",
+      "explanation": "ポタラ宮は中国のチベット自治区ラサにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0075",
+      "question": "マレーシアの首都はどこ？",
+      "choices": [
+        "マラッカ",
+        "イポー",
+        "ジョホールバル",
+        "クアラルンプール"
+      ],
+      "answer": "クアラルンプール",
+      "explanation": "マレーシアの首都はクアラルンプールです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0076",
+      "question": "カリマンタン島とも呼ばれる島は？",
+      "choices": [
+        "ルソン島",
+        "スマトラ島",
+        "ジャワ島",
+        "ボルネオ島"
+      ],
+      "answer": "ボルネオ島",
+      "explanation": "ボルネオ島はカリマンタン島とも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0077",
+      "question": "「イタリア」の首都に当たる都市は？",
+      "choices": [
+        "ローマ",
+        "ミラノ",
+        "フィレンツェ",
+        "ナポリ"
+      ],
+      "answer": "ローマ",
+      "explanation": "イタリアの首都はローマです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0078",
+      "question": "グレートサンディ砂漠がある国は？",
+      "choices": [
+        "メキシコ",
+        "オーストラリア",
+        "エジプト",
+        "モンゴル"
+      ],
+      "answer": "オーストラリア",
+      "explanation": "グレートサンディ砂漠はオーストラリアの砂漠です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "WorldAtlas: The WorldAtlas List of Geography Facts",
+          "url": "https://www.worldatlas.com/geography/the-worldatlas-list-of-geography-facts.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0079",
+      "question": "プリトヴィツェ湖群国立公園がある国は？",
+      "choices": [
+        "スロバキア",
+        "クロアチア",
+        "チェコ",
+        "オーストリア"
+      ],
+      "answer": "クロアチア",
+      "explanation": "プリトヴィツェ湖群はクロアチアの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0080",
+      "question": "2026年のトルコの通貨単位は？",
+      "choices": [
+        "ユーロ",
+        "ルピー",
+        "ディルハム",
+        "トルコ・リラ"
+      ],
+      "answer": "トルコ・リラ",
+      "explanation": "トルコの通貨はトルコ・リラです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0081",
+      "question": "ケベック旧市街が登録されている国は？",
+      "choices": [
+        "フランス",
+        "ベルギー",
+        "イギリス",
+        "カナダ"
+      ],
+      "answer": "カナダ",
+      "explanation": "ケベック旧市街はカナダの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0082",
+      "question": "ポン・デュ・ガールという水道橋が残る国は？",
+      "choices": [
+        "トルコ",
+        "エジプト",
+        "ギリシャ",
+        "フランス"
+      ],
+      "answer": "フランス",
+      "explanation": "ポン・デュ・ガールはフランスにある世界文化遺産の水道橋です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0083",
+      "question": "ベトナムの首都を選ぶと？",
+      "choices": [
+        "ダナン",
+        "フエ",
+        "ホーチミン",
+        "ハノイ"
+      ],
+      "answer": "ハノイ",
+      "explanation": "ベトナムの首都はハノイです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0084",
+      "question": "「カナダ」の首都に当たる都市は？",
+      "choices": [
+        "バンクーバー",
+        "モントリオール",
+        "オタワ",
+        "トロント"
+      ],
+      "answer": "オタワ",
+      "explanation": "カナダの首都はオタワです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0085",
+      "question": "中国の黄河の名前に関係するものは？",
+      "choices": [
+        "火山灰",
+        "黄土",
+        "サンゴ",
+        "硫黄"
+      ],
+      "answer": "黄土",
+      "explanation": "黄土が水中に含まれることで黄色く濁ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "中学基礎学習ノート「世界の地形」",
+          "url": "https://www.bohmander.tokyo/studynote-c/shakai/chiri/sekai-chikei-1/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0086",
+      "question": "ペルーとボリビアの国境にまたがる湖は？",
+      "choices": [
+        "バイカル湖",
+        "タンガニーカ湖",
+        "アラル海",
+        "チチカカ湖"
+      ],
+      "answer": "チチカカ湖",
+      "explanation": "チチカカ湖はアンデスの高地に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「チチカカ湖」",
+          "url": "https://kotobank.jp/word/%E3%81%A1%E3%81%A1%E3%81%8B%E3%81%8B%E6%B9%96-3158946"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0087",
+      "question": "次のうち海岸線を持たないアフリカの国は？",
+      "choices": [
+        "ガーナ",
+        "チャド",
+        "セネガル",
+        "カメルーン"
+      ],
+      "answer": "チャド",
+      "explanation": "チャドはアフリカ内陸部の国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0088",
+      "question": "アブ・シンベル神殿がある国は？",
+      "choices": [
+        "エジプト",
+        "イラン",
+        "モロッコ",
+        "ヨルダン"
+      ],
+      "answer": "エジプト",
+      "explanation": "アブ・シンベル神殿はエジプトの世界遺産に含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0089",
+      "question": "「インド」の首都に当たる都市は？",
+      "choices": [
+        "ムンバイ",
+        "チェンナイ",
+        "コルカタ",
+        "ニューデリー"
+      ],
+      "answer": "ニューデリー",
+      "explanation": "インドの首都はニューデリーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0090",
+      "question": "モン・サン・ミシェルがある国は？",
+      "choices": [
+        "スペイン",
+        "イギリス",
+        "フランス",
+        "ドイツ"
+      ],
+      "answer": "フランス",
+      "explanation": "モン・サン・ミシェルとその湾はフランスの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0091",
+      "question": "アンデス山脈と太平洋に挟まれ、南北に細長い国は？",
+      "choices": [
+        "ウルグアイ",
+        "チリ",
+        "ブラジル",
+        "パラグアイ"
+      ],
+      "answer": "チリ",
+      "explanation": "チリは南北に長く、東西の幅が比較的狭い国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「チリ」",
+          "url": "https://kotobank.jp/word/%E3%81%A1%E3%82%8A-569671"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0092",
+      "question": "アイスランドの首都はどこ？",
+      "choices": [
+        "オスロ",
+        "ヘルシンキ",
+        "コペンハーゲン",
+        "レイキャビク"
+      ],
+      "answer": "レイキャビク",
+      "explanation": "アイスランドの首都はレイキャビクです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0093",
+      "question": "北緯と南緯はそれぞれ最大何度まで表す？",
+      "choices": [
+        "360度",
+        "45度",
+        "180度",
+        "90度"
+      ],
+      "answer": "90度",
+      "explanation": "北極が北緯90度、南極が南緯90度です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0094",
+      "question": "ヒマラヤ地域のブータンはどのような国？",
+      "choices": [
+        "半島国家",
+        "環礁の国",
+        "内陸国",
+        "島国"
+      ],
+      "answer": "内陸国",
+      "explanation": "ブータンは海に面していない国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0095",
+      "question": "カンボジアの首都を選ぶと？",
+      "choices": [
+        "ハノイ",
+        "プノンペン",
+        "ビエンチャン",
+        "バンコク"
+      ],
+      "answer": "プノンペン",
+      "explanation": "カンボジアの首都はプノンペンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0096",
+      "question": "アルメニアの首都を選ぶと？",
+      "choices": [
+        "エレバン",
+        "バクー",
+        "テヘラン",
+        "アンマン"
+      ],
+      "answer": "エレバン",
+      "explanation": "アルメニアの首都はエレバンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0097",
+      "question": "ウアスカラン国立公園のある南米の国は？",
+      "choices": [
+        "パラグアイ",
+        "ブラジル",
+        "ウルグアイ",
+        "ペルー"
+      ],
+      "answer": "ペルー",
+      "explanation": "ウアスカラン国立公園はペルーの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0098",
+      "question": "地中海と大西洋の境に位置する海峡は？",
+      "choices": [
+        "ジブラルタル海峡",
+        "マラッカ海峡",
+        "マゼラン海峡",
+        "ホルムズ海峡"
+      ],
+      "answer": "ジブラルタル海峡",
+      "explanation": "ジブラルタル海峡は地中海の西の出入口です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0099",
+      "question": "ペルシャ湾とオマーン湾の間にある海峡は？",
+      "choices": [
+        "ジブラルタル海峡",
+        "マゼラン海峡",
+        "ドーバー海峡",
+        "ホルムズ海峡"
+      ],
+      "answer": "ホルムズ海峡",
+      "explanation": "ホルムズ海峡はペルシャ湾の出入口です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0100",
+      "question": "タール砂漠の別名は？",
+      "choices": [
+        "大ペルー砂漠",
+        "大シベリア砂漠",
+        "大インド砂漠",
+        "大オーストラリア砂漠"
+      ],
+      "answer": "大インド砂漠",
+      "explanation": "タール砂漠は大インド砂漠とも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「砂漠」日本大百科全書",
+          "url": "https://kotobank.jp/word/%E7%A0%82%E6%BC%A0-69475"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0101",
+      "question": "K2が属する山脈はどれ？",
+      "choices": [
+        "ロッキー山脈",
+        "アルプス山脈",
+        "カラコルム山脈",
+        "アンデス山脈"
+      ],
+      "answer": "カラコルム山脈",
+      "explanation": "K2はゴドウィンオースチンとも呼ばれ、カラコルム山脈にそびえます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の高い山」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0102",
+      "question": "「コロンビア」の首都に当たる都市は？",
+      "choices": [
+        "リマ",
+        "カラカス",
+        "ボゴタ",
+        "キト"
+      ],
+      "answer": "ボゴタ",
+      "explanation": "コロンビアの首都はボゴタです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0103",
+      "question": "オマーンの首都はどこ？",
+      "choices": [
+        "ドーハ",
+        "マスカット",
+        "リヤド",
+        "アブダビ"
+      ],
+      "answer": "マスカット",
+      "explanation": "オマーンの首都はマスカットです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0104",
+      "question": "氷河によって削られた谷に海水が入り込んだ地形を何という？",
+      "choices": [
+        "砂丘",
+        "フィヨルド",
+        "三角州",
+        "扇状地"
+      ],
+      "answer": "フィヨルド",
+      "explanation": "フィヨルドは氷河が形成した谷に海が入り込んだ地形です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ノルウェー」",
+          "url": "https://kotobank.jp/word/%E3%81%AE%E3%82%8B%E3%81%86%E3%81%88%E3%83%BC-3163050"
+        },
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0105",
+      "question": "「オーストラリア」の首都に当たる都市は？",
+      "choices": [
+        "キャンベラ",
+        "シドニー",
+        "メルボルン",
+        "パース"
+      ],
+      "answer": "キャンベラ",
+      "explanation": "オーストラリアの首都はキャンベラです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0106",
+      "question": "雨季と乾季が明瞭で、草原にまばらに樹木が生える熱帯の気候は？",
+      "choices": [
+        "サバナ気候",
+        "氷雪気候",
+        "西岸海洋性気候",
+        "冷帯湿潤気候"
+      ],
+      "answer": "サバナ気候",
+      "explanation": "サバナ気候には雨の多い時期と少ない時期があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0107",
+      "question": "次のうち北アメリカの五大湖に含まれない湖は？",
+      "choices": [
+        "エリー湖",
+        "バイカル湖",
+        "オンタリオ湖",
+        "ヒューロン湖"
+      ],
+      "answer": "バイカル湖",
+      "explanation": "バイカル湖はロシアにあります。五大湖は北アメリカの湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「五大湖」",
+          "url": "https://kotobank.jp/word/%E4%BA%94%E5%A4%A7%E6%B9%96-65037"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0108",
+      "question": "マッキンリー山（デナリ）がある大陸は？",
+      "choices": [
+        "アフリカ",
+        "南アメリカ",
+        "オーストラリア",
+        "北アメリカ"
+      ],
+      "answer": "北アメリカ",
+      "explanation": "マッキンリー山は北アメリカの最高峰です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省「高等学校卒業程度認定試験 地理」七大陸最高峰の資料",
+          "url": "https://www.mext.go.jp/content/20200322-mxtsyogai02-10001418_3.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0109",
+      "question": "グレートビクトリア砂漠がある大陸は？",
+      "choices": [
+        "北アメリカ大陸",
+        "南アメリカ大陸",
+        "アフリカ大陸",
+        "オーストラリア大陸"
+      ],
+      "answer": "オーストラリア大陸",
+      "explanation": "グレートビクトリア砂漠はオーストラリアにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "WorldAtlas: The WorldAtlas List of Geography Facts",
+          "url": "https://www.worldatlas.com/geography/the-worldatlas-list-of-geography-facts.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0110",
+      "question": "2026年のスイスの通貨は？",
+      "choices": [
+        "スイス・フラン",
+        "英ポンド",
+        "ユーロ",
+        "米ドル"
+      ],
+      "answer": "スイス・フラン",
+      "explanation": "スイスではスイス・フランが使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0111",
+      "question": "ケッペンの気候区分で「A」が表す気候帯は？",
+      "choices": [
+        "寒帯",
+        "熱帯",
+        "乾燥帯",
+        "温帯"
+      ],
+      "answer": "熱帯",
+      "explanation": "Aは熱帯を示す記号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0112",
+      "question": "カラハリ砂漠が広がる大陸は？",
+      "choices": [
+        "アフリカ大陸",
+        "オーストラリア大陸",
+        "ユーラシア大陸",
+        "南アメリカ大陸"
+      ],
+      "answer": "アフリカ大陸",
+      "explanation": "カラハリ砂漠はアフリカにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「砂漠」日本大百科全書",
+          "url": "https://kotobank.jp/word/%E7%A0%82%E6%BC%A0-69475"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0113",
+      "question": "フィヨルドが発達した海岸で知られる北欧の国は？",
+      "choices": [
+        "ノルウェー",
+        "ハンガリー",
+        "ポーランド",
+        "フィンランド"
+      ],
+      "answer": "ノルウェー",
+      "explanation": "ノルウェーでは氷河が形成した入江が多く見られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ノルウェー」",
+          "url": "https://kotobank.jp/word/%E3%81%AE%E3%82%8B%E3%81%86%E3%81%88%E3%83%BC-3163050"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0114",
+      "question": "アコンカグアがそびえている大陸は？",
+      "choices": [
+        "北アメリカ",
+        "南極",
+        "アフリカ",
+        "南アメリカ"
+      ],
+      "answer": "南アメリカ",
+      "explanation": "アコンカグアは南アメリカ大陸の最高峰です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省「高等学校卒業程度認定試験 地理」七大陸最高峰の資料",
+          "url": "https://www.mext.go.jp/content/20200322-mxtsyogai02-10001418_3.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0115",
+      "question": "ブルージュ歴史地区がある国は？",
+      "choices": [
+        "ポーランド",
+        "スイス",
+        "オランダ",
+        "ベルギー"
+      ],
+      "answer": "ベルギー",
+      "explanation": "ブルージュはベルギーの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0116",
+      "question": "ビニャーレス渓谷がある国は？",
+      "choices": [
+        "キューバ",
+        "ペルー",
+        "ボリビア",
+        "コロンビア"
+      ],
+      "answer": "キューバ",
+      "explanation": "ビニャーレス渓谷はキューバの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0117",
+      "question": "デンマークの首都はどこ？",
+      "choices": [
+        "ストックホルム",
+        "タリン",
+        "オスロ",
+        "コペンハーゲン"
+      ],
+      "answer": "コペンハーゲン",
+      "explanation": "デンマークの首都はコペンハーゲンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0118",
+      "question": "地中海から紅海に抜けるために通る人工の水路は？",
+      "choices": [
+        "キール運河",
+        "ミディ運河",
+        "スエズ運河",
+        "パナマ運河"
+      ],
+      "answer": "スエズ運河",
+      "explanation": "エジプトのスエズ運河は地中海と紅海を結びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0119",
+      "question": "緯度0度の地点を結ぶ線は？",
+      "choices": [
+        "本初子午線",
+        "赤道",
+        "北回帰線",
+        "南回帰線"
+      ],
+      "answer": "赤道",
+      "explanation": "赤道は緯度の基準です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0120",
+      "question": "次のうちインドネシアの島は？",
+      "choices": [
+        "ニューファンドランド島",
+        "ルソン島",
+        "ジャワ島",
+        "バフィン島"
+      ],
+      "answer": "ジャワ島",
+      "explanation": "ジャワ島はインドネシアの島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0121",
+      "question": "「トルコ」の首都に当たる都市は？",
+      "choices": [
+        "アンタルヤ",
+        "イスタンブール",
+        "イズミル",
+        "アンカラ"
+      ],
+      "answer": "アンカラ",
+      "explanation": "トルコの首都はアンカラです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0122",
+      "question": "赤地に白い十字を配した正方形の国旗で知られる国は？",
+      "choices": [
+        "オーストリア",
+        "フィンランド",
+        "スウェーデン",
+        "スイス"
+      ],
+      "answer": "スイス",
+      "explanation": "スイスの国旗は正方形で、赤地に白い十字が描かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "スイス連邦外務省「国旗」",
+          "url": "https://www.aboutswitzerland.eda.admin.ch/ja/kokki"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0123",
+      "question": "アラスカとシベリアの間の海峡は？",
+      "choices": [
+        "ベーリング海峡",
+        "ドーバー海峡",
+        "マゼラン海峡",
+        "ホルムズ海峡"
+      ],
+      "answer": "ベーリング海峡",
+      "explanation": "ベーリング海峡は北アメリカとユーラシアの間にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ベーリング海峡」",
+          "url": "https://kotobank.jp/word/%E3%81%B9%E3%83%BC%E3%82%8A%E3%82%93%E3%81%90%E6%B5%B7%E5%B3%A1-3169533"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0124",
+      "question": "2026年にベトナムで使われている通貨は？",
+      "choices": [
+        "ルピア",
+        "ドン",
+        "リンギット",
+        "リエル"
+      ],
+      "answer": "ドン",
+      "explanation": "ベトナムの通貨はドンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0125",
+      "question": "2026年のマレーシアの通貨はどれ？",
+      "choices": [
+        "ルピー",
+        "リンギット",
+        "ドラム",
+        "テンゲ"
+      ],
+      "answer": "リンギット",
+      "explanation": "マレーシアの通貨はリンギットです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0126",
+      "question": "アフリカ大陸の最高峰は？",
+      "choices": [
+        "アコンカグア",
+        "キリマンジャロ",
+        "コジオスコ",
+        "マッターホルン"
+      ],
+      "answer": "キリマンジャロ",
+      "explanation": "キリマンジャロはアフリカ大陸で最も高い山です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省「高等学校卒業程度認定試験 地理」七大陸最高峰の資料",
+          "url": "https://www.mext.go.jp/content/20200322-mxtsyogai02-10001418_3.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0127",
+      "question": "ニューファンドランド島の所属国は？",
+      "choices": [
+        "カナダ",
+        "フランス",
+        "デンマーク",
+        "スペイン"
+      ],
+      "answer": "カナダ",
+      "explanation": "ニューファンドランド島はカナダに属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0128",
+      "question": "南アメリカ大陸の南端付近にある海峡は？",
+      "choices": [
+        "ドーバー海峡",
+        "マラッカ海峡",
+        "マゼラン海峡",
+        "ホルムズ海峡"
+      ],
+      "answer": "マゼラン海峡",
+      "explanation": "マゼラン海峡は南アメリカ南部に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0129",
+      "question": "標高約2229mのコジオスコ山がある大陸は？",
+      "choices": [
+        "アフリカ大陸",
+        "オーストラリア大陸",
+        "ユーラシア大陸",
+        "南極大陸"
+      ],
+      "answer": "オーストラリア大陸",
+      "explanation": "コジオスコ山はオーストラリア大陸の最高峰です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省「高等学校卒業程度認定試験 地理」七大陸最高峰の資料",
+          "url": "https://www.mext.go.jp/content/20200322-mxtsyogai02-10001418_3.pdf#page=50"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0130",
+      "question": "アメリカ合衆国の首都はどこ？",
+      "choices": [
+        "ボストン",
+        "シカゴ",
+        "ニューヨーク",
+        "ワシントンD.C."
+      ],
+      "answer": "ワシントンD.C.",
+      "explanation": "アメリカ合衆国の首都はワシントンD.C.です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0131",
+      "question": "九寨溝（きゅうさいこう）がある国は？",
+      "choices": [
+        "ネパール",
+        "韓国",
+        "タイ",
+        "中国"
+      ],
+      "answer": "中国",
+      "explanation": "九寨溝は中国の世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0132",
+      "question": "「アイルランド」の首都に当たる都市は？",
+      "choices": [
+        "ダブリン",
+        "カーディフ",
+        "エディンバラ",
+        "ロンドン"
+      ],
+      "answer": "ダブリン",
+      "explanation": "アイルランドの首都はダブリンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0133",
+      "question": "アフリカ大陸南部を回る航路で知られる岬は？",
+      "choices": [
+        "ホーン岬",
+        "ノールカップ",
+        "喜望峰",
+        "ロカ岬"
+      ],
+      "answer": "喜望峰",
+      "explanation": "喜望峰はアフリカ南部の航路の目印です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0134",
+      "question": "「ポルトガル」の首都に当たる都市は？",
+      "choices": [
+        "ポルト",
+        "マドリード",
+        "リスボン",
+        "セビリア"
+      ],
+      "answer": "リスボン",
+      "explanation": "ポルトガルの首都はリスボンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0135",
+      "question": "モンゴルの首都を選ぶと？",
+      "choices": [
+        "アスタナ",
+        "タシケント",
+        "カトマンズ",
+        "ウランバートル"
+      ],
+      "answer": "ウランバートル",
+      "explanation": "モンゴルの首都はウランバートルです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0136",
+      "question": "サウジアラビアの首都はどこ？",
+      "choices": [
+        "メッカ",
+        "リヤド",
+        "メディナ",
+        "ジッダ"
+      ],
+      "answer": "リヤド",
+      "explanation": "サウジアラビアの首都はリヤドです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0137",
+      "question": "ガラパゴス諸島を領有する国は？",
+      "choices": [
+        "エクアドル",
+        "ペルー",
+        "コスタリカ",
+        "チリ"
+      ],
+      "answer": "エクアドル",
+      "explanation": "ガラパゴス諸島はエクアドルに属しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0138",
+      "question": "欧州の次の国から内陸国を選ぶと？",
+      "choices": [
+        "アルバニア",
+        "ギリシャ",
+        "北マケドニア",
+        "クロアチア"
+      ],
+      "answer": "北マケドニア",
+      "explanation": "北マケドニアは海岸を持たない国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0139",
+      "question": "「さまよえる湖」と呼ばれた中国の湖は？",
+      "choices": [
+        "青海湖",
+        "ロプノール",
+        "死海",
+        "バイカル湖"
+      ],
+      "answer": "ロプノール",
+      "explanation": "ロプノールは中国の内陸にあった湖で、位置の変化が注目されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ロプノール湖」",
+          "url": "https://kotobank.jp/word/%E3%82%8D%E3%81%B7%E3%81%AE%E3%83%BC%E3%82%8B%E6%B9%96-153291"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0140",
+      "question": "ハンガリーの首都を選ぶと？",
+      "choices": [
+        "ブカレスト",
+        "ブラチスラバ",
+        "ブダペスト",
+        "プラハ"
+      ],
+      "answer": "ブダペスト",
+      "explanation": "ハンガリーの首都はブダペストです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0141",
+      "question": "熱帯雨林が広がる南米の盆地は？",
+      "choices": [
+        "コンゴ盆地",
+        "カスピ海盆地",
+        "アマゾン盆地",
+        "タリム盆地"
+      ],
+      "answer": "アマゾン盆地",
+      "explanation": "アマゾン川の流域には広い熱帯雨林があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "中学基礎学習ノート「世界の地形」",
+          "url": "https://www.bohmander.tokyo/studynote-c/shakai/chiri/sekai-chikei-1/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0142",
+      "question": "スペインとポルトガルが位置する半島は？",
+      "choices": [
+        "クリミア半島",
+        "バルカン半島",
+        "イベリア半島",
+        "スカンジナビア半島"
+      ],
+      "answer": "イベリア半島",
+      "explanation": "イベリア半島はヨーロッパの南西部に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「イベリア半島」",
+          "url": "https://kotobank.jp/word/%E3%81%84%E3%81%B9%E3%82%8A%E3%81%82%E5%8D%8A%E5%B3%B6-3143342"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0143",
+      "question": "「サモア」の首都に当たる都市は？",
+      "choices": [
+        "ヌクアロファ",
+        "ポートビラ",
+        "スバ",
+        "アピア"
+      ],
+      "answer": "アピア",
+      "explanation": "サモアの首都はアピアです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0144",
+      "question": "アゼルバイジャンの首都を選ぶと？",
+      "choices": [
+        "バクー",
+        "タシケント",
+        "エレバン",
+        "トビリシ"
+      ],
+      "answer": "バクー",
+      "explanation": "アゼルバイジャンの首都はバクーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0145",
+      "question": "2026年にハンガリーが使用する通貨は？",
+      "choices": [
+        "ズロチ",
+        "フォリント",
+        "ルピー",
+        "ユーロ"
+      ],
+      "answer": "フォリント",
+      "explanation": "ハンガリーの通貨はフォリントです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0146",
+      "question": "東経と西経はそれぞれ最大何度まで表す？",
+      "choices": [
+        "90度",
+        "180度",
+        "360度",
+        "45度"
+      ],
+      "answer": "180度",
+      "explanation": "経度は基準から東西それぞれ180度まで表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0147",
+      "question": "最暖月の平均気温が0℃以上10℃未満の寒帯の気候は？",
+      "choices": [
+        "ツンドラ気候",
+        "氷雪気候",
+        "熱帯雨林気候",
+        "地中海性気候"
+      ],
+      "answer": "ツンドラ気候",
+      "explanation": "ツンドラ気候は最暖月が0℃以上10℃未満です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0148",
+      "question": "ニュージーランドの先住民に由来する言語は？",
+      "choices": [
+        "サーミ語",
+        "ペルシャ語",
+        "マオリ語",
+        "クメール語"
+      ],
+      "answer": "マオリ語",
+      "explanation": "マオリ語はニュージーランドの主要言語の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0149",
+      "question": "アタカマ砂漠を含む大陸はどれ？",
+      "choices": [
+        "ユーラシア大陸",
+        "北アメリカ大陸",
+        "アフリカ大陸",
+        "南アメリカ大陸"
+      ],
+      "answer": "南アメリカ大陸",
+      "explanation": "アタカマ砂漠は南アメリカの砂漠です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「砂漠」日本大百科全書",
+          "url": "https://kotobank.jp/word/%E7%A0%82%E6%BC%A0-69475"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0150",
+      "question": "アンドラの公用語として挙げられる言語は？",
+      "choices": [
+        "カタルーニャ語",
+        "アラビア語",
+        "デンマーク語",
+        "ドイツ語"
+      ],
+      "answer": "カタルーニャ語",
+      "explanation": "アンドラの公用語はカタルーニャ語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0151",
+      "question": "ウルグアイの首都を選ぶと？",
+      "choices": [
+        "モンテビデオ",
+        "アスンシオン",
+        "サンティアゴ",
+        "ブエノスアイレス"
+      ],
+      "answer": "モンテビデオ",
+      "explanation": "ウルグアイの首都はモンテビデオです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0152",
+      "question": "イランの首都はどこ？",
+      "choices": [
+        "カブール",
+        "テヘラン",
+        "バグダッド",
+        "アシガバット"
+      ],
+      "answer": "テヘラン",
+      "explanation": "イランの首都はテヘランです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0153",
+      "question": "インドの連邦公用語の一つは？",
+      "choices": [
+        "モンゴル語",
+        "タイ語",
+        "アムハラ語",
+        "ヒンディー語"
+      ],
+      "answer": "ヒンディー語",
+      "explanation": "ヒンディー語はインドの連邦公用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0154",
+      "question": "スマトラ島が属する国家は？",
+      "choices": [
+        "タイ",
+        "スリランカ",
+        "インド",
+        "インドネシア"
+      ],
+      "answer": "インドネシア",
+      "explanation": "スマトラ島はインドネシアに属しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0155",
+      "question": "エストニアの首都を選ぶと？",
+      "choices": [
+        "リガ",
+        "ヘルシンキ",
+        "タリン",
+        "ビリニュス"
+      ],
+      "answer": "タリン",
+      "explanation": "エストニアの首都はタリンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0156",
+      "question": "シミエン国立公園のある国は？",
+      "choices": [
+        "エチオピア",
+        "モロッコ",
+        "マダガスカル",
+        "セネガル"
+      ],
+      "answer": "エチオピア",
+      "explanation": "シミエン国立公園はエチオピアの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0157",
+      "question": "中国の四川省にある世界自然遺産は？",
+      "choices": [
+        "コモド国立公園",
+        "バンダ海の島々",
+        "シンハラジャ森林保護区",
+        "ジャイアントパンダ保護区群"
+      ],
+      "answer": "ジャイアントパンダ保護区群",
+      "explanation": "四川省にはジャイアントパンダの生息地として登録された世界遺産があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「四川ジャイアントパンダ保護区群」",
+          "url": "https://whc.unesco.org/ja/list/1213"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0158",
+      "question": "カルカソンヌの歴史的城塞都市があるのは？",
+      "choices": [
+        "オーストリア",
+        "ベルギー",
+        "イタリア",
+        "フランス"
+      ],
+      "answer": "フランス",
+      "explanation": "カルカソンヌはフランスの世界文化遺産の都市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0159",
+      "question": "南米の国で、海岸線を持たない国は？",
+      "choices": [
+        "ウルグアイ",
+        "ブラジル",
+        "パラグアイ",
+        "エクアドル"
+      ],
+      "answer": "パラグアイ",
+      "explanation": "パラグアイは南米の内陸国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0160",
+      "question": "バフィン島が属する国は？",
+      "choices": [
+        "アイスランド",
+        "イギリス",
+        "カナダ",
+        "ノルウェー"
+      ],
+      "answer": "カナダ",
+      "explanation": "バフィン島はカナダの島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "北海道大学 地理学",
+          "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/geography-j.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0161",
+      "question": "西湖の文化的景観が世界遺産に登録された都市は？",
+      "choices": [
+        "天津",
+        "西安",
+        "杭州",
+        "南京"
+      ],
+      "answer": "杭州",
+      "explanation": "中国の杭州には西湖の文化的景観という世界遺産があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0162",
+      "question": "ガンジス川が上流から中流にかけて流れる国は？",
+      "choices": [
+        "インド",
+        "日本",
+        "フィリピン",
+        "タイ"
+      ],
+      "answer": "インド",
+      "explanation": "ガンジス川はインド北部を流れる大河です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "中学基礎学習ノート「世界の地形」",
+          "url": "https://www.bohmander.tokyo/studynote-c/shakai/chiri/sekai-chikei-1/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0163",
+      "question": "海抜標高で世界最高峰とされる山は？",
+      "choices": [
+        "アコンカグア",
+        "エベレスト",
+        "K2",
+        "キリマンジャロ"
+      ],
+      "answer": "エベレスト",
+      "explanation": "エベレストはヒマラヤにある世界最高峰です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の高い山」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0164",
+      "question": "マレー半島とスマトラ島の間に位置する海峡は？",
+      "choices": [
+        "ジブラルタル海峡",
+        "ドーバー海峡",
+        "ベーリング海峡",
+        "マラッカ海峡"
+      ],
+      "answer": "マラッカ海峡",
+      "explanation": "マラッカ海峡は東南アジアにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本船主協会「航行安全・セキュリティの確保」国土交通省掲載資料",
+          "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001840830.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0165",
+      "question": "ドゥブロヴニク旧市街のある国は？",
+      "choices": [
+        "クロアチア",
+        "スロベニア",
+        "ルーマニア",
+        "ハンガリー"
+      ],
+      "answer": "クロアチア",
+      "explanation": "ドゥブロヴニクはクロアチアの世界文化遺産の都市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0166",
+      "question": "カザフスタンの首都を選ぶと？",
+      "choices": [
+        "アスタナ",
+        "アルマトイ",
+        "タシケント",
+        "ビシュケク"
+      ],
+      "answer": "アスタナ",
+      "explanation": "カザフスタンの首都はアスタナです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0167",
+      "question": "アンゴラの首都はどこ？",
+      "choices": [
+        "アクラ",
+        "ラバト",
+        "ルアンダ",
+        "ナイロビ"
+      ],
+      "answer": "ルアンダ",
+      "explanation": "アンゴラの首都はルアンダです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0168",
+      "question": "アルゼンチンの首都はどこ？",
+      "choices": [
+        "モンテビデオ",
+        "リマ",
+        "サンティアゴ",
+        "ブエノスアイレス"
+      ],
+      "answer": "ブエノスアイレス",
+      "explanation": "アルゼンチンの首都はブエノスアイレスです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0169",
+      "question": "英語と並んでケニアで広く使われる言語は？",
+      "choices": [
+        "マオリ語",
+        "タガログ語",
+        "スワヒリ語",
+        "ハンガリー語"
+      ],
+      "answer": "スワヒリ語",
+      "explanation": "スワヒリ語と英語はケニアの主要言語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0170",
+      "question": "アラル海が位置する地域は？",
+      "choices": [
+        "北アフリカ",
+        "中央アジア",
+        "南アメリカ",
+        "西ヨーロッパ"
+      ],
+      "answer": "中央アジア",
+      "explanation": "アラル海は中央アジアにある湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の広い湖」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/lake.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0171",
+      "question": "スペリオル湖がある大陸は？",
+      "choices": [
+        "オーストラリア",
+        "アフリカ",
+        "南アメリカ",
+        "北アメリカ"
+      ],
+      "answer": "北アメリカ",
+      "explanation": "スペリオル湖は北アメリカにあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の広い湖」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/lake.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0172",
+      "question": "黒海とマルマラ海を結ぶ海峡は？",
+      "choices": [
+        "マラッカ海峡",
+        "ベーリング海峡",
+        "ホルムズ海峡",
+        "ボスポラス海峡"
+      ],
+      "answer": "ボスポラス海峡",
+      "explanation": "ボスポラス海峡はトルコ北西部にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ボスポラス海峡」",
+          "url": "https://kotobank.jp/word/%E3%81%BC%E3%81%99%E3%81%BD%E3%82%89%E3%81%99%E6%B5%B7%E5%B3%A1-3170307"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0173",
+      "question": "ケッペンのEFに当たる、年間を通じて月平均気温が氷点下の気候は？",
+      "choices": [
+        "サバナ気候",
+        "温暖湿潤気候",
+        "氷雪気候",
+        "地中海性気候"
+      ],
+      "answer": "氷雪気候",
+      "explanation": "ケッペンのEFに当たり、最も暖かい月でも平均気温は氷点下です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0174",
+      "question": "ティカル国立公園はどの国にある？",
+      "choices": [
+        "ニカラグア",
+        "グアテマラ",
+        "エルサルバドル",
+        "ホンジュラス"
+      ],
+      "answer": "グアテマラ",
+      "explanation": "ティカル国立公園はグアテマラの世界複合遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0175",
+      "question": "ザンビアの国土について正しい記述は？",
+      "choices": [
+        "海に面していない",
+        "インド洋に浮かぶ島国",
+        "地中海に面する",
+        "北極海に面する"
+      ],
+      "answer": "海に面していない",
+      "explanation": "ザンビアはアフリカの内陸国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「内陸開発途上国」",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/lldc/lldc_gaiyo.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0176",
+      "question": "ゴアの教会群がある国家は？",
+      "choices": [
+        "ポルトガル",
+        "スリランカ",
+        "インド",
+        "フィリピン"
+      ],
+      "answer": "インド",
+      "explanation": "ゴアの教会群はインドの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0177",
+      "question": "アフリカ大陸北部の広大な砂漠は？",
+      "choices": [
+        "アタカマ砂漠",
+        "ゴビ砂漠",
+        "サハラ砂漠",
+        "タクラマカン砂漠"
+      ],
+      "answer": "サハラ砂漠",
+      "explanation": "サハラは北アフリカに広がっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「砂漠」日本大百科全書",
+          "url": "https://kotobank.jp/word/%E7%A0%82%E6%BC%A0-69475"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0178",
+      "question": "カナダからアメリカ合衆国にかけて連なる山脈は？",
+      "choices": [
+        "ロッキー山脈",
+        "ウラル山脈",
+        "アンデス山脈",
+        "ヒマラヤ山脈"
+      ],
+      "answer": "ロッキー山脈",
+      "explanation": "ロッキー山脈は北アメリカの西部に連なっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "Try IT「世界の山脈」",
+          "url": "https://www.try-it.jp/chapters-2354/lessons-2369/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0179",
+      "question": "2026年、グアテマラの通貨は何と呼ばれる？",
+      "choices": [
+        "ペソ",
+        "コルドバ",
+        "ケツァル",
+        "グルド"
+      ],
+      "answer": "ケツァル",
+      "explanation": "グアテマラの通貨単位はケツァルです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0180",
+      "question": "カジランガ国立公園のある国は？",
+      "choices": [
+        "バングラデシュ",
+        "ミャンマー",
+        "インド",
+        "パキスタン"
+      ],
+      "answer": "インド",
+      "explanation": "カジランガ国立公園はインドの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0181",
+      "question": "グレートベア湖とグレートスレーブ湖がある国は？",
+      "choices": [
+        "ロシア",
+        "ブラジル",
+        "カナダ",
+        "ノルウェー"
+      ],
+      "answer": "カナダ",
+      "explanation": "両方ともカナダ北部の湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の広い湖」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/lake.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0182",
+      "question": "太平洋、大西洋と並んで三大洋と呼ばれるのは？",
+      "choices": [
+        "紅海",
+        "カリブ海",
+        "インド洋",
+        "地中海"
+      ],
+      "answer": "インド洋",
+      "explanation": "三大洋は太平洋、大西洋、インド洋です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「大洋」",
+          "url": "https://kotobank.jp/word/%E5%A4%A7%E6%B4%8B-92126"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0183",
+      "question": "アンコール遺跡が位置する国は？",
+      "choices": [
+        "ラオス",
+        "ベトナム",
+        "ミャンマー",
+        "カンボジア"
+      ],
+      "answer": "カンボジア",
+      "explanation": "アンコールはカンボジアの世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0184",
+      "question": "リドー運河がある国は？",
+      "choices": [
+        "カナダ",
+        "オランダ",
+        "デンマーク",
+        "ドイツ"
+      ],
+      "answer": "カナダ",
+      "explanation": "リドー運河はカナダにある世界遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0185",
+      "question": "南アメリカ大陸の西部を南北に走る山脈は？",
+      "choices": [
+        "アパラチア山脈",
+        "アンデス山脈",
+        "アルプス山脈",
+        "ヒマラヤ山脈"
+      ],
+      "answer": "アンデス山脈",
+      "explanation": "アンデス山脈は南米大陸の西側に伸びています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "Try IT「世界の山脈」",
+          "url": "https://www.try-it.jp/chapters-2354/lessons-2369/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0186",
+      "question": "ガイアナの公用語は？",
+      "choices": [
+        "スペイン語",
+        "英語",
+        "ポルトガル語",
+        "イタリア語"
+      ],
+      "answer": "英語",
+      "explanation": "ガイアナでは英語が公用語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0187",
+      "question": "カタールの首都はどこ？",
+      "choices": [
+        "アブダビ",
+        "リヤド",
+        "ドーハ",
+        "マナーマ"
+      ],
+      "answer": "ドーハ",
+      "explanation": "カタールの首都はドーハです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0188",
+      "question": "エバーグレーズ国立公園はどの国の世界遺産？",
+      "choices": [
+        "ニュージーランド",
+        "アメリカ合衆国",
+        "南アフリカ",
+        "ブラジル"
+      ],
+      "answer": "アメリカ合衆国",
+      "explanation": "エバーグレーズは米国の国立公園です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0189",
+      "question": "伝統的にアジアとヨーロッパの境界とされる山脈は？",
+      "choices": [
+        "ウラル山脈",
+        "アトラス山脈",
+        "アンデス山脈",
+        "ロッキー山脈"
+      ],
+      "answer": "ウラル山脈",
+      "explanation": "ウラル山脈はロシア西部を南北に伸びています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ウラル山脈」",
+          "url": "https://kotobank.jp/word/%E3%81%86%E3%82%89%E3%82%8B%E5%B1%B1%E8%84%88-3144530"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0190",
+      "question": "ヨセミテ国立公園と同じ国にある世界遺産は？",
+      "choices": [
+        "アンコール",
+        "メテオラ",
+        "自由の女神像",
+        "ポン・デュ・ガール"
+      ],
+      "answer": "自由の女神像",
+      "explanation": "ヨセミテと自由の女神像はともに米国の世界遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0191",
+      "question": "夏は乾燥し、冬に雨が多い温帯の気候は？",
+      "choices": [
+        "ツンドラ気候",
+        "地中海性気候",
+        "砂漠気候",
+        "熱帯雨林気候"
+      ],
+      "answer": "地中海性気候",
+      "explanation": "地中海性気候は夏の乾燥と冬の降水が特徴です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "学研「人文科学 地理（1）世界の自然」",
+          "url": "https://gkp-koushiki.gakken.jp/wps/wp-content/uploads/2021/03/2380123000.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0192",
+      "question": "2026年時点で、次の国のうち国土面積が最も小さい国は？",
+      "choices": [
+        "モナコ",
+        "バチカン",
+        "ナウル",
+        "ツバル"
+      ],
+      "answer": "バチカン",
+      "explanation": "バチカンは非常に小さな面積の独立国です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「面積の小さい国」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ranking/men_s.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0193",
+      "question": "ニュージーランドの首都はどこ？",
+      "choices": [
+        "クライストチャーチ",
+        "オークランド",
+        "ダニーデン",
+        "ウェリントン"
+      ],
+      "answer": "ウェリントン",
+      "explanation": "ニュージーランドの首都はウェリントンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0194",
+      "question": "コモド国立公園がある国は？",
+      "choices": [
+        "オーストラリア",
+        "マレーシア",
+        "フィリピン",
+        "インドネシア"
+      ],
+      "answer": "インドネシア",
+      "explanation": "コモド国立公園はインドネシアの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0195",
+      "question": "2026年、カザフスタンの通貨単位を選ぶと？",
+      "choices": [
+        "クワンザ",
+        "フォリント",
+        "ルーブル",
+        "テンゲ"
+      ],
+      "answer": "テンゲ",
+      "explanation": "カザフスタンの通貨単位はテンゲです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ],
+      "asOf": "2026"
+    },
+    {
+      "id": "world-geography-0196",
+      "question": "イギリスとフランスの間にある海峡は？",
+      "choices": [
+        "ドーバー海峡",
+        "ジブラルタル海峡",
+        "ボスポラス海峡",
+        "マラッカ海峡"
+      ],
+      "answer": "ドーバー海峡",
+      "explanation": "ドーバー海峡はイギリスとフランスの間に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「ドーバー海峡」",
+          "url": "https://kotobank.jp/word/%E3%81%A9%E3%83%BC%E3%81%B0%E3%83%BC%E6%B5%B7%E5%B3%A1-3161764"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0197",
+      "question": "グレート・バリア・リーフがある国は？",
+      "choices": [
+        "インドネシア",
+        "ニュージーランド",
+        "オーストラリア",
+        "フィジー"
+      ],
+      "answer": "オーストラリア",
+      "explanation": "グレート・バリア・リーフはオーストラリアの世界自然遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0198",
+      "question": "タスマニアの原生地域が世界遺産となっている国は？",
+      "choices": [
+        "カナダ",
+        "ニュージーランド",
+        "アルゼンチン",
+        "オーストラリア"
+      ],
+      "answer": "オーストラリア",
+      "explanation": "タスマニアはオーストラリアの世界遺産がある島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ユネスコ世界遺産センター「世界遺産リスト」",
+          "url": "https://whc.unesco.org/ja/list/"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0199",
+      "question": "カンボジアで主に話される言語は？",
+      "choices": [
+        "ビルマ語",
+        "タミル語",
+        "クメール語",
+        "タイ語"
+      ],
+      "answer": "クメール語",
+      "explanation": "カンボジアの主要言語はクメール語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "外務省「世界の国々 基本情報」",
+          "url": "https://www.mofa.go.jp/mofaj/kids/ichiran/basic.html"
+        }
+      ]
+    },
+    {
+      "id": "world-geography-0200",
+      "question": "イースター島を領有する国は？",
+      "choices": [
+        "メキシコ",
+        "ペルー",
+        "チリ",
+        "エクアドル"
+      ],
+      "answer": "チリ",
+      "explanation": "イースター島は南太平洋に浮かぶチリ領の島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク「チリ」",
+          "url": "https://kotobank.jp/word/%E3%81%A1%E3%82%8A-569671"
+        }
+      ]
+    }
+  ]
 }
