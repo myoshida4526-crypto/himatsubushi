@@ -3004,7 +3004,7 @@
     },
     {
       "id": "japanese-history-0151",
-      "question": "平城京から平安京に移る前に置かれた都は？",
+      "question": "784年に、平城京から都が移された場所は？",
       "choices": [
         "福原京",
         "難波京",
@@ -3039,6 +3039,10 @@
         {
           "title": "九州国立博物館 よみがえる弥生都市",
           "url": "https://www.kyuhaku.jp/exhibition/exhibition_pre35.html"
+        },
+        {
+          "title": "文化遺産オンライン「原の辻遺跡」",
+          "url": "https://online.bunka.go.jp/heritages/detail/192082"
         }
       ]
     },
@@ -3724,7 +3728,7 @@
     },
     {
       "id": "japanese-history-0187",
-      "question": "壇ノ浦がある都道府県は？",
+      "question": "1185年に平氏が滅びた壇ノ浦がある都道府県は？",
       "choices": [
         "福岡県",
         "香川県",
