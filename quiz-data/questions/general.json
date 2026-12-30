@@ -4,7 +4,7 @@
   "questions": [
     {
       "id": "general-0001",
-      "question": "QRコードを開発した企業はどれ？",
+      "question": "1994年にデンソーが開発したQRコードの事業を、2001年に引き継いだ企業は？",
       "choices": [
         "キヤノン",
         "デンソーウェーブ",
@@ -12,13 +12,17 @@
         "任天堂"
       ],
       "answer": "デンソーウェーブ",
-      "explanation": "デンソーウェーブの技術として特許庁の発明紹介に掲載されています。",
+      "explanation": "QRコードは1994年にデンソーが開発し、2001年に設立されたデンソーウェーブに事業が移管されました。",
       "status": "verified",
       "verifiedAt": "2026-12-29",
       "sources": [
         {
           "title": "特許庁「QRコード」",
           "url": "https://www.jpo.go.jp/news/koho/innovation/01_qrcode.html"
+        },
+        {
+          "title": "デンソーウェーブ「QRコード対外公表から30年」",
+          "url": "https://www.denso-wave.com/ja/adcd/info/detail2492601.html"
         }
       ]
     },
@@ -317,8 +321,8 @@
       "verifiedAt": "2026-12-29",
       "sources": [
         {
-          "title": "ヤマハ「オーケストラの楽器編成」",
-          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+          "title": "ヤマハ 楽器解体全書「バイオリンの仲間（コントラバス）」",
+          "url": "https://www.yamaha.com/ja/musical_instrument_guide/violin/structure/structure006.html"
         }
       ]
     },
@@ -2137,8 +2141,8 @@
       "verifiedAt": "2026-12-29",
       "sources": [
         {
-          "title": "ヤマハ「オーケストラの楽器編成」",
-          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+          "title": "ヤマハ 楽器解体全書「クラリネット誕生ストーリー」",
+          "url": "https://www.yamaha.com/ja/musical_instrument_guide/clarinet/structure/"
         }
       ]
     },
@@ -2997,8 +3001,8 @@
       "verifiedAt": "2026-12-29",
       "sources": [
         {
-          "title": "ヤマハ「オーケストラの楽器編成」",
-          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+          "title": "ヤマハ 楽器解体全書「木管五重奏になぜホルンが入っているのか？」",
+          "url": "https://www.yamaha.com/ja/musical_instrument_guide/horn/trivia/trivia011.html"
         }
       ]
     },
@@ -3237,8 +3241,8 @@
       "verifiedAt": "2026-12-29",
       "sources": [
         {
-          "title": "ヤマハ「オーボエ」",
-          "url": "https://retailing.jp.yamaha.com/shop/ginza/special/start_wind_instruments/oboe"
+          "title": "ヤマハ 楽器解体全書「オーボエ誕生ストーリー」",
+          "url": "https://www.yamaha.com/ja/musical_instrument_guide/oboe/structure/"
         }
       ]
     },
@@ -3457,8 +3461,8 @@
       "verifiedAt": "2026-12-29",
       "sources": [
         {
-          "title": "ヤマハ「オーケストラの楽器編成」",
-          "url": "https://jp.yamaha.com/files/orchestra_instrumentation_a5d4a68b4199cfb7be97391a87c6a43b.pdf#page=1"
+          "title": "コトバンク「弦楽四重奏」",
+          "url": "https://kotobank.jp/word/%E5%BC%A6%E6%A5%BD%E5%9B%9B%E9%87%8D%E5%A5%8F-60329"
         }
       ]
     },
@@ -3478,7 +3482,7 @@
       "sources": [
         {
           "title": "那須オルゴール美術館「那須オルゴール美術館について」",
-          "url": "https://www.nasuorgel.jp/museum.php"
+          "url": "https://nasuorgel.jp/museum.php"
         }
       ]
     },
