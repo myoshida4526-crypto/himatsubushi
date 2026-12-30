@@ -1,5 +1,4006 @@
 {
   "schemaVersion": 1,
   "genre": "kanji",
-  "questions": []
+  "questions": [
+    {
+      "id": "kanji-0001",
+      "question": "「舎人」の読み方はどれ?",
+      "choices": [
+        "くろうど",
+        "とねり",
+        "さきもり",
+        "さむらい"
+      ],
+      "answer": "とねり",
+      "explanation": "「舎人」は「とねり」と読みます。かつて宮廷などに仕えた人。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0002",
+      "question": "「飛沫」の読み方はどれ?",
+      "choices": [
+        "あぶく",
+        "みなも",
+        "さざなみ",
+        "しぶき"
+      ],
+      "answer": "しぶき",
+      "explanation": "「飛沫」は「しぶき」と読みます。飛び散る水の粒。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0003",
+      "question": "「虎杖」の読み方はどれ?",
+      "choices": [
+        "よもぎ",
+        "やまぶき",
+        "いたどり",
+        "くず"
+      ],
+      "answer": "いたどり",
+      "explanation": "「虎杖」は「いたどり」と読みます。河原や野原などに生える多年草。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（い）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0004",
+      "question": "「竜蝨」の読み方はどれ?",
+      "choices": [
+        "たがめ",
+        "げんごろう",
+        "あめんぼ",
+        "まつもむし"
+      ],
+      "answer": "げんごろう",
+      "explanation": "「竜蝨」は「げんごろう」と読みます。水中を泳ぐ甲虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（け）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%91"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0005",
+      "question": "「注連縄」の読み方はどれ?",
+      "choices": [
+        "しめなわ",
+        "みずひき",
+        "たすき",
+        "くみひも"
+      ],
+      "answer": "しめなわ",
+      "explanation": "「注連縄」は「しめなわ」と読みます。神聖な場所の区切りなどに張る縄。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0006",
+      "question": "「憔悴」の読み方はどれ?",
+      "choices": [
+        "しょうさい",
+        "しゅうすい",
+        "しょうそつ",
+        "しょうすい"
+      ],
+      "answer": "しょうすい",
+      "explanation": "「憔悴」は「しょうすい」と読みます。心身の疲労などでやつれること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「憔悴」",
+          "url": "https://www.kanjipedia.jp/kotoba/0003445300"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0007",
+      "question": "歌舞伎の舞台の補助役を指す「黒衣」の読み方はどれ?",
+      "choices": [
+        "すみごろも",
+        "かげもの",
+        "くろぬり",
+        "くろご"
+      ],
+      "answer": "くろご",
+      "explanation": "「黒衣」は「くろご」と読みます。歌舞伎などで黒い衣装を着た舞台の補助役。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（く）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0008",
+      "question": "「罌粟」の読み方はどれ?",
+      "choices": [
+        "しゃくやく",
+        "あやめ",
+        "けし",
+        "すみれ"
+      ],
+      "answer": "けし",
+      "explanation": "「罌粟」は「けし」と読みます。大きな花を咲かせる草花の一種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（け）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%91"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0009",
+      "question": "「闊達」の読み方はどれ?",
+      "choices": [
+        "けったつ",
+        "かつだつ",
+        "かんたつ",
+        "かったつ"
+      ],
+      "answer": "かったつ",
+      "explanation": "「闊達」は「かったつ」と読みます。心が開けていて小事にとらわれない様子。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「闊達」",
+          "url": "https://www.kanjipedia.jp/kotoba/0000984900"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0010",
+      "question": "「梃子」の読み方はどれ?",
+      "choices": [
+        "てこ",
+        "かなづち",
+        "つっかえ",
+        "くさび"
+      ],
+      "answer": "てこ",
+      "explanation": "「梃子」は「てこ」と読みます。支点を使って小さな力を増幅する仕組み。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（て）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A6"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0011",
+      "question": "「紫荊」の読み方はどれ?",
+      "choices": [
+        "はなずおう",
+        "さるすべり",
+        "こぶし",
+        "はまなす"
+      ],
+      "answer": "はなずおう",
+      "explanation": "「紫荊」は「はなずおう」と読みます。春に紫紅色の花を枝につける樹木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（は）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0012",
+      "question": "「孑孒」の読み方はどれ?",
+      "choices": [
+        "あめんぼ",
+        "おけら",
+        "みずすまし",
+        "ぼうふら"
+      ],
+      "answer": "ぼうふら",
+      "explanation": "「孑孒」は「ぼうふら」と読みます。水中で育つ蚊の幼虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ほ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0013",
+      "question": "春の風を表す古くからの言葉「東風」の読み方はどれ?",
+      "choices": [
+        "ならい",
+        "あゆ",
+        "はえ",
+        "こち"
+      ],
+      "answer": "こち",
+      "explanation": "「東風」は「こち」と読みます。東から吹く風をいう古くからの表現。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（こ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%93"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0014",
+      "question": "「海鼠」の読み方はどれ?",
+      "choices": [
+        "くらげ",
+        "ひとで",
+        "うみうし",
+        "なまこ"
+      ],
+      "answer": "なまこ",
+      "explanation": "「海鼠」は「なまこ」と読みます。海底にすむ柔らかな体の棘皮動物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0015",
+      "question": "「帷子」の読み方はどれ?",
+      "choices": [
+        "かたびら",
+        "はんてん",
+        "うちかけ",
+        "ゆかた"
+      ],
+      "answer": "かたびら",
+      "explanation": "「帷子」は「かたびら」と読みます。裏地のない衣服。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0016",
+      "question": "「問荊」の読み方はどれ?",
+      "choices": [
+        "わらび",
+        "ぜんまい",
+        "すぎな",
+        "こごみ"
+      ],
+      "answer": "すぎな",
+      "explanation": "「問荊」は「すぎな」と読みます。ツクシと同じ植物で、春には緑色の茎も伸ばす。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（す）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%99"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0017",
+      "question": "「生業」の読み方はどれ?",
+      "choices": [
+        "てしごと",
+        "なりわい",
+        "いとなみ",
+        "くらし"
+      ],
+      "answer": "なりわい",
+      "explanation": "「生業」は「なりわい」と読みます。生活を支える職業や仕事。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0018",
+      "question": "国字「鰯」の読み方はどれ?",
+      "choices": [
+        "このしろ",
+        "さっぱ",
+        "あじ",
+        "いわし"
+      ],
+      "answer": "いわし",
+      "explanation": "「鰯」は「いわし」と読みます。群れを作って泳ぐ小型の魚の仲間。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク 日本大百科全書「国字」",
+          "url": "https://kotobank.jp/word/%E5%9B%BD%E5%AD%97-64029"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0019",
+      "question": "「水爬虫」の読み方はどれ?",
+      "choices": [
+        "たがめ",
+        "あめんぼ",
+        "みずすまし",
+        "げんごろう"
+      ],
+      "answer": "たがめ",
+      "explanation": "「水爬虫」は「たがめ」と読みます。水中で小動物を捕らえる昆虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0020",
+      "question": "「細魚」の読み方はどれ?",
+      "choices": [
+        "わかさぎ",
+        "きす",
+        "さより",
+        "いさき"
+      ],
+      "answer": "さより",
+      "explanation": "「細魚」は「さより」と読みます。下あごが長く尖った細身の魚。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0021",
+      "question": "国字「裃」の読み方はどれ?",
+      "choices": [
+        "うちかけ",
+        "かたびら",
+        "はんてん",
+        "かみしも"
+      ],
+      "answer": "かみしも",
+      "explanation": "「裃」は「かみしも」と読みます。肩衣と袴を組み合わせた昔の武士の装束。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「裃」",
+          "url": "https://www.kanjipedia.jp/kanji/0000999000"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0022",
+      "question": "「寄居虫」の読み方はどれ?",
+      "choices": [
+        "いそぎんちゃく",
+        "やどかり",
+        "しゃこ",
+        "かに"
+      ],
+      "answer": "やどかり",
+      "explanation": "「寄居虫」は「やどかり」と読みます。貝殻などを借りて暮らす甲殻類。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0023",
+      "question": "「鳩尾」の読み方はどれ?",
+      "choices": [
+        "みぞおち",
+        "こめかみ",
+        "みけん",
+        "むねした"
+      ],
+      "answer": "みぞおち",
+      "explanation": "「鳩尾」は「みぞおち」と読みます。胸骨の下あたりの腹部。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（み）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0024",
+      "question": "「山梔子」の読み方はどれ?",
+      "choices": [
+        "くちなし",
+        "つばき",
+        "さつき",
+        "かきつばた"
+      ],
+      "answer": "くちなし",
+      "explanation": "「山梔子」は「くちなし」と読みます。香りのよい白い花を咲かせる木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（く）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0025",
+      "question": "妊娠初期などの症状を表す「悪阻」の読み方はどれ?",
+      "choices": [
+        "むかつき",
+        "めまい",
+        "しゃっくり",
+        "つわり"
+      ],
+      "answer": "つわり",
+      "explanation": "「悪阻」は「つわり」と読みます。妊娠初期などに起こる吐き気を伴う症状。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（つ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A4"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0026",
+      "question": "「百日紅」の読み方はどれ?",
+      "choices": [
+        "のうぜんかずら",
+        "はなみずき",
+        "むくげ",
+        "さるすべり"
+      ],
+      "answer": "さるすべり",
+      "explanation": "「百日紅」は「さるすべり」と読みます。夏に花を咲かせ、幹の表面がなめらかな木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0027",
+      "question": "「草臥れる」の読み方はどれ?",
+      "choices": [
+        "しおれる",
+        "くたびれる",
+        "やつれる",
+        "すたれる"
+      ],
+      "answer": "くたびれる",
+      "explanation": "「草臥れる」は「くたびれる」と読みます。疲れること、また物が傷むこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（く）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0028",
+      "question": "「不束」の読み方はどれ?",
+      "choices": [
+        "ぶしつけ",
+        "ぶきよう",
+        "たどたどしい",
+        "ふつつか"
+      ],
+      "answer": "ふつつか",
+      "explanation": "「不束」は「ふつつか」と読みます。行き届かないことを表す謙遜の言葉などに使う。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ふ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B5"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0029",
+      "question": "水を沸かして作る飲み物「白湯」の読み方はどれ?",
+      "choices": [
+        "おもゆ",
+        "あがり",
+        "すすぎ",
+        "さゆ"
+      ],
+      "answer": "さゆ",
+      "explanation": "「白湯」は「さゆ」と読みます。水を沸かしただけの湯。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0030",
+      "question": "「三行半」の読み方はどれ?",
+      "choices": [
+        "みくだりはん",
+        "みつわはん",
+        "さんぎょうめ",
+        "みゆきはん"
+      ],
+      "answer": "みくだりはん",
+      "explanation": "「三行半」は「みくだりはん」と読みます。かつて夫から妻に渡された離縁状。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（み）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0031",
+      "question": "「齟齬」の読み方はどれ?",
+      "choices": [
+        "そご",
+        "しぎょ",
+        "そぎょ",
+        "しょごう"
+      ],
+      "answer": "そご",
+      "explanation": "「齟齬」は「そご」と読みます。認識や意見などがかみ合わないこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「齟齬」",
+          "url": "https://www.kanjipedia.jp/kotoba/0004194100"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0032",
+      "question": "「芋茎」の読み方はどれ?",
+      "choices": [
+        "やつがしら",
+        "ずいき",
+        "いもづる",
+        "むかご"
+      ],
+      "answer": "ずいき",
+      "explanation": "「芋茎」は「ずいき」と読みます。サトイモなどの葉柄で食材にもなる部分。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（す）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%99"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0033",
+      "question": "「馬酔木」の読み方はどれ?",
+      "choices": [
+        "あせび",
+        "まゆみ",
+        "あおき",
+        "あけび"
+      ],
+      "answer": "あせび",
+      "explanation": "「馬酔木」は「あせび」と読みます。春に小さなつぼ形の花をつける木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（あ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%82"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0034",
+      "question": "「矮鶏」の読み方はどれ?",
+      "choices": [
+        "シャモ",
+        "キジ",
+        "チャボ",
+        "ウズラ"
+      ],
+      "answer": "チャボ",
+      "explanation": "「矮鶏」は「チャボ」と読みます。脚が短く小型のニワトリ。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ち）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A1"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0035",
+      "question": "「蜥蜴」の読み方はどれ?",
+      "choices": [
+        "かなへび",
+        "いもり",
+        "やもり",
+        "とかげ"
+      ],
+      "answer": "とかげ",
+      "explanation": "「蜥蜴」は「とかげ」と読みます。細長い体と尾を持つ爬虫類の仲間。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0036",
+      "question": "「鍍金」の読み方はどれ?",
+      "choices": [
+        "はく",
+        "めっき",
+        "さび",
+        "うるし"
+      ],
+      "answer": "めっき",
+      "explanation": "「鍍金」は「めっき」と読みます。物の表面を別の金属の薄い層で覆う加工。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（め）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%81"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0037",
+      "question": "「魚籠」の読み方はどれ?",
+      "choices": [
+        "いけす",
+        "あみ",
+        "たも",
+        "びく"
+      ],
+      "answer": "びく",
+      "explanation": "「魚籠」は「びく」と読みます。釣った魚を入れておく籠。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0038",
+      "question": "「曲輪」の読み方はどれ?",
+      "choices": [
+        "やぐら",
+        "みはり",
+        "くるわ",
+        "ほり"
+      ],
+      "answer": "くるわ",
+      "explanation": "「曲輪」は「くるわ」と読みます。城などを囲い分けた一区画。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（く）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0039",
+      "question": "国字「軈て」の読み方はどれ?",
+      "choices": [
+        "あえて",
+        "やがて",
+        "すべて",
+        "かつて"
+      ],
+      "answer": "やがて",
+      "explanation": "「軈て」は「やがて」と読みます。あまり時間を置かずにという意味の語。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「軈て」",
+          "url": "https://www.kanjipedia.jp/kanji/0006796500"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0040",
+      "question": "「天鵝絨」の読み方はどれ?",
+      "choices": [
+        "レース",
+        "ビロード",
+        "サテン",
+        "シルク"
+      ],
+      "answer": "ビロード",
+      "explanation": "「天鵝絨」は「ビロード」と読みます。表面に短い毛羽を持つ織物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0041",
+      "question": "「海鼠腸」の読み方はどれ?",
+      "choices": [
+        "このわた",
+        "しおから",
+        "くちこ",
+        "からすみ"
+      ],
+      "answer": "このわた",
+      "explanation": "「海鼠腸」は「このわた」と読みます。ナマコの腸を塩漬けにした食品。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（こ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%93"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0042",
+      "question": "「蜈蚣」の読み方はどれ?",
+      "choices": [
+        "げじ",
+        "むかで",
+        "さそり",
+        "やすで"
+      ],
+      "answer": "むかで",
+      "explanation": "「蜈蚣」は「むかで」と読みます。体の多くの節に脚を持つ節足動物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（む）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%80"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0043",
+      "question": "「麻疹」の読み方はどれ?",
+      "choices": [
+        "おたふく",
+        "みずぼうそう",
+        "あせも",
+        "はしか"
+      ],
+      "answer": "はしか",
+      "explanation": "「麻疹」は「はしか」と読みます。ウイルスによって起こる感染症。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（は）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0044",
+      "question": "「鹿尾菜」の読み方はどれ?",
+      "choices": [
+        "わかめ",
+        "とさかのり",
+        "もずく",
+        "ひじき"
+      ],
+      "answer": "ひじき",
+      "explanation": "「鹿尾菜」は「ひじき」と読みます。煮物などに使われる褐藻の一種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0045",
+      "question": "「水蚤」の読み方はどれ?",
+      "choices": [
+        "あめんぼ",
+        "やご",
+        "ぼうふら",
+        "みじんこ"
+      ],
+      "answer": "みじんこ",
+      "explanation": "「水蚤」は「みじんこ」と読みます。池などに生息する小さな甲殻類。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（み）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0046",
+      "question": "国字「凪」の読み方はどれ?",
+      "choices": [
+        "しけ",
+        "あらし",
+        "うねり",
+        "なぎ"
+      ],
+      "answer": "なぎ",
+      "explanation": "「凪」は「なぎ」と読みます。風がやんで波が静まった状態。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク 日本大百科全書「国字」",
+          "url": "https://kotobank.jp/word/%E5%9B%BD%E5%AD%97-64029"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0047",
+      "question": "「仕舞屋」の読み方はどれ?",
+      "choices": [
+        "しもまいや",
+        "しまえや",
+        "しもたや",
+        "しもや"
+      ],
+      "answer": "しもたや",
+      "explanation": "「仕舞屋」は「しもたや」と読みます。商売をしていない普通の家。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0048",
+      "question": "「斟酌」の読み方はどれ?",
+      "choices": [
+        "しんしゃく",
+        "しんじゃく",
+        "ちんしゃく",
+        "たんしゃく"
+      ],
+      "answer": "しんしゃく",
+      "explanation": "「斟酌」は「しんしゃく」と読みます。事情を考慮したうえで判断すること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「斟酌」",
+          "url": "https://www.kanjipedia.jp/kotoba/0003650100"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0049",
+      "question": "「烏帽子」の読み方はどれ?",
+      "choices": [
+        "かぶと",
+        "えぼし",
+        "ずきん",
+        "かんむり"
+      ],
+      "answer": "えぼし",
+      "explanation": "「烏帽子」は「えぼし」と読みます。かつての男性の装束に用いられた帽子。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（え）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%88"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0050",
+      "question": "「微温湯」の読み方はどれ?",
+      "choices": [
+        "あつゆ",
+        "ぬるまゆ",
+        "さゆ",
+        "おもゆ"
+      ],
+      "answer": "ぬるまゆ",
+      "explanation": "「微温湯」は「ぬるまゆ」と読みます。熱くも冷たくもない程度の湯。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ぬ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AC"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0051",
+      "question": "「流鏑馬」の読み方はどれ?",
+      "choices": [
+        "うまおい",
+        "かけくらべ",
+        "やぶさめ",
+        "まきがり"
+      ],
+      "answer": "やぶさめ",
+      "explanation": "「流鏑馬」は「やぶさめ」と読みます。走る馬の上から矢を放って的を射る技。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0052",
+      "question": "「掏摸」の読み方はどれ?",
+      "choices": [
+        "やまし",
+        "すり",
+        "こそどろ",
+        "かたり"
+      ],
+      "answer": "すり",
+      "explanation": "「掏摸」は「すり」と読みます。人の所持品を気づかれずに盗む者。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（す）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%99"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0053",
+      "question": "「木天蓼」の読み方はどれ?",
+      "choices": [
+        "あけび",
+        "こくわ",
+        "くさぎ",
+        "またたび"
+      ],
+      "answer": "またたび",
+      "explanation": "「木天蓼」は「またたび」と読みます。ネコが好む成分を含むつる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ま）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0054",
+      "question": "職人などの特有の性質を表す「気質」の読み方はどれ?",
+      "choices": [
+        "かたぎ",
+        "きだて",
+        "こころね",
+        "きぶん"
+      ],
+      "answer": "かたぎ",
+      "explanation": "「気質」は「かたぎ」と読みます。職業や集団に特徴的な性質。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0055",
+      "question": "「蟾蜍」の読み方はどれ?",
+      "choices": [
+        "あまがえる",
+        "ひきがえる",
+        "とのさまがえる",
+        "かじかがえる"
+      ],
+      "answer": "ひきがえる",
+      "explanation": "「蟾蜍」は「ひきがえる」と読みます。地上で暮らす時間の多い大型のカエル。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0056",
+      "question": "海にすむ生き物の「海月」の読み方はどれ?",
+      "choices": [
+        "ひとで",
+        "くらげ",
+        "うに",
+        "なまこ"
+      ],
+      "answer": "くらげ",
+      "explanation": "「海月」は「くらげ」と読みます。海に漂う軟らかな体の生き物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（く）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0057",
+      "question": "「木賊」の読み方はどれ?",
+      "choices": [
+        "よし",
+        "とくさ",
+        "つくし",
+        "あし"
+      ],
+      "answer": "とくさ",
+      "explanation": "「木賊」は「とくさ」と読みます。茎の表面がざらつく植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0058",
+      "question": "「海象」の読み方はどれ?",
+      "choices": [
+        "おっとせい",
+        "あしか",
+        "せいうち",
+        "あざらし"
+      ],
+      "answer": "せいうち",
+      "explanation": "「海象」は「せいうち」と読みます。長い牙を持つ海生哺乳類。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（せ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0059",
+      "question": "「顳顬」の読み方はどれ?",
+      "choices": [
+        "こめかみ",
+        "まなじり",
+        "みぞおち",
+        "おでこ"
+      ],
+      "answer": "こめかみ",
+      "explanation": "「顳顬」は「こめかみ」と読みます。目と耳の間にある頭の側面。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（こ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%93"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0060",
+      "question": "「螺子」の読み方はどれ?",
+      "choices": [
+        "びょう",
+        "くぎ",
+        "ねじ",
+        "くさび"
+      ],
+      "answer": "ねじ",
+      "explanation": "「螺子」は「ねじ」と読みます。らせん状の溝を利用して物を固定する部品。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ね）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AD"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0061",
+      "question": "「鴛鴦」の読み方はどれ?",
+      "choices": [
+        "おしどり",
+        "かるがも",
+        "かいつぶり",
+        "うみねこ"
+      ],
+      "answer": "おしどり",
+      "explanation": "「鴛鴦」は「おしどり」と読みます。オスの羽色が鮮やかなカモの仲間。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0062",
+      "question": "「黄楊」の読み方はどれ?",
+      "choices": [
+        "つげ",
+        "かや",
+        "けやき",
+        "くぬぎ"
+      ],
+      "answer": "つげ",
+      "explanation": "「黄楊」は「つげ」と読みます。硬い木材が櫛などに使われる常緑樹。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（つ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A4"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0063",
+      "question": "「長押」の読み方はどれ?",
+      "choices": [
+        "はり",
+        "なげし",
+        "かもい",
+        "けた"
+      ],
+      "answer": "なげし",
+      "explanation": "「長押」は「なげし」と読みます。和室などの柱に横に取り付ける材。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0064",
+      "question": "「乾酪」の読み方はどれ?",
+      "choices": [
+        "チーズ",
+        "バター",
+        "ヨーグルト",
+        "クリーム"
+      ],
+      "answer": "チーズ",
+      "explanation": "「乾酪」は「チーズ」と読みます。乳を原料に作る食品。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ち）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A1"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0065",
+      "question": "「反故」の読み方はどれ?",
+      "choices": [
+        "はんこ",
+        "ふるがみ",
+        "ほころび",
+        "ほご"
+      ],
+      "answer": "ほご",
+      "explanation": "「反故」は「ほご」と読みます。使い道を失った紙などを指す語。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ほ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0066",
+      "question": "「山茶花」の読み方はどれ?",
+      "choices": [
+        "くちなし",
+        "つばき",
+        "さざんか",
+        "あせび"
+      ],
+      "answer": "さざんか",
+      "explanation": "「山茶花」は「さざんか」と読みます。秋から冬に花を咲かせるツバキ科の木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0067",
+      "question": "「狼煙」の読み方はどれ?",
+      "choices": [
+        "ともしび",
+        "かがりび",
+        "のろし",
+        "けむり"
+      ],
+      "answer": "のろし",
+      "explanation": "「狼煙」は「のろし」と読みます。煙などを使って知らせる合図。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（の）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0068",
+      "question": "「合歓木」の読み方はどれ?",
+      "choices": [
+        "くわのき",
+        "えのき",
+        "あおき",
+        "ねむのき"
+      ],
+      "answer": "ねむのき",
+      "explanation": "「合歓木」は「ねむのき」と読みます。夜になると小葉を閉じる樹木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ね）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AD"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0069",
+      "question": "「金縷梅」の読み方はどれ?",
+      "choices": [
+        "やまぶき",
+        "まんさく",
+        "ろうばい",
+        "きんもくせい"
+      ],
+      "answer": "まんさく",
+      "explanation": "「金縷梅」は「まんさく」と読みます。早春に細長い花弁の花を咲かせる木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ま）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0070",
+      "question": "「天牛」の読み方はどれ?",
+      "choices": [
+        "かぶとむし",
+        "こがねむし",
+        "かみきりむし",
+        "くわがたむし"
+      ],
+      "answer": "かみきりむし",
+      "explanation": "「天牛」は「かみきりむし」と読みます。長い触角を持つことが多い甲虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0071",
+      "question": "「蛞蝓」の読み方はどれ?",
+      "choices": [
+        "みみず",
+        "かたつむり",
+        "なめくじ",
+        "ひる"
+      ],
+      "answer": "なめくじ",
+      "explanation": "「蛞蝓」は「なめくじ」と読みます。目立つ外殻を持たない陸生の腹足類。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0072",
+      "question": "「鬼灯」の読み方はどれ?",
+      "choices": [
+        "からすうり",
+        "とうがらし",
+        "ほおずき",
+        "くちなし"
+      ],
+      "answer": "ほおずき",
+      "explanation": "「鬼灯」は「ほおずき」と読みます。袋状のがくが実を包む植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ほ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0073",
+      "question": "「豪猪」の読み方はどれ?",
+      "choices": [
+        "やまあらし",
+        "はりねずみ",
+        "もぐら",
+        "いのしし"
+      ],
+      "answer": "やまあらし",
+      "explanation": "「豪猪」は「やまあらし」と読みます。長い針状の毛で身を守る哺乳類。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0074",
+      "question": "「褞袍」の読み方はどれ?",
+      "choices": [
+        "はっぴ",
+        "どてら",
+        "かたびら",
+        "はおり"
+      ],
+      "answer": "どてら",
+      "explanation": "「褞袍」は「どてら」と読みます。綿を入れた防寒用の衣服。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0075",
+      "question": "巻きばねの「撥条」の読み方はどれ?",
+      "choices": [
+        "からくり",
+        "ぜんまい",
+        "はぐるま",
+        "まいばね"
+      ],
+      "answer": "ぜんまい",
+      "explanation": "「撥条」は「ぜんまい」と読みます。巻いた弾性材料を動力などに利用する部品。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（せ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0076",
+      "question": "「鉄漿」の読み方はどれ?",
+      "choices": [
+        "べに",
+        "おはぐろ",
+        "かねつけ",
+        "まゆずみ"
+      ],
+      "answer": "おはぐろ",
+      "explanation": "「鉄漿」は「おはぐろ」と読みます。歯を黒く染める風習やその染料。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0077",
+      "question": "「襤褸」の読み方はどれ?",
+      "choices": [
+        "ぼろ",
+        "きれはし",
+        "ほころび",
+        "つぎはぎ"
+      ],
+      "answer": "ぼろ",
+      "explanation": "「襤褸」は「ぼろ」と読みます。古くなり傷んだ布などを指す言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ほ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0078",
+      "question": "「熨斗」の読み方はどれ?",
+      "choices": [
+        "みずひき",
+        "たとう",
+        "のし",
+        "ふくさ"
+      ],
+      "answer": "のし",
+      "explanation": "「熨斗」は「のし」と読みます。贈答品に添える飾りの一種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（の）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0079",
+      "question": "「東雲」の読み方はどれ?",
+      "choices": [
+        "あかつき",
+        "しののめ",
+        "よすが",
+        "たそがれ"
+      ],
+      "answer": "しののめ",
+      "explanation": "「東雲」は「しののめ」と読みます。夜が明けようとするころ。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0080",
+      "question": "化粧品の「白粉」の読み方はどれ?",
+      "choices": [
+        "しろあん",
+        "こなゆき",
+        "おしろい",
+        "はくりきこ"
+      ],
+      "answer": "おしろい",
+      "explanation": "「白粉」は「おしろい」と読みます。化粧に用いる白い粉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0081",
+      "question": "「狼狽える」の読み方はどれ?",
+      "choices": [
+        "ふるえる",
+        "うろたえる",
+        "あきれる",
+        "おびえる"
+      ],
+      "answer": "うろたえる",
+      "explanation": "「狼狽える」は「うろたえる」と読みます。慌てて落ち着きを失うこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（う）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%86"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0082",
+      "question": "「柄杓」の読み方はどれ?",
+      "choices": [
+        "おたま",
+        "すいのう",
+        "じょうご",
+        "ひしゃく"
+      ],
+      "answer": "ひしゃく",
+      "explanation": "「柄杓」は「ひしゃく」と読みます。水などをくむための柄付きの道具。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0083",
+      "question": "「雀斑」の読み方はどれ?",
+      "choices": [
+        "にきび",
+        "そばかす",
+        "あざ",
+        "ほくろ"
+      ],
+      "answer": "そばかす",
+      "explanation": "「雀斑」は「そばかす」と読みます。顔などに現れる細かい褐色の斑点。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（そ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9D"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0084",
+      "question": "「月代」の読み方はどれ?",
+      "choices": [
+        "さかやき",
+        "ちょんまげ",
+        "まげ",
+        "もとどり"
+      ],
+      "answer": "さかやき",
+      "explanation": "「月代」は「さかやき」と読みます。昔の男性が頭の前部を剃った部分。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0085",
+      "question": "「石花菜」の読み方はどれ?",
+      "choices": [
+        "わかめ",
+        "あおさ",
+        "ひじき",
+        "てんぐさ"
+      ],
+      "answer": "てんぐさ",
+      "explanation": "「石花菜」は「てんぐさ」と読みます。寒天の原料となる海藻の仲間。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（て）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A6"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0086",
+      "question": "「葛籠」の読み方はどれ?",
+      "choices": [
+        "つづみ",
+        "ふろしき",
+        "つづら",
+        "こおり"
+      ],
+      "answer": "つづら",
+      "explanation": "「葛籠」は「つづら」と読みます。衣類などを入れるふた付きの編み籠。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（つ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A4"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0087",
+      "question": "「三椏」の読み方はどれ?",
+      "choices": [
+        "みつまた",
+        "くわ",
+        "がんぴ",
+        "こうぞ"
+      ],
+      "answer": "みつまた",
+      "explanation": "「三椏」は「みつまた」と読みます。枝が三つに分かれやすく、和紙原料にもなる木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（み）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0088",
+      "question": "「許嫁」の読み方はどれ?",
+      "choices": [
+        "いいなずけ",
+        "むこいり",
+        "おさななじみ",
+        "なこうど"
+      ],
+      "answer": "いいなずけ",
+      "explanation": "「許嫁」は「いいなずけ」と読みます。結婚の約束をした相手。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（い）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0089",
+      "question": "「益荒男」の読み方はどれ?",
+      "choices": [
+        "あらくれ",
+        "たおやめ",
+        "ますらお",
+        "もののふ"
+      ],
+      "answer": "ますらお",
+      "explanation": "「益荒男」は「ますらお」と読みます。勇ましく立派な男性を指す古い言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ま）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0090",
+      "question": "「産土」の読み方はどれ?",
+      "choices": [
+        "うぶごえ",
+        "うぶすな",
+        "ふるさと",
+        "うぶぎ"
+      ],
+      "answer": "うぶすな",
+      "explanation": "「産土」は「うぶすな」と読みます。その人が生まれた土地。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（う）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%86"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0091",
+      "question": "「莫大小」の読み方はどれ?",
+      "choices": [
+        "デニム",
+        "サテン",
+        "ビロード",
+        "メリヤス"
+      ],
+      "answer": "メリヤス",
+      "explanation": "「莫大小」は「メリヤス」と読みます。糸のループを連ねて作る伸縮性のある編地。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（め）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%81"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0092",
+      "question": "「雛罌粟」の読み方はどれ?",
+      "choices": [
+        "けし",
+        "きんせんか",
+        "ひなげし",
+        "ひなぎく"
+      ],
+      "answer": "ひなげし",
+      "explanation": "「雛罌粟」は「ひなげし」と読みます。ポピーの一種で細い茎に花をつける植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0093",
+      "question": "「巫山戯る」の読み方はどれ?",
+      "choices": [
+        "おどける",
+        "ふざける",
+        "じゃれる",
+        "はしゃぐ"
+      ],
+      "answer": "ふざける",
+      "explanation": "「巫山戯る」は「ふざける」と読みます。冗談めいた言動をすること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ふ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B5"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0094",
+      "question": "「宿酔」の読み方はどれ?",
+      "choices": [
+        "ふつかよい",
+        "ねざめ",
+        "ほろよい",
+        "あさざけ"
+      ],
+      "answer": "ふつかよい",
+      "explanation": "「宿酔」は「ふつかよい」と読みます。前日の飲酒の影響が翌日に残ること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ふ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B5"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0095",
+      "question": "「蝌蚪」の読み方はどれ?",
+      "choices": [
+        "みじんこ",
+        "あめんぼ",
+        "おたまじゃくし",
+        "やご"
+      ],
+      "answer": "おたまじゃくし",
+      "explanation": "「蝌蚪」は「おたまじゃくし」と読みます。カエルの幼生。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0096",
+      "question": "「坩堝」の読み方はどれ?",
+      "choices": [
+        "かま",
+        "るつぼ",
+        "こしき",
+        "すりばち"
+      ],
+      "answer": "るつぼ",
+      "explanation": "「坩堝」は「るつぼ」と読みます。高温で物質を溶かすためなどに用いる容器。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（る）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0097",
+      "question": "「反吐」の読み方はどれ?",
+      "choices": [
+        "へど",
+        "ためいき",
+        "あくび",
+        "げっぷ"
+      ],
+      "answer": "へど",
+      "explanation": "「反吐」は「へど」と読みます。吐き戻したもの。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（へ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0098",
+      "question": "「泥鰌」の読み方はどれ?",
+      "choices": [
+        "なまず",
+        "めだか",
+        "どじょう",
+        "うなぎ"
+      ],
+      "answer": "どじょう",
+      "explanation": "「泥鰌」は「どじょう」と読みます。細長い体と口元のひげを持つ淡水魚。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0099",
+      "question": "物事の成り行きを表す「経緯」の読み方はどれ?",
+      "choices": [
+        "ことづて",
+        "あらまし",
+        "いきさつ",
+        "てはず"
+      ],
+      "answer": "いきさつ",
+      "explanation": "「経緯」は「いきさつ」と読みます。物事がそうなったまでの事情。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（い）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0100",
+      "question": "「為体」の読み方はどれ?",
+      "choices": [
+        "ふぜい",
+        "しだい",
+        "なりゆき",
+        "ていたらく"
+      ],
+      "answer": "ていたらく",
+      "explanation": "「為体」は「ていたらく」と読みます。よくない有様を指す言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（て）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A6"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0101",
+      "question": "「蜷局」の読み方はどれ?",
+      "choices": [
+        "うずまき",
+        "とぐろ",
+        "うねり",
+        "くぐり"
+      ],
+      "answer": "とぐろ",
+      "explanation": "「蜷局」は「とぐろ」と読みます。ヘビなどが体を巻いて作る形。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0102",
+      "question": "「十六夜」の読み方はどれ?",
+      "choices": [
+        "じゅうごや",
+        "みかづき",
+        "いざよい",
+        "ありあけ"
+      ],
+      "answer": "いざよい",
+      "explanation": "「十六夜」は「いざよい」と読みます。十五夜の次の夜。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（い）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0103",
+      "question": "国字「榊」の読み方はどれ?",
+      "choices": [
+        "ひいらぎ",
+        "さかき",
+        "ひさかき",
+        "まさき"
+      ],
+      "answer": "さかき",
+      "explanation": "「榊」は「さかき」と読みます。神事に供える枝葉が身近な常緑樹。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「榊」",
+          "url": "https://www.kanjipedia.jp/kanji/0002556800"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0104",
+      "question": "「眩暈」の読み方はどれ?",
+      "choices": [
+        "めまい",
+        "ふらつき",
+        "たちくらみ",
+        "じんましん"
+      ],
+      "answer": "めまい",
+      "explanation": "「眩暈」は「めまい」と読みます。周囲が回るように感じることなどをいう。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（め）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%81"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0105",
+      "question": "「緯糸」の読み方はどれ?",
+      "choices": [
+        "よりいと",
+        "ぬいいと",
+        "たていと",
+        "よこいと"
+      ],
+      "answer": "よこいと",
+      "explanation": "「緯糸」は「よこいと」と読みます。織物の横方向に通す糸。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（よ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%88"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0106",
+      "question": "「雲脂」の読み方はどれ?",
+      "choices": [
+        "しみ",
+        "ふけ",
+        "あか",
+        "あせ"
+      ],
+      "answer": "ふけ",
+      "explanation": "「雲脂」は「ふけ」と読みます。頭皮からはがれ落ちた角質など。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ふ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B5"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0107",
+      "question": "「漏斗」の読み方はどれ?",
+      "choices": [
+        "すりばち",
+        "じょうご",
+        "ざる",
+        "ひしゃく"
+      ],
+      "answer": "じょうご",
+      "explanation": "「漏斗」は「じょうご」と読みます。液体などを細い口に注ぐときの道具。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0108",
+      "question": "「吃逆」の読み方はどれ?",
+      "choices": [
+        "くしゃみ",
+        "いびき",
+        "しゃっくり",
+        "せき"
+      ],
+      "answer": "しゃっくり",
+      "explanation": "「吃逆」は「しゃっくり」と読みます。横隔膜のけいれんなどで起こる現象。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0109",
+      "question": "「玉響」の読み方はどれ?",
+      "choices": [
+        "たましずく",
+        "たまかぎ",
+        "たまゆら",
+        "ひととき"
+      ],
+      "answer": "たまゆら",
+      "explanation": "「玉響」は「たまゆら」と読みます。ごく短い時間を表す古い言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0110",
+      "question": "「灰汁」の読み方はどれ?",
+      "choices": [
+        "だし",
+        "しる",
+        "にがり",
+        "あく"
+      ],
+      "answer": "あく",
+      "explanation": "「灰汁」は「あく」と読みます。食材を煮た際に浮くものや、灰を水に浸した上澄み液など。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（あ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%82"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0111",
+      "question": "「殺陣」の読み方はどれ?",
+      "choices": [
+        "たちあい",
+        "たて",
+        "たちまわり",
+        "じんがさ"
+      ],
+      "answer": "たて",
+      "explanation": "「殺陣」は「たて」と読みます。演劇などの戦闘場面の演技。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0112",
+      "question": "「虎魚」の読み方はどれ?",
+      "choices": [
+        "あんこう",
+        "かさご",
+        "おこぜ",
+        "ごり"
+      ],
+      "answer": "おこぜ",
+      "explanation": "「虎魚」は「おこぜ」と読みます。とげのある姿が特徴の魚。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0113",
+      "question": "「雪踏」の読み方はどれ?",
+      "choices": [
+        "せった",
+        "わらじ",
+        "ぞうり",
+        "あしだ"
+      ],
+      "answer": "せった",
+      "explanation": "「雪踏」は「せった」と読みます。底に革などを使った履物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（せ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0114",
+      "question": "「為人」の読み方はどれ?",
+      "choices": [
+        "なりわい",
+        "ひとづきあい",
+        "たちいふるまい",
+        "ひととなり"
+      ],
+      "answer": "ひととなり",
+      "explanation": "「為人」は「ひととなり」と読みます。人の生まれ持った性質や人格。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0115",
+      "question": "織物の「飛白」の読み方はどれ?",
+      "choices": [
+        "かすり",
+        "さらさ",
+        "ちりめん",
+        "つむぎ"
+      ],
+      "answer": "かすり",
+      "explanation": "「飛白」は「かすり」と読みます。模様の一部がかすれたように見える織物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0116",
+      "question": "「顰蹙」の読み方はどれ?",
+      "choices": [
+        "ひんしゅく",
+        "びんしゅく",
+        "びんそく",
+        "ひんしょく"
+      ],
+      "answer": "ひんしゅく",
+      "explanation": "「顰蹙」は「ひんしゅく」と読みます。顔をしかめるほど嫌に思うこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「顰蹙」",
+          "url": "https://www.kanjipedia.jp/kotoba/0005988200"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0117",
+      "question": "「蒸籠」の読み方はどれ?",
+      "choices": [
+        "おひつ",
+        "はんごう",
+        "かまど",
+        "せいろう"
+      ],
+      "answer": "せいろう",
+      "explanation": "「蒸籠」は「せいろう」と読みます。蒸し料理に用いる容器。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（せ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0118",
+      "question": "「忍冬」の読み方はどれ?",
+      "choices": [
+        "つた",
+        "すいかずら",
+        "あけび",
+        "つるうめもどき"
+      ],
+      "answer": "すいかずら",
+      "explanation": "「忍冬」は「すいかずら」と読みます。白から黄色へと変わる花を咲かせるつる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（す）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%99"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0119",
+      "question": "「楽車」の読み方はどれ?",
+      "choices": [
+        "はやし",
+        "だんじり",
+        "みこし",
+        "やぐら"
+      ],
+      "answer": "だんじり",
+      "explanation": "「楽車」は「だんじり」と読みます。祭りで引き回す山車の一種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0120",
+      "question": "「揺蕩う」の読み方はどれ?",
+      "choices": [
+        "ただよう",
+        "さすらう",
+        "たゆとう",
+        "ふらつく"
+      ],
+      "answer": "たゆとう",
+      "explanation": "「揺蕩う」は「たゆとう」と読みます。ゆらゆら揺れ動くこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0121",
+      "question": "「賽子」の読み方はどれ?",
+      "choices": [
+        "おはじき",
+        "こま",
+        "めんこ",
+        "さいころ"
+      ],
+      "answer": "さいころ",
+      "explanation": "「賽子」は「さいころ」と読みます。面に数字などを示した遊びや抽選の道具。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0122",
+      "question": "「破落戸」の読み方はどれ?",
+      "choices": [
+        "はらくと",
+        "ごろつき",
+        "あらくれ",
+        "ろくでなし"
+      ],
+      "answer": "ごろつき",
+      "explanation": "「破落戸」は「ごろつき」と読みます。素行が悪く人に迷惑をかける者。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（こ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%93"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0123",
+      "question": "「三和土」の読み方はどれ?",
+      "choices": [
+        "いしだたみ",
+        "しっくい",
+        "どま",
+        "たたき"
+      ],
+      "answer": "たたき",
+      "explanation": "「三和土」は「たたき」と読みます。土に石灰などを合わせて固めた床材。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0124",
+      "question": "「泥濘」の読み方はどれ?",
+      "choices": [
+        "みずたまり",
+        "あしあと",
+        "ぬまち",
+        "ぬかるみ"
+      ],
+      "answer": "ぬかるみ",
+      "explanation": "「泥濘」は「ぬかるみ」と読みます。雨などで地面が泥状になった場所。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ぬ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AC"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0125",
+      "question": "「十姉妹」の読み方はどれ?",
+      "choices": [
+        "じゅうしまつ",
+        "しじゅうから",
+        "ひばり",
+        "めじろ"
+      ],
+      "answer": "じゅうしまつ",
+      "explanation": "「十姉妹」は「じゅうしまつ」と読みます。飼い鳥として親しまれる小鳥。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0126",
+      "question": "「束子」の読み方はどれ?",
+      "choices": [
+        "ちりとり",
+        "ほうき",
+        "たわし",
+        "ぞうきん"
+      ],
+      "answer": "たわし",
+      "explanation": "「束子」は「たわし」と読みます。汚れをこすり落とす清掃用具。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0127",
+      "question": "「含羞草」の読み方はどれ?",
+      "choices": [
+        "なずな",
+        "ねむのき",
+        "かすみそう",
+        "おじぎそう"
+      ],
+      "answer": "おじぎそう",
+      "explanation": "「含羞草」は「おじぎそう」と読みます。触れると葉を閉じる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0128",
+      "question": "灯具の「雪洞」の読み方はどれ?",
+      "choices": [
+        "ぼんぼり",
+        "ちょうちん",
+        "かがりび",
+        "とうろう"
+      ],
+      "answer": "ぼんぼり",
+      "explanation": "「雪洞」は「ぼんぼり」と読みます。光を柔らかく通す覆いのある灯具。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ほ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0129",
+      "question": "「僥倖」の読み方はどれ?",
+      "choices": [
+        "ぎょうこう",
+        "ようこう",
+        "ぎょうしん",
+        "きょうこう"
+      ],
+      "answer": "ぎょうこう",
+      "explanation": "「僥倖」は「ぎょうこう」と読みます。予期せず得られた幸運。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「僥倖」",
+          "url": "https://www.kanjipedia.jp/kotoba/0001566700"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0130",
+      "question": "「軍鶏」の読み方はどれ?",
+      "choices": [
+        "きじ",
+        "しゃも",
+        "ちゃぼ",
+        "うこっけい"
+      ],
+      "answer": "しゃも",
+      "explanation": "「軍鶏」は「しゃも」と読みます。闘鶏などに用いられてきたニワトリの品種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0131",
+      "question": "植物名の「鶏冠」の読み方はどれ?",
+      "choices": [
+        "けいとう",
+        "べにばな",
+        "ほうせんか",
+        "きんぎょそう"
+      ],
+      "answer": "けいとう",
+      "explanation": "「鶏冠」は「けいとう」と読みます。鶏のとさかに似た花をつける植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（け）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%91"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0132",
+      "question": "「四阿」の読み方はどれ?",
+      "choices": [
+        "あずまや",
+        "かやぶき",
+        "ものおき",
+        "いおり"
+      ],
+      "answer": "あずまや",
+      "explanation": "「四阿」は「あずまや」と読みます。庭園などの休憩用の小屋。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（あ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%82"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0133",
+      "question": "国字「凩」の読み方はどれ?",
+      "choices": [
+        "そよかぜ",
+        "こがらし",
+        "つむじ",
+        "あらし"
+      ],
+      "answer": "こがらし",
+      "explanation": "「凩」は「こがらし」と読みます。晩秋から初冬に吹く冷たい風。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク 日本大百科全書「国字」",
+          "url": "https://kotobank.jp/word/%E5%9B%BD%E5%AD%97-64029"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0134",
+      "question": "「経糸」の読み方はどれ?",
+      "choices": [
+        "ぬいいと",
+        "よこいと",
+        "あみいと",
+        "たていと"
+      ],
+      "answer": "たていと",
+      "explanation": "「経糸」は「たていと」と読みます。織物の縦方向に張る糸。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0135",
+      "question": "国字「躾」の読み方はどれ?",
+      "choices": [
+        "しきたり",
+        "しつけ",
+        "いましめ",
+        "おきて"
+      ],
+      "answer": "しつけ",
+      "explanation": "「躾」は「しつけ」と読みます。礼儀や生活習慣を身につけさせること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "コトバンク 日本大百科全書「国字」",
+          "url": "https://kotobank.jp/word/%E5%9B%BD%E5%AD%97-64029"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0136",
+      "question": "「紙魚」の読み方はどれ?",
+      "choices": [
+        "しみ",
+        "だに",
+        "のみ",
+        "げじ"
+      ],
+      "answer": "しみ",
+      "explanation": "「紙魚」は「しみ」と読みます。紙などを食害することがある小昆虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（し）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%97"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0137",
+      "question": "「水蠆」の読み方はどれ?",
+      "choices": [
+        "ぼうふら",
+        "げんごろう",
+        "おけら",
+        "やご"
+      ],
+      "answer": "やご",
+      "explanation": "「水蠆」は「やご」と読みます。トンボの幼虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0138",
+      "question": "「鉄樹」の読み方はどれ?",
+      "choices": [
+        "しゅろ",
+        "やし",
+        "そてつ",
+        "しだ"
+      ],
+      "answer": "そてつ",
+      "explanation": "「鉄樹」は「そてつ」と読みます。硬く細長い葉が幹の先に集まる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（そ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9D"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0139",
+      "question": "「金糸雀」の読み方はどれ?",
+      "choices": [
+        "カナリア",
+        "オウム",
+        "インコ",
+        "ジュウシマツ"
+      ],
+      "answer": "カナリア",
+      "explanation": "「金糸雀」は「カナリア」と読みます。鳴き声を楽しむためにも飼われる小鳥。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0140",
+      "question": "「就中」の読み方はどれ?",
+      "choices": [
+        "つまるところ",
+        "とりわけ",
+        "とどのつまり",
+        "なかんずく"
+      ],
+      "answer": "なかんずく",
+      "explanation": "「就中」は「なかんずく」と読みます。多くのものの中で特に、という意味。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0141",
+      "question": "「旅籠」の読み方はどれ?",
+      "choices": [
+        "きちん",
+        "やすみどころ",
+        "はたご",
+        "やどや"
+      ],
+      "answer": "はたご",
+      "explanation": "「旅籠」は「はたご」と読みます。江戸時代などの食事付きの宿屋。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（は）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0142",
+      "question": "「飛礫」の読み方はどれ?",
+      "choices": [
+        "いしつぶ",
+        "とびいし",
+        "すなつぶ",
+        "つぶて"
+      ],
+      "answer": "つぶて",
+      "explanation": "「飛礫」は「つぶて」と読みます。投げつける小石。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（つ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A4"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0143",
+      "question": "「辛夷」の読み方はどれ?",
+      "choices": [
+        "はくもくれん",
+        "こぶし",
+        "もくれん",
+        "こでまり"
+      ],
+      "answer": "こぶし",
+      "explanation": "「辛夷」は「こぶし」と読みます。春に白い花を咲かせる木の一種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（こ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%93"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0144",
+      "question": "「玉筋魚」の読み方はどれ?",
+      "choices": [
+        "さより",
+        "いわし",
+        "きびなご",
+        "いかなご"
+      ],
+      "answer": "いかなご",
+      "explanation": "「玉筋魚」は「いかなご」と読みます。細長い体をした魚。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（い）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0145",
+      "question": "肌などの質感を表す「肌理」の読み方はどれ?",
+      "choices": [
+        "はだざわり",
+        "つや",
+        "きめ",
+        "うるおい"
+      ],
+      "answer": "きめ",
+      "explanation": "「肌理」は「きめ」と読みます。肌や布などの細かい質感。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（き）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8D"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0146",
+      "question": "「躑躅」の読み方はどれ?",
+      "choices": [
+        "しゃくやく",
+        "さざんか",
+        "つつじ",
+        "さつき"
+      ],
+      "answer": "つつじ",
+      "explanation": "「躑躅」は「つつじ」と読みます。春に鮮やかな花を咲かせる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（つ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A4"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0147",
+      "question": "「嬰児」の読み方はどれ?",
+      "choices": [
+        "みどりご",
+        "わかご",
+        "わらべ",
+        "ようじ"
+      ],
+      "answer": "みどりご",
+      "explanation": "「嬰児」は「みどりご」と読みます。生まれて間もない子を指す言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（み）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0148",
+      "question": "「逡巡」の読み方はどれ?",
+      "choices": [
+        "せんじゅん",
+        "しゅんじゅん",
+        "しゅんしゅん",
+        "しゅんかい"
+      ],
+      "answer": "しゅんじゅん",
+      "explanation": "「逡巡」は「しゅんじゅん」と読みます。決心がつかず足踏みすること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「逡巡」",
+          "url": "https://www.kanjipedia.jp/kotoba/0003238400"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0149",
+      "question": "「濁酒」の読み方はどれ?",
+      "choices": [
+        "しょうちゅう",
+        "あまざけ",
+        "みりん",
+        "どぶろく"
+      ],
+      "answer": "どぶろく",
+      "explanation": "「濁酒」は「どぶろく」と読みます。発酵したもろみを十分にこさない酒。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0150",
+      "question": "「踏鞴」の読み方はどれ?",
+      "choices": [
+        "たたら",
+        "かじば",
+        "ふいご",
+        "かなとこ"
+      ],
+      "answer": "たたら",
+      "explanation": "「踏鞴」は「たたら」と読みます。製鉄などに用いられる送風装置の名。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「たたら」",
+          "url": "https://www.kanjipedia.jp/kotoba/0005239700"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0151",
+      "question": "「微睡む」の読み方はどれ?",
+      "choices": [
+        "まどろむ",
+        "たゆたう",
+        "たたずむ",
+        "なごむ"
+      ],
+      "answer": "まどろむ",
+      "explanation": "「微睡む」は「まどろむ」と読みます。浅く眠ること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ま）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0152",
+      "question": "「等閑」の読み方はどれ?",
+      "choices": [
+        "おざなり",
+        "おとがめ",
+        "なおざり",
+        "なげやり"
+      ],
+      "answer": "なおざり",
+      "explanation": "「等閑」は「なおざり」と読みます。物事を真剣に扱わず放っておくこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0153",
+      "question": "「帯魚」の読み方はどれ?",
+      "choices": [
+        "さより",
+        "はも",
+        "たちうお",
+        "あなご"
+      ],
+      "answer": "たちうお",
+      "explanation": "「帯魚」は「たちうお」と読みます。銀白色の平たく長い体をした魚。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0154",
+      "question": "「玄孫」の読み方はどれ?",
+      "choices": [
+        "おおまご",
+        "おいまご",
+        "ひまご",
+        "やしゃご"
+      ],
+      "answer": "やしゃご",
+      "explanation": "「玄孫」は「やしゃご」と読みます。ひ孫の子にあたる子孫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0155",
+      "question": "「香蒲」の読み方はどれ?",
+      "choices": [
+        "よし",
+        "すすき",
+        "がま",
+        "あし"
+      ],
+      "answer": "がま",
+      "explanation": "「香蒲」は「がま」と読みます。水辺に生え、棒状の穂をつける植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0156",
+      "question": "「蚕豆」の読み方はどれ?",
+      "choices": [
+        "そらまめ",
+        "ひよこまめ",
+        "えだまめ",
+        "えんどう"
+      ],
+      "answer": "そらまめ",
+      "explanation": "「蚕豆」は「そらまめ」と読みます。大きなさやをつけるマメ科の植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（そ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9D"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0157",
+      "question": "「丁稚」の読み方はどれ?",
+      "choices": [
+        "こぞう",
+        "でっち",
+        "わかいし",
+        "ばんとう"
+      ],
+      "answer": "でっち",
+      "explanation": "「丁稚」は「でっち」と読みます。かつて商家などで働いた年少の奉公人。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（て）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A6"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0158",
+      "question": "「馬銜」の読み方はどれ?",
+      "choices": [
+        "はみ",
+        "くら",
+        "たづな",
+        "あぶみ"
+      ],
+      "answer": "はみ",
+      "explanation": "「馬銜」は「はみ」と読みます。馬の口に含ませて制御する馬具。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（は）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0159",
+      "question": "貝の名前の「海扇」の読み方はどれ?",
+      "choices": [
+        "ほたてがい",
+        "あさり",
+        "ばかがい",
+        "はまぐり"
+      ],
+      "answer": "ほたてがい",
+      "explanation": "「海扇」は「ほたてがい」と読みます。扇形の殻を持つ二枚貝。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ほ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0160",
+      "question": "「面皰」の読み方はどれ?",
+      "choices": [
+        "かさぶた",
+        "ほくろ",
+        "にきび",
+        "ふきでもの"
+      ],
+      "answer": "にきび",
+      "explanation": "「面皰」は「にきび」と読みます。毛穴に皮脂がたまるなどして起こる皮膚の症状。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（に）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AB"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0161",
+      "question": "「檜皮」の読み方はどれ?",
+      "choices": [
+        "ひば",
+        "ひのき",
+        "ひわだ",
+        "かば"
+      ],
+      "answer": "ひわだ",
+      "explanation": "「檜皮」は「ひわだ」と読みます。ヒノキの樹皮で屋根材にも使われる。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0162",
+      "question": "「寄生木」の読み方はどれ?",
+      "choices": [
+        "つるうめもどき",
+        "やどりぎ",
+        "ふじ",
+        "やまぐわ"
+      ],
+      "answer": "やどりぎ",
+      "explanation": "「寄生木」は「やどりぎ」と読みます。ほかの樹木の枝などに生える半寄生植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0163",
+      "question": "「慟哭」の読み方はどれ?",
+      "choices": [
+        "どうめい",
+        "どうき",
+        "どうきゅう",
+        "どうこく"
+      ],
+      "answer": "どうこく",
+      "explanation": "「慟哭」は「どうこく」と読みます。深い悲しみのあまり声を上げて泣くこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「慟哭」",
+          "url": "https://www.kanjipedia.jp/kotoba/0005279700"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0164",
+      "question": "「所縁」の読み方はどれ?",
+      "choices": [
+        "よすが",
+        "ゆかり",
+        "よしみ",
+        "なごり"
+      ],
+      "answer": "ゆかり",
+      "explanation": "「所縁」は「ゆかり」と読みます。人や場所とのつながりを表す言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ゆ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%86"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0165",
+      "question": "「香具師」の読み方はどれ?",
+      "choices": [
+        "やし",
+        "かぐし",
+        "あきんど",
+        "こうや"
+      ],
+      "answer": "やし",
+      "explanation": "「香具師」は「やし」と読みます。祭礼などで露店を出す商人を指すことがある言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（や）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0166",
+      "question": "「澪標」の読み方はどれ?",
+      "choices": [
+        "ふなつきば",
+        "みちしるべ",
+        "いかり",
+        "みおつくし"
+      ],
+      "answer": "みおつくし",
+      "explanation": "「澪標」は「みおつくし」と読みます。船の通る水路を示す目印。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（み）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0167",
+      "question": "「半被」の読み方はどれ?",
+      "choices": [
+        "ほうひ",
+        "はおり",
+        "はっぴ",
+        "はんぷ"
+      ],
+      "answer": "はっぴ",
+      "explanation": "「半被」は「はっぴ」と読みます。祭りなどでよく着られる上着。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（は）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AF"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0168",
+      "question": "「忸怩」の読み方はどれ?",
+      "choices": [
+        "じくに",
+        "にゅうじ",
+        "じくじ",
+        "にくじ"
+      ],
+      "answer": "じくじ",
+      "explanation": "「忸怩」は「じくじ」と読みます。自分の行いなどを振り返り恥じ入ること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「忸怩」",
+          "url": "https://www.kanjipedia.jp/kanji/0002907800"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0169",
+      "question": "「交譲木」の読み方はどれ?",
+      "choices": [
+        "あおき",
+        "なんてん",
+        "ゆずりは",
+        "まさき"
+      ],
+      "answer": "ゆずりは",
+      "explanation": "「交譲木」は「ゆずりは」と読みます。新葉が出た後に古い葉が落ちる常緑樹。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ゆ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%86"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0170",
+      "question": "「零余子」の読み方はどれ?",
+      "choices": [
+        "むかご",
+        "ずいき",
+        "さといも",
+        "つくねいも"
+      ],
+      "answer": "むかご",
+      "explanation": "「零余子」は「むかご」と読みます。ヤマノイモなどの葉の付け根にできる小さな球状の芽。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（む）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%80"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0171",
+      "question": "「甘蔗」の読み方はどれ?",
+      "choices": [
+        "きび",
+        "とうもろこし",
+        "さとうきび",
+        "さつまいも"
+      ],
+      "answer": "さとうきび",
+      "explanation": "「甘蔗」は「さとうきび」と読みます。茎の汁から砂糖を作る植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0172",
+      "question": "「琴柱」の読み方はどれ?",
+      "choices": [
+        "こま",
+        "ばち",
+        "ことじ",
+        "つめ"
+      ],
+      "answer": "ことじ",
+      "explanation": "「琴柱」は「ことじ」と読みます。琴の弦を支える部品。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（こ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%93"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0173",
+      "question": "「石蒜」の読み方はどれ?",
+      "choices": [
+        "すいせん",
+        "ひがんばな",
+        "きつねのかみそり",
+        "あやめ"
+      ],
+      "answer": "ひがんばな",
+      "explanation": "「石蒜」は「ひがんばな」と読みます。秋の彼岸ごろに赤い花を咲かせる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0174",
+      "question": "「細雪」の読み方はどれ?",
+      "choices": [
+        "ささめゆき",
+        "こなゆき",
+        "みぞれ",
+        "あわゆき"
+      ],
+      "answer": "ささめゆき",
+      "explanation": "「細雪」は「ささめゆき」と読みます。細かく降る雪。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0175",
+      "question": "国字「杣」の読み方はどれ?",
+      "choices": [
+        "つげ",
+        "かや",
+        "もみ",
+        "そま"
+      ],
+      "answer": "そま",
+      "explanation": "「杣」は「そま」と読みます。木材を取るための山やそこから切り出された木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「杣」",
+          "url": "https://www.kanjipedia.jp/kanji/0004373800"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0176",
+      "question": "「慈姑」の読み方はどれ?",
+      "choices": [
+        "くずいも",
+        "くわい",
+        "やまいも",
+        "さといも"
+      ],
+      "answer": "くわい",
+      "explanation": "「慈姑」は「くわい」と読みます。芽が伸びた球状の部分を食用にする植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（く）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0177",
+      "question": "「矜持」の読み方はどれ?",
+      "choices": [
+        "きょうち",
+        "きょうじ",
+        "けいじ",
+        "こうじ"
+      ],
+      "answer": "きょうじ",
+      "explanation": "「矜持」は「きょうじ」と読みます。自分の力量などに対する誇り。「きんじ」とも読みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア「矜持」",
+          "url": "https://www.kanjipedia.jp/kotoba/0001504800"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0178",
+      "question": "「酢漿草」の読み方はどれ?",
+      "choices": [
+        "すぎな",
+        "みつば",
+        "しろつめくさ",
+        "かたばみ"
+      ],
+      "answer": "かたばみ",
+      "explanation": "「酢漿草」は「かたばみ」と読みます。ハート形の小葉を持つ植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0179",
+      "question": "「舳先」の読み方はどれ?",
+      "choices": [
+        "いかり",
+        "とも",
+        "へり",
+        "へさき"
+      ],
+      "answer": "へさき",
+      "explanation": "「舳先」は「へさき」と読みます。船の前端の部分。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（へ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0180",
+      "question": "「翌檜」の読み方はどれ?",
+      "choices": [
+        "こうやまき",
+        "さわら",
+        "あすなろ",
+        "ひのき"
+      ],
+      "answer": "あすなろ",
+      "explanation": "「翌檜」は「あすなろ」と読みます。ヒノキ科の常緑樹。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（あ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%82"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0181",
+      "question": "「首途」の読み方はどれ?",
+      "choices": [
+        "いでたち",
+        "くびき",
+        "かどで",
+        "うちで"
+      ],
+      "answer": "かどで",
+      "explanation": "「首途」は「かどで」と読みます。新しい旅や生活へ出発すること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（か）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0182",
+      "question": "「竹節虫」の読み方はどれ?",
+      "choices": [
+        "しゃくとりむし",
+        "ななふし",
+        "かげろう",
+        "くつわむし"
+      ],
+      "answer": "ななふし",
+      "explanation": "「竹節虫」は「ななふし」と読みます。細い枝に似た姿をした昆虫。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0183",
+      "question": "神社などで身を清めるための「手水」の読み方はどれ?",
+      "choices": [
+        "ちょうず",
+        "みそぎ",
+        "おちょこ",
+        "おひねり"
+      ],
+      "answer": "ちょうず",
+      "explanation": "「手水」は「ちょうず」と読みます。手や口を清めるための水。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ち）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A1"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0184",
+      "question": "「科白」の読み方はどれ?",
+      "choices": [
+        "せりふ",
+        "しぐさ",
+        "なぐさめ",
+        "ことづて"
+      ],
+      "answer": "せりふ",
+      "explanation": "「科白」は「せりふ」と読みます。芝居などで役者が話す言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（せ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9B"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0185",
+      "question": "「翻車魚」の読み方はどれ?",
+      "choices": [
+        "うつぼ",
+        "あんこう",
+        "はりせんぼん",
+        "まんぼう"
+      ],
+      "answer": "まんぼう",
+      "explanation": "「翻車魚」は「まんぼう」と読みます。丸く平たい独特な体形の魚。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ま）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%BE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0186",
+      "question": "「手弱女」の読み方はどれ?",
+      "choices": [
+        "ますらお",
+        "やまとなでしこ",
+        "おとめ",
+        "たおやめ"
+      ],
+      "answer": "たおやめ",
+      "explanation": "「手弱女」は「たおやめ」と読みます。しなやかで優美な女性を表す古い言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0187",
+      "question": "「玉蜀黍」の読み方はどれ?",
+      "choices": [
+        "さとうきび",
+        "ひえ",
+        "とうもろこし",
+        "あわ"
+      ],
+      "answer": "とうもろこし",
+      "explanation": "「玉蜀黍」は「とうもろこし」と読みます。穀粒をびっしりとつけるイネ科の作物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0188",
+      "question": "「番紅花」の読み方はどれ?",
+      "choices": [
+        "サフラン",
+        "クロッカス",
+        "カーネーション",
+        "シクラメン"
+      ],
+      "answer": "サフラン",
+      "explanation": "「番紅花」は「サフラン」と読みます。めしべが香辛料に使われる植物。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（さ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%95"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0189",
+      "question": "「茅蜩」の読み方はどれ?",
+      "choices": [
+        "ひぐらし",
+        "あぶらぜみ",
+        "みんみんぜみ",
+        "つくつくぼうし"
+      ],
+      "answer": "ひぐらし",
+      "explanation": "「茅蜩」は「ひぐらし」と読みます。カナカナと鳴くセミの一種。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ひ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B2"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0190",
+      "question": "「似非」の読み方はどれ?",
+      "choices": [
+        "にせもの",
+        "まがい",
+        "もどき",
+        "えせ"
+      ],
+      "answer": "えせ",
+      "explanation": "「似非」は「えせ」と読みます。本物らしく見せかけることをいう語。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（え）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%88"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0191",
+      "question": "「心太」の読み方はどれ?",
+      "choices": [
+        "はるさめ",
+        "くずきり",
+        "ところてん",
+        "こんにゃく"
+      ],
+      "answer": "ところてん",
+      "explanation": "「心太」は「ところてん」と読みます。海藻由来の寒天質を冷やし固めた食品。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（と）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A8"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0192",
+      "question": "「祝詞」の読み方はどれ?",
+      "choices": [
+        "いわいごと",
+        "のりと",
+        "ごえいか",
+        "まじない"
+      ],
+      "answer": "のりと",
+      "explanation": "「祝詞」は「のりと」と読みます。神道の祭祀などで神に奏上する言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（の）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AE"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0193",
+      "question": "「深傷」の読み方はどれ?",
+      "choices": [
+        "きりきず",
+        "ふるきず",
+        "ふかで",
+        "なまきず"
+      ],
+      "answer": "ふかで",
+      "explanation": "「深傷」は「ふかで」と読みます。ひどく深い傷。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（ふ）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%B5"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0194",
+      "question": "「畳紙」の読み方はどれ?",
+      "choices": [
+        "うすようし",
+        "はとろんし",
+        "からかみ",
+        "たとうがみ"
+      ],
+      "answer": "たとうがみ",
+      "explanation": "「畳紙」は「たとうがみ」と読みます。着物などを包んで収納する紙。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（た）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%9F"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0195",
+      "question": "「手薬煉引く」の読み方はどれ?",
+      "choices": [
+        "てぐすねひく",
+        "てなずける",
+        "てあぐねる",
+        "てもちぶさた"
+      ],
+      "answer": "てぐすねひく",
+      "explanation": "「手薬煉引く」は「てぐすねひく」と読みます。十分な準備をして機会を待つこと。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（て）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%A6"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0196",
+      "question": "「木槿」の読み方はどれ?",
+      "choices": [
+        "むくげ",
+        "あおい",
+        "ふよう",
+        "さるすべり"
+      ],
+      "answer": "むくげ",
+      "explanation": "「木槿」は「むくげ」と読みます。夏ごろに花を咲かせるアオイ科の木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（む）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%80"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0197",
+      "question": "「花楸樹」の読み方はどれ?",
+      "choices": [
+        "やまぼうし",
+        "はなみずき",
+        "ななかまど",
+        "かえで"
+      ],
+      "answer": "ななかまど",
+      "explanation": "「花楸樹」は「ななかまど」と読みます。秋に赤い実をつける樹木。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（な）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%AA"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0198",
+      "question": "「幼気」の読み方はどれ?",
+      "choices": [
+        "おさなげ",
+        "けなげ",
+        "いたいけ",
+        "あどけなさ"
+      ],
+      "answer": "いたいけ",
+      "explanation": "「幼気」は「いたいけ」と読みます。幼く、かわいらしい様子。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（い）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%84"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0199",
+      "question": "得意な芸を表す「十八番」の読み方はどれ?",
+      "choices": [
+        "とくいげ",
+        "おはこ",
+        "だしもの",
+        "きめわざ"
+      ],
+      "answer": "おはこ",
+      "explanation": "「十八番」は「おはこ」と読みます。得意な芸や技を表す言葉。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（お）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%81%8A"
+        }
+      ]
+    },
+    {
+      "id": "kanji-0200",
+      "question": "「浮腫む」の読み方はどれ?",
+      "choices": [
+        "はずむ",
+        "むくむ",
+        "たるむ",
+        "ふくらむ"
+      ],
+      "answer": "むくむ",
+      "explanation": "「浮腫む」は「むくむ」と読みます。体の組織などに水分がたまり腫れること。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "漢字ペディア 熟字訓・当て字索引（む）",
+          "url": "https://www.kanjipedia.jp/sakuin/jyukujikun_ateji/%E3%82%80"
+        }
+      ]
+    }
+  ]
 }
