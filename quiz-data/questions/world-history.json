@@ -1,5 +1,4030 @@
 {
   "schemaVersion": 1,
   "genre": "world-history",
-  "questions": []
+  "questions": [
+    {
+      "id": "world-history-0001",
+      "question": "古代メソポタミアでシュメール人が発達させた文字は？",
+      "choices": [
+        "甲骨文字",
+        "デーヴァナーガリー文字",
+        "ハングル",
+        "くさび形文字"
+      ],
+      "answer": "くさび形文字",
+      "explanation": "粘土板などに記録するために使われた文字です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0002",
+      "question": "シュメールの代表的な古代都市は？",
+      "choices": [
+        "ローマ",
+        "アテネ",
+        "ウルク",
+        "アレクサンドリア"
+      ],
+      "answer": "ウルク",
+      "explanation": "ウルクはメソポタミア南部で都市文明が発展した場所です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0003",
+      "question": "サルゴンが築いたメソポタミアの帝国は？",
+      "choices": [
+        "アケメネス朝",
+        "ヒッタイト王国",
+        "セレウコス朝",
+        "アッカド帝国"
+      ],
+      "answer": "アッカド帝国",
+      "explanation": "シュメールの都市国家が並立していた地域を統合しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0004",
+      "question": "古代メソポタミアに伝わる英雄の叙事詩は？",
+      "choices": [
+        "イリアス",
+        "アエネイス",
+        "ギルガメシュ叙事詩",
+        "ラーマーヤナ"
+      ],
+      "answer": "ギルガメシュ叙事詩",
+      "explanation": "古代メソポタミアの文学を代表する作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0005",
+      "question": "古代エジプト文明の中心となった川は？",
+      "choices": [
+        "インダス川",
+        "ナイル川",
+        "黄河",
+        "ユーフラテス川"
+      ],
+      "answer": "ナイル川",
+      "explanation": "川沿いに農耕社会が発達しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0006",
+      "question": "古代エジプトで巨大なピラミッド建設が特色となった時代は？",
+      "choices": [
+        "新王国",
+        "古王国",
+        "プトレマイオス朝",
+        "ローマ帝国時代"
+      ],
+      "answer": "古王国",
+      "explanation": "古王国は巨大なピラミッドで知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0007",
+      "question": "ハラッパーが栄えた古代文明は？",
+      "choices": [
+        "ミノア文明",
+        "インダス文明",
+        "マヤ文明",
+        "オルメカ文明"
+      ],
+      "answer": "インダス文明",
+      "explanation": "ハラッパーはインダス文明を代表する都市遺跡です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0008",
+      "question": "石柱などに法を刻ませた古代バビロニアの王は？",
+      "choices": [
+        "アレクサンドロス",
+        "ラムセス2世",
+        "ペリクレス",
+        "ハンムラビ"
+      ],
+      "answer": "ハンムラビ",
+      "explanation": "ハンムラビ法典は古代の法の記録として有名です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0009",
+      "question": "古代エジプトで絵を思わせる記号を用いた文字は？",
+      "choices": [
+        "ヒエログリフ",
+        "線文字B",
+        "フェニキア文字",
+        "ラテン文字"
+      ],
+      "answer": "ヒエログリフ",
+      "explanation": "音や意味を表す記号が組み合わされています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 3: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/3-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0010",
+      "question": "紀元前539年に新バビロニアを征服したペルシアの王は？",
+      "choices": [
+        "ダレイオス3世",
+        "キュロス2世",
+        "クセルクセス1世",
+        "アルタクセルクセス1世"
+      ],
+      "answer": "キュロス2世",
+      "explanation": "キュロス2世はペルシアの勢力を大きく拡大しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0011",
+      "question": "古代ペルシアのダレイオス1世が地方に置いた総督は？",
+      "choices": [
+        "執政官",
+        "サトラップ",
+        "カリフ",
+        "ファラオ"
+      ],
+      "answer": "サトラップ",
+      "explanation": "各地方の行政を担う総督を任命しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0012",
+      "question": "アケメネス朝などで地下水を地表へ導くために使われた地下水路は？",
+      "choices": [
+        "アゴラ",
+        "フォルム",
+        "ジッグラト",
+        "カナート"
+      ],
+      "answer": "カナート",
+      "explanation": "乾燥地域で水を得るために用いられた水路です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0013",
+      "question": "アケメネス朝の宗教文化で崇拝されたアフラ・マズダはどの宗教の神？",
+      "choices": [
+        "仏教",
+        "道教",
+        "ジャイナ教",
+        "ゾロアスター教"
+      ],
+      "answer": "ゾロアスター教",
+      "explanation": "善と悪の対立を説くゾロアスター教における重要な神です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0014",
+      "question": "キュロス2世の後を継ぎエジプトを征服した王は？",
+      "choices": [
+        "ダレイオス3世",
+        "アショーカ王",
+        "フィリッポス2世",
+        "カンビュセス2世"
+      ],
+      "answer": "カンビュセス2世",
+      "explanation": "ペルシアの支配領域をエジプトまで広げました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0015",
+      "question": "ユダヤの人々が新バビロニアに移された出来事は？",
+      "choices": [
+        "バビロン捕囚",
+        "ゲルマン民族大移動",
+        "十字軍",
+        "東方植民"
+      ],
+      "answer": "バビロン捕囚",
+      "explanation": "エルサレム陥落後に起きた強制移住です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 4: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0016",
+      "question": "ゴータマ・シッダールタが開いた宗教は？",
+      "choices": [
+        "仏教",
+        "イスラム教",
+        "ユダヤ教",
+        "シク教"
+      ],
+      "answer": "仏教",
+      "explanation": "人間の苦しみから解放される道を説きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0017",
+      "question": "アショーカ王が属していたインドの王朝は？",
+      "choices": [
+        "グプタ朝",
+        "ムガル帝国",
+        "マウリヤ朝",
+        "クシャーナ朝"
+      ],
+      "answer": "マウリヤ朝",
+      "explanation": "マウリヤ朝のアショーカ王は仏教の普及を助けました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0018",
+      "question": "チャンドラグプタ1世が基礎を築き、インドの芸術文化が栄えた王朝は？",
+      "choices": [
+        "サファヴィー朝",
+        "アッバース朝",
+        "カロリング朝",
+        "グプタ朝"
+      ],
+      "answer": "グプタ朝",
+      "explanation": "グプタ朝時代はインド文化の発展で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-section-summary"
+        },
+        {
+          "title": "山川出版社 Historist「チャンドラグプタ1世〔グプタ朝〕」",
+          "url": "https://www.historist.jp/word_w_chi/entry/042866/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0019",
+      "question": "北魏を建てた拓跋氏はどの民族の系統？",
+      "choices": [
+        "契丹",
+        "女真",
+        "満州",
+        "鮮卑"
+      ],
+      "answer": "鮮卑",
+      "explanation": "鮮卑の拓跋氏が北魏を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0020",
+      "question": "遼を建てた民族は？",
+      "choices": [
+        "女真",
+        "漢民族",
+        "契丹",
+        "チベット人"
+      ],
+      "answer": "契丹",
+      "explanation": "契丹の勢力は中国北方で王朝を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0021",
+      "question": "秦などで法律による国家統治を重視した思想は？",
+      "choices": [
+        "儒家",
+        "法家",
+        "墨家",
+        "道家"
+      ],
+      "answer": "法家",
+      "explanation": "法家の思想は法と制度による統治を重視しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0022",
+      "question": "中国古代の王朝で、天から統治の権威を授かるとする考えは？",
+      "choices": [
+        "三権分立",
+        "社会契約",
+        "予定説",
+        "天命"
+      ],
+      "answer": "天命",
+      "explanation": "王の徳が失われれば統治の正当性も失われると考えられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 5: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/5-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0023",
+      "question": "孔子の言行を伝える書物は？",
+      "choices": [
+        "孫子",
+        "論語",
+        "荘子",
+        "史記"
+      ],
+      "answer": "論語",
+      "explanation": "孔子の教えを知る代表的な古典です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0024",
+      "question": "中国を最初に皇帝のもとで統一した人物は？",
+      "choices": [
+        "始皇帝",
+        "漢の武帝",
+        "隋の文帝",
+        "唐の太宗"
+      ],
+      "answer": "始皇帝",
+      "explanation": "秦の始皇帝によって中国は統一されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0025",
+      "question": "秦が北方の遊牧民に備えて整備した防御施設は？",
+      "choices": [
+        "大運河",
+        "万里の長城",
+        "紫禁城",
+        "天壇"
+      ],
+      "answer": "万里の長城",
+      "explanation": "秦は北方の防衛を目的に長城を整備しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0026",
+      "question": "中国から西方へ絹などが運ばれた交易路は？",
+      "choices": [
+        "シルクロード",
+        "琥珀の道",
+        "インカ道",
+        "香辛料諸島"
+      ],
+      "answer": "シルクロード",
+      "explanation": "ユーラシアの東西を結ぶ交流の道です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0027",
+      "question": "南北朝時代の中国を再統一した王朝は？",
+      "choices": [
+        "唐",
+        "隋",
+        "宋",
+        "明"
+      ],
+      "answer": "隋",
+      "explanation": "隋が分裂していた中国を統一しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0028",
+      "question": "クレタ島で栄えた古代文明は？",
+      "choices": [
+        "ミケーネ文明",
+        "フェニキア文明",
+        "ミノア文明",
+        "エトルリア文明"
+      ],
+      "answer": "ミノア文明",
+      "explanation": "エーゲ海のクレタ島に都市文化が栄えました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0029",
+      "question": "スパルタとアテネが争った古代ギリシャの戦争は？",
+      "choices": [
+        "ペロポネソス戦争",
+        "ポエニ戦争",
+        "百年戦争",
+        "三十年戦争"
+      ],
+      "answer": "ペロポネソス戦争",
+      "explanation": "ギリシャの有力な都市国家同士の戦争でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0030",
+      "question": "アレクサンドロス大王が王となった国は？",
+      "choices": [
+        "スパルタ",
+        "マケドニア",
+        "カルタゴ",
+        "ペルシア"
+      ],
+      "answer": "マケドニア",
+      "explanation": "父フィリッポス2世の後を継ぎました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0031",
+      "question": "アレクサンドロス大王が死去した都市は？",
+      "choices": [
+        "アテネ",
+        "スサ",
+        "バビロン",
+        "ローマ"
+      ],
+      "answer": "バビロン",
+      "explanation": "紀元前323年にバビロンで死去しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0032",
+      "question": "古代エジプトのアレクサンドリアで学問の中心となった施設は？",
+      "choices": [
+        "コロッセオ",
+        "パンテオン",
+        "大図書館",
+        "パルテノン神殿"
+      ],
+      "answer": "大図書館",
+      "explanation": "ヘレニズム時代の学術活動を支えた都市でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0033",
+      "question": "古代ギリシャの歴史家として知られるのは？",
+      "choices": [
+        "ヘロドトス",
+        "プラトン",
+        "アリストテレス",
+        "フェイディアス"
+      ],
+      "answer": "ヘロドトス",
+      "explanation": "ヘロドトスは歴史を記述した人物として知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0034",
+      "question": "古代イタリアでローマ文化に影響を与えた民族は？",
+      "choices": [
+        "エトルリア人",
+        "マヤ人",
+        "モンゴル人",
+        "アステカ人"
+      ],
+      "answer": "エトルリア人",
+      "explanation": "エトルリアの文化はローマの発展に影響しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0035",
+      "question": "地中海に交易網を築き、アルファベットの発展に貢献した民族は？",
+      "choices": [
+        "ヒッタイト人",
+        "フン人",
+        "フェニキア人",
+        "スキタイ人"
+      ],
+      "answer": "フェニキア人",
+      "explanation": "フェニキア人の文字と交易は地中海世界に広まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0036",
+      "question": "古代ギリシャの独立した都市国家の名称は？",
+      "choices": [
+        "ノモス",
+        "サトラピー",
+        "コムーネ",
+        "ポリス"
+      ],
+      "answer": "ポリス",
+      "explanation": "アテネやスパルタなどが代表例です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0037",
+      "question": "ローマで紀元前27年以降の元首政を築いた人物は？",
+      "choices": [
+        "ネロ",
+        "アウグストゥス",
+        "ディオクレティアヌス",
+        "トラヤヌス"
+      ],
+      "answer": "アウグストゥス",
+      "explanation": "共和政の伝統を残す形で帝政の基礎を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0038",
+      "question": "古代ローマで剣闘士の競技が開かれた代表的な施設は？",
+      "choices": [
+        "ピラミッド",
+        "コロッセオ",
+        "アクロポリス",
+        "ハギア・ソフィア"
+      ],
+      "answer": "コロッセオ",
+      "explanation": "ローマの円形闘技場として知られる建造物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 7: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/7-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0039",
+      "question": "ローマの大土地所有制による農園は何と呼ばれた？",
+      "choices": [
+        "マナー",
+        "エンコミエンダ",
+        "コルホーズ",
+        "ラティフンディウム"
+      ],
+      "answer": "ラティフンディウム",
+      "explanation": "奴隷労働を利用した大規模農園が存在しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 7: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/7-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0040",
+      "question": "ローマ帝国の穀物供給を支えたナイル川流域の地域は？",
+      "choices": [
+        "ガリア",
+        "ブリタニア",
+        "ヒスパニア",
+        "エジプト"
+      ],
+      "answer": "エジプト",
+      "explanation": "エジプトは帝国の重要な穀物供給地でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 7: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/7-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0041",
+      "question": "ローマ帝国の公的宗教儀礼で神格化されたのは？",
+      "choices": [
+        "剣闘士",
+        "奴隷",
+        "皇帝",
+        "徴税人"
+      ],
+      "answer": "皇帝",
+      "explanation": "皇帝崇拝は帝国の政治的な結びつきにも関係しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 7: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/7-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0042",
+      "question": "アステカ帝国の都はどこ？",
+      "choices": [
+        "クスコ",
+        "テノチティトラン",
+        "ティカル",
+        "チャンチャン"
+      ],
+      "answer": "テノチティトラン",
+      "explanation": "湖の中に築かれた都市がアステカの中心となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0043",
+      "question": "インカ帝国の都として知られる都市は？",
+      "choices": [
+        "テオティワカン",
+        "パレンケ",
+        "クスコ",
+        "テノチティトラン"
+      ],
+      "answer": "クスコ",
+      "explanation": "アンデスの山地に位置した帝国の都です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0044",
+      "question": "ティカルなどの都市が栄えた古代文明は？",
+      "choices": [
+        "インダス文明",
+        "ミノア文明",
+        "マヤ文明",
+        "シュメール文明"
+      ],
+      "answer": "マヤ文明",
+      "explanation": "マヤの都市では文字や暦が発達しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0045",
+      "question": "メソアメリカでマヤなどに先行し影響を与えた文明は？",
+      "choices": [
+        "インカ文明",
+        "オルメカ文明",
+        "モチェ文明",
+        "チャビン文明"
+      ],
+      "answer": "オルメカ文明",
+      "explanation": "メソアメリカの初期の文明として知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0046",
+      "question": "ペルー南部の砂漠に残る巨大な地上絵は？",
+      "choices": [
+        "ナスカの地上絵",
+        "ラスコーの壁画",
+        "アルタミラの壁画",
+        "モアイ像"
+      ],
+      "answer": "ナスカの地上絵",
+      "explanation": "動物や幾何学的な模様が大地に描かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 8: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/8-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0047",
+      "question": "氷期にアジアと北米を結んでいた陸地は？",
+      "choices": [
+        "アナトリア",
+        "ベーリンジア",
+        "メソポタミア",
+        "マグリブ"
+      ],
+      "answer": "ベーリンジア",
+      "explanation": "海面が低かった時期に両大陸を結ぶ地域でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 8: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/8-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0048",
+      "question": "アフリカで言語や農耕の広がりをもたらした大規模な移住は？",
+      "choices": [
+        "ゲルマン民族の大移動",
+        "アーリア人の移動",
+        "バントゥー系諸民族の移動",
+        "ノルマン人の移動"
+      ],
+      "answer": "バントゥー系諸民族の移動",
+      "explanation": "農耕や鉄器利用とともにアフリカの広い範囲に文化が広まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 9: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/9-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0049",
+      "question": "古代ヌビアのクシュ王国で「王母」に近い称号は？",
+      "choices": [
+        "カンダケ",
+        "カリフ",
+        "スルタン",
+        "サトラップ"
+      ],
+      "answer": "カンダケ",
+      "explanation": "王国で大きな影響力をもつ女性の称号でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 9: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/9-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0050",
+      "question": "ローマ帝国の新たな都コンスタンティノープルを築いた皇帝は？",
+      "choices": [
+        "アウグストゥス",
+        "ハドリアヌス",
+        "コンスタンティヌス1世",
+        "ネロ"
+      ],
+      "answer": "コンスタンティヌス1世",
+      "explanation": "帝国の政治の中心を東方へ移しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 10: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/10-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0051",
+      "question": "東ローマ帝国と争った古代イランの王朝は？",
+      "choices": [
+        "マウリヤ朝",
+        "ササン朝",
+        "プトレマイオス朝",
+        "ウマイヤ朝"
+      ],
+      "answer": "ササン朝",
+      "explanation": "両帝国は古代末期の西アジアで大きな勢力を保ちました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 10: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/10-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0052",
+      "question": "ローマ帝国で四帝統治を導入した皇帝は？",
+      "choices": [
+        "ネロ",
+        "トラヤヌス",
+        "ディオクレティアヌス",
+        "カリグラ"
+      ],
+      "answer": "ディオクレティアヌス",
+      "explanation": "2人の正帝と2人の副帝によって帝国を治める制度でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 10: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0053",
+      "question": "ローマ法を大規模に編纂させた東ローマ皇帝は？",
+      "choices": [
+        "コンスタンティノス11世",
+        "ユスティニアヌス1世",
+        "バシレイオス2世",
+        "レオン3世"
+      ],
+      "answer": "ユスティニアヌス1世",
+      "explanation": "ローマ法の集大成となる編纂事業を行いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 10: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0054",
+      "question": "ユダヤ人が故地を離れ各地に分散して暮らすことを表す歴史用語は？",
+      "choices": [
+        "レコンキスタ",
+        "宗教改革",
+        "ルネサンス",
+        "ディアスポラ"
+      ],
+      "answer": "ディアスポラ",
+      "explanation": "ユダヤ人の離散は古代から長い歴史をもちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 10: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0055",
+      "question": "イスラム世界でムハンマドの後継指導者となった人の称号は？",
+      "choices": [
+        "ファラオ",
+        "カリフ",
+        "ツァーリ",
+        "バシレウス"
+      ],
+      "answer": "カリフ",
+      "explanation": "イスラム共同体を率いる政治的・宗教的な指導者の称号です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 11: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0056",
+      "question": "622年にムハンマドがメッカから移住した都市は？",
+      "choices": [
+        "カイロ",
+        "ダマスクス",
+        "メディナ",
+        "バグダード"
+      ],
+      "answer": "メディナ",
+      "explanation": "この移住はヒジュラと呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 11: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0057",
+      "question": "イスラム教の聖典は？",
+      "choices": [
+        "クルアーン",
+        "ヴェーダ",
+        "タルムード",
+        "アヴェスター"
+      ],
+      "answer": "クルアーン",
+      "explanation": "イスラム教徒が神の啓示と信じる聖典です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 11: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0058",
+      "question": "イスラム教徒のメッカ巡礼を何という？",
+      "choices": [
+        "ハッジ",
+        "サンガ",
+        "バプテスマ",
+        "ディーワーン"
+      ],
+      "answer": "ハッジ",
+      "explanation": "イスラム教の重要な宗教的実践の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 11: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0059",
+      "question": "中世インドのデリーを中心に栄えたイスラム政権の総称は？",
+      "choices": [
+        "グプタ朝",
+        "デリー・スルタン朝",
+        "マウリヤ朝",
+        "ササン朝"
+      ],
+      "answer": "デリー・スルタン朝",
+      "explanation": "北インドのイスラム勢力の拠点となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 12: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/12-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0060",
+      "question": "唐の勢力を弱めた大きな反乱は？",
+      "choices": [
+        "安史の乱",
+        "黄巾の乱",
+        "太平天国の乱",
+        "紅巾の乱"
+      ],
+      "answer": "安史の乱",
+      "explanation": "安禄山らの反乱は唐の衰退につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 12: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/12-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0061",
+      "question": "シルクロードの交易で活躍したソグド人の都市は？",
+      "choices": [
+        "ロンドン",
+        "サマルカンド",
+        "アテネ",
+        "京都"
+      ],
+      "answer": "サマルカンド",
+      "explanation": "中央アジアで栄えた交易都市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 12: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/12-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0062",
+      "question": "新羅の都の建設に影響を与えた唐の都は？",
+      "choices": [
+        "開封",
+        "南京",
+        "杭州",
+        "長安"
+      ],
+      "answer": "長安",
+      "explanation": "新羅の都は唐の都城を参考にしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 12: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/12-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0063",
+      "question": "シルクロードの商人が利用した宿泊・保管施設は？",
+      "choices": [
+        "コロッセオ",
+        "キャラバンサライ",
+        "アクロポリス",
+        "アゴラ"
+      ],
+      "answer": "キャラバンサライ",
+      "explanation": "旅人や商人が休息し、商品を保管できました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 12: Key Terms",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/12-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0064",
+      "question": "中世に十字軍派遣の契機となる援助を西欧に求めた帝国は？",
+      "choices": [
+        "インカ帝国",
+        "宋",
+        "マリ王国",
+        "東ローマ帝国"
+      ],
+      "answer": "東ローマ帝国",
+      "explanation": "東ローマ皇帝が西欧に支援を求めたことが十字軍につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 13: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/13-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0065",
+      "question": "アッバース朝の保護者として勢力を拡大したトルコ系王朝は？",
+      "choices": [
+        "マウリヤ朝",
+        "セルジューク朝",
+        "サファヴィー朝",
+        "カロリング朝"
+      ],
+      "answer": "セルジューク朝",
+      "explanation": "セルジューク朝はイスラム世界の重要な勢力となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 13: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/13-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0066",
+      "question": "宋を圧迫し華北へ進出した金を建てた民族は？",
+      "choices": [
+        "契丹",
+        "鮮卑",
+        "女真",
+        "匈奴"
+      ],
+      "answer": "女真",
+      "explanation": "女真の金は遼を破り、宋にも領土を割かせました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0067",
+      "question": "チンギス・ハンの孫で元を築いた人物は？",
+      "choices": [
+        "フビライ",
+        "オゴデイ",
+        "バトゥ",
+        "ティムール"
+      ],
+      "answer": "フビライ",
+      "explanation": "フビライの元は中国の統一を実現しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0068",
+      "question": "チンギス・ハンの息子でモンゴル帝国を継いだ大ハンは？",
+      "choices": [
+        "フビライ",
+        "オゴデイ",
+        "テムル",
+        "モンケ"
+      ],
+      "answer": "オゴデイ",
+      "explanation": "オゴデイは帝国の行政や交易網の整備を進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0069",
+      "question": "モンゴル帝国を築いたチンギス・ハンの本名は？",
+      "choices": [
+        "テムジン",
+        "オスマン",
+        "バーブル",
+        "ティムール"
+      ],
+      "answer": "テムジン",
+      "explanation": "テムジンはモンゴル諸部族をまとめた人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0070",
+      "question": "西アフリカでガーナ王国の後に台頭した大国は？",
+      "choices": [
+        "アクスム王国",
+        "マリ王国",
+        "クシュ王国",
+        "ムガル帝国"
+      ],
+      "answer": "マリ王国",
+      "explanation": "マリはサハラを越える交易で繁栄しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/15-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0071",
+      "question": "中世西アフリカのソンガイ王国の都は？",
+      "choices": [
+        "カイロ",
+        "ガオ",
+        "キルワ",
+        "ルクソール"
+      ],
+      "answer": "ガオ",
+      "explanation": "ニジェール川沿いの交易都市を中心に発展しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/15-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0072",
+      "question": "中世南部アフリカのショナ系の人々が築いた石造遺跡は？",
+      "choices": [
+        "アブ・シンベル",
+        "グレート・ジンバブエ",
+        "テオティワカン",
+        "ペトラ"
+      ],
+      "answer": "グレート・ジンバブエ",
+      "explanation": "石造の建造物が残る南部アフリカの遺跡です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/15-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0073",
+      "question": "ムラービト朝を倒した北西アフリカの王朝は？",
+      "choices": [
+        "ムワッヒド朝",
+        "ファーティマ朝",
+        "ウマイヤ朝",
+        "マムルーク朝"
+      ],
+      "answer": "ムワッヒド朝",
+      "explanation": "ムワッヒド朝はモロッコを中心とした勢力でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/15-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0074",
+      "question": "14世紀のヨーロッパなどで流行した「黒死病」は？",
+      "choices": [
+        "天然痘",
+        "マラリア",
+        "脚気",
+        "ペスト"
+      ],
+      "answer": "ペスト",
+      "explanation": "社会や経済に大きな影響を及ぼした感染症です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 16: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/16-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0075",
+      "question": "百年戦争の主な当事国は？",
+      "choices": [
+        "スペインとポルトガル",
+        "イングランドとフランス",
+        "オーストリアとロシア",
+        "フランスとイタリア"
+      ],
+      "answer": "イングランドとフランス",
+      "explanation": "中世後期に両国が長期にわたって戦いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 16: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/16-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0076",
+      "question": "1453年にコンスタンティノープルを征服したオスマン帝国の君主は？",
+      "choices": [
+        "スレイマン1世",
+        "セリム1世",
+        "ムラト1世",
+        "メフメト2世"
+      ],
+      "answer": "メフメト2世",
+      "explanation": "この征服で東ローマ帝国は滅びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 17: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/17-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0077",
+      "question": "1250年にエジプトでアイユーブ朝に代わった王朝は？",
+      "choices": [
+        "アッバース朝",
+        "サファヴィー朝",
+        "セルジューク朝",
+        "マムルーク朝"
+      ],
+      "answer": "マムルーク朝",
+      "explanation": "軍人たちが政権を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 17: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/17-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0078",
+      "question": "明の初代皇帝の年号は？",
+      "choices": [
+        "永楽",
+        "康熙",
+        "乾隆",
+        "洪武"
+      ],
+      "answer": "洪武",
+      "explanation": "洪武帝は元に代わって明を建てました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 17: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/17-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0079",
+      "question": "洪武帝の後の明で海外交易を活発化させた皇帝は？",
+      "choices": [
+        "万暦帝",
+        "崇禎帝",
+        "永楽帝",
+        "宣統帝"
+      ],
+      "answer": "永楽帝",
+      "explanation": "永楽帝の時代には朝貢と海外交流が盛んになりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 17: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/17-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0080",
+      "question": "インドのムガル帝国を開いた人物は？",
+      "choices": [
+        "アクバル",
+        "アウラングゼーブ",
+        "バーブル",
+        "シャー・ジャハーン"
+      ],
+      "answer": "バーブル",
+      "explanation": "バーブルがムガル帝国の基礎を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 2: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/2-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0081",
+      "question": "ムガル帝国でヒンドゥーとイスラムの文化融合を進めた皇帝は？",
+      "choices": [
+        "アクバル",
+        "アウラングゼーブ",
+        "バーブル",
+        "バハードゥル・シャー2世"
+      ],
+      "answer": "アクバル",
+      "explanation": "多様な宗教・文化を取り入れた統治で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 2: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/2-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0082",
+      "question": "インド洋と太平洋を結ぶ海峡の交易で栄えた15世紀の王国は？",
+      "choices": [
+        "アンコール朝",
+        "アチェ王国",
+        "マラッカ王国",
+        "パガン朝"
+      ],
+      "answer": "マラッカ王国",
+      "explanation": "マラッカ海峡の交通の要所を押さえました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 2: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/2-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0083",
+      "question": "1511年にマラッカを占領したヨーロッパの国は？",
+      "choices": [
+        "オランダ",
+        "フランス",
+        "ポルトガル",
+        "イギリス"
+      ],
+      "answer": "ポルトガル",
+      "explanation": "ポルトガルはアジアの交易拠点を求めて進出しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 2: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/2-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0084",
+      "question": "スペインの植民地となった東南アジアの島々は？",
+      "choices": [
+        "スマトラ島",
+        "フィリピン",
+        "ジャワ島",
+        "スラウェシ島"
+      ],
+      "answer": "フィリピン",
+      "explanation": "スペインはフィリピンを長く統治しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 2: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/2-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0085",
+      "question": "明に代わって中国を支配した王朝は？",
+      "choices": [
+        "元",
+        "宋",
+        "漢",
+        "清"
+      ],
+      "answer": "清",
+      "explanation": "1644年には明が滅び、清が中国に支配を広げました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 2: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/2-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0086",
+      "question": "ソンガイ王国などで栄えた西アフリカの学問・交易都市は？",
+      "choices": [
+        "アレクサンドリア",
+        "アデン",
+        "マラケシュ",
+        "トンブクトゥ"
+      ],
+      "answer": "トンブクトゥ",
+      "explanation": "サハラ交易とイスラムの学問の拠点でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0087",
+      "question": "中世から近世の東アフリカ沿岸の交易都市で広く用いられた言語は？",
+      "choices": [
+        "スワヒリ語",
+        "ペルシア語",
+        "ラテン語",
+        "タミル語"
+      ],
+      "answer": "スワヒリ語",
+      "explanation": "インド洋交易を通して異文化が結びついた地域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 3: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/3-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0088",
+      "question": "「大帝」や「立法者」と称されるオスマン帝国の君主は？",
+      "choices": [
+        "スレイマン1世",
+        "オスマン1世",
+        "メフメト2世",
+        "ムラト2世"
+      ],
+      "answer": "スレイマン1世",
+      "explanation": "帝国の繁栄期を治め、法の整備も行いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0089",
+      "question": "1501年にイランでサファヴィー朝を開いた人物は？",
+      "choices": [
+        "アッバース1世",
+        "ナーディル・シャー",
+        "ティムール",
+        "イスマーイール1世"
+      ],
+      "answer": "イスマーイール1世",
+      "explanation": "イスマーイール1世はサファヴィー朝の創始者です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0090",
+      "question": "サファヴィー朝が国の宗教として強く推進したのは？",
+      "choices": [
+        "スンナ派イスラム教",
+        "シーア派イスラム教",
+        "ゾロアスター教",
+        "東方正教会"
+      ],
+      "answer": "シーア派イスラム教",
+      "explanation": "イランでシーア派が定着する大きな契機となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0091",
+      "question": "オスマン帝国で宗教共同体に一定の自治を認めた仕組みは？",
+      "choices": [
+        "郡県制",
+        "ミッレト制",
+        "封建制",
+        "科挙"
+      ],
+      "answer": "ミッレト制",
+      "explanation": "異なる宗教の住民が共同体を形成して生活しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0092",
+      "question": "1571年のレパントの海戦で敗れたイスラム側の帝国は？",
+      "choices": [
+        "ムガル帝国",
+        "オスマン帝国",
+        "サファヴィー朝",
+        "モンゴル帝国"
+      ],
+      "answer": "オスマン帝国",
+      "explanation": "ヨーロッパ諸国の連合艦隊とオスマン帝国が争いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 4: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/4-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0093",
+      "question": "ローマの第一回三頭政治でカエサル、ポンペイウスと手を組んだ人物は？",
+      "choices": [
+        "クラッスス",
+        "オクタウィアヌス",
+        "アントニウス",
+        "レピドゥス"
+      ],
+      "answer": "クラッスス",
+      "explanation": "3人が共和政末期に政治的な同盟を組みました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0094",
+      "question": "アッバース朝が都を置いた西アジアの都市は？",
+      "choices": [
+        "ダマスクス",
+        "メッカ",
+        "エルサレム",
+        "バグダード"
+      ],
+      "answer": "バグダード",
+      "explanation": "イスラム世界の政治や文化の中心となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 1, Chapter 11: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/11-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0095",
+      "question": "ナポレオンが1815年の復位前に流されていた島は？",
+      "choices": [
+        "コルシカ島",
+        "エルバ島",
+        "セントヘレナ島",
+        "シチリア島"
+      ],
+      "answer": "エルバ島",
+      "explanation": "エルバ島からフランスに戻り、再び皇帝となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "岐阜関ケ原古戦場記念館「ワーテルロー古戦場」",
+          "url": "https://sekigahara.pref.gifu.lg.jp/world/waterloo/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0096",
+      "question": "1488年に喜望峰を回ったポルトガルの航海者は？",
+      "choices": [
+        "コロンブス",
+        "マゼラン",
+        "バルトロメウ・ディアス",
+        "カブラル"
+      ],
+      "answer": "バルトロメウ・ディアス",
+      "explanation": "アフリカ南端を回る航路の開拓に貢献しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0097",
+      "question": "1492年にスペイン王室の援助でカリブ海に到達した航海者は？",
+      "choices": [
+        "バスコ・ダ・ガマ",
+        "コロンブス",
+        "バルトロメウ・ディアス",
+        "ジェームズ・クック"
+      ],
+      "answer": "コロンブス",
+      "explanation": "アジアに向かう西回りの航路を探していました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0098",
+      "question": "コルテスが征服したアメリカ大陸の帝国は？",
+      "choices": [
+        "インカ帝国",
+        "ローマ帝国",
+        "アステカ帝国",
+        "マリ王国"
+      ],
+      "answer": "アステカ帝国",
+      "explanation": "スペインのコルテスによってアステカ帝国は滅びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0099",
+      "question": "ピサロが征服したアンデスの帝国は？",
+      "choices": [
+        "アステカ帝国",
+        "モンゴル帝国",
+        "アッカド帝国",
+        "インカ帝国"
+      ],
+      "answer": "インカ帝国",
+      "explanation": "スペインのピサロは南米のインカ帝国を征服しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0100",
+      "question": "1494年にスペインとポルトガルが海外進出の勢力圏を定めた条約は？",
+      "choices": [
+        "ユトレヒト条約",
+        "ウェストファリア条約",
+        "ウィーン議定書",
+        "トルデシリャス条約"
+      ],
+      "answer": "トルデシリャス条約",
+      "explanation": "両国の海外進出に関わる境界線を定めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0101",
+      "question": "大航海時代に大西洋を越えて動植物が広まった現象を何という？",
+      "choices": [
+        "産業革命",
+        "文化大革命",
+        "コロンブス交換",
+        "緑の革命"
+      ],
+      "answer": "コロンブス交換",
+      "explanation": "アメリカ大陸と旧大陸の間で農作物や家畜などが移動しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0102",
+      "question": "輸出を奨励し貴金属を蓄えようとする近世の経済政策は？",
+      "choices": [
+        "重農主義",
+        "重商主義",
+        "自由放任主義",
+        "社会主義"
+      ],
+      "answer": "重商主義",
+      "explanation": "国家が貿易や産業を管理し、富の蓄積を図りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 5: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/5-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0103",
+      "question": "1498年にアフリカ南端を回ってインドに到着した航海者は？",
+      "choices": [
+        "コロンブス",
+        "バスコ・ダ・ガマ",
+        "マゼラン",
+        "アメリゴ・ヴェスプッチ"
+      ],
+      "answer": "バスコ・ダ・ガマ",
+      "explanation": "ポルトガルからインドへの海上航路を開きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0104",
+      "question": "1517年にドイツで宗教改革を始めた人物は？",
+      "choices": [
+        "カルヴァン",
+        "イグナティウス・ロヨラ",
+        "エラスムス",
+        "ルター"
+      ],
+      "answer": "ルター",
+      "explanation": "カトリック教会のあり方を批判する改革運動を始めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0105",
+      "question": "宗教改革に対しカトリック教会の立場で活動した宣教修道会は？",
+      "choices": [
+        "ハンザ同盟",
+        "テンプル騎士団",
+        "イエズス会",
+        "クリュニー修道院"
+      ],
+      "answer": "イエズス会",
+      "explanation": "アジアやアメリカ大陸などで布教活動を行いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0106",
+      "question": "古代ギリシャ・ローマの文化を見直した文芸復興運動は？",
+      "choices": [
+        "バロック",
+        "ロココ",
+        "ルネサンス",
+        "ロマン主義"
+      ],
+      "answer": "ルネサンス",
+      "explanation": "ヨーロッパの学問や芸術に大きな変化をもたらしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0107",
+      "question": "1688年にイングランドで起こり王が交代した革命は？",
+      "choices": [
+        "七月革命",
+        "二月革命",
+        "ピューリタン革命",
+        "名誉革命"
+      ],
+      "answer": "名誉革命",
+      "explanation": "議会の権限を強める契機となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0108",
+      "question": "1689年のイングランドで議会の権限などを定めた文書は？",
+      "choices": [
+        "人権宣言",
+        "権利の章典",
+        "独立宣言",
+        "大陸封鎖令"
+      ],
+      "answer": "権利の章典",
+      "explanation": "立憲政治の発展に大きな役割を果たしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0109",
+      "question": "「キリストの変容」などを描いたルネサンス期の画家は？",
+      "choices": [
+        "ボッティチェリ",
+        "ラファエロ",
+        "ティツィアーノ",
+        "デューラー"
+      ],
+      "answer": "ラファエロ",
+      "explanation": "ラファエロは聖母画でも知られています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "阪急交通社「イタリアの芸術」",
+          "url": "https://www.hankyu-travel.com/guide/italy/art.php"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0110",
+      "question": "七年戦争後、北米やインドでフランスに対して優位に立った国は？",
+      "choices": [
+        "スペイン",
+        "イギリス",
+        "ロシア",
+        "プロイセン"
+      ],
+      "answer": "イギリス",
+      "explanation": "海外でのイギリスの勢力拡大につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0111",
+      "question": "七年戦争後もシュレジエンを保持した国は？",
+      "choices": [
+        "フランス",
+        "スペイン",
+        "プロイセン",
+        "イタリア"
+      ],
+      "answer": "プロイセン",
+      "explanation": "プロイセンはヨーロッパの有力な国となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0112",
+      "question": "1727年、清と通商条約であるキャフタ条約を結んだ国は？",
+      "choices": [
+        "ロシア",
+        "フランス",
+        "スペイン",
+        "オランダ"
+      ],
+      "answer": "ロシア",
+      "explanation": "ロシアと清の国境付近での交易を定めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0113",
+      "question": "清がヨーロッパとの交易を管理した広州の制度は？",
+      "choices": [
+        "広州貿易体制",
+        "大陸封鎖",
+        "ナビゲーション法",
+        "関税同盟"
+      ],
+      "answer": "広州貿易体制",
+      "explanation": "清は広州を中心に欧州との貿易を管理しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0114",
+      "question": "資本家と労働者の階級対立を重視した思想家は？",
+      "choices": [
+        "アダム・スミス",
+        "ジョン・ロック",
+        "カール・マルクス",
+        "トマス・ホッブズ"
+      ],
+      "answer": "カール・マルクス",
+      "explanation": "資本主義社会の構造と階級関係を論じました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 6: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/6-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0115",
+      "question": "抵抗権の思想で知られるイギリスの政治思想家は？",
+      "choices": [
+        "ルソー",
+        "モンテスキュー",
+        "ロック",
+        "マルクス"
+      ],
+      "answer": "ロック",
+      "explanation": "権力に対する市民の抵抗を正当化する思想を展開しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0116",
+      "question": "三権分立の思想の発展に大きく貢献したフランスの思想家は？",
+      "choices": [
+        "モンテスキュー",
+        "ヴォルテール",
+        "ルソー",
+        "ディドロ"
+      ],
+      "answer": "モンテスキュー",
+      "explanation": "権力の分立によって自由を守る考えを示しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0117",
+      "question": "1789年のフランス革命で採択された権利に関する宣言は？",
+      "choices": [
+        "人権宣言",
+        "独立宣言",
+        "権利の章典",
+        "世界人権宣言"
+      ],
+      "answer": "人権宣言",
+      "explanation": "自由と平等を基本理念とした文書です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0118",
+      "question": "18世紀後半に産業革命が最初に本格化した国は？",
+      "choices": [
+        "イギリス",
+        "フランス",
+        "ロシア",
+        "オーストリア"
+      ],
+      "answer": "イギリス",
+      "explanation": "機械を用いた工業生産が発展しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0119",
+      "question": "蒸気機関の大幅な改良で産業革命を支えた人物は？",
+      "choices": [
+        "ジェームズ・ワット",
+        "エジソン",
+        "ベル",
+        "マルコーニ"
+      ],
+      "answer": "ジェームズ・ワット",
+      "explanation": "復水器を分離するなどして効率を高めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ブリタニカ国際大百科事典「ワットの蒸気機関」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E3%82%8F%E3%81%A4%E3%81%A8%E3%81%AE%E8%92%B8%E6%B0%97%E6%A9%9F%E9%96%A2-154214"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0120",
+      "question": "1776年のアメリカ独立宣言を採択した都市は？",
+      "choices": [
+        "ニューヨーク",
+        "フィラデルフィア",
+        "ボストン",
+        "ワシントンD.C."
+      ],
+      "answer": "フィラデルフィア",
+      "explanation": "13の植民地がイギリスから独立する意思を表明しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "岐阜関ケ原古戦場記念館「ゲティスバーグ古戦場」",
+          "url": "https://sekigahara.pref.gifu.lg.jp/world/gettysburg/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0121",
+      "question": "アメリカ独立宣言を出した当時の植民地の数は？",
+      "choices": [
+        "10",
+        "15",
+        "13",
+        "20"
+      ],
+      "answer": "13",
+      "explanation": "北米東部の13植民地が独立を宣言しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "岐阜関ケ原古戦場記念館「ゲティスバーグ古戦場」",
+          "url": "https://sekigahara.pref.gifu.lg.jp/world/gettysburg/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0122",
+      "question": "アメリカ独立戦争で大陸軍の総司令官を務めた人物は？",
+      "choices": [
+        "ジョージ・ワシントン",
+        "ジョン・アダムズ",
+        "ベンジャミン・フランクリン",
+        "ジェームズ・マディソン"
+      ],
+      "answer": "ジョージ・ワシントン",
+      "explanation": "独立戦争で植民地側の軍を指揮しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "岐阜関ケ原古戦場記念館「ゲティスバーグ古戦場」",
+          "url": "https://sekigahara.pref.gifu.lg.jp/world/gettysburg/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0123",
+      "question": "1783年にアメリカ独立戦争を終結させた講和条約は？",
+      "choices": [
+        "ベルサイユ条約",
+        "南京条約",
+        "ポーツマス条約",
+        "パリ条約"
+      ],
+      "answer": "パリ条約",
+      "explanation": "イギリスがアメリカ合衆国の独立を正式に認めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "米国国立公文書館「Treaty of Paris (1783)」",
+          "url": "https://www.archives.gov/milestone-documents/treaty-of-paris"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0124",
+      "question": "フランス革命が始まった当時のフランス国王は？",
+      "choices": [
+        "ルイ14世",
+        "ルイ16世",
+        "ルイ18世",
+        "シャルル10世"
+      ],
+      "answer": "ルイ16世",
+      "explanation": "革命によって王権が制限され、後に王政も廃止されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「フランス史」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E3%81%B5%E3%82%89%E3%82%93%E3%81%99%E5%8F%B2-3167358"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0125",
+      "question": "1789年7月14日のパリ民衆の蜂起の象徴となった建物は？",
+      "choices": [
+        "バスティーユ牢獄",
+        "ベルサイユ宮殿",
+        "ルーブル宮殿",
+        "凱旋門"
+      ],
+      "answer": "バスティーユ牢獄",
+      "explanation": "フランス革命の象徴となった出来事です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「フランス史」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E3%81%B5%E3%82%89%E3%82%93%E3%81%99%E5%8F%B2-3167358"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0126",
+      "question": "ナポレオン戦争末期に欧州の秩序再建を話し合った国際会議の開催都市は？",
+      "choices": [
+        "ロンドン",
+        "ベルリン",
+        "マドリード",
+        "ウィーン"
+      ],
+      "answer": "ウィーン",
+      "explanation": "1814年から1815年にかけて開かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "山川出版社 Historist「ウィーン会議」",
+          "url": "https://www.historist.jp/word_w_u/entry/039818/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0127",
+      "question": "ウィーン会議で永世中立が認められた国は？",
+      "choices": [
+        "イタリア",
+        "ベルギー",
+        "スイス",
+        "ポルトガル"
+      ],
+      "answer": "スイス",
+      "explanation": "ヨーロッパの戦後秩序を定める中で中立が認められました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "山川出版社 Historist「ウィーン会議」",
+          "url": "https://www.historist.jp/word_w_u/entry/039818/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0128",
+      "question": "近代の啓蒙思想を広める場となり、哲学者らが集った社交の場は？",
+      "choices": [
+        "ギルド",
+        "マナー",
+        "プランテーション",
+        "サロン"
+      ],
+      "answer": "サロン",
+      "explanation": "サロンでは思想や文学についての議論が行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 7: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/7-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0129",
+      "question": "フランスの植民地支配を打ち破ってカリブ海で成立した国は？",
+      "choices": [
+        "ハイチ",
+        "ジャマイカ",
+        "キューバ",
+        "バハマ"
+      ],
+      "answer": "ハイチ",
+      "explanation": "奴隷制に対する反抗が独立につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 7: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/7-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0130",
+      "question": "1821年にイグアラ綱領によって独立を宣言した国は？",
+      "choices": [
+        "ブラジル",
+        "チリ",
+        "メキシコ",
+        "アルゼンチン"
+      ],
+      "answer": "メキシコ",
+      "explanation": "スペインからの独立を目指し、立憲君主制を掲げました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0131",
+      "question": "南米北部の独立運動を率い、大コロンビア成立に貢献した人物は？",
+      "choices": [
+        "サン・マルティン",
+        "ペドロ1世",
+        "ミゲル・イダルゴ",
+        "シモン・ボリバル"
+      ],
+      "answer": "シモン・ボリバル",
+      "explanation": "ベネズエラなどの独立に重要な役割を果たしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0132",
+      "question": "アンデスを越えてチリの独立を助けたアルゼンチンの将軍は？",
+      "choices": [
+        "サン・マルティン",
+        "シモン・ボリバル",
+        "ガリバルディ",
+        "アグスティン・デ・イトゥルビデ"
+      ],
+      "answer": "サン・マルティン",
+      "explanation": "チリやペルーの独立にも関与しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0133",
+      "question": "ブラジルが1822年に独立した相手国は？",
+      "choices": [
+        "スペイン",
+        "フランス",
+        "オランダ",
+        "ポルトガル"
+      ],
+      "answer": "ポルトガル",
+      "explanation": "ブラジルはポルトガルの植民地から独立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0134",
+      "question": "ブラジルの独立を宣言した初代皇帝は？",
+      "choices": [
+        "ペドロ2世",
+        "ペドロ1世",
+        "ジョアン6世",
+        "フェリペ2世"
+      ],
+      "answer": "ペドロ1世",
+      "explanation": "ポルトガル王家の一員で、ブラジルの独立を選びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 8: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/8-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0135",
+      "question": "19世紀のイタリア統一で外交を進めたサルデーニャ王国の首相は？",
+      "choices": [
+        "ガリバルディ",
+        "マッツィーニ",
+        "ビスマルク",
+        "カヴール"
+      ],
+      "answer": "カヴール",
+      "explanation": "サルデーニャ王国を中心とする統一を推進しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "アオハルラーン「19世紀の欧米」",
+          "url": "https://app.bluespring.co.jp/learn/lecture/h-hist-w-19c"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0136",
+      "question": "イタリア統一に際し南部を征服して国王に譲った人物は？",
+      "choices": [
+        "カヴール",
+        "ガリバルディ",
+        "メッテルニヒ",
+        "ナポレオン3世"
+      ],
+      "answer": "ガリバルディ",
+      "explanation": "南イタリアでの統一運動に重要な役割を果たしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "アオハルラーン「19世紀の欧米」",
+          "url": "https://app.bluespring.co.jp/learn/lecture/h-hist-w-19c"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0137",
+      "question": "「鉄血政策」を進めたプロイセンの政治家は？",
+      "choices": [
+        "メッテルニヒ",
+        "カヴール",
+        "ビスマルク",
+        "ヴィルヘルム2世"
+      ],
+      "answer": "ビスマルク",
+      "explanation": "プロイセンを中心にドイツ統一を進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "アオハルラーン「19世紀の欧米」",
+          "url": "https://app.bluespring.co.jp/learn/lecture/h-hist-w-19c"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0138",
+      "question": "1871年にドイツ帝国が成立する契機となった戦争は？",
+      "choices": [
+        "クリミア戦争",
+        "七年戦争",
+        "オーストリア継承戦争",
+        "普仏戦争"
+      ],
+      "answer": "普仏戦争",
+      "explanation": "プロイセンとフランスの戦争を経てドイツ帝国が成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "アオハルラーン「19世紀の欧米」",
+          "url": "https://app.bluespring.co.jp/learn/lecture/h-hist-w-19c"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0139",
+      "question": "1840年に清とイギリスの間で始まった戦争は？",
+      "choices": [
+        "日清戦争",
+        "クリミア戦争",
+        "七年戦争",
+        "アヘン戦争"
+      ],
+      "answer": "アヘン戦争",
+      "explanation": "アヘン貿易の取り締まりをめぐる対立が戦争になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0140",
+      "question": "1842年に清がイギリスと結んだ講和条約は？",
+      "choices": [
+        "北京条約",
+        "下関条約",
+        "南京条約",
+        "ネルチンスク条約"
+      ],
+      "answer": "南京条約",
+      "explanation": "アヘン戦争の講和条約として結ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0141",
+      "question": "1857年にイギリス支配下のインドで起きた反乱は？",
+      "choices": [
+        "太平天国の乱",
+        "義和団事件",
+        "黄巣の乱",
+        "インド大反乱"
+      ],
+      "answer": "インド大反乱",
+      "explanation": "イギリス支配への不満が大規模な反乱につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0142",
+      "question": "1911年に中国で清の終焉につながった革命は？",
+      "choices": [
+        "文化大革命",
+        "十月革命",
+        "辛亥革命",
+        "七月革命"
+      ],
+      "answer": "辛亥革命",
+      "explanation": "翌年の中華民国成立へとつながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "姫路獨協大学「外国人生徒のための世界史（日本語版）」",
+          "url": "https://www.himeji-du.ac.jp/faculty/human/lang/pdf/sekaishi-ja.pdf"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0143",
+      "question": "中国の元を建てた支配層の民族は？",
+      "choices": [
+        "満州人",
+        "契丹人",
+        "女真人",
+        "モンゴル人"
+      ],
+      "answer": "モンゴル人",
+      "explanation": "元はモンゴル人の王朝でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0144",
+      "question": "明の時代に大規模な海外航海を行った人物は？",
+      "choices": [
+        "玄奘",
+        "鄭和",
+        "張騫",
+        "鑑真"
+      ],
+      "answer": "鄭和",
+      "explanation": "明の時代の海外交流を象徴する人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0145",
+      "question": "孫文が成立に関わった中国の国家は？",
+      "choices": [
+        "中華人民共和国",
+        "大清帝国",
+        "中華民国",
+        "満州国"
+      ],
+      "answer": "中華民国",
+      "explanation": "辛亥革命を経て清に代わる共和国が成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0146",
+      "question": "19世紀の帝国主義時代、フランスが東南アジアに築いた植民地は？",
+      "choices": [
+        "フランス領インドシナ",
+        "英領マラヤ",
+        "オランダ領東インド",
+        "英領インド"
+      ],
+      "answer": "フランス領インドシナ",
+      "explanation": "フランスはインドシナ半島に植民地を拡大しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 9: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/9-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0147",
+      "question": "1860年のアメリカ大統領選挙で当選し、南北戦争期に大統領だった人物は？",
+      "choices": [
+        "グラント",
+        "リンカーン",
+        "ジェファソン",
+        "ジャクソン"
+      ],
+      "answer": "リンカーン",
+      "explanation": "奴隷制をめぐる対立が南北戦争の背景となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館「大統領はいかにして選ばれたか」",
+          "url": "https://www.ndl.go.jp/kaleido/entry/1/1.html"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0148",
+      "question": "1860年の大統領選挙で初めて大統領当選者を出したアメリカの政党は？",
+      "choices": [
+        "共和党",
+        "民主党",
+        "連邦党",
+        "ホイッグ党"
+      ],
+      "answer": "共和党",
+      "explanation": "リンカーンは共和党で初の大統領当選者でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館「大統領はいかにして選ばれたか」",
+          "url": "https://www.ndl.go.jp/kaleido/entry/1/1.html"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0149",
+      "question": "19世紀のロシアで農民が領主に従属していた制度は？",
+      "choices": [
+        "農奴制",
+        "ギルド制",
+        "科挙制度",
+        "カースト制"
+      ],
+      "answer": "農奴制",
+      "explanation": "ロシアでは19世紀後半まで農奴制が存続していました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 10: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/10-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0150",
+      "question": "19世紀後半の工業都市で労働者が待遇改善を求めて結成した組織は？",
+      "choices": [
+        "東インド会社",
+        "騎士団",
+        "労働組合",
+        "株式取引所"
+      ],
+      "answer": "労働組合",
+      "explanation": "賃金や労働時間、職場の安全の改善を求めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 10: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/10-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0151",
+      "question": "ロシアの1905年の革命を受けて設置された議会は？",
+      "choices": [
+        "国民公会",
+        "ライヒスターク",
+        "三部会",
+        "ドゥーマ"
+      ],
+      "answer": "ドゥーマ",
+      "explanation": "ニコライ2世は議会の設置を認めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 11: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/11-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0152",
+      "question": "1917年のロシア革命で退位した皇帝は？",
+      "choices": [
+        "ニコライ2世",
+        "アレクサンドル2世",
+        "ピョートル1世",
+        "アレクサンドル3世"
+      ],
+      "answer": "ニコライ2世",
+      "explanation": "ロシアの帝政が終わることになりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 11: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/11-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0153",
+      "question": "第一次世界大戦期にボリシェヴィキを率いた革命家は？",
+      "choices": [
+        "ゴルバチョフ",
+        "フルシチョフ",
+        "レーニン",
+        "ケレンスキー"
+      ],
+      "answer": "レーニン",
+      "explanation": "ボリシェヴィキ革命の中心人物でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 11: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/11-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0154",
+      "question": "1916年のイースター蜂起でイギリス支配に反抗した地域は？",
+      "choices": [
+        "アイルランド",
+        "スコットランド",
+        "ウェールズ",
+        "カナダ"
+      ],
+      "answer": "アイルランド",
+      "explanation": "アイルランドの独立運動の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 11: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/11-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0155",
+      "question": "1919年にドイツとの第一次世界大戦後の講和条件を定めた条約は？",
+      "choices": [
+        "ベルサイユ条約",
+        "ウェストファリア条約",
+        "ブレスト・リトフスク条約",
+        "ウィーン議定書"
+      ],
+      "answer": "ベルサイユ条約",
+      "explanation": "ドイツに賠償や領土の変更を求めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 12: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/12-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0156",
+      "question": "ソ連で五カ年計画を進めた指導者は？",
+      "choices": [
+        "レーニン",
+        "ゴルバチョフ",
+        "スターリン",
+        "エリツィン"
+      ],
+      "answer": "スターリン",
+      "explanation": "工業化などを国家主導で進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 12: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/12-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0157",
+      "question": "1922年にロシアなどの共和国が結成した連邦国家は？",
+      "choices": [
+        "ソビエト社会主義共和国連邦",
+        "ロシア帝国",
+        "ユーゴスラビア王国",
+        "ドイツ連邦共和国"
+      ],
+      "answer": "ソビエト社会主義共和国連邦",
+      "explanation": "ソ連という略称で知られた国家です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0158",
+      "question": "1933年にドイツの首相となった人物は？",
+      "choices": [
+        "ヒトラー",
+        "ビスマルク",
+        "アデナウアー",
+        "ヴィルヘルム2世"
+      ],
+      "answer": "ヒトラー",
+      "explanation": "ナチ党による独裁体制へとつながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0159",
+      "question": "1936年に始まった内戦でフランコが反乱軍を率いた国は？",
+      "choices": [
+        "ポルトガル",
+        "ギリシャ",
+        "ハンガリー",
+        "スペイン"
+      ],
+      "answer": "スペイン",
+      "explanation": "共和政政府と反乱軍が争いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0160",
+      "question": "1938年のミュンヘン会談でズデーテン地方の割譲を迫られた国は？",
+      "choices": [
+        "チェコスロバキア",
+        "ベルギー",
+        "オランダ",
+        "ポーランド"
+      ],
+      "answer": "チェコスロバキア",
+      "explanation": "ドイツが同地方を併合することにつながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0161",
+      "question": "1943年に米英ソの首脳が戦後問題などを討議した会談は？",
+      "choices": [
+        "ヤルタ会談",
+        "ポツダム会談",
+        "マルタ会談",
+        "テヘラン会談"
+      ],
+      "answer": "テヘラン会談",
+      "explanation": "イランの首都で開かれた会談です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0162",
+      "question": "1945年の米英ソ首脳会談が開かれたクリミア半島の都市は？",
+      "choices": [
+        "モスクワ",
+        "ワルシャワ",
+        "ヤルタ",
+        "テヘラン"
+      ],
+      "answer": "ヤルタ",
+      "explanation": "戦後の国際秩序などが議論されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0163",
+      "question": "1946年に「鉄のカーテン」と表現した政治家は？",
+      "choices": [
+        "ルーズベルト",
+        "チャーチル",
+        "アイゼンハワー",
+        "ド・ゴール"
+      ],
+      "answer": "チャーチル",
+      "explanation": "東西ヨーロッパの分断を象徴する言葉となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0164",
+      "question": "1947年にアメリカが発表したヨーロッパ復興支援策は？",
+      "choices": [
+        "マーシャル・プラン",
+        "ニューディール政策",
+        "トルーマン・ドクトリン",
+        "ドーズ案"
+      ],
+      "answer": "マーシャル・プラン",
+      "explanation": "戦後のヨーロッパの経済復興を支える計画でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0165",
+      "question": "1949年にソ連と東欧諸国が発足させた経済協力機構は？",
+      "choices": [
+        "NATO",
+        "ASEAN",
+        "EEC",
+        "コメコン"
+      ],
+      "answer": "コメコン",
+      "explanation": "社会主義圏の経済協力を目的に設立されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本大百科全書「冷戦史（年表）」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E5%86%B7%E6%88%A6%E5%8F%B2-1614699"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0166",
+      "question": "1929年に始まった世界恐慌へのアメリカの主な対策は？",
+      "choices": [
+        "ニューディール政策",
+        "大陸封鎖令",
+        "ペレストロイカ",
+        "マーシャル・プラン"
+      ],
+      "answer": "ニューディール政策",
+      "explanation": "政府の積極的な政策によって経済の回復を図りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0167",
+      "question": "第一次世界大戦後に設立された国際連盟に加盟しなかった大国は？",
+      "choices": [
+        "イギリス",
+        "フランス",
+        "イタリア",
+        "アメリカ合衆国"
+      ],
+      "answer": "アメリカ合衆国",
+      "explanation": "アメリカは国際連盟に参加しませんでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "公務員試験完全総覧「世界史」",
+          "url": "https://koumuin-shiken.jp/guide/ky-sekaishi/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0168",
+      "question": "第二次世界大戦中の1943年に失脚したイタリアの指導者は？",
+      "choices": [
+        "フランコ",
+        "サラザール",
+        "ヒトラー",
+        "ムッソリーニ"
+      ],
+      "answer": "ムッソリーニ",
+      "explanation": "イタリアのファシスト政権の中心人物でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 13: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/13-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0169",
+      "question": "ナチス政権によるユダヤ人の組織的な大量殺害は何と呼ばれる？",
+      "choices": [
+        "冷戦",
+        "宥和政策",
+        "ベルリン封鎖",
+        "ホロコースト"
+      ],
+      "answer": "ホロコースト",
+      "explanation": "反ユダヤ主義と人種差別がもたらした歴史上の重大な犯罪です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 13: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/13-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0170",
+      "question": "1949年に米国や西欧諸国などが結成した集団防衛機構は？",
+      "choices": [
+        "ASEAN",
+        "COMECON",
+        "EFTA",
+        "NATO"
+      ],
+      "answer": "NATO",
+      "explanation": "北大西洋条約に基づく安全保障の枠組みです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "米国国務省歴史局「North Atlantic Treaty Organization (NATO), 1949」",
+          "url": "https://history.state.gov/milestones/1945-1952/nato"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0171",
+      "question": "1955年の西ドイツのNATO加盟に対抗してソ連などが結成した機構は？",
+      "choices": [
+        "国際連盟",
+        "欧州連合",
+        "ワルシャワ条約機構",
+        "アフリカ統一機構"
+      ],
+      "answer": "ワルシャワ条約機構",
+      "explanation": "冷戦期の東側の集団防衛の枠組みでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "米国国務省歴史局「North Atlantic Treaty Organization (NATO), 1949」",
+          "url": "https://history.state.gov/milestones/1945-1952/nato"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0172",
+      "question": "1945年に成立した第二次世界大戦後の国際平和機構は？",
+      "choices": [
+        "国際連盟",
+        "欧州連合",
+        "国際連合",
+        "北大西洋条約機構"
+      ],
+      "answer": "国際連合",
+      "explanation": "国際平和と安全の維持などを目的としています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0173",
+      "question": "1947年にイギリス領インドからインドとともに独立した国は？",
+      "choices": [
+        "パキスタン",
+        "アフガニスタン",
+        "ネパール",
+        "スリランカ"
+      ],
+      "answer": "パキスタン",
+      "explanation": "英領インドの分割独立で成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0174",
+      "question": "1948年に建国を宣言した中東の国は？",
+      "choices": [
+        "イラン",
+        "トルコ",
+        "イスラエル",
+        "サウジアラビア"
+      ],
+      "answer": "イスラエル",
+      "explanation": "建国後、第一次中東戦争が起きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0175",
+      "question": "1949年に中国大陸で成立が宣言された国は？",
+      "choices": [
+        "中華民国",
+        "清",
+        "中華人民共和国",
+        "満州国"
+      ],
+      "answer": "中華人民共和国",
+      "explanation": "中国の政治体制が大きく変わる契機となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0176",
+      "question": "1955年のアジア・アフリカ会議が開催された都市は？",
+      "choices": [
+        "バンドン",
+        "ジャカルタ",
+        "デリー",
+        "マニラ"
+      ],
+      "answer": "バンドン",
+      "explanation": "アジア・アフリカ諸国が参加した会議です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0177",
+      "question": "1956年にスエズ運河の国有化を宣言した国は？",
+      "choices": [
+        "イギリス",
+        "フランス",
+        "エジプト",
+        "ギリシャ"
+      ],
+      "answer": "エジプト",
+      "explanation": "この決定が第二次中東戦争につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0178",
+      "question": "1959年に革命によって政権が交代したカリブ海の国は？",
+      "choices": [
+        "ハイチ",
+        "バハマ",
+        "キューバ",
+        "ドミニカ共和国"
+      ],
+      "answer": "キューバ",
+      "explanation": "キューバ革命は冷戦期の国際情勢にも影響しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0179",
+      "question": "1960年にアフリカで多数の国が独立したことから、この年を何と呼ぶ？",
+      "choices": [
+        "ヨーロッパの年",
+        "大変革の年",
+        "アジアの年",
+        "アフリカの年"
+      ],
+      "answer": "アフリカの年",
+      "explanation": "アフリカ諸国の脱植民地化を象徴する年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0180",
+      "question": "ベルリンの壁が建設された年は？",
+      "choices": [
+        "1949年",
+        "1955年",
+        "1972年",
+        "1961年"
+      ],
+      "answer": "1961年",
+      "explanation": "東西冷戦を象徴する壁となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0181",
+      "question": "1962年に米ソ間の重大な緊張を引き起こしたカリブ海の危機は？",
+      "choices": [
+        "キューバ危機",
+        "スエズ危機",
+        "ベルリン封鎖",
+        "フォークランド戦争"
+      ],
+      "answer": "キューバ危機",
+      "explanation": "米ソの対立が核戦争の危険に直面した出来事です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0182",
+      "question": "1962年にフランスから独立した北アフリカの国は？",
+      "choices": [
+        "アルジェリア",
+        "エジプト",
+        "リビア",
+        "スーダン"
+      ],
+      "answer": "アルジェリア",
+      "explanation": "長い独立運動を経て独立を実現しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        },
+        {
+          "title": "外務省「アルジェリア基礎データ」",
+          "url": "https://www.mofa.go.jp/mofaj/area/algeria/data.html"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0183",
+      "question": "1967年に結成された東南アジアの地域協力組織は？",
+      "choices": [
+        "EU",
+        "NATO",
+        "ASEAN",
+        "OPEC"
+      ],
+      "answer": "ASEAN",
+      "explanation": "東南アジア諸国連合の略称です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0184",
+      "question": "1968年にチェコスロバキアで起きた改革運動は？",
+      "choices": [
+        "アラブの春",
+        "名誉革命",
+        "プラハの春",
+        "ハンガリー動乱"
+      ],
+      "answer": "プラハの春",
+      "explanation": "社会主義体制のもとで政治の自由化を模索しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0185",
+      "question": "1972年に中国を訪問したアメリカ大統領は？",
+      "choices": [
+        "ケネディ",
+        "カーター",
+        "ニクソン",
+        "レーガン"
+      ],
+      "answer": "ニクソン",
+      "explanation": "米中の関係改善に向かう大きな契機となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0186",
+      "question": "1979年に革命によって王政が倒れた中東の国は？",
+      "choices": [
+        "イラク",
+        "イラン",
+        "クウェート",
+        "ヨルダン"
+      ],
+      "answer": "イラン",
+      "explanation": "イラン革命は世界の政治や経済にも影響しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        },
+        {
+          "title": "山川出版社 Historist「イラン革命」",
+          "url": "https://www.historist.jp/word_w_i/entry/039513/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0187",
+      "question": "1982年のフォークランド紛争でイギリスと争った国は？",
+      "choices": [
+        "ブラジル",
+        "チリ",
+        "アルゼンチン",
+        "ペルー"
+      ],
+      "answer": "アルゼンチン",
+      "explanation": "南大西洋の島々の領有をめぐる争いでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        },
+        {
+          "title": "外務省『外交青書』中南米地域の内外情勢",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1983/s58-2010401.htm"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0188",
+      "question": "ベルリンの壁が開放された年は？",
+      "choices": [
+        "1989年",
+        "1979年",
+        "1985年",
+        "1993年"
+      ],
+      "answer": "1989年",
+      "explanation": "東西冷戦の終結を象徴する出来事となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0189",
+      "question": "1990年に統一された東西に分かれていた国は？",
+      "choices": [
+        "ドイツ",
+        "ベトナム",
+        "朝鮮",
+        "オーストリア"
+      ],
+      "answer": "ドイツ",
+      "explanation": "東ドイツと西ドイツが一つの国家になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0190",
+      "question": "1992年に調印され、EU発足の基礎となった条約は？",
+      "choices": [
+        "ローマ条約",
+        "マーストリヒト条約",
+        "リスボン条約",
+        "ワルシャワ条約"
+      ],
+      "answer": "マーストリヒト条約",
+      "explanation": "1993年に発効し欧州連合が発足しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0191",
+      "question": "1997年にイギリスから中国へ返還された地域は？",
+      "choices": [
+        "マカオ",
+        "台湾",
+        "香港",
+        "海南島"
+      ],
+      "answer": "香港",
+      "explanation": "イギリスの統治から中国への返還が行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        },
+        {
+          "title": "立命館大学国際平和ミュージアム「香港・澳門返還」",
+          "url": "https://www.ritsumei.ac.jp/rwp-museum/guidance/area-5/the-restructuring-of-eastern-europe-and-peace-creation-in-the-global-south-1990/the-return-of-hong-kong-and-macao/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0192",
+      "question": "1999年にポルトガルから中国へ返還された地域は？",
+      "choices": [
+        "香港",
+        "台湾",
+        "青島",
+        "マカオ"
+      ],
+      "answer": "マカオ",
+      "explanation": "ポルトガルによる統治が終了しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "清水書院「20世紀の世界のうごき」",
+          "url": "https://www.shimizushoin.co.jp/pdf/shinseikei/textbook_sample.pdf#page=1"
+        },
+        {
+          "title": "立命館大学国際平和ミュージアム「香港・澳門返還」",
+          "url": "https://www.ritsumei.ac.jp/rwp-museum/guidance/area-5/the-restructuring-of-eastern-europe-and-peace-creation-in-the-global-south-1990/the-return-of-hong-kong-and-macao/"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0193",
+      "question": "冷戦期に米ソのいずれにも従属しない道を求めた国々の運動は？",
+      "choices": [
+        "汎スラブ主義",
+        "重商主義",
+        "保護貿易運動",
+        "非同盟運動"
+      ],
+      "answer": "非同盟運動",
+      "explanation": "新たに独立した国々も参加しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0194",
+      "question": "ソ連でペレストロイカを進めた指導者は？",
+      "choices": [
+        "ブレジネフ",
+        "ゴルバチョフ",
+        "スターリン",
+        "レーニン"
+      ],
+      "answer": "ゴルバチョフ",
+      "explanation": "ソ連の政治・経済の改革を進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0195",
+      "question": "ソビエト連邦が解体された年は？",
+      "choices": [
+        "1991年",
+        "1985年",
+        "1989年",
+        "1995年"
+      ],
+      "answer": "1991年",
+      "explanation": "冷戦が終わる過程でソ連は解体されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0196",
+      "question": "毛沢東の死後に市場経済の要素を取り入れる改革を進めた中国の指導者は？",
+      "choices": [
+        "周恩来",
+        "鄧小平",
+        "孫文",
+        "蒋介石"
+      ],
+      "answer": "鄧小平",
+      "explanation": "中国の経済政策の大きな転換を進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0197",
+      "question": "冷戦期にチトーのもと、ソ連から独自の路線をとった欧州の社会主義国は？",
+      "choices": [
+        "東ドイツ",
+        "ブルガリア",
+        "ハンガリー",
+        "ユーゴスラビア"
+      ],
+      "answer": "ユーゴスラビア",
+      "explanation": "チトーの政権はソ連の影響圏とは独自の立場をとりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 14: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/14-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0198",
+      "question": "環境問題を訴えた著書「沈黙の春」の著者は？",
+      "choices": [
+        "レイチェル・カーソン",
+        "マリー・キュリー",
+        "ヘレン・ケラー",
+        "フローレンス・ナイチンゲール"
+      ],
+      "answer": "レイチェル・カーソン",
+      "explanation": "環境問題への関心を高める契機となった著書です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/15-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0199",
+      "question": "2015年に採択された気候変動対策の国際協定は？",
+      "choices": [
+        "京都議定書",
+        "パリ協定",
+        "モントリオール議定書",
+        "マーストリヒト条約"
+      ],
+      "answer": "パリ協定",
+      "explanation": "地球温暖化対策に関する国際的な枠組みです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/15-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "world-history-0200",
+      "question": "2010年代初めに中東や北アフリカに広がった民主化運動は？",
+      "choices": [
+        "アラブの春",
+        "プラハの春",
+        "名誉革命",
+        "ベルベット革命"
+      ],
+      "answer": "アラブの春",
+      "explanation": "チュニジアやエジプトなどの動きが周辺地域に広がりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "OpenStax, World History Volume 2, Chapter 15: Section Summary",
+          "url": "https://openstax.org/books/world-history-volume-2/pages/15-section-summary"
+        }
+      ]
+    }
+  ]
 }
