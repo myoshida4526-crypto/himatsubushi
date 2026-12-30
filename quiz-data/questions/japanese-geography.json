@@ -1,5 +1,4060 @@
 {
   "schemaVersion": 1,
   "genre": "japanese-geography",
-  "questions": []
+  "questions": [
+    {
+      "id": "japanese-geography-0001",
+      "question": "岩手県の県庁所在地はどこ？",
+      "choices": [
+        "一関市",
+        "宮古市",
+        "花巻市",
+        "盛岡市"
+      ],
+      "answer": "盛岡市",
+      "explanation": "県庁は盛岡市にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0002",
+      "question": "宮城県の県庁が置かれている都市は？",
+      "choices": [
+        "気仙沼市",
+        "大崎市",
+        "仙台市",
+        "石巻市"
+      ],
+      "answer": "仙台市",
+      "explanation": "仙台市が宮城県の県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0003",
+      "question": "水戸市に県庁を置く県は？",
+      "choices": [
+        "栃木県",
+        "群馬県",
+        "埼玉県",
+        "茨城県"
+      ],
+      "answer": "茨城県",
+      "explanation": "水戸は茨城県の県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0004",
+      "question": "栃木県の行政の中心で、県庁がある都市は？",
+      "choices": [
+        "日光市",
+        "足利市",
+        "宇都宮市",
+        "小山市"
+      ],
+      "answer": "宇都宮市",
+      "explanation": "県庁は宇都宮市にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0005",
+      "question": "群馬県で県庁が置かれているのは？",
+      "choices": [
+        "伊勢崎市",
+        "前橋市",
+        "高崎市",
+        "太田市"
+      ],
+      "answer": "前橋市",
+      "explanation": "群馬県庁は前橋市にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0006",
+      "question": "埼玉県庁がある市はどれ？",
+      "choices": [
+        "所沢市",
+        "さいたま市",
+        "熊谷市",
+        "川越市"
+      ],
+      "answer": "さいたま市",
+      "explanation": "県庁はさいたま市に置かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0007",
+      "question": "神奈川県の県庁所在地を選ぶと？",
+      "choices": [
+        "横須賀市",
+        "横浜市",
+        "川崎市",
+        "藤沢市"
+      ],
+      "answer": "横浜市",
+      "explanation": "横浜市が県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0008",
+      "question": "金沢市を県庁所在地とするのは何県？",
+      "choices": [
+        "富山県",
+        "福井県",
+        "新潟県",
+        "石川県"
+      ],
+      "answer": "石川県",
+      "explanation": "金沢市には石川県庁があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0009",
+      "question": "山梨県庁が置かれている都市は？",
+      "choices": [
+        "甲府市",
+        "北杜市",
+        "都留市",
+        "富士吉田市"
+      ],
+      "answer": "甲府市",
+      "explanation": "甲府は山梨県の県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0010",
+      "question": "愛知県の県庁所在地は？",
+      "choices": [
+        "豊田市",
+        "名古屋市",
+        "豊橋市",
+        "岡崎市"
+      ],
+      "answer": "名古屋市",
+      "explanation": "県庁は名古屋市にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0011",
+      "question": "三重県で県庁がある市はどれ？",
+      "choices": [
+        "四日市市",
+        "津市",
+        "松阪市",
+        "伊勢市"
+      ],
+      "answer": "津市",
+      "explanation": "県庁所在地は津市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0012",
+      "question": "滋賀県の県庁を置く都市を選ぶと？",
+      "choices": [
+        "草津市",
+        "彦根市",
+        "長浜市",
+        "大津市"
+      ],
+      "answer": "大津市",
+      "explanation": "大津市が県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0013",
+      "question": "神戸市はどの県の県庁所在地？",
+      "choices": [
+        "奈良県",
+        "和歌山県",
+        "岡山県",
+        "兵庫県"
+      ],
+      "answer": "兵庫県",
+      "explanation": "兵庫県庁は神戸市にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0014",
+      "question": "松江市に県庁を置いている県は？",
+      "choices": [
+        "広島県",
+        "山口県",
+        "鳥取県",
+        "島根県"
+      ],
+      "answer": "島根県",
+      "explanation": "島根県の県庁所在地は松江市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0015",
+      "question": "香川県庁はどの都市にある？",
+      "choices": [
+        "高松市",
+        "坂出市",
+        "丸亀市",
+        "観音寺市"
+      ],
+      "answer": "高松市",
+      "explanation": "高松市が県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0016",
+      "question": "愛媛県で県庁所在地となっているのはどこ？",
+      "choices": [
+        "松山市",
+        "今治市",
+        "新居浜市",
+        "宇和島市"
+      ],
+      "answer": "松山市",
+      "explanation": "愛媛県庁は松山市に置かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0017",
+      "question": "沖縄県で県庁がある都市は？",
+      "choices": [
+        "名護市",
+        "沖縄市",
+        "那覇市",
+        "浦添市"
+      ],
+      "answer": "那覇市",
+      "explanation": "那覇市が県庁所在地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0018",
+      "question": "東京都庁の本庁舎がある区は？",
+      "choices": [
+        "渋谷区",
+        "千代田区",
+        "港区",
+        "新宿区"
+      ],
+      "answer": "新宿区",
+      "explanation": "東京都の都庁所在地は新宿区です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "小学館 デジタル大辞泉「県庁所在地」（コトバンク）",
+          "url": "https://kotobank.jp/word/%E7%9C%8C%E5%BA%81%E6%89%80%E5%9C%A8%E5%9C%B0-1710781"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0019",
+      "question": "茨城県の土浦市や行方市にまたがる広い湖は？",
+      "choices": [
+        "浜名湖",
+        "猪苗代湖",
+        "諏訪湖",
+        "霞ヶ浦"
+      ],
+      "answer": "霞ヶ浦",
+      "explanation": "霞ヶ浦は茨城県南東部の湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0020",
+      "question": "会津若松市や郡山市に接する福島県の湖は？",
+      "choices": [
+        "田沢湖",
+        "宍道湖",
+        "猪苗代湖",
+        "サロマ湖"
+      ],
+      "answer": "猪苗代湖",
+      "explanation": "猪苗代湖には福島県内の複数の自治体が面しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0021",
+      "question": "島根県と鳥取県にまたがる湖はどれ？",
+      "choices": [
+        "浜名湖",
+        "中海",
+        "宍道湖",
+        "小川原湖"
+      ],
+      "answer": "中海",
+      "explanation": "松江市や米子市などが中海に面しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0022",
+      "question": "松江市と出雲市にまたがる湖は？",
+      "choices": [
+        "支笏湖",
+        "琵琶湖",
+        "北浦",
+        "宍道湖"
+      ],
+      "answer": "宍道湖",
+      "explanation": "宍道湖は島根県の湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0023",
+      "question": "浜名湖を擁する都道府県を選ぶと？",
+      "choices": [
+        "長野県",
+        "静岡県",
+        "神奈川県",
+        "愛知県"
+      ],
+      "answer": "静岡県",
+      "explanation": "浜松市と湖西市が浜名湖に面しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0024",
+      "question": "小川原湖がある県はどこ？",
+      "choices": [
+        "青森県",
+        "岩手県",
+        "秋田県",
+        "山形県"
+      ],
+      "answer": "青森県",
+      "explanation": "青森県東北町に位置する湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0025",
+      "question": "八郎潟の干拓で知られる秋田県の村は？",
+      "choices": [
+        "田舎館村",
+        "大潟村",
+        "檜枝岐村",
+        "野沢温泉村"
+      ],
+      "answer": "大潟村",
+      "explanation": "八郎潟調整池は大潟村などに接しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        },
+        {
+          "title": "大潟村役場「大潟村の歴史」",
+          "url": "https://www.vill.ogata.akita.jp/genre/outline/history"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0026",
+      "question": "十和田湖がまたがる県の組み合わせは？",
+      "choices": [
+        "青森県と秋田県",
+        "山形県と福島県",
+        "岩手県と宮城県",
+        "群馬県と栃木県"
+      ],
+      "answer": "青森県と秋田県",
+      "explanation": "青森県十和田市と秋田県小坂町に湖が広がっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0027",
+      "question": "摩周湖と屈斜路湖がある北海道の町は？",
+      "choices": [
+        "倶知安町",
+        "弟子屈町",
+        "美瑛町",
+        "洞爺湖町"
+      ],
+      "answer": "弟子屈町",
+      "explanation": "どちらの湖も弟子屈町にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0028",
+      "question": "洞爺湖に接している自治体は洞爺湖町と、もう一つは？",
+      "choices": [
+        "占冠村",
+        "中標津町",
+        "壮瞥町",
+        "遠軽町"
+      ],
+      "answer": "壮瞥町",
+      "explanation": "洞爺湖の湖面は洞爺湖町と壮瞥町にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0029",
+      "question": "千歳市にある湖はどれ？",
+      "choices": [
+        "支笏湖",
+        "サロマ湖",
+        "網走湖",
+        "風蓮湖"
+      ],
+      "answer": "支笏湖",
+      "explanation": "支笏湖は北海道千歳市にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0030",
+      "question": "サロマ湖に面している北海道の市は？",
+      "choices": [
+        "釧路市",
+        "北見市",
+        "稚内市",
+        "室蘭市"
+      ],
+      "answer": "北見市",
+      "explanation": "北見市や佐呂間町、湧別町に湖が広がっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0031",
+      "question": "能取湖がある北海道の市は？",
+      "choices": [
+        "夕張市",
+        "帯広市",
+        "網走市",
+        "士別市"
+      ],
+      "answer": "網走市",
+      "explanation": "能取湖は網走市に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0032",
+      "question": "厚岸湖のある地方は北海道のどの方面？",
+      "choices": [
+        "石狩地方",
+        "渡島地方",
+        "釧路地方",
+        "後志地方"
+      ],
+      "answer": "釧路地方",
+      "explanation": "釧路地方の厚岸町にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0033",
+      "question": "日本の湖で水深が最も深いのは？",
+      "choices": [
+        "田沢湖",
+        "浜名湖",
+        "十和田湖",
+        "琵琶湖"
+      ],
+      "answer": "田沢湖",
+      "explanation": "秋田県仙北市にある田沢湖の最大水深は423.4mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "仙北市「田沢湖」",
+          "url": "https://www.city.semboku.akita.jp/sightseeing/spot/04_tazawako.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0034",
+      "question": "面積が最も広い日本の湖は？",
+      "choices": [
+        "琵琶湖",
+        "霞ヶ浦",
+        "サロマ湖",
+        "猪苗代湖"
+      ],
+      "answer": "琵琶湖",
+      "explanation": "滋賀県の琵琶湖は約670平方キロメートルの湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        },
+        {
+          "title": "国土地理院「令和6年全国都道府県市区町村別面積調 付2 湖沼面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240401.pdf#page=85"
+        }
+      ],
+      "asOf": "2024-04-01"
+    },
+    {
+      "id": "japanese-geography-0035",
+      "question": "鹿児島県にある湖はどれ？",
+      "choices": [
+        "諏訪湖",
+        "屈斜路湖",
+        "池田湖",
+        "田沢湖"
+      ],
+      "answer": "池田湖",
+      "explanation": "池田湖は九州南部にある湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0036",
+      "question": "北海道と本州を隔てる海峡は？",
+      "choices": [
+        "関門海峡",
+        "宗谷海峡",
+        "明石海峡",
+        "津軽海峡"
+      ],
+      "answer": "津軽海峡",
+      "explanation": "渡島半島と青森県側の間にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0037",
+      "question": "北海道と樺太の間にある海峡は？",
+      "choices": [
+        "対馬海峡",
+        "宗谷海峡",
+        "津軽海峡",
+        "鳴門海峡"
+      ],
+      "answer": "宗谷海峡",
+      "explanation": "北海道の北側の海峡です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0038",
+      "question": "九州と本州の間を通る海峡は？",
+      "choices": [
+        "宗谷海峡",
+        "関門海峡",
+        "鳴門海峡",
+        "紀淡海峡"
+      ],
+      "answer": "関門海峡",
+      "explanation": "九州北部と本州西端を隔てています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0039",
+      "question": "九州東部と四国西部の間の海域は？",
+      "choices": [
+        "浦賀水道",
+        "紀伊水道",
+        "津軽海峡",
+        "豊後水道"
+      ],
+      "answer": "豊後水道",
+      "explanation": "豊後水道は九州と四国の間にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0040",
+      "question": "北海道の北東側が面している海は？",
+      "choices": [
+        "東シナ海",
+        "日本海",
+        "瀬戸内海",
+        "オホーツク海"
+      ],
+      "answer": "オホーツク海",
+      "explanation": "北海道のオホーツク沿岸は北東部にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0041",
+      "question": "薩摩半島と大隅半島の間にある湾は？",
+      "choices": [
+        "陸奥湾",
+        "若狭湾",
+        "鹿児島湾",
+        "伊勢湾"
+      ],
+      "answer": "鹿児島湾",
+      "explanation": "両半島に囲まれる九州南部の湾です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0042",
+      "question": "津軽半島と下北半島に囲まれた湾は？",
+      "choices": [
+        "相模湾",
+        "陸奥湾",
+        "大村湾",
+        "富山湾"
+      ],
+      "answer": "陸奥湾",
+      "explanation": "青森県北部にある湾です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0043",
+      "question": "四国の南側にある湾は？",
+      "choices": [
+        "三河湾",
+        "東京湾",
+        "土佐湾",
+        "大阪湾"
+      ],
+      "answer": "土佐湾",
+      "explanation": "土佐湾は四国の太平洋側にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0044",
+      "question": "本州と四国の間の内海は？",
+      "choices": [
+        "日本海",
+        "オホーツク海",
+        "瀬戸内海",
+        "東シナ海"
+      ],
+      "answer": "瀬戸内海",
+      "explanation": "瀬戸内海には多くの島が分布しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0045",
+      "question": "北海道東部に広がる台地はどれ？",
+      "choices": [
+        "武蔵野台地",
+        "根釧台地",
+        "牧ノ原台地",
+        "下総台地"
+      ],
+      "answer": "根釧台地",
+      "explanation": "根室・釧路方面に広がる台地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0046",
+      "question": "北海道南東部に広がる平野は？",
+      "choices": [
+        "十勝平野",
+        "庄内平野",
+        "濃尾平野",
+        "越後平野"
+      ],
+      "answer": "十勝平野",
+      "explanation": "十勝地方に広がる平野です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0047",
+      "question": "積丹半島はどの都道府県にある？",
+      "choices": [
+        "石川県",
+        "北海道",
+        "青森県",
+        "秋田県"
+      ],
+      "answer": "北海道",
+      "explanation": "積丹は北海道の半島地域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0048",
+      "question": "青森県にある半島を選ぶと？",
+      "choices": [
+        "男鹿半島",
+        "伊豆半島",
+        "下北半島",
+        "丹後半島"
+      ],
+      "answer": "下北半島",
+      "explanation": "下北は青森県北東部に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0049",
+      "question": "秋田県から日本海に突き出す半島は？",
+      "choices": [
+        "男鹿半島",
+        "島原半島",
+        "房総半島",
+        "知多半島"
+      ],
+      "answer": "男鹿半島",
+      "explanation": "男鹿半島は秋田県の半島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0050",
+      "question": "南房総地域を擁する県は？",
+      "choices": [
+        "神奈川県",
+        "静岡県",
+        "千葉県",
+        "茨城県"
+      ],
+      "answer": "千葉県",
+      "explanation": "房総半島南部は千葉県です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0051",
+      "question": "石川県から日本海に大きく突き出した半島は？",
+      "choices": [
+        "津軽半島",
+        "能登半島",
+        "丹後半島",
+        "国東半島"
+      ],
+      "answer": "能登半島",
+      "explanation": "能登地方は石川県北部に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0052",
+      "question": "伊豆半島がある都道府県は？",
+      "choices": [
+        "宮崎県",
+        "高知県",
+        "静岡県",
+        "三重県"
+      ],
+      "answer": "静岡県",
+      "explanation": "伊豆は静岡県東部の半島地域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0053",
+      "question": "京都府の日本海側に位置する半島は？",
+      "choices": [
+        "紀伊半島",
+        "丹後半島",
+        "房総半島",
+        "薩摩半島"
+      ],
+      "answer": "丹後半島",
+      "explanation": "丹後は京都府北部の半島地域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0054",
+      "question": "九州東部の国東半島がある県は？",
+      "choices": [
+        "長崎県",
+        "熊本県",
+        "宮崎県",
+        "大分県"
+      ],
+      "answer": "大分県",
+      "explanation": "大分県の半島地域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0055",
+      "question": "島原半島がある県を選ぶと？",
+      "choices": [
+        "佐賀県",
+        "長崎県",
+        "大分県",
+        "宮崎県"
+      ],
+      "answer": "長崎県",
+      "explanation": "島原は長崎県の半島地域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0056",
+      "question": "鹿児島湾の西側にある半島は？",
+      "choices": [
+        "国東半島",
+        "大隅半島",
+        "薩摩半島",
+        "島原半島"
+      ],
+      "answer": "薩摩半島",
+      "explanation": "薩摩半島は湾の西、大隅半島は東に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「半島振興対策実施地域一覧」",
+          "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/kokudoseisaku_chisei_tk_000185.html"
+        },
+        {
+          "title": "ちびむすドリル「日本の地理」学習ポスター",
+          "url": "https://happylilac.net/pdf/2018-poster_5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0057",
+      "question": "佐渡島が所属する県は？",
+      "choices": [
+        "新潟県",
+        "富山県",
+        "石川県",
+        "山形県"
+      ],
+      "answer": "新潟県",
+      "explanation": "佐渡島は新潟県佐渡市に属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0058",
+      "question": "淡路島は何県に属している？",
+      "choices": [
+        "兵庫県",
+        "徳島県",
+        "香川県",
+        "大阪府"
+      ],
+      "answer": "兵庫県",
+      "explanation": "淡路市、洲本市、南あわじ市はいずれも兵庫県です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0059",
+      "question": "対馬市がある都道府県を選ぶと？",
+      "choices": [
+        "福岡県",
+        "長崎県",
+        "佐賀県",
+        "鹿児島県"
+      ],
+      "answer": "長崎県",
+      "explanation": "対馬の島々は長崎県対馬市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0060",
+      "question": "天草諸島の上島・下島が属する県は？",
+      "choices": [
+        "熊本県",
+        "長崎県",
+        "福岡県",
+        "大分県"
+      ],
+      "answer": "熊本県",
+      "explanation": "両島は熊本県の天草地域にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0061",
+      "question": "五島市に属する島はどれ？",
+      "choices": [
+        "小豆島",
+        "福江島",
+        "種子島",
+        "佐渡島"
+      ],
+      "answer": "福江島",
+      "explanation": "福江島は長崎県五島市の島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0062",
+      "question": "西表島が所属する自治体は？",
+      "choices": [
+        "石垣市",
+        "宮古島市",
+        "与那国町",
+        "竹富町"
+      ],
+      "answer": "竹富町",
+      "explanation": "西表島は沖縄県竹富町に属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0063",
+      "question": "種子島にある市はどれ？",
+      "choices": [
+        "奄美市",
+        "西之表市",
+        "出水市",
+        "指宿市"
+      ],
+      "answer": "西之表市",
+      "explanation": "種子島北部は鹿児島県西之表市です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0064",
+      "question": "奄美大島が属している県はどこ？",
+      "choices": [
+        "熊本県",
+        "長崎県",
+        "沖縄県",
+        "鹿児島県"
+      ],
+      "answer": "鹿児島県",
+      "explanation": "奄美大島には奄美市などがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0065",
+      "question": "徳之島にある町を一つ選ぶと？",
+      "choices": [
+        "瀬戸内町",
+        "伊仙町",
+        "大和村",
+        "南種子町"
+      ],
+      "answer": "伊仙町",
+      "explanation": "徳之島は徳之島町、天城町、伊仙町に分かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0066",
+      "question": "隠岐諸島の島後がある県は？",
+      "choices": [
+        "山口県",
+        "鳥取県",
+        "島根県",
+        "福井県"
+      ],
+      "answer": "島根県",
+      "explanation": "島後は島根県隠岐の島町に属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和7年7月全国都道府県市区町村別面積調 付4 島面積20傑」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20250701.pdf#page=93"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0067",
+      "question": "小豆島が所属する都道府県は？",
+      "choices": [
+        "香川県",
+        "徳島県",
+        "愛媛県",
+        "岡山県"
+      ],
+      "answer": "香川県",
+      "explanation": "小豆島は香川県の島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「県・市町村別面積」",
+          "url": "https://web1.gsi.go.jp/sikoku/menseki.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0068",
+      "question": "大三島がある県はどれ？",
+      "choices": [
+        "高知県",
+        "愛媛県",
+        "香川県",
+        "徳島県"
+      ],
+      "answer": "愛媛県",
+      "explanation": "大三島は瀬戸内海の愛媛県側にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「県・市町村別面積」",
+          "url": "https://web1.gsi.go.jp/sikoku/menseki.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0069",
+      "question": "岩手県から宮城県へ流れる水系はどれ？",
+      "choices": [
+        "北上川水系",
+        "最上川水系",
+        "雄物川水系",
+        "石狩川水系"
+      ],
+      "answer": "北上川水系",
+      "explanation": "北上川水系は岩手・宮城両県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0070",
+      "question": "山形県を代表する一級水系は？",
+      "choices": [
+        "多摩川水系",
+        "最上川水系",
+        "天塩川水系",
+        "岩木川水系"
+      ],
+      "answer": "最上川水系",
+      "explanation": "最上川水系は山形県を流域とします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0071",
+      "question": "青森県にある一級水系を選ぶと？",
+      "choices": [
+        "雄物川水系",
+        "岩木川水系",
+        "最上川水系",
+        "名取川水系"
+      ],
+      "answer": "岩木川水系",
+      "explanation": "岩木川水系は青森県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0072",
+      "question": "福島県・宮城県にまたがる水系は？",
+      "choices": [
+        "筑後川水系",
+        "阿武隈川水系",
+        "天竜川水系",
+        "淀川水系"
+      ],
+      "answer": "阿武隈川水系",
+      "explanation": "阿武隈川水系は両県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0073",
+      "question": "富山県と岐阜県に流域がある川は？",
+      "choices": [
+        "神通川",
+        "大和川",
+        "安倍川",
+        "吉野川"
+      ],
+      "answer": "神通川",
+      "explanation": "神通川水系は富山と岐阜に広がっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0074",
+      "question": "岐阜県から福井県にまたがる一級水系は？",
+      "choices": [
+        "太田川水系",
+        "遠賀川水系",
+        "球磨川水系",
+        "九頭竜川水系"
+      ],
+      "answer": "九頭竜川水系",
+      "explanation": "九頭竜川水系は福井県と岐阜県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0075",
+      "question": "静岡県の一級河川を一つ選ぶと？",
+      "choices": [
+        "江の川",
+        "大井川",
+        "石狩川",
+        "北上川"
+      ],
+      "answer": "大井川",
+      "explanation": "大井川水系は静岡県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0076",
+      "question": "大阪府と奈良県にまたがる水系はどれ？",
+      "choices": [
+        "富士川水系",
+        "阿賀野川水系",
+        "黒部川水系",
+        "大和川水系"
+      ],
+      "answer": "大和川水系",
+      "explanation": "大和川水系は大阪・奈良に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0077",
+      "question": "奈良県と和歌山県に流域をもつ川は？",
+      "choices": [
+        "揖保川",
+        "天塩川",
+        "最上川",
+        "紀の川"
+      ],
+      "answer": "紀の川",
+      "explanation": "紀の川水系は奈良と和歌山にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0078",
+      "question": "兵庫県の一級河川を選ぶと？",
+      "choices": [
+        "仁淀川",
+        "筑後川",
+        "木曽川",
+        "揖保川"
+      ],
+      "answer": "揖保川",
+      "explanation": "揖保川水系は兵庫県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0079",
+      "question": "広島県と島根県に流域がまたがる水系は？",
+      "choices": [
+        "太田川水系",
+        "高梁川水系",
+        "江の川水系",
+        "佐波川水系"
+      ],
+      "answer": "江の川水系",
+      "explanation": "江の川は中国地方の両県を流域とします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0080",
+      "question": "島根県と鳥取県にまたがる水系は？",
+      "choices": [
+        "大淀川水系",
+        "狩野川水系",
+        "斐伊川水系",
+        "庄川水系"
+      ],
+      "answer": "斐伊川水系",
+      "explanation": "斐伊川水系は山陰の両県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0081",
+      "question": "岡山県と広島県に流域がある水系は？",
+      "choices": [
+        "高梁川水系",
+        "安倍川水系",
+        "重信川水系",
+        "雄物川水系"
+      ],
+      "answer": "高梁川水系",
+      "explanation": "高梁川水系は岡山と広島に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0082",
+      "question": "愛媛県と高知県に流域がまたがる水系は？",
+      "choices": [
+        "加古川水系",
+        "多摩川水系",
+        "仁淀川水系",
+        "遠賀川水系"
+      ],
+      "answer": "仁淀川水系",
+      "explanation": "仁淀川水系は四国の両県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0083",
+      "question": "宮崎県・熊本県・鹿児島県に流域がある川は？",
+      "choices": [
+        "矢作川",
+        "久慈川",
+        "大淀川",
+        "大井川"
+      ],
+      "answer": "大淀川",
+      "explanation": "大淀川水系は九州南部の3県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0084",
+      "question": "熊本県内を流れる川は次のうちどれ？",
+      "choices": [
+        "黒部川",
+        "球磨川",
+        "最上川",
+        "九頭竜川"
+      ],
+      "answer": "球磨川",
+      "explanation": "球磨川水系は熊本県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0085",
+      "question": "九州北部の福岡県にある一級水系は？",
+      "choices": [
+        "天塩川水系",
+        "多摩川水系",
+        "阿武隈川水系",
+        "遠賀川水系"
+      ],
+      "answer": "遠賀川水系",
+      "explanation": "遠賀川水系は福岡県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0086",
+      "question": "九州の大分県と福岡県に流域をもつ水系は？",
+      "choices": [
+        "円山川水系",
+        "木曽川水系",
+        "石狩川水系",
+        "山国川水系"
+      ],
+      "answer": "山国川水系",
+      "explanation": "山国川水系は大分・福岡にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「河川データブック2026 一級河川の概要」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/zentai.pdf#page=114"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0087",
+      "question": "石狩川が注ぎ込む湾は？",
+      "choices": [
+        "石狩湾",
+        "東京湾",
+        "陸奥湾",
+        "噴火湾"
+      ],
+      "answer": "石狩湾",
+      "explanation": "石狩川は日本海の石狩湾に流れ込みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「日本の川 石狩川」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0109_ishikari/0109_ishikari_00.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0088",
+      "question": "札幌中心部を流れ石狩川に合流する川は？",
+      "choices": [
+        "豊平川",
+        "天塩川",
+        "十勝川",
+        "釧路川"
+      ],
+      "answer": "豊平川",
+      "explanation": "豊平川は札幌市街を流れる石狩川水系の河川です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「日本の川 石狩川」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0109_ishikari/0109_ishikari_00.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0089",
+      "question": "信濃川の長野県内での名称は？",
+      "choices": [
+        "姫川",
+        "梓川",
+        "犀川",
+        "千曲川"
+      ],
+      "answer": "千曲川",
+      "explanation": "長野県から新潟県に入ると信濃川と呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「日本の川 信濃川」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0090",
+      "question": "信濃川が注ぐ海は？",
+      "choices": [
+        "東シナ海",
+        "日本海",
+        "瀬戸内海",
+        "太平洋"
+      ],
+      "answer": "日本海",
+      "explanation": "越後平野を流れた信濃川は日本海に注ぎます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「日本の川 信濃川」",
+          "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0091",
+      "question": "北海道で「蝦夷富士」とも呼ばれる山は？",
+      "choices": [
+        "旭岳",
+        "羊蹄山",
+        "樽前山",
+        "利尻山"
+      ],
+      "answer": "羊蹄山",
+      "explanation": "羊蹄山は蝦夷富士の別名を持つ標高1898mの山です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0092",
+      "question": "大雪山の旭岳の標高はおよそ何m？",
+      "choices": [
+        "1300m",
+        "2300m",
+        "4300m",
+        "3300m"
+      ],
+      "answer": "2300m",
+      "explanation": "旭岳の標高は2291mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0093",
+      "question": "岩手山の標高に最も近い数字は？",
+      "choices": [
+        "2000m",
+        "500m",
+        "1000m",
+        "3500m"
+      ],
+      "answer": "2000m",
+      "explanation": "岩手山の標高は2038mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0094",
+      "question": "茨城県にある標高877mの山は？",
+      "choices": [
+        "浅間山",
+        "高尾山",
+        "磐梯山",
+        "筑波山"
+      ],
+      "answer": "筑波山",
+      "explanation": "筑波山は関東地方の山の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0095",
+      "question": "磐梯山がある県は？",
+      "choices": [
+        "宮城県",
+        "福島県",
+        "岩手県",
+        "山形県"
+      ],
+      "answer": "福島県",
+      "explanation": "磐梯山は標高1816mの山です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0096",
+      "question": "浅間山がまたがる2県は？",
+      "choices": [
+        "新潟県と富山県",
+        "岐阜県と福井県",
+        "群馬県と長野県",
+        "山梨県と静岡県"
+      ],
+      "answer": "群馬県と長野県",
+      "explanation": "浅間山は標高2568mで、両県の境に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0097",
+      "question": "東京都にある標高599mの山は？",
+      "choices": [
+        "月山",
+        "高尾山",
+        "大山",
+        "六甲山"
+      ],
+      "answer": "高尾山",
+      "explanation": "高尾山は関東山地に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0098",
+      "question": "丹沢山地の蛭ヶ岳はどの県にある？",
+      "choices": [
+        "千葉県",
+        "埼玉県",
+        "神奈川県",
+        "茨城県"
+      ],
+      "answer": "神奈川県",
+      "explanation": "蛭ヶ岳は標高1673mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0099",
+      "question": "白山の御前峰がまたがる2県は？",
+      "choices": [
+        "滋賀県と京都府",
+        "群馬県と栃木県",
+        "山梨県と長野県",
+        "石川県と岐阜県"
+      ],
+      "answer": "石川県と岐阜県",
+      "explanation": "御前峰の標高は2702mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0100",
+      "question": "六甲山があるのはどこ？",
+      "choices": [
+        "三重県",
+        "和歌山県",
+        "奈良県",
+        "兵庫県"
+      ],
+      "answer": "兵庫県",
+      "explanation": "六甲山の標高は931mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0101",
+      "question": "鳥取県の標高1729mの山は？",
+      "choices": [
+        "剣山",
+        "月山",
+        "大山",
+        "石鎚山"
+      ],
+      "answer": "大山",
+      "explanation": "大山は中国地方の山です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0102",
+      "question": "愛媛県の標高1982mの山は？",
+      "choices": [
+        "伊吹山",
+        "石鎚山",
+        "英彦山",
+        "雲仙岳"
+      ],
+      "answer": "石鎚山",
+      "explanation": "石鎚山の天狗岳は標高1982mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0103",
+      "question": "四国山地東部の剣山がある県は？",
+      "choices": [
+        "広島県",
+        "徳島県",
+        "岡山県",
+        "香川県"
+      ],
+      "answer": "徳島県",
+      "explanation": "剣山は標高1955mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0104",
+      "question": "雲仙岳の平成新山は何県にある？",
+      "choices": [
+        "佐賀県",
+        "宮崎県",
+        "大分県",
+        "長崎県"
+      ],
+      "answer": "長崎県",
+      "explanation": "平成新山の標高は1483mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0105",
+      "question": "屋久島にある標高1936mの山は？",
+      "choices": [
+        "開聞岳",
+        "霧島山",
+        "宮之浦岳",
+        "桜島"
+      ],
+      "answer": "宮之浦岳",
+      "explanation": "宮之浦岳は屋久島の山です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の主な山岳標高一覧」",
+          "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0106",
+      "question": "北アルプスの正式な山脈名は？",
+      "choices": [
+        "赤石山脈",
+        "奥羽山脈",
+        "飛騨山脈",
+        "木曽山脈"
+      ],
+      "answer": "飛騨山脈",
+      "explanation": "北アルプスは中部地方の飛騨山脈を指します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0107",
+      "question": "南アルプスと呼ばれる山脈は？",
+      "choices": [
+        "木曽山脈",
+        "日高山脈",
+        "飛騨山脈",
+        "赤石山脈"
+      ],
+      "answer": "赤石山脈",
+      "explanation": "日本アルプスの南側にあたる山脈です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0108",
+      "question": "日本アルプスのうち中央アルプスにあたるのは？",
+      "choices": [
+        "越後山脈",
+        "木曽山脈",
+        "飛騨山脈",
+        "赤石山脈"
+      ],
+      "answer": "木曽山脈",
+      "explanation": "北・中央・南の3山脈の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0109",
+      "question": "最上川の下流に広がる平野は？",
+      "choices": [
+        "濃尾平野",
+        "庄内平野",
+        "仙台平野",
+        "関東平野"
+      ],
+      "answer": "庄内平野",
+      "explanation": "庄内平野は山形県の日本海側に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0110",
+      "question": "信濃川の下流に広がる平野の名前は？",
+      "choices": [
+        "宮崎平野",
+        "越後平野",
+        "筑紫平野",
+        "石狩平野"
+      ],
+      "answer": "越後平野",
+      "explanation": "越後平野は新潟県に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0111",
+      "question": "木曽川の下流に位置する平野は？",
+      "choices": [
+        "津軽平野",
+        "十勝平野",
+        "濃尾平野",
+        "庄内平野"
+      ],
+      "answer": "濃尾平野",
+      "explanation": "濃尾平野は中部地方に広がる平野です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0112",
+      "question": "徳島平野を流れる代表的な川は？",
+      "choices": [
+        "吉野川",
+        "石狩川",
+        "四万十川",
+        "江の川"
+      ],
+      "answer": "吉野川",
+      "explanation": "吉野川は徳島平野を通って海に向かいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0113",
+      "question": "九州北部で筑後川が流れる平野の名称は？",
+      "choices": [
+        "筑紫平野",
+        "大阪平野",
+        "越後平野",
+        "仙台平野"
+      ],
+      "answer": "筑紫平野",
+      "explanation": "筑紫平野は九州北部の平野です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0114",
+      "question": "山梨県の代表的な盆地を選ぶと？",
+      "choices": [
+        "奈良盆地",
+        "米沢盆地",
+        "甲府盆地",
+        "横手盆地"
+      ],
+      "answer": "甲府盆地",
+      "explanation": "甲府盆地は中部地方の内陸部に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0115",
+      "question": "東北地方に位置する盆地を一つ選ぶと？",
+      "choices": [
+        "甲府盆地",
+        "京都盆地",
+        "山形盆地",
+        "奈良盆地"
+      ],
+      "answer": "山形盆地",
+      "explanation": "山形盆地は山形県にある盆地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文理「小学ウィンパス夏期テキスト 日本の地形」",
+          "url": "https://bts.bunri.co.jp/Browse/Books/book3000955/10002795/sample/Sample_summer-elementary_social_S5.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0116",
+      "question": "火山噴出物が堆積したシラス台地が広がる地域は？",
+      "choices": [
+        "九州南部",
+        "北海道北部",
+        "関東北部",
+        "四国北部"
+      ],
+      "answer": "九州南部",
+      "explanation": "南九州には火山由来のシラスが広く分布しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本国勢地図帳 地形」",
+          "url": "https://www.gsi.go.jp/atlas/archive/j-atlas-d_2j_02.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0117",
+      "question": "世界自然遺産の白神山地はどの2県にまたがる？",
+      "choices": [
+        "青森県と秋田県",
+        "岩手県と宮城県",
+        "山形県と福島県",
+        "新潟県と長野県"
+      ],
+      "answer": "青森県と秋田県",
+      "explanation": "白神山地は東北北部の両県にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0118",
+      "question": "世界文化遺産の白川郷・五箇山はどの2県にある？",
+      "choices": [
+        "岐阜県と富山県",
+        "石川県と福井県",
+        "長野県と山梨県",
+        "滋賀県と三重県"
+      ],
+      "answer": "岐阜県と富山県",
+      "explanation": "白川郷は岐阜県、五箇山は富山県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0119",
+      "question": "世界遺産「古都奈良の文化財」がある地方は？",
+      "choices": [
+        "近畿地方",
+        "中部地方",
+        "中国地方",
+        "四国地方"
+      ],
+      "answer": "近畿地方",
+      "explanation": "奈良県は近畿地方に属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0120",
+      "question": "小笠原諸島は行政上どこに属する？",
+      "choices": [
+        "沖縄県",
+        "東京都",
+        "鹿児島県",
+        "静岡県"
+      ],
+      "answer": "東京都",
+      "explanation": "小笠原諸島は東京都に属し、世界自然遺産にもなっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0121",
+      "question": "世界遺産に登録された自然地域・知床があるのは？",
+      "choices": [
+        "岩手県",
+        "青森県",
+        "北海道",
+        "新潟県"
+      ],
+      "answer": "北海道",
+      "explanation": "知床は北海道東部に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0122",
+      "question": "世界文化遺産の「石見銀山遺跡とその文化的景観」は何県にある？",
+      "choices": [
+        "島根県",
+        "鳥取県",
+        "岡山県",
+        "山口県"
+      ],
+      "answer": "島根県",
+      "explanation": "石見銀山は中国地方の日本海側に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0123",
+      "question": "世界遺産「古都京都の文化財」は京都府ともう1県に分布する。その県は？",
+      "choices": [
+        "福井県",
+        "奈良県",
+        "兵庫県",
+        "滋賀県"
+      ],
+      "answer": "滋賀県",
+      "explanation": "京都府だけでなく滋賀県にも構成資産があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0124",
+      "question": "「紀伊山地の霊場と参詣道」がまたがる3県は？",
+      "choices": [
+        "岡山県・広島県・山口県",
+        "三重県・奈良県・和歌山県",
+        "滋賀県・岐阜県・福井県",
+        "大阪府・京都府・兵庫県"
+      ],
+      "answer": "三重県・奈良県・和歌山県",
+      "explanation": "紀伊半島の3県にまたがる世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0125",
+      "question": "世界自然遺産の西表島が属する県は？",
+      "choices": [
+        "沖縄県",
+        "宮崎県",
+        "長崎県",
+        "鹿児島県"
+      ],
+      "answer": "沖縄県",
+      "explanation": "西表島は沖縄県の島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0126",
+      "question": "「百舌鳥・古市古墳群」がある都道府県は？",
+      "choices": [
+        "滋賀県",
+        "奈良県",
+        "京都府",
+        "大阪府"
+      ],
+      "answer": "大阪府",
+      "explanation": "百舌鳥・古市古墳群は大阪府内の世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0127",
+      "question": "世界文化遺産「宗像・沖ノ島と関連遺産群」がある県は？",
+      "choices": [
+        "長崎県",
+        "佐賀県",
+        "福岡県",
+        "熊本県"
+      ],
+      "answer": "福岡県",
+      "explanation": "九州北部の福岡県にある世界文化遺産です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0128",
+      "question": "「長崎と天草地方の潜伏キリシタン関連遺産」が分布する2県は？",
+      "choices": [
+        "大分県と福岡県",
+        "佐賀県と福岡県",
+        "宮崎県と鹿児島県",
+        "長崎県と熊本県"
+      ],
+      "answer": "長崎県と熊本県",
+      "explanation": "天草地方は熊本県に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0129",
+      "question": "「北海道・北東北の縄文遺跡群」の構成資産がある県を選ぶと？",
+      "choices": [
+        "秋田県",
+        "福島県",
+        "宮城県",
+        "山形県"
+      ],
+      "answer": "秋田県",
+      "explanation": "遺跡群は北海道・青森県・岩手県・秋田県に分布します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁「日本の世界遺産一覧」",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0130",
+      "question": "北海道東部の湿原で繁殖する代表的な鳥は？",
+      "choices": [
+        "カンムリワシ",
+        "ヤンバルクイナ",
+        "タンチョウ",
+        "ライチョウ"
+      ],
+      "answer": "タンチョウ",
+      "explanation": "釧路湿原はタンチョウの重要な生息地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「釧路湿原国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/kushiro-shitsugen/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0131",
+      "question": "釧路湿原一帯は大昔には何だったと考えられている？",
+      "choices": [
+        "氷河の山頂",
+        "砂漠",
+        "サンゴ礁の島",
+        "海"
+      ],
+      "answer": "海",
+      "explanation": "海が退いたあと、湿原や海跡湖が形成されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「釧路湿原国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/kushiro-shitsugen/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0132",
+      "question": "有珠山の火山活動で1940年代に生まれた山は？",
+      "choices": [
+        "昭和新山",
+        "明治新山",
+        "平成新山",
+        "大正新山"
+      ],
+      "answer": "昭和新山",
+      "explanation": "昭和新山は有珠山の活動によりできた溶岩のドームです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「支笏洞爺国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0133",
+      "question": "支笏湖と洞爺湖に共通する湖の種類は？",
+      "choices": [
+        "潟湖",
+        "三日月湖",
+        "ダム湖",
+        "カルデラ湖"
+      ],
+      "answer": "カルデラ湖",
+      "explanation": "いずれも火山活動で生じたカルデラに水がたまった湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「支笏洞爺国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0134",
+      "question": "定山渓温泉のそばを流れる川は？",
+      "choices": [
+        "天塩川",
+        "豊平川",
+        "十勝川",
+        "湧別川"
+      ],
+      "answer": "豊平川",
+      "explanation": "定山渓は豊平川沿いの温泉地です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「支笏洞爺国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0135",
+      "question": "八甲田山系がある国立公園は？",
+      "choices": [
+        "日光国立公園",
+        "白山国立公園",
+        "尾瀬国立公園",
+        "十和田八幡平国立公園"
+      ],
+      "answer": "十和田八幡平国立公園",
+      "explanation": "八甲田山系は公園の十和田八甲田地域に含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「十和田八幡平国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0136",
+      "question": "尾瀬ヶ原に広がる代表的な景観は？",
+      "choices": [
+        "溶岩の海食崖",
+        "湿原",
+        "砂丘",
+        "サンゴ礁"
+      ],
+      "answer": "湿原",
+      "explanation": "尾瀬ヶ原は広大な湿原です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「尾瀬国立公園」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/oze/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0137",
+      "question": "草千里ヶ浜という広い草原が見られる山域は？",
+      "choices": [
+        "箱根",
+        "八甲田",
+        "阿蘇",
+        "富士"
+      ],
+      "answer": "阿蘇",
+      "explanation": "草千里ヶ浜は阿蘇の代表的な風景です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「阿蘇くじゅう国立公園 公園の特長」",
+          "url": "https://www.env.go.jp/park/aso/point/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0138",
+      "question": "大分県にある高原で阿蘇くじゅう国立公園の一部なのは？",
+      "choices": [
+        "妙高高原",
+        "霧ヶ峰高原",
+        "那須高原",
+        "飯田高原"
+      ],
+      "answer": "飯田高原",
+      "explanation": "飯田高原はくじゅう地域にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「阿蘇くじゅう国立公園 公園の特長」",
+          "url": "https://www.env.go.jp/park/aso/point/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0139",
+      "question": "鳥取砂丘が含まれる国立公園は？",
+      "choices": [
+        "吉野熊野国立公園",
+        "瀬戸内海国立公園",
+        "伊勢志摩国立公園",
+        "山陰海岸国立公園"
+      ],
+      "answer": "山陰海岸国立公園",
+      "explanation": "山陰海岸国立公園は日本海に沿って広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「山陰海岸国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/sanin-kaigan/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0140",
+      "question": "砂丘の表面に風がつくる模様を何という？",
+      "choices": [
+        "柱状節理",
+        "年輪",
+        "風紋",
+        "水紋"
+      ],
+      "answer": "風紋",
+      "explanation": "風紋は風に運ばれる砂がつくる模様で、鳥取砂丘でも見られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「山陰海岸国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/sanin-kaigan/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0141",
+      "question": "瀞八丁として知られる峡谷がある水系の本流は？",
+      "choices": [
+        "北上川",
+        "利根川",
+        "石狩川",
+        "熊野川"
+      ],
+      "answer": "熊野川",
+      "explanation": "瀞峡は熊野川の支流である北山川にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「吉野熊野国立公園 公園の特長」",
+          "url": "https://www.env.go.jp/park/yoshino/point/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0142",
+      "question": "大台ヶ原と大峰山脈が位置する半島は？",
+      "choices": [
+        "下北半島",
+        "能登半島",
+        "紀伊半島",
+        "房総半島"
+      ],
+      "answer": "紀伊半島",
+      "explanation": "紀伊半島の中央部は山岳地帯です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「吉野熊野国立公園 公園の特長」",
+          "url": "https://www.env.go.jp/park/yoshino/point/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0143",
+      "question": "沖縄本島の那覇の西方約40kmに位置する諸島は？",
+      "choices": [
+        "伊豆諸島",
+        "五島列島",
+        "小笠原諸島",
+        "慶良間諸島"
+      ],
+      "answer": "慶良間諸島",
+      "explanation": "慶良間諸島は美しい海で知られています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「慶良間諸島国立公園」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0144",
+      "question": "慶良間諸島の海で冬に観察できる代表的な大型哺乳類は？",
+      "choices": [
+        "シロクマ",
+        "ザトウクジラ",
+        "ラッコ",
+        "セイウチ"
+      ],
+      "answer": "ザトウクジラ",
+      "explanation": "慶良間周辺はザトウクジラが繁殖に訪れる海域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「慶良間諸島国立公園」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0145",
+      "question": "日光国立公園が広がる県の組み合わせは？",
+      "choices": [
+        "富山県・石川県・福井県",
+        "山梨県・静岡県・神奈川県",
+        "福島県・栃木県・群馬県",
+        "青森県・秋田県・岩手県"
+      ],
+      "answer": "福島県・栃木県・群馬県",
+      "explanation": "日光国立公園は3県にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0146",
+      "question": "尾瀬国立公園の区域に含まれる県を選ぶと？",
+      "choices": [
+        "新潟県",
+        "静岡県",
+        "茨城県",
+        "千葉県"
+      ],
+      "answer": "新潟県",
+      "explanation": "尾瀬は福島・栃木・群馬・新潟の4県に広がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0147",
+      "question": "秩父多摩甲斐国立公園の区域に含まれる県は？",
+      "choices": [
+        "愛知県",
+        "埼玉県",
+        "三重県",
+        "静岡県"
+      ],
+      "answer": "埼玉県",
+      "explanation": "埼玉・東京・山梨・長野にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0148",
+      "question": "足摺宇和海国立公園がある2県は？",
+      "choices": [
+        "愛媛県と高知県",
+        "福岡県と佐賀県",
+        "鳥取県と島根県",
+        "徳島県と香川県"
+      ],
+      "answer": "愛媛県と高知県",
+      "explanation": "四国南西部の海岸などを含む国立公園です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0149",
+      "question": "大山隠岐国立公園の区域に含まれる県は？",
+      "choices": [
+        "岡山県",
+        "広島県",
+        "山口県",
+        "兵庫県"
+      ],
+      "answer": "岡山県",
+      "explanation": "岡山県・鳥取県・島根県の3県にまたがります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0150",
+      "question": "霧島錦江湾国立公園は鹿児島県と何県にまたがる？",
+      "choices": [
+        "長崎県",
+        "福岡県",
+        "宮崎県",
+        "佐賀県"
+      ],
+      "answer": "宮崎県",
+      "explanation": "九州南部の両県にまたがる国立公園です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0151",
+      "question": "やんばる国立公園は何県にある？",
+      "choices": [
+        "熊本県",
+        "鹿児島県",
+        "長崎県",
+        "沖縄県"
+      ],
+      "answer": "沖縄県",
+      "explanation": "沖縄県に指定された国立公園です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「国立公園一覧」",
+          "url": "https://www.env.go.jp/park/parks/index.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0152",
+      "question": "本州と四国を結ぶ瀬戸大橋の四国側の県は？",
+      "choices": [
+        "香川県",
+        "愛媛県",
+        "高知県",
+        "徳島県"
+      ],
+      "answer": "香川県",
+      "explanation": "岡山県と香川県を結ぶルートです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JB本四高速「瀬戸中央自動車道（瀬戸大橋）」",
+          "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_d.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0153",
+      "question": "道路と鉄道の両方が通る本州四国連絡橋は？",
+      "choices": [
+        "新尾道大橋",
+        "大鳴門橋",
+        "瀬戸大橋",
+        "明石海峡大橋"
+      ],
+      "answer": "瀬戸大橋",
+      "explanation": "瀬戸大橋は道路と鉄道を上下に配置した橋の区間を持ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JB本四高速「瀬戸中央自動車道（瀬戸大橋）」",
+          "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_d.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0154",
+      "question": "大鳴門橋が渡る海峡の名前は？",
+      "choices": [
+        "鳴門海峡",
+        "明石海峡",
+        "関門海峡",
+        "津軽海峡"
+      ],
+      "answer": "鳴門海峡",
+      "explanation": "鳴門海峡は淡路島と四国の間にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JB本四高速「神戸淡路鳴門自動車道」",
+          "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_a.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0155",
+      "question": "瀬戸内しまなみ海道が結ぶ都市の組み合わせは？",
+      "choices": [
+        "尾道市と今治市",
+        "神戸市と鳴門市",
+        "福岡市と下関市",
+        "岡山市と高松市"
+      ],
+      "answer": "尾道市と今治市",
+      "explanation": "広島県尾道市から愛媛県今治市へ続くルートです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JB本四高速「西瀬戸自動車道（瀬戸内しまなみ海道）」",
+          "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_e.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0156",
+      "question": "しまなみ海道が通る島々は何と呼ばれる？",
+      "choices": [
+        "五島列島",
+        "隠岐諸島",
+        "芸予諸島",
+        "伊豆諸島"
+      ],
+      "answer": "芸予諸島",
+      "explanation": "芸予諸島の島々を橋で結んでいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JB本四高速「西瀬戸自動車道（瀬戸内しまなみ海道）」",
+          "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_e.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0157",
+      "question": "笠間焼の産地がある県は？",
+      "choices": [
+        "茨城県",
+        "埼玉県",
+        "千葉県",
+        "栃木県"
+      ],
+      "answer": "茨城県",
+      "explanation": "笠間焼は茨城県の伝統的工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0158",
+      "question": "益子焼で知られるのはどの県？",
+      "choices": [
+        "栃木県",
+        "群馬県",
+        "山梨県",
+        "福島県"
+      ],
+      "answer": "栃木県",
+      "explanation": "益子焼は栃木県の伝統的工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0159",
+      "question": "桐生織の産地がある都道府県は？",
+      "choices": [
+        "石川県",
+        "福井県",
+        "長野県",
+        "群馬県"
+      ],
+      "answer": "群馬県",
+      "explanation": "桐生織は群馬県を代表する織物の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0160",
+      "question": "節句人形などで知られる岩槻人形の産地は？",
+      "choices": [
+        "埼玉県",
+        "長野県",
+        "神奈川県",
+        "千葉県"
+      ],
+      "answer": "埼玉県",
+      "explanation": "埼玉県の伝統的工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0161",
+      "question": "房州うちわはどの県の伝統的工芸品？",
+      "choices": [
+        "和歌山県",
+        "秋田県",
+        "岐阜県",
+        "千葉県"
+      ],
+      "answer": "千葉県",
+      "explanation": "房州うちわは千葉県の工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0162",
+      "question": "新潟県の伝統的な織物を選ぶと？",
+      "choices": [
+        "本場黄八丈",
+        "桐生織",
+        "小千谷縮",
+        "秩父銘仙"
+      ],
+      "answer": "小千谷縮",
+      "explanation": "小千谷縮は新潟県の伝統的工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0163",
+      "question": "木曽漆器の産地がある県はどこ？",
+      "choices": [
+        "福井県",
+        "長野県",
+        "宮城県",
+        "青森県"
+      ],
+      "answer": "長野県",
+      "explanation": "長野県の伝統的工芸品に指定されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0164",
+      "question": "春日部桐箪笥で知られる春日部市は何県？",
+      "choices": [
+        "埼玉県",
+        "群馬県",
+        "茨城県",
+        "栃木県"
+      ],
+      "answer": "埼玉県",
+      "explanation": "春日部桐箪笥は埼玉県の工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0165",
+      "question": "結城紬の産地がある2県は？",
+      "choices": [
+        "群馬県と埼玉県",
+        "長野県と新潟県",
+        "山形県と福島県",
+        "茨城県と栃木県"
+      ],
+      "answer": "茨城県と栃木県",
+      "explanation": "結城紬は両県の伝統的工芸品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "経済産業省関東経済産業局「伝統的工芸品」",
+          "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0166",
+      "question": "「前沢牛」はどの県のブランド牛？",
+      "choices": [
+        "岩手県",
+        "宮城県",
+        "秋田県",
+        "福島県"
+      ],
+      "answer": "岩手県",
+      "explanation": "前沢牛は岩手県の地理的表示登録産品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "農林水産省「登録産品一覧」",
+          "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0167",
+      "question": "十勝川西長いもが生産される都道府県は？",
+      "choices": [
+        "長野県",
+        "青森県",
+        "鳥取県",
+        "北海道"
+      ],
+      "answer": "北海道",
+      "explanation": "北海道十勝の特産品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "農林水産省「登録産品一覧」",
+          "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0168",
+      "question": "南郷トマトの産地がある県は？",
+      "choices": [
+        "熊本県",
+        "山梨県",
+        "宮崎県",
+        "福島県"
+      ],
+      "answer": "福島県",
+      "explanation": "南郷トマトは福島県の地理的表示登録産品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "農林水産省「登録産品一覧」",
+          "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0169",
+      "question": "浄法寺漆で知られる地域のある県は？",
+      "choices": [
+        "石川県",
+        "福井県",
+        "長野県",
+        "岩手県"
+      ],
+      "answer": "岩手県",
+      "explanation": "浄法寺漆は岩手県の特産品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "農林水産省「登録産品一覧」",
+          "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0170",
+      "question": "伊達のあんぽ柿が登録されている県は？",
+      "choices": [
+        "奈良県",
+        "北海道",
+        "和歌山県",
+        "福島県"
+      ],
+      "answer": "福島県",
+      "explanation": "伊達のあんぽ柿は福島県の特産品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "農林水産省「登録産品一覧」",
+          "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0171",
+      "question": "2024年1月の面積調で約8万3400平方kmを占める都道府県は？",
+      "choices": [
+        "岩手県",
+        "長野県",
+        "北海道",
+        "新潟県"
+      ],
+      "answer": "北海道",
+      "explanation": "北海道は日本の国土の約22%を占めます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年1月全国都道府県市区町村別面積調」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240101.pdf#page=8"
+        }
+      ],
+      "asOf": "2024-01-01"
+    },
+    {
+      "id": "japanese-geography-0172",
+      "question": "2024年1月時点で四国4県のうち面積が最も広い県は？",
+      "choices": [
+        "香川県",
+        "徳島県",
+        "高知県",
+        "愛媛県"
+      ],
+      "answer": "高知県",
+      "explanation": "高知県は約7100平方kmです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年1月全国都道府県市区町村別面積調」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240101.pdf#page=8"
+        }
+      ],
+      "asOf": "2024-01-01"
+    },
+    {
+      "id": "japanese-geography-0173",
+      "question": "2024年1月の面積調で、東北6県の中で面積が最も大きいのは？",
+      "choices": [
+        "岩手県",
+        "福島県",
+        "青森県",
+        "宮城県"
+      ],
+      "answer": "岩手県",
+      "explanation": "岩手県は約1万5300平方kmです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年1月全国都道府県市区町村別面積調」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240101.pdf#page=8"
+        }
+      ],
+      "asOf": "2024-01-01"
+    },
+    {
+      "id": "japanese-geography-0174",
+      "question": "2024年1月の面積調で四国の県のうち約1900平方kmなのは？",
+      "choices": [
+        "高知県",
+        "愛媛県",
+        "香川県",
+        "徳島県"
+      ],
+      "answer": "香川県",
+      "explanation": "香川県の面積は約1880平方kmです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年1月全国都道府県市区町村別面積調」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240101.pdf#page=8"
+        }
+      ],
+      "asOf": "2024-01-01"
+    },
+    {
+      "id": "japanese-geography-0175",
+      "question": "2024年1月時点の面積調で約2200平方kmの都道府県は？",
+      "choices": [
+        "愛知県",
+        "北海道",
+        "東京都",
+        "岩手県"
+      ],
+      "answer": "東京都",
+      "explanation": "東京都は島しょ部も含めて約2200平方kmです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年1月全国都道府県市区町村別面積調」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240101.pdf#page=8"
+        }
+      ],
+      "asOf": "2024-01-01"
+    },
+    {
+      "id": "japanese-geography-0176",
+      "question": "2024年1月時点で近畿地方の府県のうち面積が最も広いのは？",
+      "choices": [
+        "兵庫県",
+        "京都府",
+        "大阪府",
+        "奈良県"
+      ],
+      "answer": "兵庫県",
+      "explanation": "兵庫県は約8400平方kmです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「令和6年1月全国都道府県市区町村別面積調」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20240101.pdf#page=8"
+        }
+      ],
+      "asOf": "2024-01-01"
+    },
+    {
+      "id": "japanese-geography-0177",
+      "question": "角館駅を通る新幹線は？",
+      "choices": [
+        "北陸新幹線",
+        "山形新幹線",
+        "秋田新幹線",
+        "上越新幹線"
+      ],
+      "answer": "秋田新幹線",
+      "explanation": "角館駅は秋田新幹線のルート上にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JR東日本「えきねっと 商品概要（新幹線をご利用の場合）」",
+          "url": "https://www.eki-net.com/top/product/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0178",
+      "question": "米沢駅を経由する新幹線は？",
+      "choices": [
+        "北陸新幹線",
+        "秋田新幹線",
+        "山形新幹線",
+        "上越新幹線"
+      ],
+      "answer": "山形新幹線",
+      "explanation": "山形新幹線の列車は福島から米沢方面へ向かいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JR東日本「えきねっと 商品概要（新幹線をご利用の場合）」",
+          "url": "https://www.eki-net.com/top/product/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0179",
+      "question": "燕三条駅に停車する列車が走る新幹線の路線は？",
+      "choices": [
+        "山陽新幹線",
+        "東北新幹線",
+        "東海道新幹線",
+        "上越新幹線"
+      ],
+      "answer": "上越新幹線",
+      "explanation": "燕三条は上越新幹線の駅です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JR東日本「えきねっと 商品概要（新幹線をご利用の場合）」",
+          "url": "https://www.eki-net.com/top/product/"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0180",
+      "question": "北海道新幹線が2016年に開業した際の北海道側の終着駅は？",
+      "choices": [
+        "札幌駅",
+        "函館駅",
+        "長万部駅",
+        "新函館北斗駅"
+      ],
+      "answer": "新函館北斗駅",
+      "explanation": "2016年3月に新青森駅から新函館北斗駅まで開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JR東日本「FACT BOOK 2026 新幹線ネットワーク開業の歴史」",
+          "url": "https://www.jreast.co.jp/company/ir/library/factbook/pdf/data.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0181",
+      "question": "秋田新幹線の秋田方面への分岐点となる都市は？",
+      "choices": [
+        "盛岡市",
+        "福島市",
+        "仙台市",
+        "青森市"
+      ],
+      "answer": "盛岡市",
+      "explanation": "盛岡駅から秋田方面に向かう区間があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JR東日本「FACT BOOK 2026 新幹線ネットワーク開業の歴史」",
+          "url": "https://www.jreast.co.jp/company/ir/library/factbook/pdf/data.pdf#page=18"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0182",
+      "question": "2024年3月に北陸新幹線が金沢から延伸した先の駅は？",
+      "choices": [
+        "敦賀駅",
+        "米原駅",
+        "京都駅",
+        "福井駅"
+      ],
+      "answer": "敦賀駅",
+      "explanation": "2024年3月に金沢・敦賀間が開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "JR東日本「FACT BOOK 2026 新幹線ネットワーク開業の歴史」",
+          "url": "https://www.jreast.co.jp/company/ir/library/factbook/pdf/data.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0183",
+      "question": "舞鶴港を擁する府県は？",
+      "choices": [
+        "福井県",
+        "兵庫県",
+        "京都府",
+        "大阪府"
+      ],
+      "answer": "京都府",
+      "explanation": "舞鶴港は京都府の港です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「みなと一覧」",
+          "url": "https://www.mlit.go.jp/kowan/kowan_tk3_000002.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0184",
+      "question": "敦賀港がある都道府県を選ぶと？",
+      "choices": [
+        "新潟県",
+        "石川県",
+        "福井県",
+        "富山県"
+      ],
+      "answer": "福井県",
+      "explanation": "敦賀港は福井県にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「みなと一覧」",
+          "url": "https://www.mlit.go.jp/kowan/kowan_tk3_000002.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0185",
+      "question": "酒田港が所属する県は？",
+      "choices": [
+        "秋田県",
+        "宮城県",
+        "山形県",
+        "青森県"
+      ],
+      "answer": "山形県",
+      "explanation": "酒田は山形県の港です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「みなと一覧」",
+          "url": "https://www.mlit.go.jp/kowan/kowan_tk3_000002.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0186",
+      "question": "釜石港と大船渡港がある県はどこ？",
+      "choices": [
+        "宮城県",
+        "岩手県",
+        "福島県",
+        "青森県"
+      ],
+      "answer": "岩手県",
+      "explanation": "いずれも岩手県の太平洋側に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「みなと一覧」",
+          "url": "https://www.mlit.go.jp/kowan/kowan_tk3_000002.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0187",
+      "question": "細島港や油津港があるのは九州の何県？",
+      "choices": [
+        "鹿児島県",
+        "大分県",
+        "宮崎県",
+        "福岡県"
+      ],
+      "answer": "宮崎県",
+      "explanation": "この2つは宮崎県の港です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「みなと一覧」",
+          "url": "https://www.mlit.go.jp/kowan/kowan_tk3_000002.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0188",
+      "question": "小名浜港が位置する県は？",
+      "choices": [
+        "福島県",
+        "茨城県",
+        "宮城県",
+        "千葉県"
+      ],
+      "answer": "福島県",
+      "explanation": "福島県の太平洋側にある港です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省「みなと一覧」",
+          "url": "https://www.mlit.go.jp/kowan/kowan_tk3_000002.html"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0189",
+      "question": "国土地理院が示す日本の最東端は？",
+      "choices": [
+        "南鳥島",
+        "与那国島",
+        "沖ノ鳥島",
+        "佐渡島"
+      ],
+      "answer": "南鳥島",
+      "explanation": "南鳥島は東京都に属する島です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の東西南北端点の経度緯度」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0190",
+      "question": "日本の最西端に位置する沖縄県の島は？",
+      "choices": [
+        "宮古島",
+        "与那国島",
+        "久米島",
+        "石垣島"
+      ],
+      "answer": "与那国島",
+      "explanation": "与那国島は東経約123度に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の東西南北端点の経度緯度」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0191",
+      "question": "国土地理院の資料によると、日本の最南端はどの都道府県に属する？",
+      "choices": [
+        "長崎県",
+        "鹿児島県",
+        "東京都",
+        "沖縄県"
+      ],
+      "answer": "東京都",
+      "explanation": "最南端の沖ノ鳥島は東京都に属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土地理院「日本の東西南北端点の経度緯度」",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
+        }
+      ],
+      "asOf": "2026-12-30"
+    },
+    {
+      "id": "japanese-geography-0192",
+      "question": "大阪府東部で奈良県との境付近にある山地は？",
+      "choices": [
+        "飛騨山脈",
+        "日高山脈",
+        "朝日山地",
+        "生駒山地"
+      ],
+      "answer": "生駒山地",
+      "explanation": "生駒山地は大阪府と奈良県の境に連なります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "大阪府「令和6年大阪府統計年鑑 第1章 土地」",
+          "url": "https://www.pref.osaka.lg.jp/documents/105385/n2024-01.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0193",
+      "question": "大阪府南部と和歌山県の境界付近に連なる山脈は？",
+      "choices": [
+        "奥羽山脈",
+        "赤石山脈",
+        "木曽山脈",
+        "和泉山脈"
+      ],
+      "answer": "和泉山脈",
+      "explanation": "和泉山脈は大阪府の南側に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "大阪府「令和6年大阪府統計年鑑 第1章 土地」",
+          "url": "https://www.pref.osaka.lg.jp/documents/105385/n2024-01.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0194",
+      "question": "琵琶湖を源流とし大阪湾に注ぐ川は？",
+      "choices": [
+        "利根川",
+        "淀川",
+        "多摩川",
+        "木曽川"
+      ],
+      "answer": "淀川",
+      "explanation": "琵琶湖から流れ出た水は淀川を通って大阪湾へ向かいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "大阪府「令和6年大阪府統計年鑑 第1章 土地」",
+          "url": "https://www.pref.osaka.lg.jp/documents/105385/n2024-01.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0195",
+      "question": "球状のマリモで知られる北海道の湖は？",
+      "choices": [
+        "阿寒湖",
+        "洞爺湖",
+        "サロマ湖",
+        "支笏湖"
+      ],
+      "answer": "阿寒湖",
+      "explanation": "阿寒湖のマリモは特別天然記念物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「阿寒摩周国立公園 見どころ・施設」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/akan-mashu/spot/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0196",
+      "question": "美幌峠から見下ろすカルデラ湖は？",
+      "choices": [
+        "十和田湖",
+        "屈斜路湖",
+        "猪苗代湖",
+        "田沢湖"
+      ],
+      "answer": "屈斜路湖",
+      "explanation": "美幌峠は屈斜路カルデラの外輪山上に位置します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「阿寒摩周国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/akan-mashu/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0197",
+      "question": "北海道の摩周湖に見られる特徴は？",
+      "choices": [
+        "海と直接つながる",
+        "人工ダムでできた",
+        "海水だけで満たされる",
+        "流入・流出する河川がない"
+      ],
+      "answer": "流入・流出する河川がない",
+      "explanation": "摩周湖は流入河川も流出河川もないカルデラ湖です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「阿寒摩周国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/akan-mashu/feature/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0198",
+      "question": "上・中・下の三座からなる蒜山はどの2県の境に位置する？",
+      "choices": [
+        "鳥取県と岡山県",
+        "兵庫県と京都府",
+        "山口県と島根県",
+        "広島県と岡山県"
+      ],
+      "answer": "鳥取県と岡山県",
+      "explanation": "蒜山三座は鳥取県と岡山県の県境にあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「蒜山三座縦走コース」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/02/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0199",
+      "question": "南アルプスの北岳の標高はおよそ何m？",
+      "choices": [
+        "1200m",
+        "3200m",
+        "2200m",
+        "4200m"
+      ],
+      "answer": "3200m",
+      "explanation": "北岳の標高は3193mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「南アルプス国立公園」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-geography-0200",
+      "question": "氷河によって削られた椀状の地形で、南アルプスなどに残る地形は？",
+      "choices": [
+        "カール",
+        "砂州",
+        "三角州",
+        "カルデラ"
+      ],
+      "answer": "カール",
+      "explanation": "カールは圏谷とも呼ばれる氷河地形です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "環境省「南アルプス国立公園の特徴」",
+          "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/feature/"
+        }
+      ]
+    }
+  ]
 }
