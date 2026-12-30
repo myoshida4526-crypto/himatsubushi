@@ -652,13 +652,17 @@
         "スペリオル湖"
       ],
       "answer": "バイカル湖",
-      "explanation": "バイカル湖はロシアにあり、最大水深は約1600mです。",
+      "explanation": "バイカル湖はロシアにあり、最大水深は1,642mです。",
       "status": "verified",
       "verifiedAt": "2026-12-30",
       "sources": [
         {
           "title": "ユネスコ世界遺産センター「バイカル湖」",
           "url": "https://whc.unesco.org/ja/list/754"
+        },
+        {
+          "title": "ギネス世界記録「Deepest lake」",
+          "url": "https://www.guinnessworldrecords.jp/world-records/deepest-lake"
         }
       ]
     },
@@ -1332,7 +1336,7 @@
         "ワルシャワ"
       ],
       "answer": "リーガ",
-      "explanation": "ラトビアの首都はリーガ（リガ）です。",
+      "explanation": "ラトビアの首都はリーガです。",
       "status": "verified",
       "verifiedAt": "2026-12-30",
       "sources": [
@@ -3096,7 +3100,7 @@
       "id": "world-geography-0155",
       "question": "エストニアの首都を選ぶと？",
       "choices": [
-        "リガ",
+        "リーガ",
         "ヘルシンキ",
         "タリン",
         "ビリニュス"
