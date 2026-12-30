@@ -1,5 +1,4006 @@
 {
   "schemaVersion": 1,
   "genre": "japanese-history",
-  "questions": []
+  "questions": [
+    {
+      "id": "japanese-history-0001",
+      "question": "幕末の水戸藩主で藩政改革を進めた徳川氏の人物は？",
+      "choices": [
+        "徳川斉昭",
+        "徳川宗春",
+        "徳川光圀",
+        "徳川慶勝"
+      ],
+      "answer": "徳川斉昭",
+      "explanation": "斉昭は水戸藩の9代藩主です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 ディジタル貴重書展 名家の筆跡",
+          "url": "https://www.ndl.go.jp/exhibit/50/washo_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0002",
+      "question": "1938年、戦時の人的・物的資源の統制を進めるため制定された法律は？",
+      "choices": [
+        "国家総動員法",
+        "地租条例",
+        "普通選挙法",
+        "教育基本法"
+      ],
+      "answer": "国家総動員法",
+      "explanation": "戦時の国民生活や経済を広く統制する法でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0003",
+      "question": "1772年に老中となり経済政策を進めた人物は？",
+      "choices": [
+        "田沼意次",
+        "阿部正弘",
+        "水野忠邦",
+        "松平定信"
+      ],
+      "answer": "田沼意次",
+      "explanation": "田沼意次は18世紀後半の幕政を担った老中です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0004",
+      "question": "女性が初めて投票できる衆議院総選挙が行われた年は？",
+      "choices": [
+        "1955年",
+        "1925年",
+        "1946年",
+        "1928年"
+      ],
+      "answer": "1946年",
+      "explanation": "1945年の選挙法改正を受け、翌年の総選挙で女性参政権が実現しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 総選挙",
+          "url": "https://www.ndl.go.jp/modern/cha5/description05.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0005",
+      "question": "水田稲作が日本列島で早くから始まった地域は？",
+      "choices": [
+        "北部九州",
+        "信州の山地",
+        "北海道北部",
+        "東北北部"
+      ],
+      "answer": "北部九州",
+      "explanation": "水田稲作は北部九州から各地へ広がっていきました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第1展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0006",
+      "question": "室町幕府の初代将軍は？",
+      "choices": [
+        "足利義満",
+        "足利尊氏",
+        "足利義昭",
+        "足利義政"
+      ],
+      "answer": "足利尊氏",
+      "explanation": "尊氏は1338年に征夷大将軍になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0007",
+      "question": "出島が造られた当初、居住を制限された国の人々は？",
+      "choices": [
+        "ドイツ",
+        "ロシア",
+        "デンマーク",
+        "ポルトガル"
+      ],
+      "answer": "ポルトガル",
+      "explanation": "出島は当初ポルトガル人を隔離する目的で造られました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 出島の商館",
+          "url": "https://www.ndl.go.jp/nichiran/s1/s1_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0008",
+      "question": "滑稽本『東海道中膝栗毛』を書いた作家は？",
+      "choices": [
+        "十返舎一九",
+        "井原西鶴",
+        "曲亭馬琴",
+        "山東京伝"
+      ],
+      "answer": "十返舎一九",
+      "explanation": "江戸時代後期の旅文化を背景とする作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ジャパンサーチ 江戸時代の文化4 化政文化",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JBQ8l0dg3Aw"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0009",
+      "question": "臨済宗を日本に伝えた鎌倉時代の僧は？",
+      "choices": [
+        "空海",
+        "栄西",
+        "行基",
+        "道元"
+      ],
+      "answer": "栄西",
+      "explanation": "栄西は中国で禅を学び臨済宗を伝えました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁 宗教年鑑 令和6年版 仏教と仏教系の諸教団",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0010",
+      "question": "参勤交代を制度化した将軍は？",
+      "choices": [
+        "徳川吉宗",
+        "徳川家光",
+        "徳川家康",
+        "徳川綱吉"
+      ],
+      "answer": "徳川家光",
+      "explanation": "3代将軍家光の時代に制度化されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0011",
+      "question": "明治12年に音楽教育のため設けられた機関は？",
+      "choices": [
+        "帝国劇場",
+        "雅楽寮",
+        "東京放送局",
+        "音楽取調掛"
+      ],
+      "answer": "音楽取調掛",
+      "explanation": "音楽取調掛は近代の音楽教育の発展に関わりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 明治時代教育関係年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/meiji/history.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0012",
+      "question": "710年に都が移された場所は？",
+      "choices": [
+        "長岡京",
+        "藤原京",
+        "平安京",
+        "平城京"
+      ],
+      "answer": "平城京",
+      "explanation": "奈良時代は平城京への遷都から始まります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0013",
+      "question": "奈良時代、新たに開墾した土地の永久私有を認めた法令は？",
+      "choices": [
+        "大宝律令",
+        "武家諸法度",
+        "永仁の徳政令",
+        "墾田永年私財法"
+      ],
+      "answer": "墾田永年私財法",
+      "explanation": "743年の法令は開墾地を永久に私有できるようにしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0014",
+      "question": "1792年にロシアから根室に来航した人物は？",
+      "choices": [
+        "ペリー",
+        "ハリス",
+        "レザノフ",
+        "ラクスマン"
+      ],
+      "answer": "ラクスマン",
+      "explanation": "ラクスマンは日本との通商を求めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0015",
+      "question": "京都とその近郊の景観を描いた屏風絵は？",
+      "choices": [
+        "蒙古襲来絵詞",
+        "洛中洛外図屏風",
+        "鳥獣人物戯画",
+        "伴大納言絵巻"
+      ],
+      "answer": "洛中洛外図屏風",
+      "explanation": "京都の町並みや生活を知る歴史資料としても重要です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第2展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room2/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0016",
+      "question": "版籍奉還に続き藩を廃止して県を設置した制度改革は？",
+      "choices": [
+        "地租改正",
+        "徴兵令",
+        "学制",
+        "廃藩置県"
+      ],
+      "answer": "廃藩置県",
+      "explanation": "1871年の改革で中央政府による統治が進みました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0017",
+      "question": "1485年に国一揆が起こった国は？",
+      "choices": [
+        "薩摩",
+        "尾張",
+        "山城",
+        "加賀"
+      ],
+      "answer": "山城",
+      "explanation": "山城では国人らが結束して自治を行いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0018",
+      "question": "752年に大仏の開眼供養が行われた寺は？",
+      "choices": [
+        "法隆寺",
+        "東大寺",
+        "中尊寺",
+        "延暦寺"
+      ],
+      "answer": "東大寺",
+      "explanation": "奈良の東大寺の大仏は752年に開眼供養が行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0019",
+      "question": "江戸幕府を開いた人物は？",
+      "choices": [
+        "豊臣秀吉",
+        "徳川家康",
+        "徳川家光",
+        "徳川秀忠"
+      ],
+      "answer": "徳川家康",
+      "explanation": "家康は1603年に征夷大将軍に任じられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0020",
+      "question": "北条時政が実権を握った幕府の役職は？",
+      "choices": [
+        "大老",
+        "関白",
+        "執権",
+        "管領"
+      ],
+      "answer": "執権",
+      "explanation": "北条氏は執権の地位を通じて鎌倉幕府を動かしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0021",
+      "question": "男子普通選挙法に基づく最初の総選挙が行われた年は？",
+      "choices": [
+        "1946年",
+        "1918年",
+        "1928年",
+        "1925年"
+      ],
+      "answer": "1928年",
+      "explanation": "法律が制定されてから3年後に総選挙が行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表10",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou10.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0022",
+      "question": "元禄期の上方歌舞伎を代表する役者は？",
+      "choices": [
+        "尾上菊五郎（3代目）",
+        "坂田藤十郎",
+        "河竹黙阿弥",
+        "市川團十郎"
+      ],
+      "answer": "坂田藤十郎",
+      "explanation": "坂田藤十郎は上方歌舞伎で活躍しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 元禄時代の芸能",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc13/jidai/ningyo/p3.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0023",
+      "question": "聖武天皇の遺愛品を東大寺に献納した皇后は？",
+      "choices": [
+        "日野富子",
+        "持統天皇",
+        "北条政子",
+        "光明皇后"
+      ],
+      "answer": "光明皇后",
+      "explanation": "光明皇后による献納品は正倉院宝物の由来の一つとなりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "奈良市観光協会 正倉院「正倉」",
+          "url": "https://narashikanko.or.jp/spot/detail_10099.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0024",
+      "question": "光源氏を主人公とする長編物語の作者は？",
+      "choices": [
+        "紫式部",
+        "赤染衛門",
+        "和泉式部",
+        "清少納言"
+      ],
+      "answer": "紫式部",
+      "explanation": "紫式部が平安時代に著した長編物語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 源氏物語と平安文学",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_010.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0025",
+      "question": "中大兄皇子とともに大化の改新を進めた人物は？",
+      "choices": [
+        "物部守屋",
+        "蘇我馬子",
+        "藤原道長",
+        "中臣鎌足"
+      ],
+      "answer": "中臣鎌足",
+      "explanation": "中臣鎌足は中大兄皇子と協力して政治改革を進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0026",
+      "question": "第1回参議院議員通常選挙が行われた年は？",
+      "choices": [
+        "1947年",
+        "1955年",
+        "1945年",
+        "1950年"
+      ],
+      "answer": "1947年",
+      "explanation": "新憲法の施行に先立つ1947年4月20日に実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 日本国憲法の施行",
+          "url": "https://www.ndl.go.jp/constitution/gaisetsu/05gaisetsu.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0027",
+      "question": "銀閣寺の正式な寺名は？",
+      "choices": [
+        "南禅寺",
+        "鹿苑寺",
+        "相国寺",
+        "慈照寺"
+      ],
+      "answer": "慈照寺",
+      "explanation": "足利義政の別邸は没後に慈照寺となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省 足利義政",
+          "url": "https://www.mlit.go.jp/tagengo-db/R1-00463.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0028",
+      "question": "オランダ商館が出島へ移る前にあった場所は？",
+      "choices": [
+        "対馬",
+        "博多",
+        "平戸",
+        "唐津"
+      ],
+      "answer": "平戸",
+      "explanation": "1641年に平戸から出島に商館が移されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 出島の商館",
+          "url": "https://www.ndl.go.jp/nichiran/s1/s1_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0029",
+      "question": "徳川吉宗の命でオランダ語を学んだ学者の一人は？",
+      "choices": [
+        "青木昆陽",
+        "伊藤仁斎",
+        "貝原益軒",
+        "吉田松陰"
+      ],
+      "answer": "青木昆陽",
+      "explanation": "青木昆陽らは吉宗の時代にオランダ語を学びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 蘭学者の活躍",
+          "url": "https://www.ndl.go.jp/nichiran/s2/s2_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0030",
+      "question": "『蜻蛉日記』を書いたとされる女性は？",
+      "choices": [
+        "藤原道綱母",
+        "小野小町",
+        "菅原孝標女",
+        "清少納言"
+      ],
+      "answer": "藤原道綱母",
+      "explanation": "自らの結婚生活などをつづった平安時代の日記文学です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 源氏物語と平安文学",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_010.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0031",
+      "question": "北海道と大坂などを結ぶ海運で活躍した船は？",
+      "choices": [
+        "菱垣廻船",
+        "朱印船",
+        "北前船",
+        "遣唐使船"
+      ],
+      "answer": "北前船",
+      "explanation": "北前船は日本海沿岸の各地を結ぶ交易で活躍しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第3展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room3/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0032",
+      "question": "1016年に摂政になった藤原氏の人物は？",
+      "choices": [
+        "藤原頼通",
+        "藤原道長",
+        "藤原不比等",
+        "藤原純友"
+      ],
+      "answer": "藤原道長",
+      "explanation": "藤原道長は摂関政治の最盛期を代表する人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0033",
+      "question": "奈良時代の末頃に成立したと考えられる全20巻の歌集は？",
+      "choices": [
+        "古今和歌集",
+        "山家集",
+        "新古今和歌集",
+        "万葉集"
+      ],
+      "answer": "万葉集",
+      "explanation": "天皇から庶民まで幅広い人々の歌が収録されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 万葉集",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail01-01_005.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0034",
+      "question": "第一次世界大戦が始まった時の日本の元号は？",
+      "choices": [
+        "昭和",
+        "慶応",
+        "大正",
+        "明治"
+      ],
+      "answer": "大正",
+      "explanation": "大戦が始まった1914年は大正3年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表10",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou10.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0035",
+      "question": "室町幕府の3代将軍は？",
+      "choices": [
+        "足利義教",
+        "足利義満",
+        "足利義政",
+        "足利義昭"
+      ],
+      "answer": "足利義満",
+      "explanation": "義満は室町幕府の権力を強めた将軍です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ジャパンサーチ 足利義満",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JVK2pJ3xwPu34K"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0036",
+      "question": "平安京への遷都は西暦何年？",
+      "choices": [
+        "794年",
+        "784年",
+        "894年",
+        "710年"
+      ],
+      "answer": "794年",
+      "explanation": "794年は平安時代の始まりとされます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0037",
+      "question": "江戸時代に琉球王国を通じて中国との交易に関わった藩は？",
+      "choices": [
+        "薩摩藩",
+        "佐賀藩",
+        "土佐藩",
+        "長州藩"
+      ],
+      "answer": "薩摩藩",
+      "explanation": "薩摩藩は琉球を通じて海外の物資を入手しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "長崎税関 江戸時代の鎖国政策",
+          "url": "https://www.customs.go.jp/nagasaki/content/20210831nagasakizeikan.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0038",
+      "question": "吉野ヶ里遺跡のように周囲に堀を設けた集落を何という？",
+      "choices": [
+        "環濠集落",
+        "門前町",
+        "宿場町",
+        "城下町"
+      ],
+      "answer": "環濠集落",
+      "explanation": "集落をめぐる堀が弥生時代の生活を知る手がかりになります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "九州国立博物館 よみがえる弥生都市",
+          "url": "https://www.kyuhaku.jp/exhibition/exhibition_pre35.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0039",
+      "question": "日本国憲法の施行時、天皇はどのような位置づけになった？",
+      "choices": [
+        "最高裁判所の長官",
+        "内閣の長",
+        "日本国の象徴",
+        "国会の議長"
+      ],
+      "answer": "日本国の象徴",
+      "explanation": "日本国憲法は天皇を日本国と日本国民統合の象徴としています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 日本国憲法",
+          "url": "https://www.archives.go.jp/owning/mini_img/1-4.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0040",
+      "question": "日本国憲法が公布された年は？",
+      "choices": [
+        "1946年",
+        "1952年",
+        "1945年",
+        "1947年"
+      ],
+      "answer": "1946年",
+      "explanation": "憲法は1946年11月3日に公布され、翌年に施行されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 日本国憲法",
+          "url": "https://www.archives.go.jp/owning/mini_img/1-4.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0041",
+      "question": "鎌倉時代に出された、御家人の救済を目的とする1297年の法令は？",
+      "choices": [
+        "永仁の徳政令",
+        "公事方御定書",
+        "墾田永年私財法",
+        "分国法"
+      ],
+      "answer": "永仁の徳政令",
+      "explanation": "御家人の所領をめぐる問題に対応するための法令でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0042",
+      "question": "世阿弥が晩年に流された島は？",
+      "choices": [
+        "佐渡",
+        "隠岐",
+        "八丈島",
+        "壱岐"
+      ],
+      "answer": "佐渡",
+      "explanation": "晩年の世阿弥は佐渡に流されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 能楽の大成",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc12/rekishi/taisei/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0043",
+      "question": "四国の土佐藩が治めた地域に対応する県は？",
+      "choices": [
+        "高知県",
+        "愛媛県",
+        "香川県",
+        "徳島県"
+      ],
+      "answer": "高知県",
+      "explanation": "土佐藩は現在の高知県を中心とした藩です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0044",
+      "question": "縄文時代に広がった暮らし方として適切なのは？",
+      "choices": [
+        "武家の城下に暮らす",
+        "蒸気機関で工場を動かす",
+        "全国を鉄道で移動する",
+        "定住しながら狩猟・採集をする"
+      ],
+      "answer": "定住しながら狩猟・採集をする",
+      "explanation": "縄文時代には定住が進み、地域の環境に合った生活が営まれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第1展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0045",
+      "question": "1774年に刊行された西洋医学の翻訳書は？",
+      "choices": [
+        "本草綱目",
+        "養生訓",
+        "古事記伝",
+        "解体新書"
+      ],
+      "answer": "解体新書",
+      "explanation": "杉田玄白らによる翻訳書は蘭学の発展に貢献しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 蘭学者の活躍",
+          "url": "https://www.ndl.go.jp/nichiran/s2/s2_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0046",
+      "question": "603年に定められた役人の位の制度は？",
+      "choices": [
+        "冠位十二階",
+        "班田収授法",
+        "八色の姓",
+        "五人組"
+      ],
+      "answer": "冠位十二階",
+      "explanation": "冠位十二階は役人の位を12段階に分けた制度です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0047",
+      "question": "江戸初期に京都の高瀬川の開削に関わった商人は？",
+      "choices": [
+        "河村瑞賢",
+        "紀伊国屋文左衛門",
+        "三井高利",
+        "角倉了以"
+      ],
+      "answer": "角倉了以",
+      "explanation": "角倉了以は水路を整備して物資の流通に貢献しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0048",
+      "question": "南北朝時代、南朝の拠点が置かれた地域は？",
+      "choices": [
+        "吉野",
+        "宇治",
+        "近江八幡",
+        "鎌倉"
+      ],
+      "answer": "吉野",
+      "explanation": "後醍醐天皇は奈良の吉野に朝廷を置きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0049",
+      "question": "江戸時代の幕府と諸藩による統治の仕組みは？",
+      "choices": [
+        "幕藩体制",
+        "郡県制",
+        "荘園公領制",
+        "律令制"
+      ],
+      "answer": "幕藩体制",
+      "explanation": "幕府と藩が全国を治める体制です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0050",
+      "question": "日露戦争の講和条約が結ばれた地は？",
+      "choices": [
+        "ジュネーブ",
+        "ベルサイユ",
+        "サンフランシスコ",
+        "ポーツマス"
+      ],
+      "answer": "ポーツマス",
+      "explanation": "1905年、アメリカのポーツマスで講和が成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表9",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou9.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0051",
+      "question": "1902年、日本と同盟を結んだ国は？",
+      "choices": [
+        "ロシア",
+        "ドイツ",
+        "イギリス",
+        "フランス"
+      ],
+      "answer": "イギリス",
+      "explanation": "日英同盟は当時の国際関係の大きな転換でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表9",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou9.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0052",
+      "question": "普通選挙法と同じ1925年に制定された思想統制の法律は？",
+      "choices": [
+        "国家総動員法",
+        "治安維持法",
+        "大日本帝国憲法",
+        "教育基本法"
+      ],
+      "answer": "治安維持法",
+      "explanation": "治安維持法は特定の政治運動や思想を取り締まるために制定されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表10",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou10.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0053",
+      "question": "最初の勅撰和歌集は？",
+      "choices": [
+        "新古今和歌集",
+        "万葉集",
+        "金槐和歌集",
+        "古今和歌集"
+      ],
+      "answer": "古今和歌集",
+      "explanation": "醍醐天皇の命によって編まれた歌集です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 古今和歌集",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_003.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0054",
+      "question": "安土城の建築を始めた武将は？",
+      "choices": [
+        "豊臣秀吉",
+        "徳川家康",
+        "明智光秀",
+        "織田信長"
+      ],
+      "answer": "織田信長",
+      "explanation": "信長は近江の安土に城を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0055",
+      "question": "秀吉が京都に建てた豪華な邸宅は？",
+      "choices": [
+        "六波羅館",
+        "鹿鳴館",
+        "花の御所",
+        "聚楽第"
+      ],
+      "answer": "聚楽第",
+      "explanation": "聚楽第は秀吉が築いた大規模な邸宅です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0056",
+      "question": "鎌倉幕府滅亡後に建武の新政を進めた天皇は？",
+      "choices": [
+        "後鳥羽天皇",
+        "後白河天皇",
+        "後醍醐天皇",
+        "後水尾天皇"
+      ],
+      "answer": "後醍醐天皇",
+      "explanation": "建武の新政は天皇中心の政治を目指しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0057",
+      "question": "円形の部分と方形の部分を組み合わせた古墳の形式は？",
+      "choices": [
+        "八角墳",
+        "円墳",
+        "方墳",
+        "前方後円墳"
+      ],
+      "answer": "前方後円墳",
+      "explanation": "巨大な古墳は当時の政治的な勢力を知る手がかりです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第1展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0058",
+      "question": "鑑真が奈良に開いた寺は？",
+      "choices": [
+        "薬師寺",
+        "唐招提寺",
+        "興福寺",
+        "東寺"
+      ],
+      "answer": "唐招提寺",
+      "explanation": "唐招提寺は鑑真によって759年に開かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "奈良国立博物館 正倉院展用語解説 鑑真",
+          "url": "https://shosointen-glossary.narahaku.go.jp/ganjin/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0059",
+      "question": "『古事記伝』を著した国学者は？",
+      "choices": [
+        "荻生徂徠",
+        "杉田玄白",
+        "新井白石",
+        "本居宣長"
+      ],
+      "answer": "本居宣長",
+      "explanation": "長い年月をかけた古事記研究で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 国学者、儒学者",
+          "url": "https://www.ndl.go.jp/jikihitsu/part1/s2_1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0060",
+      "question": "富岡製糸場が生産したものは？",
+      "choices": [
+        "生糸",
+        "和紙",
+        "毛糸",
+        "綿花"
+      ],
+      "answer": "生糸",
+      "explanation": "繭から糸を取る近代的な工場が整備されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0061",
+      "question": "秀吉による刀狩は何を進める政策だった？",
+      "choices": [
+        "兵農分離",
+        "富国強兵",
+        "参勤交代",
+        "廃藩置県"
+      ],
+      "answer": "兵農分離",
+      "explanation": "武士と農民の身分を分ける政策の一環でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0062",
+      "question": "浄土真宗の開祖として知られる人物は？",
+      "choices": [
+        "親鸞",
+        "一遍",
+        "最澄",
+        "栄西"
+      ],
+      "answer": "親鸞",
+      "explanation": "親鸞は法然に学んだ僧で、浄土真宗の宗祖とされます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁 宗教年鑑 令和6年版 仏教と仏教系の諸教団",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0063",
+      "question": "源頼朝が1185年に地頭とともに設置を認められた役職は？",
+      "choices": [
+        "郡司",
+        "守護",
+        "目付",
+        "老中"
+      ],
+      "answer": "守護",
+      "explanation": "守護と地頭の設置は武家政権の発展に重要でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0064",
+      "question": "日本列島の旧石器時代の大型動物として知られるものは？",
+      "choices": [
+        "ホッキョクグマ",
+        "ナウマンゾウ",
+        "アフリカゾウ",
+        "シロサイ"
+      ],
+      "answer": "ナウマンゾウ",
+      "explanation": "ナウマンゾウの化石は当時の列島の環境を知る資料になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第1展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0065",
+      "question": "水墨画『四季山水図』を描いた室町時代の画僧は？",
+      "choices": [
+        "俵屋宗達",
+        "狩野永徳",
+        "雪舟",
+        "尾形光琳"
+      ],
+      "answer": "雪舟",
+      "explanation": "雪舟は室町時代を代表する水墨画家です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都国立博物館 四季山水図",
+          "url": "https://www.kyohaku.go.jp/jp/collection/meihin/suibokuga/item04/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0066",
+      "question": "第1回帝国議会が開かれた年は？",
+      "choices": [
+        "1889年",
+        "1885年",
+        "1890年",
+        "1912年"
+      ],
+      "answer": "1890年",
+      "explanation": "帝国議会は憲法発布の翌年に開かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0067",
+      "question": "十七条の憲法は主に誰の心構えを示したもの？",
+      "choices": [
+        "農民",
+        "外国の使節",
+        "商人",
+        "役人"
+      ],
+      "answer": "役人",
+      "explanation": "現代の憲法とは異なり、政治を担う人々の心得を示したものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0068",
+      "question": "律令制の税のうち絹や地域の産物で納めたものは？",
+      "choices": [
+        "年貢",
+        "調",
+        "庸",
+        "租"
+      ],
+      "answer": "調",
+      "explanation": "調は特産物などを都へ納める税です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0069",
+      "question": "天保の改革を進めた老中は？",
+      "choices": [
+        "松平定信",
+        "水野忠邦",
+        "堀田正睦",
+        "田沼意次"
+      ],
+      "answer": "水野忠邦",
+      "explanation": "水野忠邦は1841年から幕政改革を進めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0070",
+      "question": "東京大学が創設されたのは何年？",
+      "choices": [
+        "1910年",
+        "1877年",
+        "1868年",
+        "1889年"
+      ],
+      "answer": "1877年",
+      "explanation": "明治10年に東京大学が創設されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 明治時代教育関係年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/meiji/history.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0071",
+      "question": "江戸時代に街道を旅行する人々が宿泊した施設は？",
+      "choices": [
+        "旅籠",
+        "寺子屋",
+        "蔵屋敷",
+        "番所"
+      ],
+      "answer": "旅籠",
+      "explanation": "旅籠は旅行者に宿泊の場を提供しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第3展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room3/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0072",
+      "question": "1883年に開館した欧化政策を象徴する施設は？",
+      "choices": [
+        "東京駅",
+        "鹿鳴館",
+        "日比谷公会堂",
+        "迎賓館赤坂離宮"
+      ],
+      "answer": "鹿鳴館",
+      "explanation": "鹿鳴館は外国との社交の場として設けられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0073",
+      "question": "1167年に平清盛が就いた官職は？",
+      "choices": [
+        "関白",
+        "執権",
+        "征夷大将軍",
+        "太政大臣"
+      ],
+      "answer": "太政大臣",
+      "explanation": "平清盛は朝廷の最高官職にまで昇進しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0074",
+      "question": "第一次大隈内閣を大隈重信と板垣退助の姓から何と呼ぶ？",
+      "choices": [
+        "薩長内閣",
+        "桂園内閣",
+        "護憲三派内閣",
+        "隈板内閣"
+      ],
+      "answer": "隈板内閣",
+      "explanation": "大隈と板垣の名前の一部を取ってこう呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0075",
+      "question": "鹿児島にキリスト教を伝えたザビエルはどの宗派の宣教師？",
+      "choices": [
+        "正教会",
+        "英国国教会",
+        "カトリック",
+        "ルーテル派"
+      ],
+      "answer": "カトリック",
+      "explanation": "ザビエルはカトリックのイエズス会に所属しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0076",
+      "question": "銀閣寺のもとになる山荘を築いた将軍は？",
+      "choices": [
+        "足利義輝",
+        "足利義政",
+        "足利義満",
+        "足利尊氏"
+      ],
+      "answer": "足利義政",
+      "explanation": "8代将軍義政は東山文化を支えた人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国土交通省 足利義政",
+          "url": "https://www.mlit.go.jp/tagengo-db/R1-00463.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0077",
+      "question": "中国の唐へ最初の公式使節が派遣された年は？",
+      "choices": [
+        "607年",
+        "630年",
+        "894年",
+        "701年"
+      ],
+      "answer": "630年",
+      "explanation": "日本から唐への最初の遣唐使は630年に派遣されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0078",
+      "question": "1918年に本格的な政党内閣を組織し、平民宰相と呼ばれた人物は？",
+      "choices": [
+        "原敬",
+        "桂太郎",
+        "西園寺公望",
+        "寺内正毅"
+      ],
+      "answer": "原敬",
+      "explanation": "原敬は爵位を持たない首相として平民宰相と呼ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 平民宰相",
+          "url": "https://www.ndl.go.jp/modern/cha3/description08.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0079",
+      "question": "1940年に日本と三国軍事同盟を結んだ2か国は？",
+      "choices": [
+        "ソ連と中国",
+        "アメリカとカナダ",
+        "イギリスとフランス",
+        "ドイツとイタリア"
+      ],
+      "answer": "ドイツとイタリア",
+      "explanation": "日独伊三国軍事同盟が締結されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0080",
+      "question": "江戸時代のおおよその長さは？",
+      "choices": [
+        "約100年",
+        "約260年",
+        "約600年",
+        "約400年"
+      ],
+      "answer": "約260年",
+      "explanation": "1603年の幕府開設から1867年の大政奉還まで約260年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0081",
+      "question": "紀行文『奥の細道』の作者は？",
+      "choices": [
+        "与謝蕪村",
+        "松尾芭蕉",
+        "小林一茶",
+        "正岡子規"
+      ],
+      "answer": "松尾芭蕉",
+      "explanation": "俳諧師の松尾芭蕉が旅の体験を題材にした紀行文です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 元禄文化",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc13/jidai/kamigata/p2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0082",
+      "question": "明治初期に欧米へ派遣された大規模な使節団は？",
+      "choices": [
+        "天正遣欧少年使節",
+        "朝鮮通信使",
+        "遣唐使",
+        "岩倉使節団"
+      ],
+      "answer": "岩倉使節団",
+      "explanation": "1871年に岩倉具視らが欧米への使節団として出発しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0083",
+      "question": "正長の土一揆が起きたのはどの時代？",
+      "choices": [
+        "安土桃山時代",
+        "江戸時代",
+        "平安時代",
+        "室町時代"
+      ],
+      "answer": "室町時代",
+      "explanation": "正長の土一揆は1428年の出来事です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0084",
+      "question": "関東で反乱を起こした10世紀の武将は？",
+      "choices": [
+        "源義家",
+        "平忠盛",
+        "平将門",
+        "藤原純友"
+      ],
+      "answer": "平将門",
+      "explanation": "平将門は関東を中心に勢力を築いた人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0085",
+      "question": "遣唐使が目指した唐の首都は？",
+      "choices": [
+        "ソウル",
+        "長安",
+        "北京",
+        "南京"
+      ],
+      "answer": "長安",
+      "explanation": "唐の都で先進的な文化や制度を学びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "九州国立博物館 文化交流展示室案内",
+          "url": "https://www.kyuhaku.jp/exhibition/exhibition_info01.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0086",
+      "question": "江戸時代後期に大坂で蘭学の塾を開いた医師は？",
+      "choices": [
+        "杉田玄白",
+        "華岡青洲",
+        "緒方洪庵",
+        "高野長英"
+      ],
+      "answer": "緒方洪庵",
+      "explanation": "緒方洪庵は大坂で蘭学教育を行いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ジャパンサーチ 江戸時代の文化4 化政文化",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JBQ8l0dg3Aw"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0087",
+      "question": "明治維新を主導した長州藩の中心地がある県は？",
+      "choices": [
+        "山口県",
+        "高知県",
+        "長崎県",
+        "熊本県"
+      ],
+      "answer": "山口県",
+      "explanation": "長州藩は明治維新を主導した藩の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0088",
+      "question": "杉田玄白とともに医学書の翻訳に関わった人物は？",
+      "choices": [
+        "本居宣長",
+        "荻生徂徠",
+        "前野良沢",
+        "伊能忠敬"
+      ],
+      "answer": "前野良沢",
+      "explanation": "前野良沢は西洋医学書の翻訳に力を尽くしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 蘭学者の活躍",
+          "url": "https://www.ndl.go.jp/nichiran/s2/s2_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0089",
+      "question": "古墳の周囲などに並べられた素焼きの造形物は？",
+      "choices": [
+        "埴輪",
+        "土偶",
+        "石鏃",
+        "銅鐸"
+      ],
+      "answer": "埴輪",
+      "explanation": "埴輪には円筒形や人物、動物などを表したものがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "九州国立博物館 宗像・沖ノ島と大和朝廷",
+          "url": "https://www.kyuhaku.jp/exhibition/exhibition_s46.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0090",
+      "question": "1866年に倒幕を目指して提携した二つの藩は？",
+      "choices": [
+        "水戸藩と仙台藩",
+        "薩摩藩と長州藩",
+        "加賀藩と松前藩",
+        "土佐藩と会津藩"
+      ],
+      "answer": "薩摩藩と長州藩",
+      "explanation": "薩長の提携は幕末の政治を大きく動かしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0091",
+      "question": "長崎に医学塾を開いたドイツ出身の医師は？",
+      "choices": [
+        "ゴローニン",
+        "ケンペル",
+        "シーボルト",
+        "ペリー"
+      ],
+      "answer": "シーボルト",
+      "explanation": "シーボルトは長崎で日本人の医学教育に関わりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ジャパンサーチ 江戸時代の文化4 化政文化",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JBQ8l0dg3Aw"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0092",
+      "question": "卑弥呼が使者を送った中国の王朝は？",
+      "choices": [
+        "隋",
+        "魏",
+        "唐",
+        "明"
+      ],
+      "answer": "魏",
+      "explanation": "邪馬台国の卑弥呼は3世紀に魏と外交関係を結びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0093",
+      "question": "勘合貿易の相手であった中国の王朝は？",
+      "choices": [
+        "唐",
+        "元",
+        "清",
+        "明"
+      ],
+      "answer": "明",
+      "explanation": "日本と明の正式な貿易で勘合が用いられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ジャパンサーチ 足利義満",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JVK2pJ3xwPu34K"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0094",
+      "question": "明治初期の鉄道が最初に結んだ区間は？",
+      "choices": [
+        "上野と仙台",
+        "新橋と横浜",
+        "京都と神戸",
+        "東京と大阪"
+      ],
+      "answer": "新橋と横浜",
+      "explanation": "1872年、新橋と横浜の間に鉄道が開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0095",
+      "question": "源頼朝が1192年に任じられた官職は？",
+      "choices": [
+        "太政大臣",
+        "征夷大将軍",
+        "右大臣",
+        "関白"
+      ],
+      "answer": "征夷大将軍",
+      "explanation": "頼朝の将軍就任は鎌倉幕府成立の指標の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0096",
+      "question": "中大兄皇子が即位した後の名は？",
+      "choices": [
+        "天武天皇",
+        "桓武天皇",
+        "天智天皇",
+        "聖武天皇"
+      ],
+      "answer": "天智天皇",
+      "explanation": "中大兄皇子は後の天智天皇です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0097",
+      "question": "『西国立志編』を刊行した明治初期の啓蒙家は？",
+      "choices": [
+        "中村正直",
+        "加藤弘之",
+        "福沢諭吉",
+        "西周"
+      ],
+      "answer": "中村正直",
+      "explanation": "中村正直は西洋の思想や知識を紹介した人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 明治時代教育関係年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/meiji/history.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0098",
+      "question": "平安時代の日本独自の文学の発展に貢献した文字は？",
+      "choices": [
+        "キリル文字",
+        "仮名文字",
+        "ヒエログリフ",
+        "ハングル"
+      ],
+      "answer": "仮名文字",
+      "explanation": "仮名によって日本語を表記する文化が発展しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "九州国立博物館 文化交流展示室案内",
+          "url": "https://www.kyuhaku.jp/exhibition/exhibition_info01.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0099",
+      "question": "空海が日本に伝えた宗派は？",
+      "choices": [
+        "真言宗",
+        "時宗",
+        "日蓮宗",
+        "浄土宗"
+      ],
+      "answer": "真言宗",
+      "explanation": "空海は唐で密教を学び真言宗を開きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁 宗教年鑑 令和6年版 仏教と仏教系の諸教団",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0100",
+      "question": "平安時代の随筆『枕草子』の作者は？",
+      "choices": [
+        "和泉式部",
+        "小野小町",
+        "紫式部",
+        "清少納言"
+      ],
+      "answer": "清少納言",
+      "explanation": "宮廷生活などを題材にした随筆です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 源氏物語と平安文学",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_010.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0101",
+      "question": "1875年に日本がロシアと結んだ領土交換の条約は？",
+      "choices": [
+        "ポーツマス条約",
+        "下関条約",
+        "日露和親条約",
+        "樺太・千島交換条約"
+      ],
+      "answer": "樺太・千島交換条約",
+      "explanation": "日本とロシアとの間で樺太と千島の帰属が整理されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0102",
+      "question": "源頼朝の妻で、鎌倉幕府を支えた女性は？",
+      "choices": [
+        "お市の方",
+        "北条政子",
+        "日野富子",
+        "巴御前"
+      ],
+      "answer": "北条政子",
+      "explanation": "北条政子は頼朝の死後も御家人をまとめる役割を担いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0103",
+      "question": "白河上皇が始めた、退位した天皇による政治は？",
+      "choices": [
+        "摂関政治",
+        "院政",
+        "執権政治",
+        "幕藩体制"
+      ],
+      "answer": "院政",
+      "explanation": "1086年から白河上皇が政治を主導しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0104",
+      "question": "幕末に幕府を支持した人々は一般に何派と呼ばれた？",
+      "choices": [
+        "国学派",
+        "自由民権派",
+        "護憲派",
+        "佐幕派"
+      ],
+      "answer": "佐幕派",
+      "explanation": "幕府を支える立場の人々を指す言葉です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0105",
+      "question": "894年に中止となった中国への使節は？",
+      "choices": [
+        "遣隋使",
+        "遣唐使",
+        "朝鮮通信使",
+        "岩倉使節団"
+      ],
+      "answer": "遣唐使",
+      "explanation": "唐へ送る使節が取りやめになった年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0106",
+      "question": "平安時代に摂政や関白の地位を利用して勢力を拡大した一族は？",
+      "choices": [
+        "藤原氏",
+        "足利氏",
+        "北条氏",
+        "徳川氏"
+      ],
+      "answer": "藤原氏",
+      "explanation": "天皇との婚姻関係によっても藤原氏は勢力を強めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0107",
+      "question": "自伝『折たく柴の記』を残した江戸時代の学者・政治家は？",
+      "choices": [
+        "新井白石",
+        "林羅山",
+        "中江藤樹",
+        "貝原益軒"
+      ],
+      "answer": "新井白石",
+      "explanation": "新井白石は政治にも関わった儒学者です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 ディジタル貴重書展 名家の筆跡",
+          "url": "https://www.ndl.go.jp/exhibit/50/washo_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0108",
+      "question": "帝国議会の二院のうち、衆議院ではなかった院は？",
+      "choices": [
+        "元老院",
+        "参議院",
+        "枢密院",
+        "貴族院"
+      ],
+      "answer": "貴族院",
+      "explanation": "帝国議会は貴族院と衆議院から構成されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0109",
+      "question": "地租改正以後の地租の納付方法は原則として何だった？",
+      "choices": [
+        "絹納",
+        "米納",
+        "金納",
+        "労役"
+      ],
+      "answer": "金納",
+      "explanation": "米などの物納から貨幣による納税に改められました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国税庁 税務大学校 地租改正と地券発行",
+          "url": "https://www.nta.go.jp/about/organization/ntc/sozei/shiryou/library/05.htm"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0110",
+      "question": "尊王攘夷の「尊王」は何を尊ぶ思想？",
+      "choices": [
+        "外国の国王",
+        "将軍",
+        "天皇",
+        "大名"
+      ],
+      "answer": "天皇",
+      "explanation": "尊王は天皇を尊ぶことを意味します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0111",
+      "question": "豊臣秀吉が京都の町を囲むため築いた土塁は？",
+      "choices": [
+        "御土居",
+        "五稜郭",
+        "石垣山",
+        "水城"
+      ],
+      "answer": "御土居",
+      "explanation": "御土居には京都を洪水などから守る役割がありました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0112",
+      "question": "『更級日記』の作者は？",
+      "choices": [
+        "紫式部",
+        "紀貫之",
+        "藤原道綱母",
+        "菅原孝標女"
+      ],
+      "answer": "菅原孝標女",
+      "explanation": "菅原孝標女の人生や物語への思いがつづられています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 源氏物語と平安文学",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_010.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0113",
+      "question": "江戸時代に蝦夷地でアイヌとの交易を独占する権利を持った藩は？",
+      "choices": [
+        "秋田藩",
+        "松前藩",
+        "南部藩",
+        "仙台藩"
+      ],
+      "answer": "松前藩",
+      "explanation": "松前藩は道南を拠点として交易を統制しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "長崎税関 江戸時代の鎖国政策",
+          "url": "https://www.customs.go.jp/nagasaki/content/20210831nagasakizeikan.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0114",
+      "question": "大日本帝国憲法の制定に際し主に参考とされた国は？",
+      "choices": [
+        "アメリカ",
+        "プロイセン",
+        "スペイン",
+        "スイス"
+      ],
+      "answer": "プロイセン",
+      "explanation": "プロイセンなどの憲法制度が参考とされました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0115",
+      "question": "1875年に大久保利通・木戸孝允・板垣退助らが政治改革を協議した会議は？",
+      "choices": [
+        "パリ講和会議",
+        "大阪会議",
+        "ワシントン会議",
+        "御前会議"
+      ],
+      "answer": "大阪会議",
+      "explanation": "大阪会議では明治政府の政体について協議が行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0116",
+      "question": "1882年に東京専門学校を創立した政治家は？",
+      "choices": [
+        "板垣退助",
+        "伊藤博文",
+        "大隈重信",
+        "松方正義"
+      ],
+      "answer": "大隈重信",
+      "explanation": "東京専門学校は大隈らによって創設されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 明治時代教育関係年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/meiji/history.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0117",
+      "question": "南北朝が合一したのは何世紀？",
+      "choices": [
+        "14世紀",
+        "15世紀",
+        "13世紀",
+        "12世紀"
+      ],
+      "answer": "14世紀",
+      "explanation": "南北朝の合一は1392年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0118",
+      "question": "唐から帰国して日本の天台宗を開いた僧は？",
+      "choices": [
+        "法然",
+        "親鸞",
+        "最澄",
+        "空海"
+      ],
+      "answer": "最澄",
+      "explanation": "最澄は日本の天台宗を開いた人物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁 宗教年鑑 令和6年版 仏教と仏教系の諸教団",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0119",
+      "question": "明治時代に琵琶湖疏水の建設を担った技術者は？",
+      "choices": [
+        "井上勝",
+        "山尾庸三",
+        "田辺朔郎",
+        "古市公威"
+      ],
+      "answer": "田辺朔郎",
+      "explanation": "田辺朔郎は疏水の建設に尽力しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0120",
+      "question": "中世の東国で広まった、石に仏名などを刻む供養塔は？",
+      "choices": [
+        "木簡",
+        "板碑",
+        "埴輪",
+        "銅鐸"
+      ],
+      "answer": "板碑",
+      "explanation": "板碑は中世の信仰を伝える石造物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第2展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room2/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0121",
+      "question": "鎌倉幕府が滅亡した年は？",
+      "choices": [
+        "1467年",
+        "1221年",
+        "1333年",
+        "1338年"
+      ],
+      "answer": "1333年",
+      "explanation": "鎌倉幕府の滅亡後、建武の新政へと移りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0122",
+      "question": "地租改正当初の税率は地価の何％？",
+      "choices": [
+        "1％",
+        "10％",
+        "3％",
+        "5％"
+      ],
+      "answer": "3％",
+      "explanation": "当初3％で、後に2.5％に引き下げられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国税庁 税務大学校 地租改正と地券発行",
+          "url": "https://www.nta.go.jp/about/organization/ntc/sozei/shiryou/library/05.htm"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0123",
+      "question": "能楽論の書『花鏡』を残した人物は？",
+      "choices": [
+        "世阿弥",
+        "観阿弥",
+        "近松門左衛門",
+        "鴨長明"
+      ],
+      "answer": "世阿弥",
+      "explanation": "世阿弥は演技や能の創作について多くの伝書を残しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 世阿弥の業績",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/zeami/gyouseki/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0124",
+      "question": "ペリーが1853年に来航した地は？",
+      "choices": [
+        "下田",
+        "浦賀",
+        "長崎",
+        "函館"
+      ],
+      "answer": "浦賀",
+      "explanation": "浦賀への来航は開国に向かう大きな転機でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0125",
+      "question": "1854年、日本がアメリカと結んだ条約は？",
+      "choices": [
+        "日米修好通商条約",
+        "日露和親条約",
+        "日米和親条約",
+        "日英同盟"
+      ],
+      "answer": "日米和親条約",
+      "explanation": "日米和親条約は日本の開国につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0126",
+      "question": "初代内閣総理大臣は？",
+      "choices": [
+        "伊藤博文",
+        "山県有朋",
+        "黒田清隆",
+        "松方正義"
+      ],
+      "answer": "伊藤博文",
+      "explanation": "1885年の内閣制度創設に伴い伊藤が就任しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0127",
+      "question": "越前の一乗谷を本拠地とした戦国大名の一族は？",
+      "choices": [
+        "上杉氏",
+        "朝倉氏",
+        "伊達氏",
+        "毛利氏"
+      ],
+      "answer": "朝倉氏",
+      "explanation": "一乗谷には朝倉氏の城下町の遺跡が残ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第2展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room2/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0128",
+      "question": "道元が中国から伝えた禅宗は？",
+      "choices": [
+        "曹洞宗",
+        "黄檗宗",
+        "天台宗",
+        "臨済宗"
+      ],
+      "answer": "曹洞宗",
+      "explanation": "道元によって曹洞宗が伝えられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁 宗教年鑑 令和6年版 仏教と仏教系の諸教団",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0129",
+      "question": "最初の衆議院議員選挙で投票できた男子の最低年齢は？",
+      "choices": [
+        "30歳",
+        "20歳",
+        "25歳",
+        "18歳"
+      ],
+      "answer": "25歳",
+      "explanation": "年齢に加え一定以上の直接国税を納める条件がありました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0130",
+      "question": "聖徳太子が政治を助けた女性天皇は？",
+      "choices": [
+        "元正天皇",
+        "元明天皇",
+        "持統天皇",
+        "推古天皇"
+      ],
+      "answer": "推古天皇",
+      "explanation": "聖徳太子は推古天皇の時代に政治を担いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0131",
+      "question": "1898年に自由党系と進歩党系が合同して成立した政党は？",
+      "choices": [
+        "国民協会",
+        "立憲政友会",
+        "立憲民政党",
+        "憲政党"
+      ],
+      "answer": "憲政党",
+      "explanation": "憲政党の成立を受けて第一次大隈内閣が誕生しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0132",
+      "question": "西暦57年に奴国の使者を受け入れた王朝は？",
+      "choices": [
+        "元",
+        "後漢",
+        "宋",
+        "秦"
+      ],
+      "answer": "後漢",
+      "explanation": "中国の記録によると、奴国は57年に後漢へ使いを送りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0133",
+      "question": "各地を遊行して念仏を広めた時宗の開祖は？",
+      "choices": [
+        "日蓮",
+        "法然",
+        "良忍",
+        "一遍"
+      ],
+      "answer": "一遍",
+      "explanation": "一遍は時宗の開祖として知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省 高等学校倫理教科書検定資料",
+          "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2017/05/15/1371009_006.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0134",
+      "question": "班田収授法で人々に割り当てられた耕地は？",
+      "choices": [
+        "荘園",
+        "新田",
+        "天領",
+        "口分田"
+      ],
+      "answer": "口分田",
+      "explanation": "戸籍に基づいて一定の田が支給されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0135",
+      "question": "豊臣秀吉が1583年に築城を始めた城は？",
+      "choices": [
+        "熊本城",
+        "姫路城",
+        "江戸城",
+        "大坂城"
+      ],
+      "answer": "大坂城",
+      "explanation": "秀吉は大坂に政治の拠点となる城を築きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0136",
+      "question": "御成敗式目を定めた執権は？",
+      "choices": [
+        "北条時宗",
+        "北条高時",
+        "北条泰時",
+        "北条義時"
+      ],
+      "answer": "北条泰時",
+      "explanation": "1232年、泰時は武家社会の慣習に基づく法を制定しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0137",
+      "question": "蘭学で西洋の知識を取り入れる際に主に用いた言語は？",
+      "choices": [
+        "オランダ語",
+        "フランス語",
+        "スペイン語",
+        "ロシア語"
+      ],
+      "answer": "オランダ語",
+      "explanation": "オランダ語を通して西洋医学や自然科学などを学びました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 蘭学者の活躍",
+          "url": "https://www.ndl.go.jp/nichiran/s2/s2_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0138",
+      "question": "明治政府が近代産業の育成を目指した政策は？",
+      "choices": [
+        "参勤交代",
+        "殖産興業",
+        "鎖国",
+        "尊王攘夷"
+      ],
+      "answer": "殖産興業",
+      "explanation": "政府は官営工場などを通じて近代産業を育成しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0139",
+      "question": "万葉集に歌が多く残る奈良時代の歌人は？",
+      "choices": [
+        "大伴家持",
+        "藤原定家",
+        "西行",
+        "紀貫之"
+      ],
+      "answer": "大伴家持",
+      "explanation": "大伴家持は奈良時代を代表する歌人の一人です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 万葉集",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail01-01_005.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0140",
+      "question": "1488年に一向一揆が起きた国は？",
+      "choices": [
+        "越後",
+        "甲斐",
+        "出羽",
+        "加賀"
+      ],
+      "answer": "加賀",
+      "explanation": "加賀では一向一揆による支配が長く続きました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0141",
+      "question": "古代に九州の外交・交易の拠点として栄えた施設は？",
+      "choices": [
+        "鎌倉幕府",
+        "大宰府",
+        "出島",
+        "多賀城"
+      ],
+      "answer": "大宰府",
+      "explanation": "大宰府は大陸や朝鮮半島との交流で重要な役割を果たしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "九州国立博物館 文化交流展示室案内",
+          "url": "https://www.kyuhaku.jp/exhibition/exhibition_info01.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0142",
+      "question": "1918年に原内閣成立の背景となった社会運動は？",
+      "choices": [
+        "第一次護憲運動",
+        "ええじゃないか",
+        "自由民権運動",
+        "米騒動"
+      ],
+      "answer": "米騒動",
+      "explanation": "米価の高騰による米騒動は寺内内閣退陣の背景となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 平民宰相",
+          "url": "https://www.ndl.go.jp/modern/cha3/description08.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0143",
+      "question": "御成敗式目が制定された時代は？",
+      "choices": [
+        "鎌倉時代",
+        "室町時代",
+        "江戸時代",
+        "奈良時代"
+      ],
+      "answer": "鎌倉時代",
+      "explanation": "鎌倉幕府の裁判や統治の基準となった法です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表3",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0144",
+      "question": "日本に仏教を公に伝えた朝鮮半島の国は？",
+      "choices": [
+        "渤海",
+        "百済",
+        "新羅",
+        "高句麗"
+      ],
+      "answer": "百済",
+      "explanation": "6世紀に百済から仏像や経典が伝えられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0145",
+      "question": "大政奉還を行った最後の江戸幕府将軍は？",
+      "choices": [
+        "徳川家定",
+        "徳川家斉",
+        "徳川慶喜",
+        "徳川家茂"
+      ],
+      "answer": "徳川慶喜",
+      "explanation": "慶喜は朝廷へ政権を返上しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0146",
+      "question": "室町幕府の名称の由来となった義満の邸宅の別名は？",
+      "choices": [
+        "黒書院",
+        "東山殿",
+        "花の御所",
+        "聚楽第"
+      ],
+      "answer": "花の御所",
+      "explanation": "京都の室町に建てられた邸宅は花の御所と呼ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "ジャパンサーチ 足利義満",
+          "url": "https://jpsearch.go.jp/gallery/ndl-JVK2pJ3xwPu34K"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0147",
+      "question": "銀閣寺が代表する文化は？",
+      "choices": [
+        "飛鳥文化",
+        "国風文化",
+        "化政文化",
+        "東山文化"
+      ],
+      "answer": "東山文化",
+      "explanation": "東山文化は禅の影響を受けた美意識などが特徴です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0148",
+      "question": "享保の改革を行った将軍は？",
+      "choices": [
+        "徳川家宣",
+        "徳川吉宗",
+        "徳川秀忠",
+        "徳川家斉"
+      ],
+      "answer": "徳川吉宗",
+      "explanation": "吉宗は1716年に将軍となり幕政を改革しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0149",
+      "question": "古今和歌集の撰者に含まれる歌人は？",
+      "choices": [
+        "山上憶良",
+        "西行",
+        "紀貫之",
+        "藤原定家"
+      ],
+      "answer": "紀貫之",
+      "explanation": "紀貫之はこの勅撰集を編んだ歌人の一人です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 古今和歌集",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_003.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0150",
+      "question": "1800年から全国測量を進めた人物は？",
+      "choices": [
+        "杉田玄白",
+        "間宮林蔵",
+        "伊能忠敬",
+        "平賀源内"
+      ],
+      "answer": "伊能忠敬",
+      "explanation": "伊能忠敬の測量は精密な日本地図の作成につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0151",
+      "question": "平城京から平安京に移る前に置かれた都は？",
+      "choices": [
+        "福原京",
+        "難波京",
+        "長岡京",
+        "恭仁京"
+      ],
+      "answer": "長岡京",
+      "explanation": "784年に長岡京へ移り、794年に平安京への遷都が行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0152",
+      "question": "原の辻遺跡がある島は？",
+      "choices": [
+        "淡路島",
+        "壱岐",
+        "佐渡",
+        "屋久島"
+      ],
+      "answer": "壱岐",
+      "explanation": "壱岐の原の辻遺跡は古代の海上交流を物語ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "九州国立博物館 よみがえる弥生都市",
+          "url": "https://www.kyuhaku.jp/exhibition/exhibition_pre35.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0153",
+      "question": "大名統制のため1615年に定められた法令は？",
+      "choices": [
+        "公事方御定書",
+        "御成敗式目",
+        "武家諸法度",
+        "五箇条の御誓文"
+      ],
+      "answer": "武家諸法度",
+      "explanation": "諸大名が従うべき規律を定めた法令でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0154",
+      "question": "近世に大名が城を中心に整備した町は？",
+      "choices": [
+        "門前町",
+        "宿場町",
+        "港町",
+        "城下町"
+      ],
+      "answer": "城下町",
+      "explanation": "城を核に政治と経済の機能が集められました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第3展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room3/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0155",
+      "question": "律令制で稲を納める税は？",
+      "choices": [
+        "租",
+        "庸",
+        "関銭",
+        "調"
+      ],
+      "answer": "租",
+      "explanation": "租は田の収穫にかけられる税でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0156",
+      "question": "明治政府が文部省を設置した年は？",
+      "choices": [
+        "1868年",
+        "1900年",
+        "1871年",
+        "1889年"
+      ],
+      "answer": "1871年",
+      "explanation": "1871年に教育行政を担う省が設けられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 明治時代教育関係年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/meiji/history.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0157",
+      "question": "1900年に結成された明治期の主要政党は？",
+      "choices": [
+        "立憲政友会",
+        "立憲民政党",
+        "新自由クラブ",
+        "社会大衆党"
+      ],
+      "answer": "立憲政友会",
+      "explanation": "立憲政友会はその後の政党政治で大きな役割を担いました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0158",
+      "question": "明治6年の政変後、板垣退助らが結成した政治団体は？",
+      "choices": [
+        "立憲民政党",
+        "立憲政友会",
+        "憲政党",
+        "愛国公党"
+      ],
+      "answer": "愛国公党",
+      "explanation": "愛国公党は1874年に自由民権運動の流れの中で結成されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0159",
+      "question": "明治政府が1872年に公布した教育制度の名は？",
+      "choices": [
+        "教育基本法",
+        "学制",
+        "学校令",
+        "教育勅語"
+      ],
+      "answer": "学制",
+      "explanation": "学制は近代の学校制度を築く出発点となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0160",
+      "question": "京都から見て鎌倉幕府の本拠地はどの地域に属した？",
+      "choices": [
+        "南島",
+        "西国",
+        "東国",
+        "蝦夷地"
+      ],
+      "answer": "東国",
+      "explanation": "鎌倉の幕府と京都の朝廷は東西の政治的中心でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第2展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room2/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0161",
+      "question": "1894年に領事裁判権を撤廃する条約を結んだ国は？",
+      "choices": [
+        "スペイン",
+        "オランダ",
+        "イギリス",
+        "ポルトガル"
+      ],
+      "answer": "イギリス",
+      "explanation": "日英通商航海条約は不平等条約の改正につながりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0162",
+      "question": "福岡市にある鴻臚館跡は、主にどの時代の対外交流を伝える遺跡？",
+      "choices": [
+        "江戸時代",
+        "古代",
+        "昭和時代",
+        "明治時代"
+      ],
+      "answer": "古代",
+      "explanation": "鴻臚館は古代の外国使節などとの交流に関わる施設でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立歴史民俗博物館 第1展示室",
+          "url": "https://www.rekihaku.ac.jp/exhibitions/room1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0163",
+      "question": "1874年に提出された国会設立を求める建白書は？",
+      "choices": [
+        "王政復古の大号令",
+        "五箇条の御誓文",
+        "民撰議院設立建白書",
+        "憲法十七条"
+      ],
+      "answer": "民撰議院設立建白書",
+      "explanation": "国民の代表による議院設立を求めた文書です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表8",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0164",
+      "question": "法然が開いた仏教の宗派は？",
+      "choices": [
+        "浄土宗",
+        "臨済宗",
+        "浄土真宗",
+        "曹洞宗"
+      ],
+      "answer": "浄土宗",
+      "explanation": "法然の教えから浄土宗が開かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文化庁 宗教年鑑 令和6年版 仏教と仏教系の諸教団",
+          "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r06nenkan.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0165",
+      "question": "1940年の新体制運動で発足した政治組織は？",
+      "choices": [
+        "立憲政友会",
+        "自由党",
+        "大政翼賛会",
+        "日本社会党"
+      ],
+      "answer": "大政翼賛会",
+      "explanation": "政党の解党が進む中、大政翼賛会が成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0166",
+      "question": "平安時代末期に朝廷の争いから起きた1156年の内乱は？",
+      "choices": [
+        "承久の乱",
+        "応仁の乱",
+        "壬申の乱",
+        "保元の乱"
+      ],
+      "answer": "保元の乱",
+      "explanation": "保元の乱の後、武士の政治的な存在感が高まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0167",
+      "question": "701年に整えられた律令は？",
+      "choices": [
+        "大宝律令",
+        "御成敗式目",
+        "武家諸法度",
+        "養老律令"
+      ],
+      "answer": "大宝律令",
+      "explanation": "大宝律令は古代の国家統治を支える法典です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0168",
+      "question": "607年に隋に派遣された人物は？",
+      "choices": [
+        "菅原道真",
+        "阿倍仲麻呂",
+        "小野妹子",
+        "吉備真備"
+      ],
+      "answer": "小野妹子",
+      "explanation": "小野妹子は遣隋使として中国へ渡りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表1",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0169",
+      "question": "新井白石の意見が政治に取り入れられた改革は？",
+      "choices": [
+        "享保の改革",
+        "正徳の治",
+        "寛政の改革",
+        "天保の改革"
+      ],
+      "answer": "正徳の治",
+      "explanation": "新井白石は政治や外交の立て直しに取り組みました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0170",
+      "question": "1925年、納税額による衆議院選挙権の制限をなくした法律は？",
+      "choices": [
+        "国家総動員法",
+        "治安維持法",
+        "国籍法",
+        "普通選挙法"
+      ],
+      "answer": "普通選挙法",
+      "explanation": "当時は成人男性に限る普通選挙でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表10",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou10.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0171",
+      "question": "関税自主権の回復が実現した年は？",
+      "choices": [
+        "1925年",
+        "1911年",
+        "1890年",
+        "1858年"
+      ],
+      "answer": "1911年",
+      "explanation": "明治末期に条約改正の大きな目標が達成されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表9",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou9.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0172",
+      "question": "浄土真宗の教団を発展させ、御文章で教えを伝えた僧は？",
+      "choices": [
+        "親鸞",
+        "蓮如",
+        "道元",
+        "覚如"
+      ],
+      "answer": "蓮如",
+      "explanation": "蓮如は手紙を通じて教えを広め、本願寺教団の発展に貢献しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省 高等学校倫理教科書検定資料",
+          "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2017/05/15/1371009_006.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0173",
+      "question": "金閣寺が代表する室町時代の文化は？",
+      "choices": [
+        "東山文化",
+        "天平文化",
+        "北山文化",
+        "元禄文化"
+      ],
+      "answer": "北山文化",
+      "explanation": "北山文化は豪華な建築などで知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "京都市 こども情報館 みてみよう歴史",
+          "url": "https://www.city.kyoto.lg.jp/sogo/page/0000097185.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0174",
+      "question": "何度も渡航に失敗しながら奈良時代に日本に来た唐の僧は？",
+      "choices": [
+        "空海",
+        "玄奘",
+        "鑑真",
+        "最澄"
+      ],
+      "answer": "鑑真",
+      "explanation": "鑑真は苦難の末、日本で仏教の戒律を伝えました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "奈良国立博物館 正倉院展用語解説 鑑真",
+          "url": "https://shosointen-glossary.narahaku.go.jp/ganjin/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0175",
+      "question": "富岡製糸場がある都道府県は？",
+      "choices": [
+        "長野県",
+        "埼玉県",
+        "群馬県",
+        "栃木県"
+      ],
+      "answer": "群馬県",
+      "explanation": "富岡製糸場は明治初期に建設された官営工場です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0176",
+      "question": "1924年の第二次護憲運動後に内閣を組織した政治家は？",
+      "choices": [
+        "高橋是清",
+        "田中義一",
+        "加藤高明",
+        "犬養毅"
+      ],
+      "answer": "加藤高明",
+      "explanation": "加藤高明内閣は1924年に成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0177",
+      "question": "『正法眼蔵』は誰の著作？",
+      "choices": [
+        "日蓮",
+        "栄西",
+        "道元",
+        "空海"
+      ],
+      "answer": "道元",
+      "explanation": "曹洞宗の道元が著した仏教書です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "文部科学省 高等学校倫理教科書検定資料",
+          "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2017/05/15/1371009_006.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0178",
+      "question": "日清戦争の講和条約は？",
+      "choices": [
+        "日米和親条約",
+        "サンフランシスコ平和条約",
+        "ポーツマス条約",
+        "下関条約"
+      ],
+      "answer": "下関条約",
+      "explanation": "1895年に下関で講和条約が締結されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表9",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou9.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0179",
+      "question": "1868年、新政府が基本方針を示した文書は？",
+      "choices": [
+        "武家諸法度",
+        "教育勅語",
+        "十七条の憲法",
+        "五箇条の御誓文"
+      ],
+      "answer": "五箇条の御誓文",
+      "explanation": "明治新政府の政治方針を示す文書です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表7",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0180",
+      "question": "日本が1920年に加盟した国際機関は？",
+      "choices": [
+        "国際連合",
+        "世界貿易機関",
+        "国際連盟",
+        "欧州連合"
+      ],
+      "answer": "国際連盟",
+      "explanation": "第一次世界大戦後に国際連盟が成立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 史料にみる日本の近代 年表",
+          "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0181",
+      "question": "ワシントン会議が始まったのはどの時代？",
+      "choices": [
+        "大正時代",
+        "明治時代",
+        "平成時代",
+        "昭和時代"
+      ],
+      "answer": "大正時代",
+      "explanation": "1921年に国際的な軍縮などを協議する会議が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表10",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou10.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0182",
+      "question": "明治の地租改正で課税の基準となったものは？",
+      "choices": [
+        "家族の人数",
+        "家屋の高さ",
+        "毎年の収穫量",
+        "地価"
+      ],
+      "answer": "地価",
+      "explanation": "土地の価額を基準として税額が決められました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国税庁 税務大学校 地租改正と地券発行",
+          "url": "https://www.nta.go.jp/about/organization/ntc/sozei/shiryou/library/05.htm"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0183",
+      "question": "明治時代、教員養成を目的とした学校は何と呼ばれた？",
+      "choices": [
+        "藩校",
+        "師範学校",
+        "郷校",
+        "寺子屋"
+      ],
+      "answer": "師範学校",
+      "explanation": "明治5年に東京に師範学校が置かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立公文書館 明治時代教育関係年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/meiji/history.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0184",
+      "question": "町人の生活を題材にした人形浄瑠璃の作品を多く書いた人物は？",
+      "choices": [
+        "近松門左衛門",
+        "松尾芭蕉",
+        "滝沢馬琴",
+        "井原西鶴"
+      ],
+      "answer": "近松門左衛門",
+      "explanation": "近松は町人を主人公にした世話浄瑠璃で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 元禄文化",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc13/jidai/kamigata/p2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0185",
+      "question": "1901年に操業を始めた官営製鉄所は？",
+      "choices": [
+        "八幡製鉄所",
+        "釜石製鉄所",
+        "室蘭製鉄所",
+        "広畑製鉄所"
+      ],
+      "answer": "八幡製鉄所",
+      "explanation": "官営八幡製鉄所は日本の近代工業の発展を支えました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表9",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou9.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0186",
+      "question": "寛政の改革を主導した人物は？",
+      "choices": [
+        "田沼意次",
+        "新井白石",
+        "水野忠邦",
+        "松平定信"
+      ],
+      "answer": "松平定信",
+      "explanation": "松平定信は1787年に老中となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表5",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou5.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0187",
+      "question": "壇ノ浦がある都道府県は？",
+      "choices": [
+        "福岡県",
+        "香川県",
+        "山口県",
+        "広島県"
+      ],
+      "answer": "山口県",
+      "explanation": "壇ノ浦は山口県下関市の関門海峡に面した場所です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表2",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0188",
+      "question": "元禄文化の中心となった地域は？",
+      "choices": [
+        "東北",
+        "上方",
+        "琉球",
+        "蝦夷地"
+      ],
+      "answer": "上方",
+      "explanation": "京都や大坂などで町人文化が発展しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 元禄文化",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc13/jidai/kamigata/p2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0189",
+      "question": "1946年の衆議院総選挙で選挙権を持った男女の最低年齢は？",
+      "choices": [
+        "25歳",
+        "30歳",
+        "20歳",
+        "18歳"
+      ],
+      "answer": "20歳",
+      "explanation": "当時の選挙法で投票できるのは満20歳以上でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 総選挙",
+          "url": "https://www.ndl.go.jp/modern/cha5/description05.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0190",
+      "question": "『世間胸算用』を書いた江戸時代の作家は？",
+      "choices": [
+        "十返舎一九",
+        "式亭三馬",
+        "井原西鶴",
+        "曲亭馬琴"
+      ],
+      "answer": "井原西鶴",
+      "explanation": "町人の経済生活などを描いた浮世草子で知られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 元禄文化",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc13/jidai/kamigata/p2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0191",
+      "question": "『土佐日記』を著した歌人は？",
+      "choices": [
+        "紀貫之",
+        "柿本人麻呂",
+        "藤原定家",
+        "在原業平"
+      ],
+      "answer": "紀貫之",
+      "explanation": "紀貫之は土佐から都へ帰る旅を日記文学にしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国文学研究資料館 源氏物語と平安文学",
+          "url": "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_010.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0192",
+      "question": "本居宣長が入門した国学者は？",
+      "choices": [
+        "契沖",
+        "平田篤胤",
+        "荷田春満",
+        "賀茂真淵"
+      ],
+      "answer": "賀茂真淵",
+      "explanation": "1764年に賀茂真淵の門下に入りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 国学者、儒学者",
+          "url": "https://www.ndl.go.jp/jikihitsu/part1/s2_1/"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0193",
+      "question": "1467年に始まり戦国時代への転換点となった内乱は？",
+      "choices": [
+        "承久の乱",
+        "保元の乱",
+        "島原・天草一揆",
+        "応仁の乱"
+      ],
+      "answer": "応仁の乱",
+      "explanation": "応仁の乱は室町幕府の権威が弱まる契機となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0194",
+      "question": "正倉院の正倉に用いられている伝統的な建築構造は？",
+      "choices": [
+        "数寄屋造",
+        "校倉造",
+        "寝殿造",
+        "書院造"
+      ],
+      "answer": "校倉造",
+      "explanation": "木材を組み合わせて壁を作る特徴的な構造です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "奈良市観光協会 正倉院「正倉」",
+          "url": "https://narashikanko.or.jp/spot/detail_10099.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0195",
+      "question": "1858年に結んだアメリカとの通商条約で日本に欠けていた権利は？",
+      "choices": [
+        "関税自主権",
+        "参政権",
+        "漁業権",
+        "著作権"
+      ],
+      "answer": "関税自主権",
+      "explanation": "関税率を日本が自ら決定できない不平等な内容でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表6",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou6.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0196",
+      "question": "世阿弥の父で能の発展に貢献した人物は？",
+      "choices": [
+        "観阿弥",
+        "金春禅竹",
+        "竹本義太夫",
+        "出雲阿国"
+      ],
+      "answer": "観阿弥",
+      "explanation": "観阿弥と世阿弥の親子は能の発展に大きく貢献しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 世阿弥の業績",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/zeami/gyouseki/index.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0197",
+      "question": "『曽根崎心中』が初演された劇場は？",
+      "choices": [
+        "竹本座",
+        "帝国劇場",
+        "中村座",
+        "市村座"
+      ],
+      "answer": "竹本座",
+      "explanation": "近松の作品は大坂の竹本座で評判となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "日本芸術文化振興会 文化デジタルライブラリー 元禄時代の芸能",
+          "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc13/jidai/ningyo/p3.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0198",
+      "question": "長崎の出島で江戸時代に貿易を続けたヨーロッパの国は？",
+      "choices": [
+        "イギリス",
+        "スペイン",
+        "オランダ",
+        "フランス"
+      ],
+      "answer": "オランダ",
+      "explanation": "貿易統制の下でもオランダの商館は存続しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "国立国会図書館 出島の商館",
+          "url": "https://www.ndl.go.jp/nichiran/s1/s1_2.html"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0199",
+      "question": "秀吉の全国統一が実現した年は？",
+      "choices": [
+        "1590年",
+        "1582年",
+        "1603年",
+        "1573年"
+      ],
+      "answer": "1590年",
+      "explanation": "1590年は豊臣秀吉の全国統一の年とされます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "千葉県教育委員会 歴史年表4",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/documents/rekishinenpyou4.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "japanese-history-0200",
+      "question": "江戸時代に朝鮮との外交を仲介した藩は？",
+      "choices": [
+        "加賀藩",
+        "松前藩",
+        "薩摩藩",
+        "対馬藩"
+      ],
+      "answer": "対馬藩",
+      "explanation": "対馬藩は日本と朝鮮の外交・交易の窓口でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-30",
+      "sources": [
+        {
+          "title": "長崎税関 江戸時代の鎖国政策",
+          "url": "https://www.customs.go.jp/nagasaki/content/20210831nagasakizeikan.pdf#page=10"
+        }
+      ]
+    }
+  ]
 }
