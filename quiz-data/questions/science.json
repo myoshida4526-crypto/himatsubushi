@@ -1,5 +1,4006 @@
 {
   "schemaVersion": 1,
   "genre": "science",
-  "questions": []
+  "questions": [
+    {
+      "id": "science-0001",
+      "question": "木星の環を1979年に発見した探査機は？",
+      "choices": [
+        "はやぶさ2",
+        "ボイジャー1号",
+        "ニュー・ホライズンズ",
+        "カッシーニ"
+      ],
+      "answer": "ボイジャー1号",
+      "explanation": "土星ほど目立ちませんが、木星にも環があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Jupiter Facts",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0002",
+      "question": "彗星の核の主な材料は？",
+      "choices": [
+        "液体の鉄だけ",
+        "高温のプラズマだけ",
+        "氷と塵など",
+        "ダイヤモンドだけ"
+      ],
+      "answer": "氷と塵など",
+      "explanation": "彗星は氷や塵などを含む小天体です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Comet Facts",
+          "url": "https://science.nasa.gov/solar-system/comets/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0003",
+      "question": "細いガラス管に水が自然に上昇する現象は？",
+      "choices": [
+        "熱膨張",
+        "ブラウン運動",
+        "毛細管現象",
+        "電気泳動"
+      ],
+      "answer": "毛細管現象",
+      "explanation": "液体と管の壁との引力などが関係します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0004",
+      "question": "明け方に東の空で明けの明星と呼ばれる惑星は？",
+      "choices": [
+        "木星",
+        "土星",
+        "金星",
+        "海王星"
+      ],
+      "answer": "金星",
+      "explanation": "金星は明けの明星や宵の明星として見られます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Venus Facts",
+          "url": "https://science.nasa.gov/venus/venus-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0005",
+      "question": "風向や風速が急変する地点を結んだ線は？",
+      "choices": [
+        "等高線",
+        "シアーライン",
+        "等深線",
+        "等温線"
+      ],
+      "answer": "シアーライン",
+      "explanation": "気象学では風の変化が急な境界をこう呼びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「気圧配置・気団・前線」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0006",
+      "question": "複数の火口が直線状に並んだものは？",
+      "choices": [
+        "褶曲",
+        "海溝",
+        "火口列",
+        "砂州"
+      ],
+      "answer": "火口列",
+      "explanation": "火口が列をなして並ぶ火山地形です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山体・火山地形に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/chikei.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0007",
+      "question": "ブラックホールで光すら外に戻れなくなる境界は？",
+      "choices": [
+        "黄道面",
+        "事象の地平面",
+        "赤道面",
+        "天の赤道"
+      ],
+      "answer": "事象の地平面",
+      "explanation": "事象の地平面より内側からは光も脱出できません。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Black Holes",
+          "url": "https://science.nasa.gov/universe/black-holes/"
+        }
+      ]
+    },
+    {
+      "id": "science-0008",
+      "question": "人の血液で酸素を運ぶ主要な細胞は？",
+      "choices": [
+        "赤血球",
+        "好中球",
+        "単球",
+        "リンパ球"
+      ],
+      "answer": "赤血球",
+      "explanation": "内部にヘモグロビンを含みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 40 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/40-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0009",
+      "question": "太陽のような恒星が外層を放出した後に生じるガスの雲は？",
+      "choices": [
+        "流星群",
+        "暗黒物質",
+        "小惑星帯",
+        "惑星状星雲"
+      ],
+      "answer": "惑星状星雲",
+      "explanation": "恒星から放出されたガスが広がってできます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Stars",
+          "url": "https://science.nasa.gov/universe/stars/"
+        }
+      ]
+    },
+    {
+      "id": "science-0010",
+      "question": "気管から分かれて肺へ空気を送る管は？",
+      "choices": [
+        "胆管",
+        "食道",
+        "尿管",
+        "気管支"
+      ],
+      "answer": "気管支",
+      "explanation": "左右に分岐して肺の内部につながります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 39 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/39-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0011",
+      "question": "関節のある付属肢を持つ動物の分類は？",
+      "choices": [
+        "刺胞動物",
+        "節足動物",
+        "軟体動物",
+        "環形動物"
+      ],
+      "answer": "節足動物",
+      "explanation": "昆虫などのグループです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 28 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/28-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0012",
+      "question": "地球の磁場を生む主な流体運動が起こる層は？",
+      "choices": [
+        "地殻",
+        "対流圏",
+        "内核",
+        "外核"
+      ],
+      "answer": "外核",
+      "explanation": "液体の金属が外核で運動することで磁場が生じます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA — Earth's Magnetosphere: Protecting Our Planet from Harmful Space Energy",
+          "url": "https://science.nasa.gov/science-research/earth-science/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy/"
+        }
+      ]
+    },
+    {
+      "id": "science-0013",
+      "question": "北西太平洋の亜熱帯高気圧域で発生する気団は？",
+      "choices": [
+        "小笠原気団",
+        "シベリア気団",
+        "オホーツク海気団",
+        "北極気団"
+      ],
+      "answer": "小笠原気団",
+      "explanation": "海洋性の熱帯気団です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「気圧配置・気団・前線」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0014",
+      "question": "太陽系の惑星で太陽に最も近いのは？",
+      "choices": [
+        "地球",
+        "火星",
+        "金星",
+        "水星"
+      ],
+      "answer": "水星",
+      "explanation": "水星は太陽の最も近くを公転する惑星です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Mercury Facts",
+          "url": "https://science.nasa.gov/mercury/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0015",
+      "question": "海王星最大の衛星で、海王星の自転と逆向きに公転するのは？",
+      "choices": [
+        "イオ",
+        "タイタン",
+        "トリトン",
+        "ガニメデ"
+      ],
+      "answer": "トリトン",
+      "explanation": "トリトンは逆行軌道を持つ海王星の衛星です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Neptune Facts",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0016",
+      "question": "植物が光合成の原料として大気中から取り込む気体は？",
+      "choices": [
+        "二酸化炭素",
+        "ヘリウム",
+        "窒素",
+        "アルゴン"
+      ],
+      "answer": "二酸化炭素",
+      "explanation": "炭素を取り込み有機物を作ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 8 Summary",
+          "url": "https://openstax.org/books/biology-2e/pages/8-chapter-summary"
+        }
+      ]
+    },
+    {
+      "id": "science-0017",
+      "question": "液体の量を精密に調節しながら滴定に使う器具は？",
+      "choices": [
+        "試験管",
+        "ビュレット",
+        "蒸発皿",
+        "乳鉢"
+      ],
+      "answer": "ビュレット",
+      "explanation": "目盛りとコックを備えた細長い器具です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0018",
+      "question": "サンゴなど石灰質の殻を持つ生物に由来する代表的な堆積岩は？",
+      "choices": [
+        "花崗岩",
+        "安山岩",
+        "玄武岩",
+        "石灰岩"
+      ],
+      "answer": "石灰岩",
+      "explanation": "生物の石灰質の遺骸が岩石の材料となります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質調査総合センター「岩石の分類」",
+          "url": "https://www.gsj.jp/geology/fault-fold/formation/r-classification/index.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0019",
+      "question": "血管の傷口に集まって止血のための栓を作る血液の有形成分は？",
+      "choices": [
+        "赤血球",
+        "血漿",
+        "リンパ球",
+        "血小板"
+      ],
+      "answer": "血小板",
+      "explanation": "血小板は傷口で集まり、止血に重要な役割を果たします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 40 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/40-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0020",
+      "question": "地球と比べて自転軸が大きく傾き、横倒しに近い姿勢で回る惑星は？",
+      "choices": [
+        "天王星",
+        "木星",
+        "水星",
+        "地球"
+      ],
+      "answer": "天王星",
+      "explanation": "天王星の自転軸の傾きは約98度です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Uranus Facts",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0021",
+      "question": "光と音のうち、真空を伝わることができるのは？",
+      "choices": [
+        "光だけ",
+        "両方",
+        "音だけ",
+        "どちらも不可"
+      ],
+      "answer": "光だけ",
+      "explanation": "音には伝わるための物質が必要です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 13 Section Summary",
+          "url": "https://openstax.org/books/physics/pages/13-section-summary"
+        }
+      ]
+    },
+    {
+      "id": "science-0022",
+      "question": "食物連鎖の頂点に位置する消費者は？",
+      "choices": [
+        "分解者",
+        "頂点捕食者",
+        "生産者",
+        "一次消費者"
+      ],
+      "answer": "頂点捕食者",
+      "explanation": "食物連鎖の上位にいる生物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 46 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/46-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0023",
+      "question": "ガラスのように原子の並びに長距離の規則性がない固体は？",
+      "choices": [
+        "気体",
+        "電解質",
+        "非晶質",
+        "単結晶"
+      ],
+      "answer": "非晶質",
+      "explanation": "アモルファスとも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0024",
+      "question": "天文学で用いる1光年は何を表す単位？",
+      "choices": [
+        "温度",
+        "時間",
+        "質量",
+        "距離"
+      ],
+      "answer": "距離",
+      "explanation": "光が真空中を1年間に進む距離です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0025",
+      "question": "騒音のレベルを示す際によく使われる単位は？",
+      "choices": [
+        "アンペア",
+        "ルーメン",
+        "オーム",
+        "デシベル"
+      ],
+      "answer": "デシベル",
+      "explanation": "音の強さのレベルなどをdBで表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0026",
+      "question": "性染色体以外の染色体を何という？",
+      "choices": [
+        "相同染色体",
+        "常染色体",
+        "環状染色体",
+        "巨大染色体"
+      ],
+      "answer": "常染色体",
+      "explanation": "性染色体と区別する分類です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 12 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/12-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0027",
+      "question": "季節ごとに特徴的な風向を示す広域の風は？",
+      "choices": [
+        "海風",
+        "陸風",
+        "谷風",
+        "季節風"
+      ],
+      "answer": "季節風",
+      "explanation": "冬と夏などで卓越する風向が変化します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「風」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0028",
+      "question": "積乱雲から降る直径5mm以上の氷の粒は？",
+      "choices": [
+        "ひょう",
+        "雪",
+        "霧雨",
+        "あられ"
+      ],
+      "answer": "ひょう",
+      "explanation": "気象庁では氷の粒の大きさでひょうとあられを区別します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「降水」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0029",
+      "question": "心臓から全身に血液を送り出す主要な動脈は？",
+      "choices": [
+        "肺動脈",
+        "大静脈",
+        "肺静脈",
+        "大動脈"
+      ],
+      "answer": "大動脈",
+      "explanation": "左心室から出て全身への血流を担います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 40 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/40-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0030",
+      "question": "種子を作らない維管束植物の仲間は？",
+      "choices": [
+        "被子植物",
+        "シダ植物",
+        "裸子植物",
+        "菌類"
+      ],
+      "answer": "シダ植物",
+      "explanation": "シダ類は胞子で繁殖します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 25 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/25-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0031",
+      "question": "電流の向きが周期的に入れ替わる電気は？",
+      "choices": [
+        "誘導電荷",
+        "直流",
+        "交流",
+        "静電気"
+      ],
+      "answer": "交流",
+      "explanation": "家庭のコンセントから供給される電気は交流です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 19 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/19-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0032",
+      "question": "生物と周囲の非生物的環境をまとめた系は？",
+      "choices": [
+        "個体群",
+        "器官系",
+        "生態系",
+        "染色体"
+      ],
+      "answer": "生態系",
+      "explanation": "生物と環境の相互作用を含みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 1 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/1-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0033",
+      "question": "マグマが地下深くでゆっくり冷えてできる岩石は？",
+      "choices": [
+        "変成岩",
+        "堆積岩",
+        "深成岩",
+        "火山岩"
+      ],
+      "answer": "深成岩",
+      "explanation": "地下深部で時間をかけて冷え固まります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質標本館「岩石分類の解説」",
+          "url": "https://www.gsj.jp/Muse/QR/hyohon/Rock/set-clasR.htm"
+        }
+      ]
+    },
+    {
+      "id": "science-0034",
+      "question": "地殻と外核の間にある最も厚い層は？",
+      "choices": [
+        "マントル",
+        "対流圏",
+        "内核",
+        "電離圏"
+      ],
+      "answer": "マントル",
+      "explanation": "マントルは地球の内部の大部分を占める層です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0035",
+      "question": "原子番号86の希ガスは？",
+      "choices": [
+        "クリプトン",
+        "ラドン",
+        "アルゴン",
+        "ネオン"
+      ],
+      "answer": "ラドン",
+      "explanation": "ラドンは周期表の18族です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0036",
+      "question": "細胞が成長して分裂するまでの一連の過程は？",
+      "choices": [
+        "免疫反応",
+        "細胞周期",
+        "生活環",
+        "食物連鎖"
+      ],
+      "answer": "細胞周期",
+      "explanation": "細胞は一定の段階を経て分裂します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0037",
+      "question": "天王星とともに「巨大氷惑星」に分類される惑星は？",
+      "choices": [
+        "火星",
+        "土星",
+        "木星",
+        "海王星"
+      ],
+      "answer": "海王星",
+      "explanation": "天王星と海王星は巨大氷惑星に分類されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Uranus Facts",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0038",
+      "question": "地球の固体部分の最も外側にある薄い層は？",
+      "choices": [
+        "内核",
+        "外核",
+        "地殻",
+        "下部マントル"
+      ],
+      "answer": "地殻",
+      "explanation": "地殻は地球の内部構造の最外層です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0039",
+      "question": "火山噴出物のうち直径2mm未満の粒子は？",
+      "choices": [
+        "火山弾",
+        "火山灰",
+        "溶岩塊",
+        "砂岩"
+      ],
+      "answer": "火山灰",
+      "explanation": "火山灰は非常に細かい火山噴出物です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山噴出物に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/funshutsubutsu.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0040",
+      "question": "近づく救急車と遠ざかる救急車でサイレンの高さが違って聞こえる現象は？",
+      "choices": [
+        "ゼーベック効果",
+        "ドップラー効果",
+        "ジュール効果",
+        "光電効果"
+      ],
+      "answer": "ドップラー効果",
+      "explanation": "音源と聞き手の相対的な運動で周波数が変わって聞こえます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0041",
+      "question": "地震が放出するエネルギーに関係する、地震そのものの規模の指標は？",
+      "choices": [
+        "マグニチュード",
+        "海抜",
+        "気圧",
+        "震度"
+      ],
+      "answer": "マグニチュード",
+      "explanation": "マグニチュードは地震の規模、震度は地点ごとの揺れを示します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「震度・マグニチュード・地震情報について」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq27.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0042",
+      "question": "広い範囲で温度や水蒸気量がほぼ一様な空気のかたまりは？",
+      "choices": [
+        "前線",
+        "積乱雲",
+        "等圧線",
+        "気団"
+      ],
+      "answer": "気団",
+      "explanation": "性質の似た空気が広い範囲を占めるものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「気圧配置・気団・前線」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0043",
+      "question": "電気エネルギーを回転などの運動に変える装置は？",
+      "choices": [
+        "整流器",
+        "発電機",
+        "電動機",
+        "変圧器"
+      ],
+      "answer": "電動機",
+      "explanation": "モーターとも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 20 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/20-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0044",
+      "question": "少量の酸や塩基を加えてもpHが変わりにくい溶液は？",
+      "choices": [
+        "飽和溶液",
+        "緩衝液",
+        "懸濁液",
+        "蒸留水"
+      ],
+      "answer": "緩衝液",
+      "explanation": "酸や塩基の影響を抑える仕組みがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0045",
+      "question": "酸素を必要とせずに増殖できる性質を何という？",
+      "choices": [
+        "嫌気性",
+        "好塩性",
+        "好酸性",
+        "好気性"
+      ],
+      "answer": "嫌気性",
+      "explanation": "酸素を使わない生育の性質です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 22 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/22-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0046",
+      "question": "地球の中心部にある固体の金属主体の層は？",
+      "choices": [
+        "地殻",
+        "外核",
+        "海洋プレート",
+        "内核"
+      ],
+      "answer": "内核",
+      "explanation": "内核の主成分は鉄などの金属です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0047",
+      "question": "活発な火山活動で知られる木星の衛星は？",
+      "choices": [
+        "月",
+        "タイタン",
+        "イオ",
+        "フォボス"
+      ],
+      "answer": "イオ",
+      "explanation": "イオでは多数の火山が活動しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Jupiter Facts",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0048",
+      "question": "火山噴出物と高温のガスが混ざって斜面を流れ下る現象は？",
+      "choices": [
+        "火砕流",
+        "海流",
+        "潮流",
+        "偏西風"
+      ],
+      "answer": "火砕流",
+      "explanation": "高温の火山物質とガスが一体となって流れます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山活動全般に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/katsudo.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0049",
+      "question": "鍋の金属製の柄が熱くなる主な仕組みは？",
+      "choices": [
+        "蒸発",
+        "対流",
+        "熱伝導",
+        "凝結"
+      ],
+      "answer": "熱伝導",
+      "explanation": "金属の内部を熱が伝わります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 11 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0050",
+      "question": "木星の自転周期はおよそどのくらい？",
+      "choices": [
+        "24時間",
+        "48時間",
+        "100時間",
+        "10時間"
+      ],
+      "answer": "10時間",
+      "explanation": "木星は約9.9時間で一回自転します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Jupiter Facts",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0051",
+      "question": "サメが微弱な電気を感知する感覚器官は？",
+      "choices": [
+        "ロレンチーニ器官",
+        "側線器官",
+        "浮き袋",
+        "松果体"
+      ],
+      "answer": "ロレンチーニ器官",
+      "explanation": "獲物などが作る電場の検出に役立ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 29 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/29-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0052",
+      "question": "日本の気象庁震度階級で最大の震度は？",
+      "choices": [
+        "10",
+        "9",
+        "7",
+        "8"
+      ],
+      "answer": "7",
+      "explanation": "震度階級は0から7まであり、5と6は弱と強に分かれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「震度・マグニチュード・地震情報について」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq27.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0053",
+      "question": "光合成で二酸化炭素を有機物に取り込む反応を何という？",
+      "choices": [
+        "炭素固定",
+        "発酵",
+        "窒素固定",
+        "脱窒"
+      ],
+      "answer": "炭素固定",
+      "explanation": "光合成の炭素同化に関わる過程です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 8 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/8-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0054",
+      "question": "元素の原子番号は、原子核内の何の数を示す？",
+      "choices": [
+        "陽子",
+        "電子殻",
+        "分子",
+        "中性子"
+      ],
+      "answer": "陽子",
+      "explanation": "元素の種類は陽子の数で決まります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0055",
+      "question": "電気の通しやすさによる分類で、銅線のように電流をよく通す物質は？",
+      "choices": [
+        "誘電体",
+        "導体",
+        "半導体",
+        "絶縁体"
+      ],
+      "answer": "導体",
+      "explanation": "金属などでは電荷が移動しやすくなっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 18 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/18-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0056",
+      "question": "気象庁の雨の強さの分類で、1時間に80mm以上の雨は？",
+      "choices": [
+        "強い雨",
+        "やや強い雨",
+        "激しい雨",
+        "猛烈な雨"
+      ],
+      "answer": "猛烈な雨",
+      "explanation": "1時間の雨量によって雨の強さの表現が区分されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「降水」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0057",
+      "question": "地震波のうち、初期微動をもたらす速い方の実体波は？",
+      "choices": [
+        "S波",
+        "電磁波",
+        "P波",
+        "音波"
+      ],
+      "answer": "P波",
+      "explanation": "P波はS波より伝わる速度が速い地震波です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「地震・津波に備えるための知識」",
+          "url": "https://www.data.jma.go.jp/tsu/knowledge/tonankai/sub/06_tonankai_tsu_chishiki/index.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0058",
+      "question": "溶液の微量成分を表すppmは何分の一を単位とする？",
+      "choices": [
+        "10億分の1",
+        "100分の1",
+        "1000分の1",
+        "100万分の1"
+      ],
+      "answer": "100万分の1",
+      "explanation": "ppmはparts per millionの略です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 3 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/3-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0059",
+      "question": "暖房で温まった空気が上昇して熱を運ぶ仕組みは？",
+      "choices": [
+        "昇華",
+        "熱伝導",
+        "対流",
+        "屈折"
+      ],
+      "answer": "対流",
+      "explanation": "液体や気体の移動によって熱が運ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 11 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0060",
+      "question": "土星のA環とB環の間にある大きな隙間は？",
+      "choices": [
+        "カイパーベルト",
+        "キルクウッドの間隙",
+        "オールトの雲",
+        "カッシーニの間隙"
+      ],
+      "answer": "カッシーニの間隙",
+      "explanation": "土星の環の中でも顕著な隙間です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Saturn Facts",
+          "url": "https://science.nasa.gov/saturn/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0061",
+      "question": "原子核の中にあり電荷を持たない粒子は？",
+      "choices": [
+        "陽子",
+        "電子",
+        "中性子",
+        "陽電子"
+      ],
+      "answer": "中性子",
+      "explanation": "陽子とともに原子核を構成します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0062",
+      "question": "周期表の18族に属する元素の総称は？",
+      "choices": [
+        "アルカリ金属",
+        "希ガス",
+        "遷移金属",
+        "ハロゲン"
+      ],
+      "answer": "希ガス",
+      "explanation": "ヘリウムやネオンなどが含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0063",
+      "question": "質量を体積で割って得られる物理量は？",
+      "choices": [
+        "密度",
+        "圧力",
+        "粘度",
+        "濃度"
+      ],
+      "answer": "密度",
+      "explanation": "同じ体積なら密度の大きい物質ほど質量が大きくなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 1 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0064",
+      "question": "体の左右がほぼ鏡像になる構造は？",
+      "choices": [
+        "非相称",
+        "左右相称",
+        "放射相称",
+        "球相称"
+      ],
+      "answer": "左右相称",
+      "explanation": "多くの動物が持つ基本的な体の形です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 27 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/27-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0065",
+      "question": "原子番号79の元素は？",
+      "choices": [
+        "銀",
+        "白金",
+        "銅",
+        "金"
+      ],
+      "answer": "金",
+      "explanation": "金の元素記号はAuです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0066",
+      "question": "ハーバー法で窒素と水素から工業的に作る物質は？",
+      "choices": [
+        "二酸化硫黄",
+        "メタン",
+        "アンモニア",
+        "エタノール"
+      ],
+      "answer": "アンモニア",
+      "explanation": "アンモニアは肥料などの原料になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 18 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/18-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0067",
+      "question": "人の肺で酸素と二酸化炭素の交換が主に行われる部位は？",
+      "choices": [
+        "肺胞",
+        "喉頭",
+        "咽頭",
+        "気管"
+      ],
+      "answer": "肺胞",
+      "explanation": "小さな袋状の構造が多数集まっています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 39 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/39-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0068",
+      "question": "わずかに高さの違う二つの音を鳴らすと音量が周期的に変わる現象は？",
+      "choices": [
+        "反響",
+        "うなり",
+        "減衰",
+        "残響"
+      ],
+      "answer": "うなり",
+      "explanation": "近い周波数の音が重なることで生じます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0069",
+      "question": "血液の有形成分を除いた、凝固前の液体成分は？",
+      "choices": [
+        "血漿",
+        "組織液",
+        "胆汁",
+        "リンパ節"
+      ],
+      "answer": "血漿",
+      "explanation": "水のほかさまざまな溶質を含みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 40 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/40-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0070",
+      "question": "地球の海が占める地表面積の割合はおよそ何％？",
+      "choices": [
+        "50％",
+        "71％",
+        "39％",
+        "90％"
+      ],
+      "answer": "71％",
+      "explanation": "海洋は地球表面のおよそ7割を覆っています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0071",
+      "question": "土星の代表的な環を構成する物質は主に何？",
+      "choices": [
+        "液体の水銀",
+        "溶けた鉄",
+        "氷の粒や岩石",
+        "水蒸気だけ"
+      ],
+      "answer": "氷の粒や岩石",
+      "explanation": "主に氷の粒などが土星の周囲を回っています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Saturn Facts",
+          "url": "https://science.nasa.gov/saturn/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0072",
+      "question": "大気中の窒素を微生物がアンモニアに変える働きは？",
+      "choices": [
+        "窒素固定",
+        "光合成",
+        "脱窒",
+        "蒸散"
+      ],
+      "answer": "窒素固定",
+      "explanation": "生物が利用できる窒素化合物を生じます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 22 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/22-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0073",
+      "question": "周期表の縦の列を何という？",
+      "choices": [
+        "族",
+        "軌道",
+        "系列",
+        "周期"
+      ],
+      "answer": "族",
+      "explanation": "同じ族の元素には性質が似たものが多くあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0074",
+      "question": "水を溶媒とする溶液を何という？",
+      "choices": [
+        "乳濁液",
+        "水溶液",
+        "合金",
+        "懸濁液"
+      ],
+      "answer": "水溶液",
+      "explanation": "水に別の物質が溶けたものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 3 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/3-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0075",
+      "question": "日本付近で夏から秋への移り変わりに長雨をもたらす前線は？",
+      "choices": [
+        "赤道前線",
+        "秋雨前線",
+        "寒帯前線",
+        "梅雨前線"
+      ],
+      "answer": "秋雨前線",
+      "explanation": "秋雨前線は季節の変わり目に停滞して雨をもたらします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「気圧配置・気団・前線」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0076",
+      "question": "ガリレオが観測した木星の四大衛星に含まれないのは？",
+      "choices": [
+        "エウロパ",
+        "タイタン",
+        "カリスト",
+        "イオ"
+      ],
+      "answer": "タイタン",
+      "explanation": "タイタンは土星の衛星です。木星の四大衛星にはガニメデも含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Jupiter Facts",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0077",
+      "question": "真核細胞で細胞呼吸によってATPを作る主要な小器官は？",
+      "choices": [
+        "液胞",
+        "ゴルジ体",
+        "細胞壁",
+        "ミトコンドリア"
+      ],
+      "answer": "ミトコンドリア",
+      "explanation": "細胞の活動に用いるエネルギーの供給を担います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0078",
+      "question": "異なる元素が化学的に結合した純物質は？",
+      "choices": [
+        "単体",
+        "化合物",
+        "混合物",
+        "溶液"
+      ],
+      "answer": "化合物",
+      "explanation": "化合物は一定の組成を持ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 1 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0079",
+      "question": "光を当てた物質から電子が飛び出す現象は？",
+      "choices": [
+        "ドップラー効果",
+        "光電効果",
+        "ホール効果",
+        "圧電効果"
+      ],
+      "answer": "光電効果",
+      "explanation": "光が電子にエネルギーを与えて起こる現象です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 21 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/21-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0080",
+      "question": "積もった雪が風で空中に巻き上げられる現象は？",
+      "choices": [
+        "着氷",
+        "霜",
+        "地吹雪",
+        "霧雨"
+      ],
+      "answer": "地吹雪",
+      "explanation": "新たに雪が降っていなくても起こります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「降水」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0081",
+      "question": "葉の気孔の開閉を調節する一対の細胞は？",
+      "choices": [
+        "根毛細胞",
+        "表皮の毛",
+        "孔辺細胞",
+        "伴細胞"
+      ],
+      "answer": "孔辺細胞",
+      "explanation": "水蒸気や気体の出入りを調節します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 30 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/30-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0082",
+      "question": "カエルやサンショウウオが属する脊椎動物の分類は？",
+      "choices": [
+        "魚類",
+        "哺乳類",
+        "爬虫類",
+        "両生類"
+      ],
+      "answer": "両生類",
+      "explanation": "両生類には脚のないアシナシイモリもいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 29 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/29-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0083",
+      "question": "月の極めて薄い大気を何と呼ぶ？",
+      "choices": [
+        "対流圏",
+        "オゾン層",
+        "外気圏",
+        "成層圏"
+      ],
+      "answer": "外気圏",
+      "explanation": "月には外気圏と呼ばれる非常に希薄な大気があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Moon Facts",
+          "url": "https://science.nasa.gov/moon/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0084",
+      "question": "石灰岩が熱などで再結晶してできる岩石は？",
+      "choices": [
+        "大理石",
+        "玄武岩",
+        "チャート",
+        "凝灰岩"
+      ],
+      "answer": "大理石",
+      "explanation": "大理石は結晶質石灰岩とも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質調査総合センター「岩石の分類」",
+          "url": "https://www.gsj.jp/geology/fault-fold/formation/r-classification/index.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0085",
+      "question": "空気中で平行な光を一点に集める普通のガラスレンズは？",
+      "choices": [
+        "平面ガラス",
+        "すりガラス",
+        "凸レンズ",
+        "凹レンズ"
+      ],
+      "answer": "凸レンズ",
+      "explanation": "中央が厚いレンズは光を収束させます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 16 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/16-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0086",
+      "question": "力の国際単位は？",
+      "choices": [
+        "ワット",
+        "パスカル",
+        "ジュール",
+        "ニュートン"
+      ],
+      "answer": "ニュートン",
+      "explanation": "力の大きさはNで表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0087",
+      "question": "扇形の葉を持ち、裸子植物に分類される木は？",
+      "choices": [
+        "サクラ",
+        "カエデ",
+        "ケヤキ",
+        "イチョウ"
+      ],
+      "answer": "イチョウ",
+      "explanation": "イチョウは種子植物ですが被子植物ではありません。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 26 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/26-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0088",
+      "question": "気体が液体に変化する現象は？",
+      "choices": [
+        "凝縮",
+        "凝固",
+        "昇華",
+        "融解"
+      ],
+      "answer": "凝縮",
+      "explanation": "水蒸気から水滴ができるのが一例です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0089",
+      "question": "電荷を蓄える電子部品は？",
+      "choices": [
+        "スイッチ",
+        "抵抗器",
+        "コンデンサー",
+        "ヒューズ"
+      ],
+      "answer": "コンデンサー",
+      "explanation": "電極間の電場にエネルギーを蓄えます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 18 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/18-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0090",
+      "question": "月面の多くのクレーターを作った主な原因は？",
+      "choices": [
+        "植物の成長",
+        "流水による侵食",
+        "天体の衝突",
+        "恒常的な降雨"
+      ],
+      "answer": "天体の衝突",
+      "explanation": "小天体の衝突跡が月面には数多く残っています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Moon Facts",
+          "url": "https://science.nasa.gov/moon/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0091",
+      "question": "波が境界で跳ね返る現象は？",
+      "choices": [
+        "吸収",
+        "放電",
+        "屈折",
+        "反射"
+      ],
+      "answer": "反射",
+      "explanation": "山びこも音の跳ね返りで起こります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 13 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/13-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0092",
+      "question": "血液と周囲の細胞との物質交換が主に行われる血管は？",
+      "choices": [
+        "大静脈",
+        "毛細血管",
+        "肺動脈",
+        "大動脈"
+      ],
+      "answer": "毛細血管",
+      "explanation": "細い血管の壁を通して物質が交換されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 40 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/40-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0093",
+      "question": "太陽の光が地球に届くまでにおよそどれくらいかかる？",
+      "choices": [
+        "8分",
+        "8秒",
+        "8時間",
+        "8日"
+      ],
+      "answer": "8分",
+      "explanation": "太陽と地球の距離を光が進むには約8分かかります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0094",
+      "question": "動いているボールが運動そのものによって持つエネルギーは？",
+      "choices": [
+        "運動エネルギー",
+        "位置エネルギー",
+        "化学エネルギー",
+        "核エネルギー"
+      ],
+      "answer": "運動エネルギー",
+      "explanation": "物体が動くことによって持つエネルギーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 9 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/9-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0095",
+      "question": "化学反応を元素記号や化学式で表した式は？",
+      "choices": [
+        "化学反応式",
+        "構造式",
+        "分子式",
+        "電子配置図"
+      ],
+      "answer": "化学反応式",
+      "explanation": "反応物と生成物の関係を表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0096",
+      "question": "白色光がプリズムを通ると色ごとに分かれる現象は？",
+      "choices": [
+        "分散",
+        "偏光",
+        "蛍光",
+        "干渉"
+      ],
+      "answer": "分散",
+      "explanation": "波長によって屈折の程度が異なります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 16 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/16-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0097",
+      "question": "酸・塩基の判定に色の変化を利用する物質は？",
+      "choices": [
+        "防腐剤",
+        "還元剤",
+        "乾燥剤",
+        "指示薬"
+      ],
+      "answer": "指示薬",
+      "explanation": "pHによって色が変わる性質を利用します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0098",
+      "question": "液体の蒸気圧が外の圧力と等しくなる温度は？",
+      "choices": [
+        "露点",
+        "凝固点",
+        "沸点",
+        "融点"
+      ],
+      "answer": "沸点",
+      "explanation": "沸点は外部の圧力によって変化します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0099",
+      "question": "白金の元素記号は？",
+      "choices": [
+        "Pu",
+        "Pb",
+        "Pd",
+        "Pt"
+      ],
+      "answer": "Pt",
+      "explanation": "プラチナとも呼ばれる元素です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0100",
+      "question": "春から夏にかけて東北地方などに吹く冷たく湿った東寄りの風は？",
+      "choices": [
+        "からっ風",
+        "春一番",
+        "やませ",
+        "木枯らし"
+      ],
+      "answer": "やませ",
+      "explanation": "冷涼で湿潤な空気を運ぶ風です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「風」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0101",
+      "question": "地下のマグマが地表に流れ出たものは？",
+      "choices": [
+        "溶岩",
+        "化石",
+        "氷床",
+        "地下水"
+      ],
+      "answer": "溶岩",
+      "explanation": "地下ではマグマ、地表に出たものは溶岩と呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山噴出物に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/funshutsubutsu.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0102",
+      "question": "氷が融けて水になるとき、起こる変化の分類は？",
+      "choices": [
+        "核反応",
+        "物理変化",
+        "酸化還元反応",
+        "化学変化"
+      ],
+      "answer": "物理変化",
+      "explanation": "分子の種類は変わらず状態だけが変化します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 1.3 Physical and Chemical Properties",
+          "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties"
+        }
+      ]
+    },
+    {
+      "id": "science-0103",
+      "question": "てこの回転の中心となる点を何という？",
+      "choices": [
+        "力点",
+        "支点",
+        "重心",
+        "作用点"
+      ],
+      "answer": "支点",
+      "explanation": "棒は支点を中心に回転します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 9 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/9-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0104",
+      "question": "太陽系で最も大きな衛星は？",
+      "choices": [
+        "月",
+        "タイタン",
+        "ガニメデ",
+        "トリトン"
+      ],
+      "answer": "ガニメデ",
+      "explanation": "ガニメデは木星の衛星です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Jupiter Facts",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0105",
+      "question": "電場の振動方向が特定の方向にそろった光を何という？",
+      "choices": [
+        "白色光",
+        "散乱光",
+        "偏光",
+        "赤外線"
+      ],
+      "answer": "偏光",
+      "explanation": "偏光板は特定の方向の振動成分を選びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 15 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/15-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0106",
+      "question": "バスが急発進すると体が後ろに傾くのは、何の性質による？",
+      "choices": [
+        "慣性",
+        "弾性",
+        "磁性",
+        "浮力"
+      ],
+      "answer": "慣性",
+      "explanation": "体が静止していた状態を保とうとするためです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0107",
+      "question": "細胞内でタンパク質などの加工・仕分け・輸送に関わる膜構造は？",
+      "choices": [
+        "細胞壁",
+        "中心体",
+        "染色体",
+        "ゴルジ体"
+      ],
+      "answer": "ゴルジ体",
+      "explanation": "物質を小胞などに分けて送り出します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0108",
+      "question": "火山活動でできる大規模なくぼ地は？",
+      "choices": [
+        "カルデラ",
+        "三角州",
+        "フィヨルド",
+        "モレーン"
+      ],
+      "answer": "カルデラ",
+      "explanation": "大規模な噴火に伴う陥没などにより形成されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山体・火山地形に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/chikei.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0109",
+      "question": "地殻と上部マントルの最上部を合わせた硬い部分は？",
+      "choices": [
+        "対流圏",
+        "リソスフェア",
+        "外核",
+        "成層圏"
+      ],
+      "answer": "リソスフェア",
+      "explanation": "リソスフェアは複数のプレートに分かれています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0110",
+      "question": "火星の二つの衛星のうち大きい方は？",
+      "choices": [
+        "トリトン",
+        "エウロパ",
+        "ダイモス",
+        "フォボス"
+      ],
+      "answer": "フォボス",
+      "explanation": "フォボスはダイモスより大きく、火星に近い軌道を回ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Mars Facts",
+          "url": "https://science.nasa.gov/mars/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0111",
+      "question": "始祖鳥が生息していた地質時代は？",
+      "choices": [
+        "三畳紀",
+        "ジュラ紀",
+        "デボン紀",
+        "第四紀"
+      ],
+      "answer": "ジュラ紀",
+      "explanation": "鳥類の進化を考える上で重要な化石です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 29 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/29-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0112",
+      "question": "光の方向に茎が曲がって伸びる現象などに関わる植物ホルモンは？",
+      "choices": [
+        "メラトニン",
+        "アブシシン酸",
+        "エチレン",
+        "オーキシン"
+      ],
+      "answer": "オーキシン",
+      "explanation": "細胞の伸長を調節します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 30 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/30-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0113",
+      "question": "照度を示す単位は？",
+      "choices": [
+        "カンデラ",
+        "ルクス",
+        "ルーメン",
+        "テスラ"
+      ],
+      "answer": "ルクス",
+      "explanation": "面がどれほど照らされているかをlxで示します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 15 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/15-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0114",
+      "question": "単子葉類の子葉は通常いくつ？",
+      "choices": [
+        "1枚",
+        "4枚",
+        "2枚",
+        "3枚"
+      ],
+      "answer": "1枚",
+      "explanation": "発芽時の子葉が1枚の植物のグループです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 26 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/26-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0115",
+      "question": "元素記号「Pb」で表される元素は？",
+      "choices": [
+        "白金",
+        "銀",
+        "パラジウム",
+        "鉛"
+      ],
+      "answer": "鉛",
+      "explanation": "鉛の原子番号は82です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0116",
+      "question": "花粉がめしべの柱頭に運ばれる現象は？",
+      "choices": [
+        "結実",
+        "蒸散",
+        "発芽",
+        "受粉"
+      ],
+      "answer": "受粉",
+      "explanation": "受精に先立つ過程です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 26 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/26-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0117",
+      "question": "ホタルなどのように生物が自ら光を作り出す現象は？",
+      "choices": [
+        "蓄光",
+        "熱放射",
+        "生物発光",
+        "反射"
+      ],
+      "answer": "生物発光",
+      "explanation": "発光する生物には海洋生物もいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 23 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/23-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0118",
+      "question": "ダイヤモンドと黒鉛のように、同じ元素でできた構造の異なる単体の関係は？",
+      "choices": [
+        "同素体",
+        "同位体",
+        "異性体",
+        "化合物"
+      ],
+      "answer": "同素体",
+      "explanation": "炭素には複数の異なる単体があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 7 Introduction",
+          "url": "https://openstax.org/books/chemistry-2e/pages/7-introduction"
+        }
+      ]
+    },
+    {
+      "id": "science-0119",
+      "question": "絶対温度の単位は？",
+      "choices": [
+        "セルシウス",
+        "ジュール",
+        "ケルビン",
+        "ファーレンハイト"
+      ],
+      "answer": "ケルビン",
+      "explanation": "絶対温度はKで表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 11 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0120",
+      "question": "大気中の微細な氷の結晶が降下する「細氷」の別名は？",
+      "choices": [
+        "フェーン現象",
+        "ダイヤモンドダスト",
+        "ブロッケン現象",
+        "蜃気楼"
+      ],
+      "answer": "ダイヤモンドダスト",
+      "explanation": "非常に細かい氷の結晶が空気中に現れる現象です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「降水」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0121",
+      "question": "冥王星の公転周期はおよそ何年？",
+      "choices": [
+        "248年",
+        "84年",
+        "165年",
+        "29年"
+      ],
+      "answer": "248年",
+      "explanation": "冥王星は太陽の周囲を約248年かけて回ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Pluto Facts",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0122",
+      "question": "天王星の衛星の名前の多くは誰の作品に登場する人物に由来する？",
+      "choices": [
+        "ホメロスとソフォクレス",
+        "ダンテとゲーテ",
+        "シェイクスピアとポープ",
+        "バルザックとユーゴー"
+      ],
+      "answer": "シェイクスピアとポープ",
+      "explanation": "英国の作家シェイクスピアと詩人ポープの作品が命名に使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Uranus Facts",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0123",
+      "question": "楽器の音の高さを主に決める物理量は？",
+      "choices": [
+        "周波数",
+        "密度",
+        "電圧",
+        "質量"
+      ],
+      "answer": "周波数",
+      "explanation": "基本となる振動の周波数が高いほど高音になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0124",
+      "question": "一定温度の金属抵抗で電圧と電流の比例関係を示す法則は？",
+      "choices": [
+        "ケプラーの法則",
+        "オームの法則",
+        "パスカルの原理",
+        "万有引力の法則"
+      ],
+      "answer": "オームの法則",
+      "explanation": "抵抗が一定なら電圧を上げると電流も増えます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 19 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/19-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0125",
+      "question": "植物の茎や根の先端で細胞が盛んに分裂する組織は？",
+      "choices": [
+        "貯蔵組織",
+        "表皮組織",
+        "頂端分裂組織",
+        "海綿状組織"
+      ],
+      "answer": "頂端分裂組織",
+      "explanation": "植物が長さ方向に成長する部分です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 30 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/30-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0126",
+      "question": "元素記号「Hg」で表される元素は？",
+      "choices": [
+        "鉛",
+        "銀",
+        "亜鉛",
+        "水銀"
+      ],
+      "answer": "水銀",
+      "explanation": "元素記号Hg、原子番号80の金属元素です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0127",
+      "question": "強磁性体が加熱されて強磁性を失う境目の温度は？",
+      "choices": [
+        "沸点",
+        "キュリー温度",
+        "融点",
+        "露点"
+      ],
+      "answer": "キュリー温度",
+      "explanation": "物質によって異なる転移温度です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 20 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/20-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0128",
+      "question": "ドライアイスが液体を経ずに気体になるときの状態変化は？",
+      "choices": [
+        "融解",
+        "凝縮",
+        "昇華",
+        "凝固"
+      ],
+      "answer": "昇華",
+      "explanation": "液体を経ずに固体が気体になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0129",
+      "question": "電子を余分に受け取って負に帯電したイオンは？",
+      "choices": [
+        "陽イオン",
+        "陰イオン",
+        "中性子",
+        "陽子"
+      ],
+      "answer": "陰イオン",
+      "explanation": "負の電荷を持つイオンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0130",
+      "question": "同じ遺伝子座にある異なる型の遺伝子を何という？",
+      "choices": [
+        "リボソーム",
+        "対立遺伝子",
+        "抗体",
+        "転写因子"
+      ],
+      "answer": "対立遺伝子",
+      "explanation": "親から異なる型を受け継ぐことがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 12 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/12-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0131",
+      "question": "水星が太陽の周りを一周するのにかかる期間はおよそ何日？",
+      "choices": [
+        "88日",
+        "687日",
+        "225日",
+        "365日"
+      ],
+      "answer": "88日",
+      "explanation": "水星の公転周期は地球の日数で約88日です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Mercury Facts",
+          "url": "https://science.nasa.gov/mercury/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0132",
+      "question": "太陽系の惑星で平均表面温度が最も高いのは？",
+      "choices": [
+        "水星",
+        "火星",
+        "木星",
+        "金星"
+      ],
+      "answer": "金星",
+      "explanation": "厚い大気の温室効果によって金星は高温になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Venus Facts",
+          "url": "https://science.nasa.gov/venus/venus-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0133",
+      "question": "可視光の代わりに電子線を使って観察する装置は？",
+      "choices": [
+        "電子顕微鏡",
+        "望遠鏡",
+        "光学顕微鏡",
+        "分光器"
+      ],
+      "answer": "電子顕微鏡",
+      "explanation": "非常に細かい構造の観察に使われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0134",
+      "question": "太陽のような恒星が主系列段階でエネルギーを生み出す主な反応は？",
+      "choices": [
+        "ウランの核分裂",
+        "水の電気分解",
+        "水素の核融合",
+        "鉄の燃焼"
+      ],
+      "answer": "水素の核融合",
+      "explanation": "水素原子核が融合してヘリウムへ変わる過程でエネルギーを放出します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Stars",
+          "url": "https://science.nasa.gov/universe/stars/"
+        }
+      ]
+    },
+    {
+      "id": "science-0135",
+      "question": "天王星が青緑色に見える主な原因となる大気中の成分は？",
+      "choices": [
+        "酸素",
+        "一酸化炭素",
+        "二酸化硫黄",
+        "メタン"
+      ],
+      "answer": "メタン",
+      "explanation": "メタンが赤い光を吸収するため青緑色に見えます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Uranus Facts",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0136",
+      "question": "スクリーンに映すことができる光学像は？",
+      "choices": [
+        "残像",
+        "虚像",
+        "錯視",
+        "実像"
+      ],
+      "answer": "実像",
+      "explanation": "光線が実際に集まる場所に像ができます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 16 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/16-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0137",
+      "question": "粘り気の強い溶岩が火口付近に盛り上がってできる地形は？",
+      "choices": [
+        "扇状地",
+        "溶岩ドーム",
+        "砂丘",
+        "海食崖"
+      ],
+      "answer": "溶岩ドーム",
+      "explanation": "流れにくい溶岩が火口周辺で盛り上がります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山体・火山地形に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/chikei.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0138",
+      "question": "エネルギーを表す国際単位は？",
+      "choices": [
+        "ジュール",
+        "ヘルツ",
+        "ルクス",
+        "テスラ"
+      ],
+      "answer": "ジュール",
+      "explanation": "仕事の単位としてもJを用います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 9 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/9-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0139",
+      "question": "南北の半球からの貿易風が合流する帯状の領域は？",
+      "choices": [
+        "秋雨前線",
+        "寒帯前線",
+        "オホーツク海高気圧",
+        "熱帯収束帯"
+      ],
+      "answer": "熱帯収束帯",
+      "explanation": "赤道付近で両半球の風が集まる領域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「気圧配置・気団・前線」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0140",
+      "question": "気体から液体を経ずに固体になる変化の例は？",
+      "choices": [
+        "水が沸騰する",
+        "水蒸気から霜ができる",
+        "水滴が凍る",
+        "氷が水になる"
+      ],
+      "answer": "水蒸気から霜ができる",
+      "explanation": "気体が直接固体に変化する現象です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0141",
+      "question": "食物連鎖を通じて分解されにくい有害物質の濃度が高まる現象は？",
+      "choices": [
+        "炭素固定",
+        "放射相称",
+        "生物濃縮",
+        "生物発光"
+      ],
+      "answer": "生物濃縮",
+      "explanation": "食物連鎖の上位ほど高濃度になる場合があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 46 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/46-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0142",
+      "question": "原子や分子が規則的な繰り返しを持って並ぶ固体は？",
+      "choices": [
+        "溶液",
+        "結晶",
+        "コロイド",
+        "プラズマ"
+      ],
+      "answer": "結晶",
+      "explanation": "規則正しい内部構造を持つ固体です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0143",
+      "question": "巨大な火山オリンポス山がある惑星は？",
+      "choices": [
+        "火星",
+        "水星",
+        "海王星",
+        "金星"
+      ],
+      "answer": "火星",
+      "explanation": "オリンポス山は火星の巨大な火山です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Mars Facts",
+          "url": "https://science.nasa.gov/mars/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0144",
+      "question": "土星の平均密度について正しいのは？",
+      "choices": [
+        "水より小さい",
+        "金より大きい",
+        "水と等しい",
+        "鉄より大きい"
+      ],
+      "answer": "水より小さい",
+      "explanation": "土星は太陽系の惑星の中で平均密度が水より小さい唯一の惑星です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Saturn Facts",
+          "url": "https://science.nasa.gov/saturn/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0145",
+      "question": "物体が固有の振動数と同じ振動数の力を受け、大きく振動する現象は？",
+      "choices": [
+        "整流",
+        "拡散",
+        "偏光",
+        "共振"
+      ],
+      "answer": "共振",
+      "explanation": "外からの振動と固有振動が一致すると振幅が大きくなり得ます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0146",
+      "question": "等速円運動を続ける物体に働く合力はどちらを向く？",
+      "choices": [
+        "進行方向",
+        "進行方向の反対",
+        "円の外側",
+        "円の中心"
+      ],
+      "answer": "円の中心",
+      "explanation": "円の中心へ向かう力が進行方向を変え続けます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 6 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/6-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0147",
+      "question": "気象学で直径0.5mm未満の細かい水滴が降る現象は？",
+      "choices": [
+        "ひょう",
+        "みぞれ",
+        "細氷",
+        "霧雨"
+      ],
+      "answer": "霧雨",
+      "explanation": "霧雨は小さな水滴が降る現象です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「降水」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0148",
+      "question": "太陽に最も近い恒星系は？",
+      "choices": [
+        "北極星系",
+        "アルファ・ケンタウリ系",
+        "プレアデス星団",
+        "シリウス系"
+      ],
+      "answer": "アルファ・ケンタウリ系",
+      "explanation": "プロキシマ・ケンタウリを含む三重星系です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0149",
+      "question": "単位面積に垂直にかかる力の大きさを何という？",
+      "choices": [
+        "電力",
+        "密度",
+        "質量",
+        "圧力"
+      ],
+      "answer": "圧力",
+      "explanation": "同じ力でも面積が小さいほど圧力は大きくなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 12 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/12-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0150",
+      "question": "既存の岩石が固体のまま熱や圧力で性質を変えた岩石は？",
+      "choices": [
+        "堆積岩",
+        "深成岩",
+        "変成岩",
+        "火山岩"
+      ],
+      "answer": "変成岩",
+      "explanation": "鉱物の組成や岩石の構造が変化して生じます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質標本館「岩石分類の解説」",
+          "url": "https://www.gsj.jp/Muse/QR/hyohon/Rock/set-clasR.htm"
+        }
+      ]
+    },
+    {
+      "id": "science-0151",
+      "question": "海王星が太陽の周りを一周する期間はおよそ何年？",
+      "choices": [
+        "29年",
+        "165年",
+        "84年",
+        "12年"
+      ],
+      "answer": "165年",
+      "explanation": "太陽から遠く、公転周期は約165年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Neptune Facts",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0152",
+      "question": "太陽の外側に広がる高温の希薄な大気は？",
+      "choices": [
+        "内核",
+        "マントル",
+        "地殻",
+        "コロナ"
+      ],
+      "answer": "コロナ",
+      "explanation": "コロナの温度は光球よりはるかに高くなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0153",
+      "question": "水溶液の酸性・アルカリ性の程度を表す尺度は？",
+      "choices": [
+        "ppm",
+        "pH",
+        "質量数",
+        "原子番号"
+      ],
+      "answer": "pH",
+      "explanation": "水素イオンの活量に基づく尺度です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0154",
+      "question": "純粋な水で圧力が一定のとき、平衡状態での融点と凝固点の関係は？",
+      "choices": [
+        "後者が10℃高い",
+        "常に異なる",
+        "前者が10℃高い",
+        "等しい"
+      ],
+      "answer": "等しい",
+      "explanation": "固体と液体が平衡になる温度は同じです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 10 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/10-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0155",
+      "question": "一方の生物が利益を得て、もう一方には明確な利益も害もない関係は？",
+      "choices": [
+        "相利共生",
+        "寄生",
+        "片利共生",
+        "競争"
+      ],
+      "answer": "片利共生",
+      "explanation": "片方だけに利益のある共生関係です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 24 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/24-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0156",
+      "question": "冥王星を2015年に接近観測した探査機は？",
+      "choices": [
+        "カッシーニ",
+        "マリナー4号",
+        "ガリレオ",
+        "ニュー・ホライズンズ"
+      ],
+      "answer": "ニュー・ホライズンズ",
+      "explanation": "ニュー・ホライズンズは2015年に冥王星の近くを通過しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Pluto Facts",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0157",
+      "question": "氷が融けるとき、温度を上げず状態変化に使われる熱は？",
+      "choices": [
+        "潜熱",
+        "放射線",
+        "反射熱",
+        "摩擦熱"
+      ],
+      "answer": "潜熱",
+      "explanation": "融解の際には融解熱が必要です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 11 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/11-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0158",
+      "question": "溶液に溶媒を加え、濃度を下げる操作は？",
+      "choices": [
+        "蒸留",
+        "希釈",
+        "抽出",
+        "ろ過"
+      ],
+      "answer": "希釈",
+      "explanation": "溶質の量を変えずに濃度を下げられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 3 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/3-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0159",
+      "question": "火星の表面が赤っぽく見える主な原因は？",
+      "choices": [
+        "酸化鉄",
+        "塩化ナトリウム",
+        "炭酸カルシウム",
+        "硫黄"
+      ],
+      "answer": "酸化鉄",
+      "explanation": "表面の岩石や砂に含まれる酸化鉄が赤みを帯びています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Mars Facts",
+          "url": "https://science.nasa.gov/mars/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0160",
+      "question": "元素記号「W」で表される元素は？",
+      "choices": [
+        "チタン",
+        "モリブデン",
+        "バナジウム",
+        "タングステン"
+      ],
+      "answer": "タングステン",
+      "explanation": "タングステンの原子番号は74です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0161",
+      "question": "砂や泥などの堆積物が固まってできる岩石の大分類は？",
+      "choices": [
+        "深成岩",
+        "堆積岩",
+        "変成岩",
+        "火山岩"
+      ],
+      "answer": "堆積岩",
+      "explanation": "地表や水底などでたまった物質が固まって形成されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質標本館「岩石分類の解説」",
+          "url": "https://www.gsj.jp/Muse/QR/hyohon/Rock/set-clasR.htm"
+        }
+      ]
+    },
+    {
+      "id": "science-0162",
+      "question": "外からの合力がゼロの系では、衝突の前後で何の総量が変わらない？",
+      "choices": [
+        "速度",
+        "運動量",
+        "運動エネルギー",
+        "加速度"
+      ],
+      "answer": "運動量",
+      "explanation": "運動量保存則は非弾性衝突にも成り立ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 8 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/8-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0163",
+      "question": "植物細胞で光合成が行われる細胞小器官は？",
+      "choices": [
+        "ゴルジ体",
+        "ミトコンドリア",
+        "葉緑体",
+        "リボソーム"
+      ],
+      "answer": "葉緑体",
+      "explanation": "葉緑体は光エネルギーを利用します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0164",
+      "question": "地球に四季がある主な理由は？",
+      "choices": [
+        "太陽の大きさが季節ごとに変わるため",
+        "自転軸が傾いたまま公転するため",
+        "月の公転周期が変わるため",
+        "地球の自転方向が逆転するため"
+      ],
+      "answer": "自転軸が傾いたまま公転するため",
+      "explanation": "自転軸の傾きにより季節ごとに日射の当たり方が変化します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Facts About Earth",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0165",
+      "question": "花粉が作られるおしべの先端の部分は？",
+      "choices": [
+        "やく",
+        "がく",
+        "柱頭",
+        "子房"
+      ],
+      "answer": "やく",
+      "explanation": "漢字では葯と書きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 26 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/26-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0166",
+      "question": "酸素と反応して多くの熱を放出する激しい酸化反応は？",
+      "choices": [
+        "ろ過",
+        "溶解",
+        "燃焼",
+        "凝固"
+      ],
+      "answer": "燃焼",
+      "explanation": "燃焼ではエネルギーが放出されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0167",
+      "question": "周期表の17族の元素は何と呼ばれる？",
+      "choices": [
+        "アルカリ土類金属",
+        "ランタノイド",
+        "ハロゲン",
+        "希ガス"
+      ],
+      "answer": "ハロゲン",
+      "explanation": "フッ素や塩素などが属します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0168",
+      "question": "果実の成熟に関わる気体の植物ホルモンは？",
+      "choices": [
+        "サイトカイニン",
+        "オーキシン",
+        "ジベレリン",
+        "エチレン"
+      ],
+      "answer": "エチレン",
+      "explanation": "果実が熟す過程などを調節します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 30 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/30-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0169",
+      "question": "日食のうち太陽が月の周囲に輪のように見えるのは？",
+      "choices": [
+        "部分月食",
+        "半影月食",
+        "金環日食",
+        "皆既日食"
+      ],
+      "answer": "金環日食",
+      "explanation": "月の見かけの直径が太陽より小さいと輪状に光が残ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Eclipses",
+          "url": "https://science.nasa.gov/eclipses/"
+        }
+      ]
+    },
+    {
+      "id": "science-0170",
+      "question": "火山ガスが出てくる小さな孔は？",
+      "choices": [
+        "鍾乳洞",
+        "噴気孔",
+        "ドリーネ",
+        "断層"
+      ],
+      "answer": "噴気孔",
+      "explanation": "火山のガスや水蒸気が噴き出す場所です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「火山体・火山地形に関する用語」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/chikei.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0171",
+      "question": "交流の電圧を変える代表的な装置は？",
+      "choices": [
+        "変圧器",
+        "発電機",
+        "電動機",
+        "蓄電池"
+      ],
+      "answer": "変圧器",
+      "explanation": "トランスとも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 20 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/20-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0172",
+      "question": "太陽の外層のうち、通常その表面として観察される層は？",
+      "choices": [
+        "対流圏",
+        "核",
+        "光球",
+        "コロナ"
+      ],
+      "answer": "光球",
+      "explanation": "私たちが普段見ている太陽の表面は光球です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0173",
+      "question": "晴れた沿岸で日中に海から陸へ向かう局地的な風は？",
+      "choices": [
+        "陸風",
+        "山風",
+        "海風",
+        "偏西風"
+      ],
+      "answer": "海風",
+      "explanation": "昼は地面の方が海面より暖まりやすいために生じます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「風」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0174",
+      "question": "空気中の音波は、振動方向と進行方向の関係から何波に分類される？",
+      "choices": [
+        "光波",
+        "縦波",
+        "横波",
+        "電磁波"
+      ],
+      "answer": "縦波",
+      "explanation": "空気の圧縮と膨張が進行方向に伝わります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 13 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/13-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0175",
+      "question": "コイルに電流を流して磁界を発生させる磁石は？",
+      "choices": [
+        "方位磁針",
+        "永久磁石",
+        "天然磁石",
+        "電磁石"
+      ],
+      "answer": "電磁石",
+      "explanation": "電流によって磁力を得る装置です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 20 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/20-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0176",
+      "question": "同じ地震でも観測地点の地盤などによって異なる揺れの指標は？",
+      "choices": [
+        "震度",
+        "経度",
+        "緯度",
+        "マグニチュード"
+      ],
+      "answer": "震度",
+      "explanation": "地盤の性質や震源との距離により地点ごとの震度は異なります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「震度・マグニチュード・地震情報について」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq27.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0177",
+      "question": "静電気の力と電荷の距離の関係を示す法則は？",
+      "choices": [
+        "オームの法則",
+        "クーロンの法則",
+        "フックの法則",
+        "ボイルの法則"
+      ],
+      "answer": "クーロンの法則",
+      "explanation": "電荷間の力は距離の二乗に反比例します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 18 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/18-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0178",
+      "question": "気象観測で水平方向にどれだけ先まで見通せるかを示す用語は？",
+      "choices": [
+        "湿度",
+        "視程",
+        "風程",
+        "照度"
+      ],
+      "answer": "視程",
+      "explanation": "霧などによる見通しの程度を表す指標です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「氷、霜、霧、雷、日照時間」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kori.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0179",
+      "question": "植物の葉の緑色のもととなる光合成色素は？",
+      "choices": [
+        "クロロフィル",
+        "メラニン",
+        "ヘモグロビン",
+        "キサントフィル"
+      ],
+      "answer": "クロロフィル",
+      "explanation": "葉緑素とも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0180",
+      "question": "酸にも塩基にもなり得る性質を何という？",
+      "choices": [
+        "両性",
+        "可燃性",
+        "揮発性",
+        "強磁性"
+      ],
+      "answer": "両性",
+      "explanation": "水などは相手によって酸としても塩基としても働きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 14 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0181",
+      "question": "主に泥岩がマグマの熱で変成してできる緻密な岩石は？",
+      "choices": [
+        "ホルンフェルス",
+        "礫岩",
+        "軽石",
+        "黒曜石"
+      ],
+      "answer": "ホルンフェルス",
+      "explanation": "接触変成作用によって形成される岩石です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質調査総合センター「岩石の分類」",
+          "url": "https://www.gsj.jp/geology/fault-fold/formation/r-classification/index.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0182",
+      "question": "冬のシベリア付近で発達する気団は？",
+      "choices": [
+        "シベリア気団",
+        "オホーツク海気団",
+        "赤道気団",
+        "小笠原気団"
+      ],
+      "answer": "シベリア気団",
+      "explanation": "大陸上で生じる寒冷な気団です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「気圧配置・気団・前線」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0183",
+      "question": "春から初夏にかけて季節外れに降りる霜を何と呼ぶ？",
+      "choices": [
+        "早霜",
+        "初霜",
+        "樹霜",
+        "晩霜"
+      ],
+      "answer": "晩霜",
+      "explanation": "遅霜とも呼びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "気象庁「氷、霜、霧、雷、日照時間」",
+          "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kori.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0184",
+      "question": "葉緑体などが別の生物を取り込むことで生じたと説明する考え方は？",
+      "choices": [
+        "用不用説",
+        "自然発生説",
+        "天動説",
+        "細胞内共生説"
+      ],
+      "answer": "細胞内共生説",
+      "explanation": "細胞内で共生した生物が小器官になったと考えられています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 23 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/23-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0185",
+      "question": "太陽系の主な小惑星帯があるのはどの惑星の間？",
+      "choices": [
+        "火星と木星",
+        "地球と火星",
+        "土星と天王星",
+        "水星と金星"
+      ],
+      "answer": "火星と木星",
+      "explanation": "多くの小惑星が火星と木星の間の軌道を回ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Asteroid Facts",
+          "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0186",
+      "question": "振り子が振動の中心から最も遠くまで動いた距離を何という？",
+      "choices": [
+        "振動数",
+        "振幅",
+        "周期",
+        "位相"
+      ],
+      "answer": "振幅",
+      "explanation": "振幅が大きいほど振れ幅が大きくなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 5 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/5-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0187",
+      "question": "電流の国際単位は？",
+      "choices": [
+        "ワット",
+        "ボルト",
+        "アンペア",
+        "オーム"
+      ],
+      "answer": "アンペア",
+      "explanation": "電流の大きさはAで表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 19 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/19-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0188",
+      "question": "複数の抵抗を枝分かれなしに一列につなぐ方式は？",
+      "choices": [
+        "直列接続",
+        "並列接続",
+        "接地接続",
+        "短絡接続"
+      ],
+      "answer": "直列接続",
+      "explanation": "同じ経路を電流が流れる接続です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 19 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/19-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0189",
+      "question": "電子の対を原子同士で共有する結合は？",
+      "choices": [
+        "金属結合",
+        "水素結合",
+        "共有結合",
+        "イオン結合"
+      ],
+      "answer": "共有結合",
+      "explanation": "例えば水分子の内部にある結合です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0190",
+      "question": "ネオジムの元素記号は？",
+      "choices": [
+        "Na",
+        "Ne",
+        "Nd",
+        "Ni"
+      ],
+      "answer": "Nd",
+      "explanation": "原子番号60の希土類元素です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — 2.5 The Periodic Table",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+        }
+      ]
+    },
+    {
+      "id": "science-0191",
+      "question": "放散虫などの珪質の殻が集まってできる堆積岩は？",
+      "choices": [
+        "閃緑岩",
+        "大理石",
+        "チャート",
+        "玄武岩"
+      ],
+      "answer": "チャート",
+      "explanation": "二酸化ケイ素を主成分とする生物の殻などがもとになります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "産総研 地質調査総合センター「岩石の分類」",
+          "url": "https://www.gsj.jp/geology/fault-fold/formation/r-classification/index.html"
+        }
+      ]
+    },
+    {
+      "id": "science-0192",
+      "question": "弦の定常波でほとんど振動しない位置を何という？",
+      "choices": [
+        "腹",
+        "波頭",
+        "節",
+        "波源"
+      ],
+      "answer": "節",
+      "explanation": "節では変位がゼロとなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 13 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/13-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0193",
+      "question": "主系列星の寿命と質量の関係として一般に正しいのは？",
+      "choices": [
+        "高質量の星ほど長寿命",
+        "低質量の星ほど長寿命",
+        "質量が小さい星は核融合しない",
+        "質量に関係なく同じ寿命"
+      ],
+      "answer": "低質量の星ほど長寿命",
+      "explanation": "主系列星は質量が小さいほど燃料消費が遅く、寿命が長くなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Stars",
+          "url": "https://science.nasa.gov/universe/stars/"
+        }
+      ]
+    },
+    {
+      "id": "science-0194",
+      "question": "陽子の数が同じで中性子の数が異なる原子同士の関係は？",
+      "choices": [
+        "同素体",
+        "イオン結合",
+        "異性体",
+        "同位体"
+      ],
+      "answer": "同位体",
+      "explanation": "同じ元素でも原子核の質量が異なる場合があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0195",
+      "question": "心臓と肺の間を血液が巡る経路は？",
+      "choices": [
+        "体循環",
+        "門脈循環",
+        "肺循環",
+        "リンパ循環"
+      ],
+      "answer": "肺循環",
+      "explanation": "肺で酸素の取り込みなどが行われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e — Chapter 40 Key Terms",
+          "url": "https://openstax.org/books/biology-2e/pages/40-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0196",
+      "question": "空気抵抗を無視し、重力だけで物体が落ちる運動は？",
+      "choices": [
+        "自由落下",
+        "単振動",
+        "等速直線運動",
+        "円運動"
+      ],
+      "answer": "自由落下",
+      "explanation": "重力だけが作用する落下運動です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Physics — Chapter 4 Key Terms",
+          "url": "https://openstax.org/books/physics/pages/4-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0197",
+      "question": "氷の地殻の下に海があると考えられている木星の衛星は？",
+      "choices": [
+        "月",
+        "ダイモス",
+        "フォボス",
+        "エウロパ"
+      ],
+      "answer": "エウロパ",
+      "explanation": "エウロパには地下の液体の海が存在すると考えられています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Jupiter Facts",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0198",
+      "question": "月が地球にほぼ同じ面を向け続けるのはなぜ？",
+      "choices": [
+        "自転周期と公転周期がほぼ同じだから",
+        "月の公転方向が毎日変わるから",
+        "月が地球の影に固定されているから",
+        "月は自転しないから"
+      ],
+      "answer": "自転周期と公転周期がほぼ同じだから",
+      "explanation": "潮汐固定によって月は地球にほぼ同じ面を向けています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NASA Science — Moon Facts",
+          "url": "https://science.nasa.gov/moon/facts/"
+        }
+      ]
+    },
+    {
+      "id": "science-0199",
+      "question": "同じ分子式を持ちながら構造が異なる化合物の関係は？",
+      "choices": [
+        "同位体",
+        "陰イオン",
+        "同素体",
+        "異性体"
+      ],
+      "answer": "異性体",
+      "explanation": "原子の種類と数が同じでも結びつき方は異なり得ます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "science-0200",
+      "question": "原子の質量数は何の数を足したもの？",
+      "choices": [
+        "陽子と中性子",
+        "電子と電子殻",
+        "陽子と電子",
+        "中性子と電子"
+      ],
+      "answer": "陽子と中性子",
+      "explanation": "原子核の核子の合計数を表します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "OpenStax Chemistry 2e — Chapter 2 Key Terms",
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms"
+        }
+      ]
+    }
+  ]
 }
