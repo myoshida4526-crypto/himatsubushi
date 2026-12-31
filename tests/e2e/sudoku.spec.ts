@@ -324,6 +324,7 @@ test('キーボードでも、移動・入力・消去ができる', async ({ pa
 
 test('通信を切って再起動しても、新しい問題を作り、中断した問題を再開できる', async ({ browserName, baseURL }, info) => {
   test.skip(browserName !== 'chromium', '永続プロファイルでの検証はChromiumで行う')
+  test.setTimeout(90_000) // ブラウザを何度も起動し、公開URLからの読み込みも待つ
   const profile = info.outputPath('profile')
   const online = await chromium.launchPersistentContext(profile, { baseURL })
   const first = online.pages()[0]

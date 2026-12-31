@@ -33,6 +33,7 @@ npm run dev
 | `npm run sudoku:verify -- 1000` | 数独を種類ごとに指定数作り、唯一解と難易度を検査 |
 | `npm run parking:verify -- 100` | 駐車場脱出を難易度ごとに指定数作り、脱出できることと難易度を検査 |
 | `npm run water:verify -- 100` | ウォーターソートを難易度ごとに指定数作り、クリアできることと液体の量を検査 |
+| `FINAL_CHECK=1` を付けて `npx playwright test final --project=pc` | 全2,000問の出題と、約1分間の連続プレイを検査(約5分) |
 | `npm run icons` | `public/icon.svg` からPNGアイコンを作り直す |
 | `npm run build` のあと `npm run preview` | 公開版と同じ状態(オフライン機能を含む)を手元で確認 |
 

@@ -440,6 +440,8 @@ for (const action of ['復元', '初期化']) {
       await expect(other.getByText('すべての記録を消しました。')).toBeVisible()
     }
     const after = await everything(other)
+    // 利用者と同じように、操作するタブを前に出す(実際のブラウザは、裏のタブの描画を止める)
+    await page.bringToFront()
     await solveWithHints(page)
     await expect(page.getByRole('alert')).toContainText('別の画面でデータの復元か初期化が行われたため、この問題は記録されません')
     await expect(celebration(page)).toHaveCount(0)

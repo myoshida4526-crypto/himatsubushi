@@ -451,6 +451,7 @@ test('キーボードだけでも、答えて次へ進める', async ({ page, is
 
 test('通信を切って再起動しても、出題と再開ができる', async ({ browserName, baseURL }, info) => {
   test.skip(browserName !== 'chromium', '永続プロファイルでの検証はChromiumで行う')
+  test.setTimeout(90_000) // ブラウザを何度も起動し、公開URLからの読み込みも待つ
   const profile = info.outputPath('profile')
   const online = await chromium.launchPersistentContext(profile, { baseURL })
   await online.pages()[0].goto('./')
