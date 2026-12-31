@@ -1,5 +1,4034 @@
 {
   "schemaVersion": 1,
   "genre": "showa-heisei",
-  "questions": []
+  "questions": [
+    {
+      "id": "showa-heisei-0001",
+      "question": "東日本大震災があった2011年、日本漢字能力検定協会が選んだ漢字一字は？",
+      "choices": [
+        "波",
+        "絆",
+        "復",
+        "震"
+      ],
+      "answer": "絆",
+      "explanation": "人と人のつながりの大切さが強く意識された年でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0002",
+      "question": "スマートフォン決済サービス「d払い」が開始されたのは？",
+      "choices": [
+        "2014年",
+        "2018年",
+        "2010年",
+        "2008年"
+      ],
+      "answer": "2018年",
+      "explanation": "d払いは平成30年に提供が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0003",
+      "question": "1985年の関数電卓fx-7000Gが画期的だった機能は？",
+      "choices": [
+        "文章翻訳",
+        "写真撮影",
+        "電子メール",
+        "グラフ描画"
+      ],
+      "answer": "グラフ描画",
+      "explanation": "数式を入力してグラフを表示できる電卓でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "カシオ 電卓60年のあゆみ",
+          "url": "https://www.casio.com/jp/basic-calculators/content/60th/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0004",
+      "question": "昭和31年の経済白書で有名になった言葉は？",
+      "choices": [
+        "列島改造",
+        "もはや戦後ではない",
+        "所得倍増",
+        "高度情報化社会"
+      ],
+      "answer": "もはや戦後ではない",
+      "explanation": "1956年の経済白書に記された表現です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国立公文書館 高度成長期の年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0005",
+      "question": "平成25年前期の朝ドラ「あまちゃん」の主演は？",
+      "choices": [
+        "能年玲奈",
+        "土屋太鳳",
+        "杏",
+        "安藤サクラ"
+      ],
+      "answer": "能年玲奈",
+      "explanation": "能年玲奈（当時の芸名）が2013年の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0006",
+      "question": "1957年にカシオ計算機を設立した樫尾家の兄弟は何人？",
+      "choices": [
+        "5人",
+        "3人",
+        "4人",
+        "2人"
+      ],
+      "answer": "4人",
+      "explanation": "忠雄、俊雄、和雄、幸雄の4兄弟です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "カシオ 電卓60年のあゆみ",
+          "url": "https://www.casio.com/jp/basic-calculators/content/60th/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0007",
+      "question": "昭和58年にヤマト運輸が販売を始めた冬のレジャー向けサービスは？",
+      "choices": [
+        "空港宅急便",
+        "ゴルフ宅急便",
+        "スキー宅急便",
+        "クール宅急便"
+      ],
+      "answer": "スキー宅急便",
+      "explanation": "1983年12月にスキー用具を送るサービスが始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ヤマト運輸 沿革",
+          "url": "https://www.kuronekoyamato.co.jp/ytc/corp/corporate/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0008",
+      "question": "2010年の猛暑を背景に、日本漢字能力検定協会が選んだ漢字一字は？",
+      "choices": [
+        "夏",
+        "熱",
+        "暑",
+        "汗"
+      ],
+      "answer": "暑",
+      "explanation": "全国的な厳しい暑さを受けて「暑」が選ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0009",
+      "question": "1959年に発売されたタカラトミーにつながる鉄道玩具は？",
+      "choices": [
+        "トミカ",
+        "ベイブレード",
+        "プラレール",
+        "リカちゃん"
+      ],
+      "answer": "プラレール",
+      "explanation": "プラレールは昭和34年から続く玩具です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 昭和からのロングセラー",
+          "url": "https://www.takaratomy.co.jp/release/product/2025/15559.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0010",
+      "question": "2002年のアニメ映画「猫の恩返し」の主題歌を担当した歌手は？",
+      "choices": [
+        "荒井由実",
+        "二階堂和美",
+        "手嶌葵",
+        "つじあやの"
+      ],
+      "answer": "つじあやの",
+      "explanation": "平成14年の作品ではつじあやのが歌を担当しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0011",
+      "question": "各地で自然災害が相次いだ2018年、日本漢字能力検定協会が選んだ漢字一字は？",
+      "choices": [
+        "災",
+        "雨",
+        "震",
+        "難"
+      ],
+      "answer": "災",
+      "explanation": "防災への関心が高まった平成30年の一字です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0012",
+      "question": "アニメ映画「火垂るの墓」の原作者は？",
+      "choices": [
+        "遠藤周作",
+        "井上ひさし",
+        "司馬遼太郎",
+        "野坂昭如"
+      ],
+      "answer": "野坂昭如",
+      "explanation": "1988年の映画は野坂昭如の作品を原作としています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0013",
+      "question": "平成13年にソニーが携帯電話事業のため設立した合弁会社の相手は？",
+      "choices": [
+        "サムスン",
+        "モトローラ",
+        "ノキア",
+        "エリクソン"
+      ],
+      "answer": "エリクソン",
+      "explanation": "2001年にソニー・エリクソンが設立されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0014",
+      "question": "平成29年前期の朝ドラ「ひよっこ」の主演は？",
+      "choices": [
+        "葵わかな",
+        "高畑充希",
+        "有村架純",
+        "土屋太鳳"
+      ],
+      "answer": "有村架純",
+      "explanation": "有村架純が2017年前期に主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0015",
+      "question": "2006年の新語・流行語大賞に選ばれたフィギュアスケートの用語は？",
+      "choices": [
+        "デススパイラル",
+        "イナバウアー",
+        "ビールマンスピン",
+        "トリプルアクセル"
+      ],
+      "answer": "イナバウアー",
+      "explanation": "平成18年にイナバウアーが大賞になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0016",
+      "question": "玉山鉄二とシャーロット・ケイト・フォックスが主演した朝ドラは？",
+      "choices": [
+        "ごちそうさん",
+        "まれ",
+        "わろてんか",
+        "マッサン"
+      ],
+      "answer": "マッサン",
+      "explanation": "マッサンは2014年後期の朝ドラです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0017",
+      "question": "平成15年に東海道新幹線のホームが新設され、列車が停車するようになった駅は？",
+      "choices": [
+        "新宿",
+        "渋谷",
+        "上野",
+        "品川"
+      ],
+      "answer": "品川",
+      "explanation": "2003年に新幹線品川駅が開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JR東海 より便利で快適なサービス",
+          "url": "https://company.jr-central.co.jp/sustainability/materiality/service/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0018",
+      "question": "1996年にソニーが米国で先行発売したパソコンブランドは？",
+      "choices": [
+        "VAIO",
+        "FMV",
+        "ThinkPad",
+        "Let's note"
+      ],
+      "answer": "VAIO",
+      "explanation": "VAIOの初期機種は米国で先に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0019",
+      "question": "昭和52年に任天堂が発売した家庭用ゲーム機は？",
+      "choices": [
+        "テレビゲーム15",
+        "Wii",
+        "ゲームキューブ",
+        "スーパーファミコン"
+      ],
+      "answer": "テレビゲーム15",
+      "explanation": "1977年にテレビゲーム15とテレビゲーム6が発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0020",
+      "question": "昭和49年に漫画連載が始まった作品は？",
+      "choices": [
+        "スラムダンク",
+        "こちら葛飾区亀有公園前派出所",
+        "三丁目の夕日",
+        "タッチ"
+      ],
+      "answer": "三丁目の夕日",
+      "explanation": "三丁目の夕日は1974年に連載が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0021",
+      "question": "タカラトミーの動物フィギュアシリーズ「アニア」が登場したのは？",
+      "choices": [
+        "2003年",
+        "2013年",
+        "1993年",
+        "2018年"
+      ],
+      "answer": "2013年",
+      "explanation": "アニアは平成25年に登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0022",
+      "question": "ポートピア'81と呼ばれた博覧会の開催都市は？",
+      "choices": [
+        "京都",
+        "名古屋",
+        "横浜",
+        "神戸"
+      ],
+      "answer": "神戸",
+      "explanation": "1981年に神戸ポートアイランドで開催されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0023",
+      "question": "1959年の皇太子ご成婚を機に新婚旅行先として人気を集めた県は？",
+      "choices": [
+        "宮崎県",
+        "青森県",
+        "群馬県",
+        "福井県"
+      ],
+      "answer": "宮崎県",
+      "explanation": "昭和34年には宮崎への新婚旅行がブームになりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0024",
+      "question": "ドコモが平成27年に提供開始した光ブロードバンドサービスは？",
+      "choices": [
+        "eo光",
+        "ドコモ光",
+        "auひかり",
+        "NURO光"
+      ],
+      "answer": "ドコモ光",
+      "explanation": "ドコモ光は2015年にスタートしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0025",
+      "question": "朝ドラ「どんど晴れ」のヒロインを演じた女優は？",
+      "choices": [
+        "比嘉愛未",
+        "榮倉奈々",
+        "松下奈緒",
+        "貫地谷しほり"
+      ],
+      "answer": "比嘉愛未",
+      "explanation": "比嘉愛未は2007年前期の主演でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0026",
+      "question": "2011年に発売された任天堂の携帯型ゲーム機は？",
+      "choices": [
+        "ニンテンドーDSi",
+        "ゲームボーイ",
+        "ニンテンドー3DS",
+        "ゲームボーイアドバンス"
+      ],
+      "answer": "ニンテンドー3DS",
+      "explanation": "ニンテンドー3DSは平成23年に登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0027",
+      "question": "平成19年の新語・流行語大賞に選ばれた宮崎の方言は？",
+      "choices": [
+        "どげんかせんといかん",
+        "じぇじぇじぇ",
+        "なんくるないさ",
+        "そだねー"
+      ],
+      "answer": "どげんかせんといかん",
+      "explanation": "2007年には「どげんかせんといかん」が大賞になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0028",
+      "question": "平成11年に登場したソニーのエンターテインメントロボットは？",
+      "choices": [
+        "AIBO",
+        "Pepper",
+        "ASIMO",
+        "RoBoHoN"
+      ],
+      "answer": "AIBO",
+      "explanation": "AIBOの初期機種ERS-110は1999年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0029",
+      "question": "1992年に流行語の賞に選ばれた双子の愛称は？",
+      "choices": [
+        "おすぎとピーコ",
+        "ザ・たっち",
+        "マナカナ",
+        "きんさん・ぎんさん"
+      ],
+      "answer": "きんさん・ぎんさん",
+      "explanation": "きんさん・ぎんさんは平成4年の受賞語です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0030",
+      "question": "「借りぐらしのアリエッティ」の原作者は？",
+      "choices": [
+        "アガサ・クリスティ",
+        "ルイス・キャロル",
+        "メアリー・ノートン",
+        "J・K・ローリング"
+      ],
+      "answer": "メアリー・ノートン",
+      "explanation": "2010年の映画の原作はメアリー・ノートンの作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0031",
+      "question": "昭和43年に始まった郵便番号制度の番号の桁数は？",
+      "choices": [
+        "2桁または4桁",
+        "6桁または8桁",
+        "3桁または5桁",
+        "7桁のみ"
+      ],
+      "answer": "3桁または5桁",
+      "explanation": "1968年の開始時は3桁か5桁でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0032",
+      "question": "宅急便がサービスを始めた初日の発送個数は？",
+      "choices": [
+        "110個",
+        "11個",
+        "1,100個",
+        "11,000個"
+      ],
+      "answer": "11個",
+      "explanation": "昭和51年1月20日の発送個数は11個でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ヤマト運輸 沿革",
+          "url": "https://www.kuronekoyamato.co.jp/ytc/corp/corporate/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0033",
+      "question": "終戦翌年にソニーの前身として設立された企業は？",
+      "choices": [
+        "松下電器産業",
+        "東京芝浦電気",
+        "東京通信工業",
+        "日本電気"
+      ],
+      "answer": "東京通信工業",
+      "explanation": "井深大と盛田昭夫が1946年に東京通信工業を設立しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0034",
+      "question": "1981年に放送開始されたビートたけしらの人気バラエティ番組は？",
+      "choices": [
+        "ウッチャンナンチャンのやるならやらねば！",
+        "とんねるずのみなさんのおかげです",
+        "ダウンタウンのごっつええ感じ",
+        "オレたちひょうきん族"
+      ],
+      "answer": "オレたちひょうきん族",
+      "explanation": "昭和56年に始まったフジテレビの番組です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FRIDAYデジタル バラエティ30年バトル",
+          "url": "https://friday.kodansha.co.jp/article/43069"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0035",
+      "question": "1967年のカシオの電卓101Pには何の機能があった？",
+      "choices": [
+        "テレビ受信",
+        "カメラ撮影",
+        "音声通話",
+        "印刷機能"
+      ],
+      "answer": "印刷機能",
+      "explanation": "計算の数値や結果を紙に記録できる電卓でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "カシオ 電卓60年のあゆみ",
+          "url": "https://www.casio.com/jp/basic-calculators/content/60th/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0036",
+      "question": "平成7年の新語・流行語大賞に選ばれた神戸への応援の言葉は？",
+      "choices": [
+        "お・も・て・な・し",
+        "想定内",
+        "がんばろうKOBE",
+        "メークドラマ"
+      ],
+      "answer": "がんばろうKOBE",
+      "explanation": "がんばろうKOBEは1995年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        },
+        {
+          "title": "自由国民社 1995年授賞語",
+          "url": "https://www.jiyu.co.jp/singo/index.php?eid=00012"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0037",
+      "question": "2000年に舞浜で開業した商業施設は？",
+      "choices": [
+        "ららぽーと豊洲",
+        "六本木ヒルズ",
+        "東京ミッドタウン",
+        "イクスピアリ"
+      ],
+      "answer": "イクスピアリ",
+      "explanation": "イクスピアリは2000年7月にオープンしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "オリエンタルランド 東京ディズニーリゾートへの進化",
+          "url": "https://www.olc.co.jp/ja/company/history/history06.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0038",
+      "question": "平成元年に登場し、海外ではレクサスLS400として販売された車は？",
+      "choices": [
+        "ソアラ",
+        "セルシオ",
+        "セリカ",
+        "マークII"
+      ],
+      "answer": "セルシオ",
+      "explanation": "セルシオは1989年に登場した高級乗用車です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "トヨタ セルシオのフルモデルチェンジ",
+          "url": "https://global.toyota/jp/detail/13341967"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0039",
+      "question": "1975年に郵便が取り扱いを始めた国際ビジネス郵便の略称は？",
+      "choices": [
+        "SMS",
+        "ATM",
+        "EMS",
+        "ETC"
+      ],
+      "answer": "EMS",
+      "explanation": "EMSの取り扱いは昭和50年に始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0040",
+      "question": "2006年前期の朝ドラ「純情きらり」の主演は？",
+      "choices": [
+        "比嘉愛未",
+        "倉科カナ",
+        "多部未華子",
+        "宮﨑あおい"
+      ],
+      "answer": "宮﨑あおい",
+      "explanation": "宮﨑あおいが平成18年の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0041",
+      "question": "テレビ番組「笑点」の放送開始は何年代？",
+      "choices": [
+        "1950年代",
+        "1980年代",
+        "1960年代",
+        "1970年代"
+      ],
+      "answer": "1960年代",
+      "explanation": "笑点は1966年に始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0042",
+      "question": "1976年に宅急便を始めた当時の会社名は？",
+      "choices": [
+        "日本通運",
+        "佐川急便",
+        "西濃運輸",
+        "大和運輸"
+      ],
+      "answer": "大和運輸",
+      "explanation": "大和運輸は1982年にヤマト運輸へ社名を変更しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ヤマト運輸 沿革",
+          "url": "https://www.kuronekoyamato.co.jp/ytc/corp/corporate/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0043",
+      "question": "昭和27年に漫画の連載が始まった作品は？",
+      "choices": [
+        "鉄腕アトム",
+        "ちびまる子ちゃん",
+        "ドラえもん",
+        "名探偵コナン"
+      ],
+      "answer": "鉄腕アトム",
+      "explanation": "鉄腕アトムの漫画連載は1952年に始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0044",
+      "question": "昭和5年に東京と神戸を結んだ超特急の愛称は？",
+      "choices": [
+        "富士",
+        "雷鳥",
+        "燕",
+        "桜"
+      ],
+      "answer": "燕",
+      "explanation": "1930年に超特急「燕」が登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0045",
+      "question": "1972年、個人向け小型電卓として話題を呼んだ製品は？",
+      "choices": [
+        "G-SHOCK",
+        "カシオトーン",
+        "チープカシオ",
+        "カシオミニ"
+      ],
+      "answer": "カシオミニ",
+      "explanation": "カシオミニは12,800円で発売され、電卓の家庭への普及を促しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "カシオ 電卓60年のあゆみ",
+          "url": "https://www.casio.com/jp/basic-calculators/content/60th/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0046",
+      "question": "1999年の新語・流行語大賞に選ばれた電話にちなむ言葉は？",
+      "choices": [
+        "IT革命",
+        "おっはー",
+        "ブッチホン",
+        "アラフォー"
+      ],
+      "answer": "ブッチホン",
+      "explanation": "ブッチホンは平成11年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0047",
+      "question": "最初の映画「ゴジラ」が公開されたのは何年？",
+      "choices": [
+        "1949年",
+        "1961年",
+        "1968年",
+        "1954年"
+      ],
+      "answer": "1954年",
+      "explanation": "第1作の公開は昭和29年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0048",
+      "question": "「8時だヨ！全員集合」が放送を開始したのは？",
+      "choices": [
+        "昭和44年",
+        "平成元年",
+        "昭和35年",
+        "昭和55年"
+      ],
+      "answer": "昭和44年",
+      "explanation": "同番組は1969年にスタートしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0049",
+      "question": "2010年前期の朝ドラ「ゲゲゲの女房」の主演は？",
+      "choices": [
+        "尾野真千子",
+        "井上真央",
+        "松下奈緒",
+        "瀧本美織"
+      ],
+      "answer": "松下奈緒",
+      "explanation": "松下奈緒が平成22年前期の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0050",
+      "question": "昭和62年にベストセラーになった「サラダ記念日」の作者は？",
+      "choices": [
+        "俵万智",
+        "向田邦子",
+        "林真理子",
+        "吉本ばなな"
+      ],
+      "answer": "俵万智",
+      "explanation": "1987年に話題になった歌集です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "河出書房新社 サラダ記念日",
+          "url": "https://www.kawade.co.jp/np/isbn/9784309004709/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0051",
+      "question": "お笑いコンビ「パイレーツ」が1998年の流行語大賞を受けた言葉は？",
+      "choices": [
+        "だっちゅーの",
+        "今でしょ！",
+        "そだねー",
+        "なんでだろ～"
+      ],
+      "answer": "だっちゅーの",
+      "explanation": "だっちゅーのは平成10年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        },
+        {
+          "title": "自由国民社 過去の授賞語",
+          "url": "https://www.jiyu.co.jp/singo/index.php?eid=00015"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0052",
+      "question": "2013年の「かぐや姫の物語」の音楽を担当したのは？",
+      "choices": [
+        "久石譲",
+        "坂本龍一",
+        "菅野よう子",
+        "服部隆之"
+      ],
+      "answer": "久石譲",
+      "explanation": "高畑勲監督の作品で久石譲が音楽を担当しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0053",
+      "question": "1989年にソニーが買収した米国の映画会社は？",
+      "choices": [
+        "ウォルト・ディズニー",
+        "ユニバーサル",
+        "ドリームワークス",
+        "コロンビア・ピクチャーズ"
+      ],
+      "answer": "コロンビア・ピクチャーズ",
+      "explanation": "平成元年にコロンビア・ピクチャーズを買収しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0054",
+      "question": "朝ドラ「花子とアン」の主演女優は？",
+      "choices": [
+        "有村架純",
+        "永野芽郁",
+        "吉高由里子",
+        "芳根京子"
+      ],
+      "answer": "吉高由里子",
+      "explanation": "吉高由里子は2014年前期の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0055",
+      "question": "「平成狸合戦ぽんぽこ」の監督は？",
+      "choices": [
+        "高畑勲",
+        "近藤喜文",
+        "宮崎駿",
+        "押井守"
+      ],
+      "answer": "高畑勲",
+      "explanation": "1994年に高畑勲が原作・脚本・監督を務めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0056",
+      "question": "朝ドラ「ふたりっ子」にそろって出演した姉妹は？",
+      "choices": [
+        "ザ・ピーナッツ",
+        "広瀬アリス・すず",
+        "荻野目慶子・洋子",
+        "三倉茉奈・佳奈"
+      ],
+      "answer": "三倉茉奈・佳奈",
+      "explanation": "1996年の作品に三倉姉妹が出演しています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        },
+        {
+          "title": "キューブ 三倉佳奈プロフィール",
+          "url": "https://www.cubeinc.co.jp/archives/artist/mikurakana"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0057",
+      "question": "平成16年にドコモが開始した非接触型ICを使う携帯サービスは？",
+      "choices": [
+        "ショルダーホン",
+        "dポイント",
+        "おサイフケータイ",
+        "ポケットベル"
+      ],
+      "answer": "おサイフケータイ",
+      "explanation": "2004年からiモードFeliCaサービスが提供されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0058",
+      "question": "2000年に発行された二千円札の表面に描かれた建造物は？",
+      "choices": [
+        "雷門",
+        "陽明門",
+        "羅生門",
+        "守礼門"
+      ],
+      "answer": "守礼門",
+      "explanation": "沖縄の首里城公園にある守礼門が図柄になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本銀行 現在発行されている銀行券・貨幣",
+          "url": "https://www.boj.or.jp/note_tfjgs/note/valid/issue.htm"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0059",
+      "question": "スーパーファミコンが発売された元号は？",
+      "choices": [
+        "平成",
+        "令和",
+        "大正",
+        "昭和"
+      ],
+      "answer": "平成",
+      "explanation": "スーパーファミコンは平成2年（1990年）の発売です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0060",
+      "question": "1967年に公布された公害に関する基本的な法律は？",
+      "choices": [
+        "公害対策基本法",
+        "自然公園法",
+        "環境基本法",
+        "水質汚濁防止法"
+      ],
+      "answer": "公害対策基本法",
+      "explanation": "公害への対策を総合的に進めるために公布されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国立公文書館 高度成長期の年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0061",
+      "question": "平成15年後期の朝ドラ「てるてる家族」の主演は？",
+      "choices": [
+        "石原さとみ",
+        "藤澤恵麻",
+        "原田夏希",
+        "中越典子"
+      ],
+      "answer": "石原さとみ",
+      "explanation": "2003年後期に石原さとみが主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0062",
+      "question": "平成8年にソニーが発売したデジタルカメラのブランドは？",
+      "choices": [
+        "サイバーショット",
+        "クールピクス",
+        "ルミックス",
+        "パワーショット"
+      ],
+      "answer": "サイバーショット",
+      "explanation": "1996年にサイバーショットのDSC-F1が発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0063",
+      "question": "2004年発行の千円札の裏面には富士山と何が描かれていた？",
+      "choices": [
+        "桜",
+        "梅",
+        "松",
+        "菊"
+      ],
+      "answer": "桜",
+      "explanation": "平成16年に発行された野口英世の千円札の裏面です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本銀行 現在発行されている銀行券・貨幣",
+          "url": "https://www.boj.or.jp/note_tfjgs/note/valid/issue.htm"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0064",
+      "question": "お年玉付年賀切手が発行され始めたのは？",
+      "choices": [
+        "平成元年",
+        "平成20年",
+        "昭和40年",
+        "昭和20年"
+      ],
+      "answer": "平成元年",
+      "explanation": "1989年にお年玉付年賀切手の発行が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0065",
+      "question": "ニンテンドーDSが発売されたのは？",
+      "choices": [
+        "2009年",
+        "2004年",
+        "1999年",
+        "2014年"
+      ],
+      "answer": "2004年",
+      "explanation": "平成16年にニンテンドーDSが発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0066",
+      "question": "国際博覧会が愛知県で開かれた2005年、日本漢字能力検定協会が選んだ漢字一字は？",
+      "choices": [
+        "森",
+        "愛",
+        "地",
+        "博"
+      ],
+      "answer": "愛",
+      "explanation": "博覧会や皇室の慶事などを背景に「愛」が選ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0067",
+      "question": "平成24年前期に放送された堀北真希主演の朝ドラは？",
+      "choices": [
+        "梅ちゃん先生",
+        "カーネーション",
+        "おひさま",
+        "あまちゃん"
+      ],
+      "answer": "梅ちゃん先生",
+      "explanation": "梅ちゃん先生は2012年前期の作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0068",
+      "question": "「天空の城ラピュタ」で声の出演をしたのは？",
+      "choices": [
+        "三石琴乃",
+        "林原めぐみ",
+        "田中真弓",
+        "野沢雅子"
+      ],
+      "answer": "田中真弓",
+      "explanation": "田中真弓は1986年の映画で声を担当しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0069",
+      "question": "昭和45年に発売されたミニカーのロングセラー商品は？",
+      "choices": [
+        "チョロQ",
+        "レゴ",
+        "プラレール",
+        "トミカ"
+      ],
+      "answer": "トミカ",
+      "explanation": "トミカは1970年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 昭和からのロングセラー",
+          "url": "https://www.takaratomy.co.jp/release/product/2025/15559.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0070",
+      "question": "1975年に大ヒットした、魚の名前が入った歌の題名は？",
+      "choices": [
+        "だんご3兄弟",
+        "山口さんちのツトム君",
+        "およげ！たいやきくん",
+        "黒ネコのタンゴ"
+      ],
+      "answer": "およげ！たいやきくん",
+      "explanation": "昭和50年に「およげ！たいやきくん」が大ヒットしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0071",
+      "question": "昭和33年に発行された一万円札の肖像は？",
+      "choices": [
+        "伊藤博文",
+        "福沢諭吉",
+        "聖徳太子",
+        "渋沢栄一"
+      ],
+      "answer": "聖徳太子",
+      "explanation": "1958年発行開始の一万円札には聖徳太子が描かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本銀行 一万円券の過去の発行分",
+          "url": "https://www.boj.or.jp/note_tfjgs/note/valid/past_issue/pbn_10000.htm"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0072",
+      "question": "ドコモが1999年に始めた携帯電話のネット接続サービスは？",
+      "choices": [
+        "ドコモ光",
+        "d払い",
+        "dポイント",
+        "iモード"
+      ],
+      "answer": "iモード",
+      "explanation": "iモードは平成11年から提供されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0073",
+      "question": "日本漢字能力検定協会が1995年に始めた、年を象徴する漢字一字の最初の第1位は？",
+      "choices": [
+        "災",
+        "震",
+        "変",
+        "絆"
+      ],
+      "answer": "震",
+      "explanation": "阪神・淡路大震災などがあった平成7年には「震」が選ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0074",
+      "question": "1997年前期の朝ドラ「あぐり」で主演したのは？",
+      "choices": [
+        "細川直美",
+        "竹内結子",
+        "須藤理彩",
+        "田中美里"
+      ],
+      "answer": "田中美里",
+      "explanation": "平成9年前期の「あぐり」の主演は田中美里でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0075",
+      "question": "2003年のベストセラー「バカの壁」の著者は？",
+      "choices": [
+        "堺屋太一",
+        "養老孟司",
+        "渡辺淳一",
+        "池上彰"
+      ],
+      "answer": "養老孟司",
+      "explanation": "平成15年に広く読まれた新書です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国立国会図書館 60年のあゆみ",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_999261_po_60th_sympo.pdf?contentNo=1#page=78"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0076",
+      "question": "2013年にドラマ「半沢直樹」から生まれた流行語大賞の言葉は？",
+      "choices": [
+        "そだねー",
+        "インスタ映え",
+        "爆買い",
+        "倍返し"
+      ],
+      "answer": "倍返し",
+      "explanation": "倍返しは平成25年の複数の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        },
+        {
+          "title": "自由国民社 過去の授賞語",
+          "url": "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0077",
+      "question": "平成4年にソニーが発売した小型デジタル音楽ディスクは？",
+      "choices": [
+        "MD",
+        "8ミリビデオ",
+        "VHS",
+        "LD"
+      ],
+      "answer": "MD",
+      "explanation": "ミニディスクのシステムは1992年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0078",
+      "question": "着せ替え人形「リカちゃん」の発売は？",
+      "choices": [
+        "1987年",
+        "1957年",
+        "1977年",
+        "1967年"
+      ],
+      "answer": "1967年",
+      "explanation": "リカちゃんは昭和42年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 昭和からのロングセラー",
+          "url": "https://www.takaratomy.co.jp/release/product/2025/15559.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0079",
+      "question": "1993年に新語・流行語賞に選ばれたスポーツリーグは？",
+      "choices": [
+        "Bリーグ",
+        "Jリーグ",
+        "Vリーグ",
+        "WEリーグ"
+      ],
+      "answer": "Jリーグ",
+      "explanation": "Jリーグが平成5年の受賞語になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        },
+        {
+          "title": "自由国民社 1993年授賞語",
+          "url": "https://www.jiyu.co.jp/singo/index.php?eid=00010"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0080",
+      "question": "平成9年の新語・流行語大賞に選ばれた作品名は？",
+      "choices": [
+        "半沢直樹",
+        "失楽園",
+        "あまちゃん",
+        "電車男"
+      ],
+      "answer": "失楽園",
+      "explanation": "1997年に失楽園（する）が受賞しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0081",
+      "question": "2003年の新語・流行語大賞に選ばれたお笑いのフレーズは？",
+      "choices": [
+        "ワイルドだろぉ",
+        "だっちゅーの",
+        "なんでだろ～",
+        "ダメよ～ダメダメ"
+      ],
+      "answer": "なんでだろ～",
+      "explanation": "なんでだろ～は平成15年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0082",
+      "question": "1984年にスタートした「ライオンのいただきます」の司会者は？",
+      "choices": [
+        "徳光和夫",
+        "小堺一機",
+        "みのもんた",
+        "関根勤"
+      ],
+      "answer": "小堺一機",
+      "explanation": "昼の時間帯に放送されたトークバラエティ番組です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FRIDAYデジタル バラエティ30年バトル",
+          "url": "https://friday.kodansha.co.jp/article/43069"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0083",
+      "question": "1992年後期の朝ドラ「ひらり」の主演は？",
+      "choices": [
+        "石田ひかり",
+        "戸田菜穂",
+        "国仲涼子",
+        "沢口靖子"
+      ],
+      "answer": "石田ひかり",
+      "explanation": "平成4年後期に石田ひかりが主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0084",
+      "question": "登場当初の300系のぞみの最高速度は？",
+      "choices": [
+        "時速220km",
+        "時速270km",
+        "時速180km",
+        "時速320km"
+      ],
+      "answer": "時速270km",
+      "explanation": "1992年に最高時速270kmの運転が実現しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JR東海 より便利で快適なサービス",
+          "url": "https://company.jr-central.co.jp/sustainability/materiality/service/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0085",
+      "question": "1991年の「おもひでぽろぽろ」で主題歌を歌ったのは？",
+      "choices": [
+        "八代亜紀",
+        "美空ひばり",
+        "都はるみ",
+        "坂本冬美"
+      ],
+      "answer": "都はるみ",
+      "explanation": "高畑勲監督の作品で都はるみが主題歌を担当しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0086",
+      "question": "1989年、任天堂が発売した初代のカートリッジ交換式携帯ゲーム機は？",
+      "choices": [
+        "ゲームボーイ",
+        "ニンテンドーDS",
+        "ゲームボーイアドバンス",
+        "ニンテンドー3DS"
+      ],
+      "answer": "ゲームボーイ",
+      "explanation": "ゲームボーイは1989年に登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0087",
+      "question": "ドコモが2005年に始めた後払い電子マネーは？",
+      "choices": [
+        "WAON",
+        "Suica",
+        "nanaco",
+        "iD"
+      ],
+      "answer": "iD",
+      "explanation": "iDは平成17年に提供が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0088",
+      "question": "2018年前期の朝ドラ「半分、青い。」の主演は？",
+      "choices": [
+        "戸田恵梨香",
+        "広瀬すず",
+        "永野芽郁",
+        "芳根京子"
+      ],
+      "answer": "永野芽郁",
+      "explanation": "永野芽郁は平成30年前期の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0089",
+      "question": "東京ディズニーランドの開園は何年？",
+      "choices": [
+        "1993年",
+        "2003年",
+        "1973年",
+        "1983年"
+      ],
+      "answer": "1983年",
+      "explanation": "昭和58年4月にグランドオープンしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "オリエンタルランド 東京ディズニーリゾートへの進化",
+          "url": "https://www.olc.co.jp/ja/company/history/history06.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0090",
+      "question": "平成13年にゲームボーイアドバンスと同じ年に発売された据置機は？",
+      "choices": [
+        "スーパーファミコン",
+        "Wii",
+        "Wii U",
+        "ニンテンドー ゲームキューブ"
+      ],
+      "answer": "ニンテンドー ゲームキューブ",
+      "explanation": "2001年にはこの2種類の任天堂のゲーム機が登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0091",
+      "question": "1975年にセブン-イレブンが24時間営業を始めた都市は？",
+      "choices": [
+        "横浜市",
+        "仙台市",
+        "郡山市",
+        "千葉市"
+      ],
+      "answer": "郡山市",
+      "explanation": "福島県郡山市の虎丸店から24時間営業が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "セブン-イレブン・ジャパン 沿革",
+          "url": "https://www.sej.co.jp/company/enkaku/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0092",
+      "question": "1987年、日本国有鉄道はどのような大きな変化を迎えた？",
+      "choices": [
+        "全路線を廃止",
+        "海外企業に吸収合併",
+        "分割・民営化",
+        "全国の鉄道を国有化"
+      ],
+      "answer": "分割・民営化",
+      "explanation": "国鉄は昭和62年に分割・民営化されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0093",
+      "question": "1996年、長嶋茂雄監督の言葉として流行語大賞になったのは？",
+      "choices": [
+        "メークドラマ",
+        "ブッチホン",
+        "ゲゲゲの",
+        "インスタ映え"
+      ],
+      "answer": "メークドラマ",
+      "explanation": "メークドラマは平成8年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        },
+        {
+          "title": "自由国民社 過去の授賞語",
+          "url": "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0094",
+      "question": "2005年の愛・地球博のメインテーマは？",
+      "choices": [
+        "いのち輝く未来社会のデザイン",
+        "海－その望ましい未来",
+        "自然の叡智",
+        "人類の進歩と調和"
+      ],
+      "answer": "自然の叡智",
+      "explanation": "自然と人間の関係を見直すことが愛・地球博のテーマでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "2005年日本国際博覧会 公式サイト テーマ",
+          "url": "https://www.expo2005.or.jp/jp/A0/A1/A1.2/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0095",
+      "question": "「もののけ姫」の主題歌を歌った歌手は？",
+      "choices": [
+        "井上あずみ",
+        "木村弓",
+        "米良美一",
+        "つじあやの"
+      ],
+      "answer": "米良美一",
+      "explanation": "1997年の映画では米良美一が主題歌を担当しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0096",
+      "question": "昭和47年、中国から贈られ上野動物園で人気となった動物は？",
+      "choices": [
+        "パンダ",
+        "ラッコ",
+        "カピバラ",
+        "コアラ"
+      ],
+      "answer": "パンダ",
+      "explanation": "1972年、中国からパンダが贈られました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0097",
+      "question": "ドラマ「北の国から」が放送を開始したのは？",
+      "choices": [
+        "1991年",
+        "1971年",
+        "2001年",
+        "1981年"
+      ],
+      "answer": "1981年",
+      "explanation": "昭和56年に放送が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0098",
+      "question": "平成24年の新語・流行語大賞に選ばれたフレーズは？",
+      "choices": [
+        "ワイルドだろぉ",
+        "神ってる",
+        "倍返し",
+        "そだねー"
+      ],
+      "answer": "ワイルドだろぉ",
+      "explanation": "ワイルドだろぉが2012年の大賞でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0099",
+      "question": "平成11年に登場した対戦型玩具のシリーズは？",
+      "choices": [
+        "爆転シュート ベイブレード",
+        "アニア",
+        "シンカリオン",
+        "トミカ4D"
+      ],
+      "answer": "爆転シュート ベイブレード",
+      "explanation": "ベイブレードは1999年の玩具年表に掲載されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0100",
+      "question": "ソニービルが1966年に開業した東京の地区は？",
+      "choices": [
+        "池袋",
+        "新宿",
+        "銀座",
+        "六本木"
+      ],
+      "answer": "銀座",
+      "explanation": "ソニービルの開業地は銀座・数寄屋橋交差点です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0101",
+      "question": "郵政民営化による日本郵政グループ発足は何年？",
+      "choices": [
+        "1997年",
+        "2007年",
+        "2017年",
+        "2002年"
+      ],
+      "answer": "2007年",
+      "explanation": "平成19年に日本郵政グループが発足しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0102",
+      "question": "昭和31年に登場した東京・博多間の寝台特急は？",
+      "choices": [
+        "あけぼの",
+        "トワイライトエクスプレス",
+        "あさかぜ",
+        "北斗星"
+      ],
+      "answer": "あさかぜ",
+      "explanation": "あさかぜは1956年に運行を開始しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0103",
+      "question": "1987年にセブン-イレブンが始めた公共料金の収納は、最初は何の料金だった？",
+      "choices": [
+        "ガス料金",
+        "電気料金",
+        "固定電話料金",
+        "水道料金"
+      ],
+      "answer": "電気料金",
+      "explanation": "東京電力の料金を取り扱い始めたのが1987年でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "セブン-イレブン・ジャパン 沿革",
+          "url": "https://www.sej.co.jp/company/enkaku/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0104",
+      "question": "1988年に全国展開されたヤマト運輸の低温配送サービスは？",
+      "choices": [
+        "空港宅急便",
+        "スキー宅急便",
+        "タイムサービス",
+        "クール宅急便"
+      ],
+      "answer": "クール宅急便",
+      "explanation": "冷蔵・冷凍品などの配送に使われるサービスです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ヤマト運輸 沿革",
+          "url": "https://www.kuronekoyamato.co.jp/ytc/corp/corporate/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0105",
+      "question": "昭和60年前期の朝ドラ「澪つくし」の主演は？",
+      "choices": [
+        "古村比呂",
+        "藤田朋子",
+        "沢口靖子",
+        "田中裕子"
+      ],
+      "answer": "沢口靖子",
+      "explanation": "沢口靖子が1985年前期の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0106",
+      "question": "平成18年に発売された任天堂の据置ゲーム機は？",
+      "choices": [
+        "Nintendo Switch",
+        "Wii",
+        "NINTENDO64",
+        "Wii U"
+      ],
+      "answer": "Wii",
+      "explanation": "Wiiの発売年は2006年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0107",
+      "question": "1966年に来日したイギリスの人気バンドは？",
+      "choices": [
+        "オアシス",
+        "ビートルズ",
+        "ポリス",
+        "クイーン"
+      ],
+      "answer": "ビートルズ",
+      "explanation": "ビートルズが日本を訪れたのは昭和41年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0108",
+      "question": "1973年に設立されたセブン-イレブン・ジャパンの前身は？",
+      "choices": [
+        "ヨークセブン",
+        "ダイエー",
+        "ヨークマート",
+        "イトーヨーカ堂"
+      ],
+      "answer": "ヨークセブン",
+      "explanation": "ヨークセブンは1978年に社名を変更しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "セブン-イレブン・ジャパン 沿革",
+          "url": "https://www.sej.co.jp/company/enkaku/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0109",
+      "question": "平成11年後期の朝ドラ「あすか」の主演は？",
+      "choices": [
+        "遠野凪子",
+        "岡本綾",
+        "田畑智子",
+        "竹内結子"
+      ],
+      "answer": "竹内結子",
+      "explanation": "竹内結子が1999年後期の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0110",
+      "question": "1978年に新東京国際空港が開港した千葉県の都市は？",
+      "choices": [
+        "船橋市",
+        "市川市",
+        "成田市",
+        "松戸市"
+      ],
+      "answer": "成田市",
+      "explanation": "昭和53年、成田に新東京国際空港が開港しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0111",
+      "question": "2014年4月からの消費税率は何％だった？",
+      "choices": [
+        "10％",
+        "8％",
+        "7％",
+        "5％"
+      ],
+      "answer": "8％",
+      "explanation": "平成26年4月に5％から8％へ引き上げられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国税庁 税の学習教材",
+          "url": "https://www.nta.go.jp/about/organization/sapporo/education/kyozai/pdf/11.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0112",
+      "question": "愛・地球博の公式マスコット、モリゾーともう一人は？",
+      "choices": [
+        "せんとくん",
+        "キッコロ",
+        "ひこにゃん",
+        "くまモン"
+      ],
+      "answer": "キッコロ",
+      "explanation": "モリゾーとキッコロは森の精をモチーフにしたキャラクターです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "2005年日本国際博覧会 公式サイト マスコット",
+          "url": "https://www.expo2005.or.jp/jp/A0/A1/A1.10/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0113",
+      "question": "昭和30年に発売されたソニーのTR-55は何？",
+      "choices": [
+        "家庭用ゲーム機",
+        "トランジスタラジオ",
+        "ポータブルCDプレーヤー",
+        "電子辞書"
+      ],
+      "answer": "トランジスタラジオ",
+      "explanation": "TR-55は1955年に発売されたラジオです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0114",
+      "question": "平成元年の新語・流行語賞に選ばれたのは？",
+      "choices": [
+        "爆買い",
+        "オバタリアン",
+        "インスタ映え",
+        "ワイルドだろぉ"
+      ],
+      "answer": "オバタリアン",
+      "explanation": "オバタリアンが1989年の受賞語になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0115",
+      "question": "東京ディズニーシーと同時期に開業したホテルは？",
+      "choices": [
+        "ホテルミラコスタ",
+        "東京ディズニーセレブレーションホテル",
+        "東京ディズニーランドホテル",
+        "ディズニーアンバサダーホテル"
+      ],
+      "answer": "ホテルミラコスタ",
+      "explanation": "ホテルミラコスタは2001年9月に開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "オリエンタルランド 東京ディズニーリゾートへの進化",
+          "url": "https://www.olc.co.jp/ja/company/history/history06.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0116",
+      "question": "1958年に開業した特急「こだま」が当初結んだのは東京とどこ？",
+      "choices": [
+        "神戸",
+        "新潟",
+        "長野",
+        "盛岡"
+      ],
+      "answer": "神戸",
+      "explanation": "新幹線以前の特急こだまは東京・神戸間を走りました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0117",
+      "question": "1981年のベストセラー「窓ぎわのトットちゃん」の作者は？",
+      "choices": [
+        "田辺聖子",
+        "黒柳徹子",
+        "有吉佐和子",
+        "曽野綾子"
+      ],
+      "answer": "黒柳徹子",
+      "explanation": "黒柳徹子が自身の幼少期を描いた作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国立国会図書館 60年のあゆみ",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_999261_po_60th_sympo.pdf?contentNo=1#page=78"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0118",
+      "question": "昭和57年に始まった「笑っていいとも！」の司会者は？",
+      "choices": [
+        "ビートたけし",
+        "タモリ",
+        "所ジョージ",
+        "明石家さんま"
+      ],
+      "answer": "タモリ",
+      "explanation": "1982年にフジテレビで放送が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FRIDAYデジタル バラエティ30年バトル",
+          "url": "https://friday.kodansha.co.jp/article/43069"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0119",
+      "question": "昭和43年に電電公社が開始した無線呼出サービスは？",
+      "choices": [
+        "ポケットベル",
+        "FOMA",
+        "PHS",
+        "iモード"
+      ],
+      "answer": "ポケットベル",
+      "explanation": "1968年にポケットベルのサービスが始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0120",
+      "question": "高度成長期に白黒テレビ、洗濯機と並んで「三種の神器」と呼ばれた家電は？",
+      "choices": [
+        "電子レンジ",
+        "掃除機",
+        "冷蔵庫",
+        "エアコン"
+      ],
+      "answer": "冷蔵庫",
+      "explanation": "洗濯機・冷蔵庫・白黒テレビは高度成長期の暮らしの豊かさを象徴しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0121",
+      "question": "1983年に登場した耐衝撃性を特徴とするカシオの腕時計は？",
+      "choices": [
+        "プロトレック",
+        "オシアナス",
+        "データバンク",
+        "G-SHOCK"
+      ],
+      "answer": "G-SHOCK",
+      "explanation": "落下などの衝撃に耐える時計を目指して開発されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "カシオ G-SHOCK開発ストーリー",
+          "url": "https://www.casio.co.jp/development/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0122",
+      "question": "1970年に国鉄が始めた国内旅行キャンペーンは？",
+      "choices": [
+        "ディスカバー・ジャパン",
+        "フルムーン",
+        "新・日本の旅",
+        "いい日旅立ち"
+      ],
+      "answer": "ディスカバー・ジャパン",
+      "explanation": "ディスカバー・ジャパンは昭和45年のキャンペーンです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0123",
+      "question": "昭和50年にソニーが発売した家庭用ビデオカセット方式は？",
+      "choices": [
+        "ブルーレイ",
+        "VHS",
+        "ベータマックス",
+        "DVD"
+      ],
+      "answer": "ベータマックス",
+      "explanation": "ベータマックスの家庭用レコーダーは1975年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0124",
+      "question": "昭和4年、梅田駅に開業したターミナルデパートは？",
+      "choices": [
+        "京王百貨店",
+        "小田急百貨店",
+        "近鉄百貨店",
+        "阪急百貨店"
+      ],
+      "answer": "阪急百貨店",
+      "explanation": "阪急百貨店は1929年に梅田駅で開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0125",
+      "question": "昭和55年に日本で発売され、立方体を回す遊びで流行した玩具は？",
+      "choices": [
+        "オセロ",
+        "ルービックキューブ",
+        "人生ゲーム",
+        "ダイヤモンドゲーム"
+      ],
+      "answer": "ルービックキューブ",
+      "explanation": "1980年にはルービックキューブが登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0126",
+      "question": "昭和2年に開通した日本初の地下鉄は、上野とどこを結んだ？",
+      "choices": [
+        "浅草",
+        "品川",
+        "新宿",
+        "池袋"
+      ],
+      "answer": "浅草",
+      "explanation": "1927年に浅草・上野間の地下鉄が開通しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0127",
+      "question": "2011年の「コクリコ坂から」で声の出演をした女優は？",
+      "choices": [
+        "上戸彩",
+        "長澤まさみ",
+        "新垣結衣",
+        "深田恭子"
+      ],
+      "answer": "長澤まさみ",
+      "explanation": "長澤まさみは平成23年の作品で声を担当しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0128",
+      "question": "NHKがテレビ放送を開始したのは昭和何年？",
+      "choices": [
+        "昭和20年",
+        "昭和40年",
+        "昭和28年",
+        "昭和35年"
+      ],
+      "answer": "昭和28年",
+      "explanation": "1953年2月にテレビ放送が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国立公文書館 高度成長期の年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0129",
+      "question": "1995年に公開された「耳をすませば」の監督は？",
+      "choices": [
+        "近藤喜文",
+        "高畑勲",
+        "宮崎吾朗",
+        "米林宏昌"
+      ],
+      "answer": "近藤喜文",
+      "explanation": "平成7年公開の作品は近藤喜文の監督作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0130",
+      "question": "1986年の新語・流行語賞に選ばれた世代を表す言葉は？",
+      "choices": [
+        "Z世代",
+        "新人類",
+        "アラフォー",
+        "ゆとり世代"
+      ],
+      "answer": "新人類",
+      "explanation": "昭和61年に新人類が受賞語となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0131",
+      "question": "1997年にヤマト運輸が全国展開した書類などの配送サービスは？",
+      "choices": [
+        "クロネコメール便",
+        "クリックポスト",
+        "レターパック",
+        "ゆうパケット"
+      ],
+      "answer": "クロネコメール便",
+      "explanation": "平成9年3月にクロネコメール便が全国展開されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ヤマト運輸 沿革",
+          "url": "https://www.kuronekoyamato.co.jp/ytc/corp/corporate/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0132",
+      "question": "1990年に任天堂が欧州の現地法人を設立した国は？",
+      "choices": [
+        "スペイン",
+        "ポルトガル",
+        "イタリア",
+        "ドイツ"
+      ],
+      "answer": "ドイツ",
+      "explanation": "任天堂の欧州法人はドイツに設立されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0133",
+      "question": "平成6年の新語・流行語大賞に選ばれたプロ野球選手の名前は？",
+      "choices": [
+        "松井秀喜",
+        "松坂大輔",
+        "大谷翔平",
+        "イチロー"
+      ],
+      "answer": "イチロー",
+      "explanation": "1994年にイチロー（効果）が受賞しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0134",
+      "question": "2014年の「思い出のマーニー」の監督は？",
+      "choices": [
+        "近藤喜文",
+        "米林宏昌",
+        "森田宏幸",
+        "宮崎吾朗"
+      ],
+      "answer": "米林宏昌",
+      "explanation": "平成26年の作品は米林宏昌が監督しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0135",
+      "question": "平成27年の新語・流行語大賞に選ばれた買い物に関する言葉は？",
+      "choices": [
+        "キャッシュレス",
+        "爆買い",
+        "断捨離",
+        "ふるさと納税"
+      ],
+      "answer": "爆買い",
+      "explanation": "2015年の大賞の一つが爆買いです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0136",
+      "question": "タカラトミーの年表で平成元年に登場したリカちゃんの家族は？",
+      "choices": [
+        "パパ",
+        "おばあちゃん",
+        "ママ",
+        "おじいちゃん"
+      ],
+      "answer": "パパ",
+      "explanation": "1989年にはリカちゃんのパパが登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0137",
+      "question": "1966年、日本の住民登録による総人口はどの大台を突破したと発表された？",
+      "choices": [
+        "8,000万人",
+        "6,000万人",
+        "1億2,000万人",
+        "1億人"
+      ],
+      "answer": "1億人",
+      "explanation": "昭和41年3月に法務省が発表しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国立公文書館 高度成長期の年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0138",
+      "question": "1983年のカードサイズ電卓SL-800の厚さは？",
+      "choices": [
+        "0.8mm",
+        "15mm",
+        "8mm",
+        "3mm"
+      ],
+      "answer": "0.8mm",
+      "explanation": "当時の技術で厚さ1mmを下回る電卓が作られました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "カシオ 電卓60年のあゆみ",
+          "url": "https://www.casio.com/jp/basic-calculators/content/60th/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0139",
+      "question": "「となりのトトロ」と同じ1988年4月16日に公開された作品は？",
+      "choices": [
+        "火垂るの墓",
+        "もののけ姫",
+        "魔女の宅急便",
+        "紅の豚"
+      ],
+      "answer": "火垂るの墓",
+      "explanation": "この2作品は同日に公開されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0140",
+      "question": "平成12年の新語・流行語大賞に選ばれた挨拶は？",
+      "choices": [
+        "じぇじぇじぇ",
+        "グ～！",
+        "そだねー",
+        "おっはー"
+      ],
+      "answer": "おっはー",
+      "explanation": "おっはーは2000年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0141",
+      "question": "1985年の科学万博が開催された地域は？",
+      "choices": [
+        "お台場",
+        "幕張",
+        "つくば",
+        "横須賀"
+      ],
+      "answer": "つくば",
+      "explanation": "国際科学技術博覧会はつくばで開催されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0142",
+      "question": "ドコモの歴史にある昭和60年完成の肩掛け型携帯電話は？",
+      "choices": [
+        "ショルダーホン",
+        "スマートフォン",
+        "デジタルムーバ",
+        "らくらくホン"
+      ],
+      "answer": "ショルダーホン",
+      "explanation": "ショルダーホンは1985年に完成しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0143",
+      "question": "ソニーの初代ウォークマンはどの音楽媒体を再生した？",
+      "choices": [
+        "DVD",
+        "CD",
+        "MD",
+        "カセットテープ"
+      ],
+      "answer": "カセットテープ",
+      "explanation": "1979年の初代は携帯型ステレオカセットプレーヤーでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0144",
+      "question": "昭和58年の朝ドラ「おしん」に出演した女優は？",
+      "choices": [
+        "山口智子",
+        "小林綾子",
+        "沢口靖子",
+        "斉藤由貴"
+      ],
+      "answer": "小林綾子",
+      "explanation": "小林綾子は1983年の「おしん」に出演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0145",
+      "question": "映画シリーズ「男はつらいよ」の第1作公開は？",
+      "choices": [
+        "1989年",
+        "1959年",
+        "1969年",
+        "1979年"
+      ],
+      "answer": "1969年",
+      "explanation": "寅さん映画の第1作は昭和44年に公開されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0146",
+      "question": "昭和43年にソニーが発売したカラーテレビの名称は？",
+      "choices": [
+        "トリニトロン",
+        "アクオス",
+        "ブラビア",
+        "ビエラ"
+      ],
+      "answer": "トリニトロン",
+      "explanation": "トリニトロンの初期機種KV-1310は1968年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0147",
+      "question": "1991年の新語・流行語賞に選ばれた力士の兄弟を指す言葉は？",
+      "choices": [
+        "NOMO",
+        "ハニカミ王子",
+        "ハマの大魔神",
+        "若貴"
+      ],
+      "answer": "若貴",
+      "explanation": "平成3年には若貴が受賞語となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0148",
+      "question": "朝ドラ「ちゅらさん」で主演した女優は？",
+      "choices": [
+        "池脇千鶴",
+        "宮地真緒",
+        "国仲涼子",
+        "高野志穂"
+      ],
+      "answer": "国仲涼子",
+      "explanation": "国仲涼子は2001年前期の主演でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0149",
+      "question": "1993年に登場したドコモの第2世代移動通信サービスの名称は？",
+      "choices": [
+        "FOMA",
+        "PREMIUM 4G",
+        "デジタルムーバ",
+        "Xi"
+      ],
+      "answer": "デジタルムーバ",
+      "explanation": "平成5年にデジタルムーバの提供が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0150",
+      "question": "2003年に郵政事業庁に代わって発足した組織は？",
+      "choices": [
+        "日本放送協会",
+        "日本国有鉄道",
+        "日本郵政公社",
+        "日本電信電話公社"
+      ],
+      "answer": "日本郵政公社",
+      "explanation": "平成15年に日本郵政公社が発足しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0151",
+      "question": "2001年に開園した舞浜のテーマパークは？",
+      "choices": [
+        "ナガシマスパーランド",
+        "東京ディズニーランド",
+        "富士急ハイランド",
+        "東京ディズニーシー"
+      ],
+      "answer": "東京ディズニーシー",
+      "explanation": "東京ディズニーシーは平成13年9月に開園しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "オリエンタルランド 東京ディズニーリゾートへの進化",
+          "url": "https://www.olc.co.jp/ja/company/history/history06.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0152",
+      "question": "映画「魔女の宅急便」の原作者は？",
+      "choices": [
+        "松谷みよ子",
+        "角野栄子",
+        "宮沢賢治",
+        "谷川俊太郎"
+      ],
+      "answer": "角野栄子",
+      "explanation": "1989年の映画は角野栄子の作品を原作としています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0153",
+      "question": "昭和26年の第1回NHK紅白歌合戦は何で放送された？",
+      "choices": [
+        "衛星放送",
+        "カラーテレビ",
+        "有線テレビ",
+        "ラジオ"
+      ],
+      "answer": "ラジオ",
+      "explanation": "1951年の第1回はラジオで放送されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0154",
+      "question": "消費にかかる負担が増した2014年、日本漢字能力検定協会が選んだ漢字一字は？",
+      "choices": [
+        "金",
+        "税",
+        "円",
+        "増"
+      ],
+      "answer": "税",
+      "explanation": "税をめぐる話題が多かった平成26年には「税」が選ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0155",
+      "question": "2003年に発売されたソニーのBDZ-S77は何のレコーダー？",
+      "choices": [
+        "フロッピーディスク",
+        "MD",
+        "カセットテープ",
+        "ブルーレイディスク"
+      ],
+      "answer": "ブルーレイディスク",
+      "explanation": "BDZ-S77はブルーレイディスクの録画機器です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0156",
+      "question": "1992年に東海道新幹線で運転を始めた速達列車は？",
+      "choices": [
+        "ひかり",
+        "こだま",
+        "のぞみ",
+        "さくら"
+      ],
+      "answer": "のぞみ",
+      "explanation": "平成4年に300系のぞみが運転を開始しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JR東海 より便利で快適なサービス",
+          "url": "https://company.jr-central.co.jp/sustainability/materiality/service/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0157",
+      "question": "昭和58年に誕生した郵便局の地域特産品を扱うサービスは？",
+      "choices": [
+        "クリックポスト",
+        "ゆうメール",
+        "レターパックライト",
+        "ふるさと小包"
+      ],
+      "answer": "ふるさと小包",
+      "explanation": "1983年にふるさと小包が誕生しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0158",
+      "question": "1971年、マクドナルドの日本1号店が出店した街は？",
+      "choices": [
+        "銀座",
+        "渋谷",
+        "上野",
+        "浅草"
+      ],
+      "answer": "銀座",
+      "explanation": "東京・銀座の三越に日本最初の店舗ができました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0159",
+      "question": "2008年の新語・流行語大賞に選ばれた年代を表す言葉は？",
+      "choices": [
+        "団塊ジュニア",
+        "新人類",
+        "アラフォー",
+        "Z世代"
+      ],
+      "answer": "アラフォー",
+      "explanation": "アラフォーは平成20年の大賞の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0160",
+      "question": "20世紀の終わりが近づいた1999年、日本漢字能力検定協会が選んだ漢字一字は？",
+      "choices": [
+        "末",
+        "新",
+        "初",
+        "終"
+      ],
+      "answer": "末",
+      "explanation": "世紀や千年紀の終わりが意識された年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0161",
+      "question": "1982年の発売当時、青春18きっぷは何という名前だった？",
+      "choices": [
+        "青春18のびのびきっぷ",
+        "青春18らくらくきっぷ",
+        "青春18すいすいきっぷ",
+        "青春18わくわくきっぷ"
+      ],
+      "answer": "青春18のびのびきっぷ",
+      "explanation": "最初の名称は青春18のびのびきっぷでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        },
+        {
+          "title": "コトバンク 青春18きっぷ",
+          "url": "https://kotobank.jp/word/%E9%9D%92%E6%98%A518%E3%81%8D%E3%81%A3%E3%81%B7-3222902"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0162",
+      "question": "2006年のアニメ映画「ゲド戦記」の監督は？",
+      "choices": [
+        "森田宏幸",
+        "高畑勲",
+        "宮崎吾朗",
+        "近藤喜文"
+      ],
+      "answer": "宮崎吾朗",
+      "explanation": "宮崎吾朗が平成18年公開の作品を監督しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0163",
+      "question": "2010年にドコモがLTEサービスを始めた時のブランド名は？",
+      "choices": [
+        "FOMA",
+        "mova",
+        "PHS",
+        "Xi"
+      ],
+      "answer": "Xi",
+      "explanation": "平成22年にXiの提供が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0164",
+      "question": "平成3年の朝ドラ「君の名は」に出演した女優は？",
+      "choices": [
+        "宮﨑あおい",
+        "鈴木京香",
+        "石原さとみ",
+        "井上真央"
+      ],
+      "answer": "鈴木京香",
+      "explanation": "1991年の作品には鈴木京香と倉田てつをが出演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0165",
+      "question": "NINTENDO64が登場したのは？",
+      "choices": [
+        "1996年",
+        "1990年",
+        "2004年",
+        "2012年"
+      ],
+      "answer": "1996年",
+      "explanation": "平成8年に任天堂が発売しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0166",
+      "question": "昭和61年に発売されたレンズ付きフィルムの商品名は？",
+      "choices": [
+        "ポケットフジカ",
+        "オートボーイ",
+        "チェキ",
+        "写ルンです"
+      ],
+      "answer": "写ルンです",
+      "explanation": "写ルンですは1986年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "富士フイルム 写ルンですの歴史",
+          "url": "https://quicksnap.fujifilm.com/ja-jp/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0167",
+      "question": "平成元年に日本で消費税が導入されたときの税率は？",
+      "choices": [
+        "5％",
+        "3％",
+        "10％",
+        "8％"
+      ],
+      "answer": "3％",
+      "explanation": "1989年4月に3％の税率で導入されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国税庁 税の学習教材",
+          "url": "https://www.nta.go.jp/about/organization/sapporo/education/kyozai/pdf/11.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0168",
+      "question": "タカラトミーの年表で平成27年に登場した新幹線変形ロボは？",
+      "choices": [
+        "トランスフォーマー",
+        "ゾイド",
+        "シンカリオン",
+        "ドライブヘッド"
+      ],
+      "answer": "シンカリオン",
+      "explanation": "シンカリオンは2015年の欄に掲載されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0169",
+      "question": "平成29年に発売された持ち運べる任天堂の家庭用ゲーム機は？",
+      "choices": [
+        "Nintendo Switch",
+        "ゲームボーイカラー",
+        "ニンテンドーDS",
+        "Wii U"
+      ],
+      "answer": "Nintendo Switch",
+      "explanation": "Nintendo Switchは2017年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0170",
+      "question": "1982年にソニーが発売したCDP-101は何？",
+      "choices": [
+        "携帯電話",
+        "電子手帳",
+        "CDプレーヤー",
+        "ファクシミリ"
+      ],
+      "answer": "CDプレーヤー",
+      "explanation": "CDP-101はコンパクトディスクを再生する機器でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0171",
+      "question": "平成9年にトヨタが発売した量産ハイブリッド車は？",
+      "choices": [
+        "プリウス",
+        "カローラ",
+        "クラウン",
+        "センチュリー"
+      ],
+      "answer": "プリウス",
+      "explanation": "1997年に初代プリウスが発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "トヨタ 歴代プリウスの進化",
+          "url": "https://global.toyota/jp/prius20th/evolution/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0172",
+      "question": "1996年前期の朝ドラ「ひまわり」の主演は？",
+      "choices": [
+        "松嶋菜々子",
+        "鈴木京香",
+        "菅野美穂",
+        "戸田菜穂"
+      ],
+      "answer": "松嶋菜々子",
+      "explanation": "平成8年の作品で松嶋菜々子が主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0173",
+      "question": "タカラトミーの年表で平成4年にプラレールに加わった機関車キャラクターは？",
+      "choices": [
+        "アンパンマン",
+        "ハローキティ",
+        "きかんしゃトーマス",
+        "ピカチュウ"
+      ],
+      "answer": "きかんしゃトーマス",
+      "explanation": "1992年にきかんしゃトーマスのプラレールが登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0174",
+      "question": "1986年前期の朝ドラ「はね駒」で主演した女優は？",
+      "choices": [
+        "松嶋菜々子",
+        "斉藤由貴",
+        "鈴木京香",
+        "山口智子"
+      ],
+      "answer": "斉藤由貴",
+      "explanation": "昭和61年の「はね駒」は斉藤由貴の主演作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0175",
+      "question": "昭和59年に発行された五千円札の肖像は？",
+      "choices": [
+        "津田梅子",
+        "新渡戸稲造",
+        "樋口一葉",
+        "福沢諭吉"
+      ],
+      "answer": "新渡戸稲造",
+      "explanation": "新渡戸稲造は国際連盟の事務次長を務めました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本銀行 現在有効な銀行券",
+          "url": "https://www.imes.boj.or.jp/cm/service/mod/validnotes.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0176",
+      "question": "タカラトミーの貯金箱「人生銀行」が登場した年は？",
+      "choices": [
+        "2001年",
+        "2016年",
+        "2006年",
+        "1996年"
+      ],
+      "answer": "2006年",
+      "explanation": "人生銀行は平成18年の玩具です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 2006年商品リリース",
+          "url": "https://www.takaratomy.co.jp/release/product/2006/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0177",
+      "question": "昭和56年に任天堂が業務用ゲームとして発売した作品は？",
+      "choices": [
+        "どうぶつの森",
+        "ドンキーコング",
+        "スプラトゥーン",
+        "ピクミン"
+      ],
+      "answer": "ドンキーコング",
+      "explanation": "ドンキーコングは1981年に業務用として登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0178",
+      "question": "1997年に消費税率は3％から何％に引き上げられた？",
+      "choices": [
+        "6％",
+        "5％",
+        "8％",
+        "4％"
+      ],
+      "answer": "5％",
+      "explanation": "平成9年4月には5％となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国税庁 税の学習教材",
+          "url": "https://www.nta.go.jp/about/organization/sapporo/education/kyozai/pdf/11.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0179",
+      "question": "2018年（平成30年）の新語・流行語大賞は？",
+      "choices": [
+        "神ってる",
+        "インスタ映え",
+        "倍返し",
+        "そだねー"
+      ],
+      "answer": "そだねー",
+      "explanation": "平成30年の大賞はそだねーでした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日刊スポーツ 歴代新語・流行語大賞",
+          "url": "https://www.nikkansports.com/general/nikkan/news/202312010000202.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0180",
+      "question": "アニメ映画「風の谷のナウシカ」が公開されたのは？",
+      "choices": [
+        "1974年",
+        "1994年",
+        "2004年",
+        "1984年"
+      ],
+      "answer": "1984年",
+      "explanation": "昭和59年3月に公開されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "スタジオジブリの作品",
+          "url": "https://www.ghibli.jp/works/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0181",
+      "question": "郵便番号が7桁になったのは何年？",
+      "choices": [
+        "2003年",
+        "1998年",
+        "1993年",
+        "1988年"
+      ],
+      "answer": "1998年",
+      "explanation": "平成10年から7桁の郵便番号が使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0182",
+      "question": "昭和63年の朝ドラ「純ちゃんの応援歌」の主演は？",
+      "choices": [
+        "石田ひかり",
+        "山口智子",
+        "田中美里",
+        "戸田菜穂"
+      ],
+      "answer": "山口智子",
+      "explanation": "山口智子は1988年後期の作品で主演しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "諏訪書房 連続テレビ小説一覧",
+          "url": "https://suwashobou.jp/jibunshi/data/asadora/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0183",
+      "question": "ファミリーコンピュータが発売されたのは何年？",
+      "choices": [
+        "1987年",
+        "1983年",
+        "1979年",
+        "1991年"
+      ],
+      "answer": "1983年",
+      "explanation": "任天堂が昭和58年にファミコンを発売しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0184",
+      "question": "1970年に日本で就航した「ジャンボジェット」と呼ばれる機種は？",
+      "choices": [
+        "エアバスA320",
+        "ボーイング747",
+        "エアバスA350",
+        "ボーイング787"
+      ],
+      "answer": "ボーイング747",
+      "explanation": "昭和45年にB747の就航が始まりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0185",
+      "question": "1980年にセブン-イレブンの国内店舗数は何店に到達した？",
+      "choices": [
+        "1,000店",
+        "100店",
+        "10,000店",
+        "20,000店"
+      ],
+      "answer": "1,000店",
+      "explanation": "昭和55年11月に1,000店を達成しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "セブン-イレブン・ジャパン 沿革",
+          "url": "https://www.sej.co.jp/company/enkaku/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0186",
+      "question": "2004年に発行された五千円札の裏面に使われた絵は？",
+      "choices": [
+        "紅白梅図",
+        "松林図",
+        "燕子花図",
+        "風神雷神図"
+      ],
+      "answer": "燕子花図",
+      "explanation": "尾形光琳の燕子花図が使われています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本銀行 現在発行されている銀行券・貨幣",
+          "url": "https://www.boj.or.jp/note_tfjgs/note/valid/issue.htm"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0187",
+      "question": "1980年に任天堂が発売した携帯型ゲーム機は？",
+      "choices": [
+        "ニンテンドーDS",
+        "PSP",
+        "ゲームボーイ",
+        "ゲーム＆ウオッチ"
+      ],
+      "answer": "ゲーム＆ウオッチ",
+      "explanation": "ゲーム＆ウオッチは昭和55年に発売されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0188",
+      "question": "昭和59年の改刷で千円札の顔となった人物は誰？",
+      "choices": [
+        "野口英世",
+        "北里柴三郎",
+        "伊藤博文",
+        "夏目漱石"
+      ],
+      "answer": "夏目漱石",
+      "explanation": "1984年発行の千円札には夏目漱石が描かれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本銀行 現在有効な銀行券",
+          "url": "https://www.imes.boj.or.jp/cm/service/mod/validnotes.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0189",
+      "question": "1988年に東京都文京区に開業した屋内球場は？",
+      "choices": [
+        "西武ドーム",
+        "東京ドーム",
+        "福岡ドーム",
+        "京セラドーム大阪"
+      ],
+      "answer": "東京ドーム",
+      "explanation": "東京ドームは1988年（昭和63年）に開業しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0190",
+      "question": "ソニーが1950年に販売したG型は何の機器？",
+      "choices": [
+        "テープレコーダー",
+        "電気炊飯器",
+        "カラーテレビ",
+        "ビデオカメラ"
+      ],
+      "answer": "テープレコーダー",
+      "explanation": "G型は日本初のテープレコーダーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ソニー 会社沿革",
+          "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0191",
+      "question": "平成28年に登場した卵から生まれる玩具のブランドは？",
+      "choices": [
+        "人生銀行",
+        "のほほん族",
+        "おやすみホームシアター",
+        "うまれて！ウーモ"
+      ],
+      "answer": "うまれて！ウーモ",
+      "explanation": "2016年にうまれて！ウーモが登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0192",
+      "question": "昭和49年にセブン-イレブンの日本第1号店ができた場所は？",
+      "choices": [
+        "大阪・梅田",
+        "東京・豊洲",
+        "札幌・すすきの",
+        "名古屋・栄"
+      ],
+      "answer": "東京・豊洲",
+      "explanation": "1974年に東京都江東区の豊洲店が開店しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "セブン-イレブン・ジャパン 沿革",
+          "url": "https://www.sej.co.jp/company/enkaku/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0193",
+      "question": "タカラトミーが平成14年に展開したトレーディングカードゲームは？",
+      "choices": [
+        "ヴァイスシュヴァルツ",
+        "デュエル・マスターズ",
+        "バトルスピリッツ",
+        "ウィクロス"
+      ],
+      "answer": "デュエル・マスターズ",
+      "explanation": "デュエル・マスターズは2002年に登場しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "タカラトミー 平成を彩った玩具年表",
+          "url": "https://www.takaratomy.co.jp/product_release/pdf/p190201.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0194",
+      "question": "昭和60年発売のファミコン用ソフトは？",
+      "choices": [
+        "スーパーマリオオデッセイ",
+        "マリオカート64",
+        "スーパーマリオワールド",
+        "スーパーマリオブラザーズ"
+      ],
+      "answer": "スーパーマリオブラザーズ",
+      "explanation": "スーパーマリオブラザーズは1985年の作品です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "任天堂 会社の沿革",
+          "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0195",
+      "question": "平成13年に始まったドコモの第3世代移動通信サービスは？",
+      "choices": [
+        "mova",
+        "FOMA",
+        "PREMIUM 4G",
+        "Xi"
+      ],
+      "answer": "FOMA",
+      "explanation": "FOMAは2001年に提供を開始しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NTTドコモ ドコモの歴史",
+          "url": "https://information.nttdocomo-fresh.jp/docomo/history/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0196",
+      "question": "1984年に日本へ初めてやって来たオーストラリアの動物は？",
+      "choices": [
+        "カンガルー",
+        "エミュー",
+        "コアラ",
+        "ウォンバット"
+      ],
+      "answer": "コアラ",
+      "explanation": "昭和59年にコアラが初来日しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "旅行読売「昭和の旅 クロニクル」",
+          "url": "https://tabiyomi.yomiuri-ryokou.co.jp/article/003752.html"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0197",
+      "question": "セブン-イレブンが1982年に導入した販売情報管理システムは？",
+      "choices": [
+        "ETC",
+        "POS",
+        "GPS",
+        "ICQ"
+      ],
+      "answer": "POS",
+      "explanation": "POSは商品が売れた時点で販売情報を記録する仕組みです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "セブン-イレブン・ジャパン 沿革",
+          "url": "https://www.sej.co.jp/company/enkaku/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0198",
+      "question": "日本漢字能力検定協会が2015年の世相を象徴する文字として選んだ漢字は？",
+      "choices": [
+        "幸",
+        "和",
+        "楽",
+        "安"
+      ],
+      "answer": "安",
+      "explanation": "安全や安心に関心が集まった年でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本漢字能力検定協会 歴代の今年の漢字",
+          "url": "https://www.kanken.or.jp/kotoshinokanji/former/list/"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0199",
+      "question": "1966年にトヨタが発売した代表的な大衆車は？",
+      "choices": [
+        "スターレット",
+        "カローラ",
+        "プリウス",
+        "ヴィッツ"
+      ],
+      "answer": "カローラ",
+      "explanation": "初代カローラが登場したのは昭和41年です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "トヨタ 歴代カローラの進化",
+          "url": "https://global.toyota/jp/detail/13824181"
+        }
+      ]
+    },
+    {
+      "id": "showa-heisei-0200",
+      "question": "2012年に郵便局株式会社と郵便事業株式会社が統合してできた会社は？",
+      "choices": [
+        "株式会社かんぽ生命保険",
+        "株式会社ゆうちょ銀行",
+        "日本郵便株式会社",
+        "日本郵政株式会社"
+      ],
+      "answer": "日本郵便株式会社",
+      "explanation": "平成24年の統合で日本郵便株式会社が発足しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本郵政 沿革",
+          "url": "https://www.japanpost.jp/group/about/milestone/"
+        }
+      ]
+    }
+  ]
 }
