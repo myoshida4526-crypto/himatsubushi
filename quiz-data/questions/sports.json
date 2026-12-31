@@ -577,14 +577,14 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "World Athletics Technical Rules 2024 混成競技",
-          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+          "title": "JOC 陸上競技",
+          "url": "https://www.joc.or.jp/sports/athletics/"
         }
       ]
     },
     {
       "id": "sports-0030",
-      "question": "11人制サッカーで、1チームのピッチ上の選手数の上限は？",
+      "question": "サッカーの標準的な試合で、1チームのピッチ上の選手数の上限は？",
       "choices": [
         "9人",
         "11人",
@@ -777,8 +777,8 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "ITTF Table Tennis 101",
-          "url": "https://www.ittf.com/2021/07/22/table-tennis-101/?from=6"
+          "title": "日本卓球協会 卓球のルール",
+          "url": "https://jtta.or.jp/rule"
         }
       ]
     },
@@ -833,7 +833,7 @@
       ],
       "answer": "伊藤みどり",
       "explanation": "伊藤みどりはアルベールビル1992大会の女子フィギュアで銀メダルを獲得しました。",
-      "status": "verified",
+      "status": "retired",
       "verifiedAt": "2026-12-31",
       "sources": [
         {
@@ -1057,8 +1057,8 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "World Athletics Technical Rules 2024 混成競技",
-          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+          "title": "JOC 陸上競技",
+          "url": "https://www.joc.or.jp/sports/athletics/"
         }
       ]
     },
@@ -1617,8 +1617,8 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "ITTF Table Tennis 101",
-          "url": "https://www.ittf.com/2021/07/22/table-tennis-101/?from=6"
+          "title": "日本卓球協会 卓球のルール",
+          "url": "https://jtta.or.jp/rule"
         }
       ]
     },
@@ -2217,8 +2217,8 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "World Athletics Technical Rules 2024 混成競技",
-          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+          "title": "JOC 陸上競技",
+          "url": "https://www.joc.or.jp/sports/athletics/"
         }
       ]
     },
@@ -2617,8 +2617,8 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "ITTF Table Tennis 101",
-          "url": "https://www.ittf.com/2021/07/22/table-tennis-101/?from=6"
+          "title": "日本卓球協会 卓球のルール",
+          "url": "https://jtta.or.jp/rule"
         }
       ]
     },
@@ -3077,8 +3077,8 @@
       "verifiedAt": "2026-12-31",
       "sources": [
         {
-          "title": "World Athletics Technical Rules 2024 混成競技",
-          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+          "title": "JOC 陸上競技",
+          "url": "https://www.joc.or.jp/sports/athletics/"
         }
       ]
     },
@@ -3704,7 +3704,7 @@
     },
     {
       "id": "sports-0186",
-      "question": "1976年モントリオール五輪で体操史上初の10点満点を記録した選手は？",
+      "question": "1976年モントリオール五輪で、五輪体操競技史上初の10点満点を記録した選手は？",
       "choices": [
         "ナディア・コマネチ",
         "オルガ・コルブト",
@@ -3999,6 +3999,26 @@
         {
           "title": "JOC スピードスケート",
           "url": "https://www.joc.or.jp/sports/speed/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0201",
+      "question": "日本女子初の冬季五輪メダリストとなった選手は？",
+      "choices": [
+        "伊藤みどり",
+        "橋本聖子",
+        "岡崎朋美",
+        "里谷多英"
+      ],
+      "answer": "橋本聖子",
+      "explanation": "橋本聖子は1992年アルベールビル冬季五輪のスピードスケート女子1500mで銅メダルを獲得し、日本女子初の冬季五輪メダリストとなりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "首相官邸 橋本聖子 略歴等",
+          "url": "https://www.kantei.go.jp/jp/99_suga/meibo/daijin/hashimoto_seiko.html"
         }
       ]
     }
