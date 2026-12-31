@@ -1,5 +1,4006 @@
 {
   "schemaVersion": 1,
   "genre": "sports",
-  "questions": []
+  "questions": [
+    {
+      "id": "sports-0001",
+      "question": "重量挙げでスナッチとクリーン＆ジャークの試技回数は原則それぞれ何回？",
+      "choices": [
+        "4回",
+        "5回",
+        "2回",
+        "3回"
+      ],
+      "answer": "3回",
+      "explanation": "各種目3回ずつ挑戦し、成功した最高重量を用います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ウエイトリフティング",
+          "url": "https://www.joc.or.jp/sports/weightlifting/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0002",
+      "question": "カーリングでストーンを集める標的の円は？",
+      "choices": [
+        "ハウス",
+        "ゾーン",
+        "ピット",
+        "ゲート"
+      ],
+      "answer": "ハウス",
+      "explanation": "ハウスの中心に石を近づけることが得点の鍵です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カーリング",
+          "url": "https://www.joc.or.jp/sports/curling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0003",
+      "question": "日本プロ野球で通算4490奪三振を記録した投手は？",
+      "choices": [
+        "鈴木啓示",
+        "小山正明",
+        "米田哲也",
+        "金田正一"
+      ],
+      "answer": "金田正一",
+      "explanation": "金田正一は通算4490奪三振を記録しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NPB 歴代最高記録 奪三振",
+          "url": "https://npb.jp/bis/history/ltp_so.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0004",
+      "question": "ボクシングが近代五輪で初めて採用された大会は？",
+      "choices": [
+        "1908年ロンドン",
+        "1900年パリ",
+        "1896年アテネ",
+        "1904年セントルイス"
+      ],
+      "answer": "1904年セントルイス",
+      "explanation": "第3回のセントルイス大会から実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ボクシング（仁川2014競技紹介）",
+          "url": "https://www.joc.or.jp/games/asia/2014/stats/12description.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0005",
+      "question": "バスケットボールを1891年に考案した人物は？",
+      "choices": [
+        "ジェームズ・ネイスミス",
+        "ウォルター・キャンプ",
+        "ウィリアム・モーガン",
+        "ピエール・ド・クーベルタン"
+      ],
+      "answer": "ジェームズ・ネイスミス",
+      "explanation": "ネイスミスがアメリカで考案しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0006",
+      "question": "通算1065盗塁を残した日本プロ野球の選手は？",
+      "choices": [
+        "高木守道",
+        "柴田勲",
+        "福本豊",
+        "赤星憲広"
+      ],
+      "answer": "福本豊",
+      "explanation": "福本豊は通算1065個の盗塁を成功させました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本野球機構 通算記録ランキング",
+          "url": "https://npb.jp/bis/history/index_alltime.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0007",
+      "question": "五輪アーチェリーの標的の直径は？",
+      "choices": [
+        "122cm",
+        "80cm",
+        "100cm",
+        "150cm"
+      ],
+      "answer": "122cm",
+      "explanation": "直径122cmの円形標的を使用します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC アーチェリー",
+          "url": "https://www.joc.or.jp/sports/archery/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0008",
+      "question": "長嶋茂雄が巨人に入団した年は？",
+      "choices": [
+        "1958年",
+        "1964年",
+        "1955年",
+        "1960年"
+      ],
+      "answer": "1958年",
+      "explanation": "1958年に本塁打と打点の二冠を獲得し、新人王にも選ばれました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "野球殿堂博物館 長嶋茂雄",
+          "url": "https://baseball-museum.or.jp/hall-of-famers/hof-086/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0009",
+      "question": "ボウリングで第1〜9フレームにストライクを出すと、10点に何が加算される？",
+      "choices": [
+        "次の2投で倒したピン数",
+        "次の1投だけのピン数",
+        "常に10点",
+        "前の2投で倒したピン数"
+      ],
+      "answer": "次の2投で倒したピン数",
+      "explanation": "ストライクの得点は10点に続く2投のピン数を加えたものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "全日本ボウリング協会 アジア競技大会競技概要",
+          "url": "https://bowling.or.jp/event/pdf/asiangames2018_summary.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "sports-0010",
+      "question": "長嶋茂雄の現役時代の主な守備位置は？",
+      "choices": [
+        "遊撃手",
+        "捕手",
+        "中堅手",
+        "三塁手"
+      ],
+      "answer": "三塁手",
+      "explanation": "長嶋茂雄は三塁手として活躍しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "野球殿堂博物館 長嶋茂雄",
+          "url": "https://baseball-museum.or.jp/hall-of-famers/hof-086/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0011",
+      "question": "2011年女子サッカーワールドカップ決勝で日本が破った国は？",
+      "choices": [
+        "アメリカ",
+        "ドイツ",
+        "スウェーデン",
+        "ブラジル"
+      ],
+      "answer": "アメリカ",
+      "explanation": "日本はアメリカとの決勝をPK戦で制しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIFA 2011年女子ワールドカップ決勝",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/memorable-matches-japan-usa-2011"
+        }
+      ]
+    },
+    {
+      "id": "sports-0012",
+      "question": "フィギュアスケートが初めて近代五輪に登場した大会は？",
+      "choices": [
+        "1920年アントワープ夏季",
+        "1928年サンモリッツ冬季",
+        "1908年ロンドン夏季",
+        "1924年シャモニー冬季"
+      ],
+      "answer": "1908年ロンドン夏季",
+      "explanation": "冬季大会が始まる以前に夏季大会で採用されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0013",
+      "question": "モータースポーツでレース終了を示す白黒の市松模様の旗は？",
+      "choices": [
+        "イエローフラッグ",
+        "レッドフラッグ",
+        "ブルーフラッグ",
+        "チェッカーフラッグ"
+      ],
+      "answer": "チェッカーフラッグ",
+      "explanation": "チェッカーフラッグは競技の終了を示します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "Formula 1 公式用語集 A–E",
+          "url": "https://www.formula1.com/en/latest/article/f1-glossary-a-e.1MFONigMlQSbSQtpP7YCy2.1MFONigMlQSbSQtpP7YCy2"
+        }
+      ]
+    },
+    {
+      "id": "sports-0014",
+      "question": "1930年の第1回男子サッカーW杯の優勝国は？",
+      "choices": [
+        "イタリア",
+        "ウルグアイ",
+        "アルゼンチン",
+        "ブラジル"
+      ],
+      "answer": "ウルグアイ",
+      "explanation": "開催国でもあるウルグアイが初代王者となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIFA World Cup champions: 1930-1978",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina?searchOverlay=1"
+        }
+      ]
+    },
+    {
+      "id": "sports-0015",
+      "question": "ソチ2014と平昌2018の五輪で男子フィギュアを連覇した日本選手は？",
+      "choices": [
+        "高橋大輔",
+        "羽生結弦",
+        "小塚崇彦",
+        "宇野昌磨"
+      ],
+      "answer": "羽生結弦",
+      "explanation": "羽生結弦が2大会連続で金メダルを得ました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0016",
+      "question": "アルペンスキーでスラロームを日本語では何という？",
+      "choices": [
+        "滑降",
+        "複合",
+        "大回転",
+        "回転"
+      ],
+      "answer": "回転",
+      "explanation": "スラロームは回転競技を意味します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ソチ2014 アルペン競技ガイド",
+          "url": "https://www.joc.or.jp/games/olympic/sochi/sports/alpine/guide/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0017",
+      "question": "スポーツクライミングのスピード種目で用いる壁の高さは？",
+      "choices": [
+        "15m",
+        "12m",
+        "20m",
+        "10m"
+      ],
+      "answer": "15m",
+      "explanation": "高さ15mの規格化された壁を登る速さを競います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スポーツクライミング",
+          "url": "https://joc.or.jp/sports/sport_climbing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0018",
+      "question": "カヌーで漕ぎ手が通常向いている方向は？",
+      "choices": [
+        "艇の横方向",
+        "艇の斜め後方",
+        "艇の進行方向",
+        "艇の進行方向の反対"
+      ],
+      "answer": "艇の進行方向",
+      "explanation": "カヌーは前方を向いて漕ぐ点がローイングと異なります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カヌー",
+          "url": "https://www.joc.or.jp/sports/canoe/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0019",
+      "question": "アイスホッケーの通常の1ピリオドは何分？",
+      "choices": [
+        "15分",
+        "25分",
+        "30分",
+        "20分"
+      ],
+      "answer": "20分",
+      "explanation": "試合は通常20分のピリオド3回で構成されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC アイスホッケー",
+          "url": "https://joc.or.jp/games/olympic/nagano/sports/icehockey/preview.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0020",
+      "question": "重量挙げで床から頭上まで一気にバーベルを上げる種目は？",
+      "choices": [
+        "クリーン＆ジャーク",
+        "デッドリフト",
+        "ベンチプレス",
+        "スナッチ"
+      ],
+      "answer": "スナッチ",
+      "explanation": "スナッチは一連の動きで頭上まで持ち上げる種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ウエイトリフティング",
+          "url": "https://www.joc.or.jp/sports/weightlifting/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0021",
+      "question": "パリ2024五輪のバドミントンで1ゲームの基本的な先取点は？",
+      "choices": [
+        "21点",
+        "25点",
+        "11点",
+        "15点"
+      ],
+      "answer": "21点",
+      "explanation": "20対20の場合は2点差が必要で、29対29なら次の1点で決着します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC バドミントン",
+          "url": "https://www.joc.or.jp/sports/badminton/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0022",
+      "question": "五輪アーチェリーの標準的な射距離は？",
+      "choices": [
+        "50m",
+        "70m",
+        "60m",
+        "90m"
+      ],
+      "answer": "70m",
+      "explanation": "オリンピックでは70m先の標的を狙います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC アーチェリー",
+          "url": "https://www.joc.or.jp/sports/archery/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0023",
+      "question": "男子体操で2つの輪を握り、静止技などを行う種目は？",
+      "choices": [
+        "あん馬",
+        "鉄棒",
+        "つり輪",
+        "平行棒"
+      ],
+      "answer": "つり輪",
+      "explanation": "つり輪は上半身の力強さも重要な種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0024",
+      "question": "ショートトラックの標準的なリンクで1周の距離は？",
+      "choices": [
+        "100m",
+        "400m",
+        "111.12m",
+        "200m"
+      ],
+      "answer": "111.12m",
+      "explanation": "ショートトラックは1周111.12mのコースを滑ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ショートトラック",
+          "url": "https://joc.or.jp/sports/shorttrack/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0025",
+      "question": "スポーツクライミングで複数の短い課題を登り切ることを競う種目は？",
+      "choices": [
+        "スピード",
+        "ボルダー",
+        "ダウンヒル",
+        "リード"
+      ],
+      "answer": "ボルダー",
+      "explanation": "ボルダーは低い壁に設定された複数の課題に挑む種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スポーツクライミング",
+          "url": "https://joc.or.jp/sports/sport_climbing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0026",
+      "question": "韓国で国技として普及した格闘競技は？",
+      "choices": [
+        "ムエタイ",
+        "サンボ",
+        "テコンドー",
+        "カポエイラ"
+      ],
+      "answer": "テコンドー",
+      "explanation": "朝鮮半島の武術を原型とする競技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC テコンドー",
+          "url": "https://www.joc.or.jp/sports/taekwondo/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0027",
+      "question": "スケートボードが五輪の正式競技として初実施された大会は？",
+      "choices": [
+        "東京2020",
+        "ロンドン2012",
+        "リオ2016",
+        "パリ2024"
+      ],
+      "answer": "東京2020",
+      "explanation": "東京2020大会ではストリートとパークが実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スケートボード",
+          "url": "https://joc.or.jp/sports/skateboarding/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0028",
+      "question": "一般的なサッカーの試合で前半の規定時間は？",
+      "choices": [
+        "40分",
+        "45分",
+        "50分",
+        "30分"
+      ],
+      "answer": "45分",
+      "explanation": "成人の標準的な試合は前後半各45分です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IFAB 競技規則 Law 7",
+          "url": "https://www.theifab.com/laws/2025-26/the-duration-of-the-match/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0029",
+      "question": "女子七種競技で最初に行う種目は？",
+      "choices": [
+        "100mハードル",
+        "走幅跳",
+        "走高跳",
+        "200m"
+      ],
+      "answer": "100mハードル",
+      "explanation": "女子七種競技の初日は100mハードルから始まります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Athletics Technical Rules 2024 混成競技",
+          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+        }
+      ]
+    },
+    {
+      "id": "sports-0030",
+      "question": "11人制サッカーで、1チームのピッチ上の選手数の上限は？",
+      "choices": [
+        "9人",
+        "11人",
+        "12人",
+        "10人"
+      ],
+      "answer": "11人",
+      "explanation": "ゴールキーパー1人を含め11人までです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC サッカー",
+          "url": "https://joc.or.jp/sports/football/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0031",
+      "question": "相撲で相手の差し手を外から抱え込んで投げる決まり手は？",
+      "choices": [
+        "腰投げ",
+        "下手投げ",
+        "小手投げ",
+        "首投げ"
+      ],
+      "answer": "小手投げ",
+      "explanation": "小手投げは相手の差し手を抱えて投げる技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 小手投げ",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/10/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0032",
+      "question": "大相撲の決まり手で基本技に分類されるのは？",
+      "choices": [
+        "突き倒し",
+        "内掛け",
+        "上手投げ",
+        "外無双"
+      ],
+      "answer": "突き倒し",
+      "explanation": "突き倒しは基本技の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 決まり手八十二手",
+          "url": "https://www.sumo.or.jp/Kimarite/show"
+        }
+      ]
+    },
+    {
+      "id": "sports-0033",
+      "question": "6人制バレーボールで相手からサーブ権を得た際のローテーションの方向は？",
+      "choices": [
+        "左右のみ交代",
+        "反時計回り",
+        "前後のみ交代",
+        "時計回り"
+      ],
+      "answer": "時計回り",
+      "explanation": "各選手が時計回りに一つずつ位置を移します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIVB Basic Rules",
+          "url": "https://www.fivb.com/volleyball/the-game/basic-rules/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0034",
+      "question": "日本初の冬季五輪メダルを獲得した猪谷千春の競技は？",
+      "choices": [
+        "スキージャンプ",
+        "フィギュアスケート",
+        "スピードスケート",
+        "スキー回転"
+      ],
+      "answer": "スキー回転",
+      "explanation": "1956年コルチナ・ダンペッツオ大会で銀メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 冬季オリンピックはじめてのメダル",
+          "url": "https://www.joc.or.jp/games/olympic/torino/olympicrecord/firstmedal.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0035",
+      "question": "大相撲の決まり手で、漁師の動きに似た名前の技は？",
+      "choices": [
+        "掛け投げ",
+        "首投げ",
+        "櫓投げ",
+        "網打ち"
+      ],
+      "answer": "網打ち",
+      "explanation": "相手の腕を抱えて振り切るように倒す動きが網を引く姿に似ています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 網打ち",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/55/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0036",
+      "question": "パリ2024五輪の男子サッカーで、オーバーエイジ枠を除く原則的な年齢区分は？",
+      "choices": [
+        "U-20",
+        "U-25",
+        "U-18",
+        "U-23"
+      ],
+      "answer": "U-23",
+      "explanation": "男子は原則U-23で、年齢制限のない枠が3人まで設けられました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC サッカー",
+          "url": "https://joc.or.jp/sports/football/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0037",
+      "question": "国際バスケットボール連盟の通常ルールで1クォーターは何分？",
+      "choices": [
+        "8分",
+        "12分",
+        "10分",
+        "15分"
+      ],
+      "answer": "10分",
+      "explanation": "FIBAの試合は10分のクォーター4回で行います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0038",
+      "question": "バイアスロンでクロスカントリースキーと組み合わせる競技は？",
+      "choices": [
+        "アーチェリー",
+        "射撃",
+        "スケート",
+        "スキージャンプ"
+      ],
+      "answer": "射撃",
+      "explanation": "滑走と射撃の両方の技術が求められます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC バイアスロン",
+          "url": "https://www.joc.or.jp/sports/biathlon/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0039",
+      "question": "卓球の1ゲームは通常何点先取？",
+      "choices": [
+        "11点",
+        "15点",
+        "25点",
+        "21点"
+      ],
+      "answer": "11点",
+      "explanation": "10対10では2点差がつくまで続けます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ITTF Table Tennis 101",
+          "url": "https://www.ittf.com/2021/07/22/table-tennis-101/?from=6"
+        }
+      ]
+    },
+    {
+      "id": "sports-0040",
+      "question": "フェンシングの3種目で全身が有効面となるものは？",
+      "choices": [
+        "剣道",
+        "フルーレ",
+        "エペ",
+        "サーブル"
+      ],
+      "answer": "エペ",
+      "explanation": "エペは全身が得点の対象です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フェンシング",
+          "url": "https://joc.or.jp/sports/fencing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0041",
+      "question": "長野1998五輪の女子モーグルで金メダルを獲得した選手は？",
+      "choices": [
+        "上村愛子",
+        "畑中みゆき",
+        "里谷多英",
+        "伊藤みき"
+      ],
+      "answer": "里谷多英",
+      "explanation": "里谷多英は女子モーグルで優勝しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 長野1998 オリンピック特別賞",
+          "url": "https://joc.or.jp/for-athletes/awards/olympicaward/index1998.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0042",
+      "question": "日本女子初の冬季五輪メダリストとなった選手は？",
+      "choices": [
+        "橋本聖子",
+        "伊藤みどり",
+        "岡崎朋美",
+        "里谷多英"
+      ],
+      "answer": "伊藤みどり",
+      "explanation": "伊藤みどりはアルベールビル1992大会の女子フィギュアで銀メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 冬季オリンピックはじめてのメダル",
+          "url": "https://www.joc.or.jp/games/olympic/torino/olympicrecord/firstmedal.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0043",
+      "question": "フィギュアスケートの技術点でGOEが示すのは何？",
+      "choices": [
+        "技の出来栄え",
+        "音楽の種類",
+        "演技時間",
+        "滑走順"
+      ],
+      "answer": "技の出来栄え",
+      "explanation": "GOEは基礎点に加減される出来栄え点です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0044",
+      "question": "1934年と1938年の男子サッカーW杯で連覇した国は？",
+      "choices": [
+        "イタリア",
+        "ブラジル",
+        "ドイツ",
+        "イングランド"
+      ],
+      "answer": "イタリア",
+      "explanation": "イタリアが大会初の連覇を成し遂げました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIFA World Cup champions: 1930-1978",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina?searchOverlay=1"
+        }
+      ]
+    },
+    {
+      "id": "sports-0045",
+      "question": "バドミントンが五輪の正式競技になった大会は？",
+      "choices": [
+        "1992年バルセロナ",
+        "2000年シドニー",
+        "1996年アトランタ",
+        "1988年ソウル"
+      ],
+      "answer": "1992年バルセロナ",
+      "explanation": "バルセロナ大会から実施されています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC バドミントン",
+          "url": "https://www.joc.or.jp/sports/badminton/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0046",
+      "question": "パリ2024五輪の競泳で自由形の個人種目のうち最長距離は？",
+      "choices": [
+        "2000m",
+        "1500m",
+        "1000m",
+        "800m"
+      ],
+      "answer": "1500m",
+      "explanation": "プールで行われる自由形の個人種目には1500mがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0047",
+      "question": "東京2020五輪で女子200mと400m個人メドレーの双方を制した選手は？",
+      "choices": [
+        "池江璃花子",
+        "寺川綾",
+        "鈴木聡美",
+        "大橋悠依"
+      ],
+      "answer": "大橋悠依",
+      "explanation": "大橋悠依は個人メドレー2種目で金メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0048",
+      "question": "五輪の新体操団体種目で同時に演技する選手は1チーム何人？",
+      "choices": [
+        "6人",
+        "5人",
+        "7人",
+        "4人"
+      ],
+      "answer": "5人",
+      "explanation": "団体演技では5人の選手が手具を使って演技します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 新体操",
+          "url": "https://www.joc.or.jp/sports/gymnastics_rhythmic/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0049",
+      "question": "カーリングで指示や戦略を決める中心的なポジションは？",
+      "choices": [
+        "セカンド",
+        "リード",
+        "スキップ",
+        "スウィーパー"
+      ],
+      "answer": "スキップ",
+      "explanation": "スキップが氷の状態を読み、投球などの指示を出します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カーリング",
+          "url": "https://www.joc.or.jp/sports/curling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0050",
+      "question": "ウィンブルドン選手権のコートの主な表面素材は？",
+      "choices": [
+        "砂",
+        "赤土",
+        "芝",
+        "人工氷"
+      ],
+      "answer": "芝",
+      "explanation": "ウィンブルドンは天然芝のコートで開催されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国際テニス連盟 テニスコートの歴史",
+          "url": "https://www.itftennis.com/media/2101/surfaces-history-of-tennis-courts.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "sports-0051",
+      "question": "柔道の送襟絞が属する固技は？",
+      "choices": [
+        "手技",
+        "絞技",
+        "関節技",
+        "抑込技"
+      ],
+      "answer": "絞技",
+      "explanation": "送襟絞は絞技として分類されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0052",
+      "question": "長野1998五輪の男子スピードスケート500mの金メダリストは？",
+      "choices": [
+        "宮部行範",
+        "堀井学",
+        "黒岩彰",
+        "清水宏保"
+      ],
+      "answer": "清水宏保",
+      "explanation": "清水宏保は同大会の1000mでも銅メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 長野1998 オリンピック特別賞",
+          "url": "https://joc.or.jp/for-athletes/awards/olympicaward/index1998.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0053",
+      "question": "男子十種競技の最後に行う種目は？",
+      "choices": [
+        "800m",
+        "3000m",
+        "1500m",
+        "5000m"
+      ],
+      "answer": "1500m",
+      "explanation": "2日間の競技は1500mで締めくくられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Athletics Technical Rules 2024 混成競技",
+          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+        }
+      ]
+    },
+    {
+      "id": "sports-0054",
+      "question": "標準的な屋外陸上トラックは1周何m？",
+      "choices": [
+        "200m",
+        "400m",
+        "500m",
+        "300m"
+      ],
+      "answer": "400m",
+      "explanation": "一般的な屋外競技場のトラックは1周400mです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0055",
+      "question": "フィールドホッケーで通常、得点するには攻撃側がどの範囲内でボールに触れる必要がある？",
+      "choices": [
+        "自陣のサークル内",
+        "サイドライン上",
+        "センターライン付近",
+        "相手ゴール前のサークル内"
+      ],
+      "answer": "相手ゴール前のサークル内",
+      "explanation": "攻撃側は相手ゴール前のサークル内でボールをプレーして得点を狙います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ホッケー",
+          "url": "https://www.joc.or.jp/sports/hockey/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0056",
+      "question": "競泳のメドレーリレーで第1泳者が泳ぐ泳法は？",
+      "choices": [
+        "バタフライ",
+        "平泳ぎ",
+        "自由形",
+        "背泳ぎ"
+      ],
+      "answer": "背泳ぎ",
+      "explanation": "メドレーリレーは背泳ぎから始まります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0057",
+      "question": "フィールドホッケーの標準的な競技場の大きさは？",
+      "choices": [
+        "28m×15m",
+        "40m×20m",
+        "91.4m×55m",
+        "105m×68m"
+      ],
+      "answer": "91.4m×55m",
+      "explanation": "ホッケーは長さ91.4m、幅55mのフィールドを使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ホッケー",
+          "url": "https://www.joc.or.jp/sports/hockey/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0058",
+      "question": "男子サッカーW杯でブラジルが初優勝した大会は？",
+      "choices": [
+        "1950年ブラジル大会",
+        "1958年スウェーデン大会",
+        "1954年スイス大会",
+        "1966年イングランド大会"
+      ],
+      "answer": "1958年スウェーデン大会",
+      "explanation": "1958年大会でブラジルが初の世界一となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIFA World Cup champions: 1930-1978",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina?searchOverlay=1"
+        }
+      ]
+    },
+    {
+      "id": "sports-0059",
+      "question": "男子体操の個人総合で競う種目は全部でいくつ？",
+      "choices": [
+        "5種目",
+        "8種目",
+        "6種目",
+        "4種目"
+      ],
+      "answer": "6種目",
+      "explanation": "男子は6種類の器械・ゆかで演技します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0060",
+      "question": "柔道の関節技に分類される技は？",
+      "choices": [
+        "肩固",
+        "片羽絞",
+        "横四方固",
+        "腕緘"
+      ],
+      "answer": "腕緘",
+      "explanation": "腕緘は関節技の一つです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0061",
+      "question": "フェンシングで突きに加えて斬りも有効となる種目は？",
+      "choices": [
+        "エペ",
+        "フルーレ",
+        "サーブル",
+        "銃剣道"
+      ],
+      "answer": "サーブル",
+      "explanation": "サーブルでは上半身が有効面です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フェンシング",
+          "url": "https://joc.or.jp/sports/fencing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0062",
+      "question": "ショートトラックが五輪の正式競技として初めて実施された冬季大会は？",
+      "choices": [
+        "カルガリー",
+        "リレハンメル",
+        "長野",
+        "アルベールビル"
+      ],
+      "answer": "アルベールビル",
+      "explanation": "1988年カルガリー大会の公開競技を経て1992年アルベールビル大会で正式競技になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 長野五輪 ショートトラック",
+          "url": "https://www.joc.or.jp/games/olympic/nagano/sports/shorttrack/preview.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0063",
+      "question": "ローイングで漕ぎ手が左右の手に1本ずつオールを持つ形式は？",
+      "choices": [
+        "フォア",
+        "スウィープ",
+        "エイト",
+        "スカル"
+      ],
+      "answer": "スカル",
+      "explanation": "スカルでは1人が2本のオールを操作します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ローイング",
+          "url": "https://www.joc.or.jp/sports/rowing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0064",
+      "question": "体操のゆか種目で使用する演技面は何m四方？",
+      "choices": [
+        "16m",
+        "10m",
+        "14m",
+        "12m"
+      ],
+      "answer": "12m",
+      "explanation": "男女とも12m四方の演技面を使用します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0065",
+      "question": "バスケットボールで相手のボールを奪うプレーの名称は？",
+      "choices": [
+        "ダンク",
+        "スティール",
+        "レイアップ",
+        "リバウンド"
+      ],
+      "answer": "スティール",
+      "explanation": "守備で相手からボールを奪うことをスティールといいます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0066",
+      "question": "6人制バレーボールでブロック接触を除き、相手コートに返すまで最多何回触れられる？",
+      "choices": [
+        "4回",
+        "5回",
+        "2回",
+        "3回"
+      ],
+      "answer": "3回",
+      "explanation": "ブロックでの接触はチームの3回の打球に含めません。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIVB Basic Rules",
+          "url": "https://www.fivb.com/volleyball/the-game/basic-rules/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0067",
+      "question": "ゴルフでパーより1打少なくホールを終えることは？",
+      "choices": [
+        "ボギー",
+        "イーグル",
+        "バーディー",
+        "ダブルボギー"
+      ],
+      "answer": "バーディー",
+      "explanation": "例えばパー4のホールを3打で終えるとバーディーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0068",
+      "question": "東京1964五輪とメキシコシティー1968五輪の重量挙げで連覇した選手は？",
+      "choices": [
+        "三宅宏実",
+        "三宅義行",
+        "大内仁",
+        "三宅義信"
+      ],
+      "answer": "三宅義信",
+      "explanation": "三宅義信は両大会で金メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ウエイトリフティング",
+          "url": "https://www.joc.or.jp/sports/weightlifting/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0069",
+      "question": "パリ2024五輪のバドミントンで29対29の次に得点した側は何点でゲームを取る？",
+      "choices": [
+        "29点",
+        "31点",
+        "30点",
+        "27点"
+      ],
+      "answer": "30点",
+      "explanation": "このルールでは30点がゲームの上限でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC バドミントン",
+          "url": "https://www.joc.or.jp/sports/badminton/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0070",
+      "question": "NPBで通算3085安打を記録した打者は？",
+      "choices": [
+        "落合博満",
+        "松井秀喜",
+        "榎本喜八",
+        "張本勲"
+      ],
+      "answer": "張本勲",
+      "explanation": "張本勲は1959年から1981年までプレーしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本野球機構 通算記録ランキング",
+          "url": "https://npb.jp/bis/history/index_alltime.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0071",
+      "question": "ラグビーの7人制でフォワードは通常何人？",
+      "choices": [
+        "3人",
+        "4人",
+        "5人",
+        "2人"
+      ],
+      "answer": "3人",
+      "explanation": "7人制の内訳はフォワード3人とバックス4人です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Players and positions",
+          "url": "https://www.world.rugby/the-game/beginners-guide/positions"
+        }
+      ]
+    },
+    {
+      "id": "sports-0072",
+      "question": "北京2008五輪でフェンシング男子フルーレ個人の銀メダルを獲得した選手は？",
+      "choices": [
+        "加納虹輝",
+        "見延和靖",
+        "太田雄貴",
+        "三宅諒"
+      ],
+      "answer": "太田雄貴",
+      "explanation": "太田雄貴は北京大会で銀メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フェンシング",
+          "url": "https://joc.or.jp/sports/fencing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0073",
+      "question": "サッカーで攻撃側が最後に触れたボール全体が、得点せず相手ゴールラインを越えたときの再開方法は？",
+      "choices": [
+        "ゴールキック",
+        "コーナーキック",
+        "ペナルティーキック",
+        "スローイン"
+      ],
+      "answer": "ゴールキック",
+      "explanation": "守備側にゴールキックが与えられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IFAB 競技規則 Law 16",
+          "url": "https://theifab.com/laws/latest/the-goal-kick/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0074",
+      "question": "柔道が初めて五輪で実施された大会は？",
+      "choices": [
+        "1960年ローマ",
+        "1972年ミュンヘン",
+        "1964年東京",
+        "1968年メキシコシティー"
+      ],
+      "answer": "1964年東京",
+      "explanation": "柔道は東京大会で五輪の競技となりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 柔道",
+          "url": "https://www.joc.or.jp/sports/judo/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0075",
+      "question": "東京2020五輪のゴルフ女子で銀メダルを獲得した選手は？",
+      "choices": [
+        "畑岡奈紗",
+        "稲見萌寧",
+        "渋野日向子",
+        "古江彩佳"
+      ],
+      "answer": "稲見萌寧",
+      "explanation": "稲見萌寧はプレーオフを制して銀メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0076",
+      "question": "ノルディック複合の王者を称える呼び名として知られるものは？",
+      "choices": [
+        "King of Ice",
+        "King of Ski",
+        "King of Snowboard",
+        "King of Race"
+      ],
+      "answer": "King of Ski",
+      "explanation": "複合の王者はKing of Skiとも呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スキー・ノルディック複合",
+          "url": "https://www.joc.or.jp/games/olympic/nagano/sports/nordic/preview.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0077",
+      "question": "トライアスロンで競技の切り替えや用具の交換を行う過程は何と呼ばれる？",
+      "choices": [
+        "インターバル",
+        "トランジション",
+        "ドラフティング",
+        "パシュート"
+      ],
+      "answer": "トランジション",
+      "explanation": "トランジションに費やした時間も競技タイムに含まれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC トライアスロン",
+          "url": "https://www.joc.or.jp/sports/triathlon/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0078",
+      "question": "FIBAの試合で同点時に行う延長1回の長さは？",
+      "choices": [
+        "10分",
+        "5分",
+        "8分",
+        "3分"
+      ],
+      "answer": "5分",
+      "explanation": "勝敗がつくまで5分の延長を行います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0079",
+      "question": "札幌1972大会で日本初の冬季五輪金メダルを獲得した選手は？",
+      "choices": [
+        "今野昭次",
+        "猪谷千春",
+        "笠谷幸生",
+        "青地清二"
+      ],
+      "answer": "笠谷幸生",
+      "explanation": "笠谷幸生は70m級ジャンプで優勝しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 冬季オリンピックはじめてのメダル",
+          "url": "https://www.joc.or.jp/games/olympic/torino/olympicrecord/firstmedal.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0080",
+      "question": "ローイングのスウィープ種目のエイトで漕ぎ手の人数は？",
+      "choices": [
+        "8人",
+        "4人",
+        "10人",
+        "6人"
+      ],
+      "answer": "8人",
+      "explanation": "エイトは漕ぎ手8人による種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ローイング",
+          "url": "https://www.joc.or.jp/sports/rowing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0081",
+      "question": "卓球のダブルスの通常のサービスは自陣のどちらから打つ？",
+      "choices": [
+        "右半面",
+        "左右自由",
+        "左半面",
+        "中央だけ"
+      ],
+      "answer": "右半面",
+      "explanation": "右半面から相手側の右半面に対角線で送ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ITTF Table Tennis 101",
+          "url": "https://www.ittf.com/2021/07/22/table-tennis-101/?from=6"
+        }
+      ]
+    },
+    {
+      "id": "sports-0082",
+      "question": "ハンドボールでボールを保持したままドリブルせずに進めるのは原則何歩まで？",
+      "choices": [
+        "4歩",
+        "5歩",
+        "2歩",
+        "3歩"
+      ],
+      "answer": "3歩",
+      "explanation": "ボールを持った選手は原則3歩まで進むことができます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本ハンドボール協会 2025競技規則",
+          "url": "https://handball.or.jp/rule/doc/2025competition_rule.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "id": "sports-0083",
+      "question": "硬式テニスの通常のゲームで2ポイント獲得したときのコールは？",
+      "choices": [
+        "20",
+        "30",
+        "45",
+        "40"
+      ],
+      "answer": "30",
+      "explanation": "得点のコールは15、30、40と進みます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "USTA Tennis Scoring",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0084",
+      "question": "15人制ラグビーでフォワードの人数は？",
+      "choices": [
+        "9人",
+        "6人",
+        "8人",
+        "7人"
+      ],
+      "answer": "8人",
+      "explanation": "フォワード8人とバックス7人で構成します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Players and positions",
+          "url": "https://www.world.rugby/the-game/beginners-guide/positions"
+        }
+      ]
+    },
+    {
+      "id": "sports-0085",
+      "question": "カーリングの混合ダブルスが初めて冬季五輪で実施されたのは？",
+      "choices": [
+        "2022年北京",
+        "2010年バンクーバー",
+        "2018年平昌",
+        "2014年ソチ"
+      ],
+      "answer": "2018年平昌",
+      "explanation": "平昌大会から混合ダブルスが加わりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カーリング",
+          "url": "https://www.joc.or.jp/sports/curling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0086",
+      "question": "アイスホッケーで打ち合う円盤状の用具は？",
+      "choices": [
+        "シャトル",
+        "バトン",
+        "ボッチャボール",
+        "パック"
+      ],
+      "answer": "パック",
+      "explanation": "円盤状のパックをスティックで扱い、相手ゴールを狙います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC アイスホッケー",
+          "url": "https://joc.or.jp/games/olympic/nagano/sports/icehockey/preview.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0087",
+      "question": "長野1998五輪の男子ジャンプ個人ラージヒルで金メダルを獲得した選手は？",
+      "choices": [
+        "原田雅彦",
+        "斎藤浩哉",
+        "岡部孝信",
+        "船木和喜"
+      ],
+      "answer": "船木和喜",
+      "explanation": "船木和喜はノーマルヒルでも銀メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 長野1998 オリンピック特別賞",
+          "url": "https://joc.or.jp/for-athletes/awards/olympicaward/index1998.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0088",
+      "question": "屋内ハンドボールで通常、ゴールキーパーを含む1チームのコート上の選手は何人？",
+      "choices": [
+        "7人",
+        "9人",
+        "6人",
+        "5人"
+      ],
+      "answer": "7人",
+      "explanation": "通常は1チーム7人で競技します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ハンドボール",
+          "url": "https://www.joc.or.jp/sports/handball/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0089",
+      "question": "陸上の五輪種目で男子110mハードルに対応する女子の短距離ハードル種目は？",
+      "choices": [
+        "90mハードル",
+        "100mハードル",
+        "120mハードル",
+        "110mハードル"
+      ],
+      "answer": "100mハードル",
+      "explanation": "女子は100m、男子は110mで行われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0090",
+      "question": "バスケットボールでフリースロー1本の得点は？",
+      "choices": [
+        "3点",
+        "1点",
+        "2点",
+        "4点"
+      ],
+      "answer": "1点",
+      "explanation": "フリースローの成功は1点です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0091",
+      "question": "柔道の袈裟固はどの分類？",
+      "choices": [
+        "抑込技",
+        "絞技",
+        "腰技",
+        "関節技"
+      ],
+      "answer": "抑込技",
+      "explanation": "袈裟固は相手を抑える固技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0092",
+      "question": "バレーボールが男女とも五輪の正式競技として初実施された大会は？",
+      "choices": [
+        "ミュンヘン1972",
+        "メキシコシティ1968",
+        "東京1964",
+        "ローマ1960"
+      ],
+      "answer": "東京1964",
+      "explanation": "1964年東京大会で男女のバレーボールが正式競技として行われました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC バレーボール",
+          "url": "https://www.joc.or.jp/sports/volleyball/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0093",
+      "question": "フィギュアスケートのトリプルアクセルの実際の回転数は？",
+      "choices": [
+        "2回転半",
+        "4回転",
+        "3回転",
+        "3回転半"
+      ],
+      "answer": "3回転半",
+      "explanation": "前向きに跳んで後ろ向きに着氷するので半回転多くなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0094",
+      "question": "ラグビーでトライ後のコンバージョン成功による加点は？",
+      "choices": [
+        "5点",
+        "2点",
+        "3点",
+        "1点"
+      ],
+      "answer": "2点",
+      "explanation": "通常のトライ後にゴールキックを成功させると2点が加わります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Scoring points",
+          "url": "https://www.world.rugby/the-game/beginners-guide/points?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "sports-0095",
+      "question": "五輪の自転車トラック種目で日本発祥の競技は？",
+      "choices": [
+        "ケイリン",
+        "オムニアム",
+        "チームパシュート",
+        "マディソン"
+      ],
+      "answer": "ケイリン",
+      "explanation": "ケイリンは日本の競輪を起源とする種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 自転車",
+          "url": "https://www.joc.or.jp/sports/cycling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0096",
+      "question": "北海道日本ハムファイターズが2006年の日本シリーズで対戦した球団は？",
+      "choices": [
+        "阪神タイガース",
+        "中日ドラゴンズ",
+        "読売ジャイアンツ",
+        "東京ヤクルトスワローズ"
+      ],
+      "answer": "中日ドラゴンズ",
+      "explanation": "日本ハムは中日を4勝1敗で破って日本一になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NPB 2006年日本シリーズ",
+          "url": "https://npb.jp/nippons/2006/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0097",
+      "question": "カーリングでブラシを使って氷をこする動作は？",
+      "choices": [
+        "ドロー",
+        "ハック",
+        "ターン",
+        "スウィープ"
+      ],
+      "answer": "スウィープ",
+      "explanation": "スウィープでストーンの進み方を調整します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カーリング",
+          "url": "https://www.joc.or.jp/sports/curling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0098",
+      "question": "パリ2024五輪の競泳で自由形の個人種目のうち最短距離は？",
+      "choices": [
+        "50m",
+        "200m",
+        "100m",
+        "25m"
+      ],
+      "answer": "50m",
+      "explanation": "50m自由形が最も短い個人種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0099",
+      "question": "五輪の競技名で1996年大会まで「ヨット」と呼ばれたものは？",
+      "choices": [
+        "ローイング",
+        "サーフィン",
+        "カヌー",
+        "セーリング"
+      ],
+      "answer": "セーリング",
+      "explanation": "2000年大会からセーリングの名称になりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC セーリング",
+          "url": "https://www.joc.or.jp/sports/sailing/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0100",
+      "question": "スキージャンプの空中姿勢や着地の出来栄えを評価する点数は？",
+      "choices": [
+        "滑走点",
+        "飛型点",
+        "通過点",
+        "回転点"
+      ],
+      "answer": "飛型点",
+      "explanation": "飛型点は飛距離点などとともに順位を決める要素です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スキー／ジャンプ",
+          "url": "https://joc.or.jp/sports/jump/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0101",
+      "question": "アイスホッケーで通常、1チームが同時にリンク上に出す選手はゴールキーパーを含め何人？",
+      "choices": [
+        "7人",
+        "6人",
+        "8人",
+        "5人"
+      ],
+      "answer": "6人",
+      "explanation": "通常はゴールキーパー1人とフィールドプレーヤー5人でプレーします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC アイスホッケー",
+          "url": "https://joc.or.jp/games/olympic/nagano/sports/icehockey/preview.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0102",
+      "question": "柔道の投技の分類で背負投はどれに当たる？",
+      "choices": [
+        "足技",
+        "真捨身技",
+        "腰技",
+        "手技"
+      ],
+      "answer": "手技",
+      "explanation": "背負投は手技に分類される投技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0103",
+      "question": "15人制ラグビーで通常のトライに与えられる点数は？",
+      "choices": [
+        "6点",
+        "7点",
+        "3点",
+        "5点"
+      ],
+      "answer": "5点",
+      "explanation": "相手インゴールにボールを接地してトライとなります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Scoring points",
+          "url": "https://www.world.rugby/the-game/beginners-guide/points?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "sports-0104",
+      "question": "日本プロ野球で通算868本塁打を放った選手は？",
+      "choices": [
+        "門田博光",
+        "王貞治",
+        "山本浩二",
+        "野村克也"
+      ],
+      "answer": "王貞治",
+      "explanation": "王貞治の現役通算本塁打は868本です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本野球機構 通算記録ランキング",
+          "url": "https://npb.jp/bis/history/index_alltime.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0105",
+      "question": "ローイングで4人がそれぞれオール2本を使う種目名は？",
+      "choices": [
+        "シングルスカル",
+        "ダブルスカル",
+        "フォア",
+        "クオドルプルスカル"
+      ],
+      "answer": "クオドルプルスカル",
+      "explanation": "クオドルプルは4人のスカル種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ローイング",
+          "url": "https://www.joc.or.jp/sports/rowing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0106",
+      "question": "スキージャンプの着地時に取る、片足を前に出した姿勢の名称は？",
+      "choices": [
+        "プルーク",
+        "テレマーク",
+        "クラウチング",
+        "キックターン"
+      ],
+      "answer": "テレマーク",
+      "explanation": "テレマーク姿勢は着地の評価にも関係します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スキー／ジャンプ",
+          "url": "https://joc.or.jp/sports/jump/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0107",
+      "question": "ハンドボールでボールを持ったまま静止していられるのは原則何秒まで？",
+      "choices": [
+        "8秒",
+        "2秒",
+        "5秒",
+        "3秒"
+      ],
+      "answer": "3秒",
+      "explanation": "ボールを保持できる時間は原則3秒までです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本ハンドボール協会 2025競技規則",
+          "url": "https://handball.or.jp/rule/doc/2025competition_rule.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "id": "sports-0108",
+      "question": "スポーツクライミングで制限時間内にどこまで高く登れるかを競う種目は？",
+      "choices": [
+        "リード",
+        "ボルダー",
+        "スピード",
+        "スラローム"
+      ],
+      "answer": "リード",
+      "explanation": "リードはロープを使い、到達した高さを競います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スポーツクライミング",
+          "url": "https://joc.or.jp/sports/sport_climbing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0109",
+      "question": "フルマラソンの距離は？",
+      "choices": [
+        "40.195km",
+        "42.095km",
+        "43.195km",
+        "42.195km"
+      ],
+      "answer": "42.195km",
+      "explanation": "マラソンの公認距離は42.195kmです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0110",
+      "question": "パリ2024五輪の競泳で個人メドレーの距離の組み合わせは？",
+      "choices": [
+        "100mと400m",
+        "400mと800m",
+        "200mと400m",
+        "100mと200m"
+      ],
+      "answer": "200mと400m",
+      "explanation": "個人メドレーは200mと400mで実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0111",
+      "question": "男子十種競技に含まれない投てき種目は？",
+      "choices": [
+        "砲丸投",
+        "円盤投",
+        "ハンマー投",
+        "やり投"
+      ],
+      "answer": "ハンマー投",
+      "explanation": "男子十種競技の投てきは砲丸、円盤、やりの3種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Athletics Technical Rules 2024 混成競技",
+          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+        }
+      ]
+    },
+    {
+      "id": "sports-0112",
+      "question": "長嶋茂雄が巨人入団前に在籍した大学は？",
+      "choices": [
+        "立教大学",
+        "早稲田大学",
+        "法政大学",
+        "明治大学"
+      ],
+      "answer": "立教大学",
+      "explanation": "長嶋茂雄は東京六大学野球の立教大学出身です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "野球殿堂博物館 長嶋茂雄",
+          "url": "https://baseball-museum.or.jp/hall-of-famers/hof-086/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0113",
+      "question": "NPB通算487二塁打の記録を残した選手は？",
+      "choices": [
+        "山本浩二",
+        "田中幸雄",
+        "立浪和義",
+        "石井琢朗"
+      ],
+      "answer": "立浪和義",
+      "explanation": "立浪和義は1988年から2009年までプレーしました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本野球機構 通算記録ランキング",
+          "url": "https://npb.jp/bis/history/index_alltime.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0114",
+      "question": "テコンドーが初めて五輪の正式競技になった大会は？",
+      "choices": [
+        "2000年シドニー",
+        "1992年バルセロナ",
+        "1996年アトランタ",
+        "1988年ソウル"
+      ],
+      "answer": "2000年シドニー",
+      "explanation": "ソウルとバルセロナでは公開競技として実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC テコンドー",
+          "url": "https://www.joc.or.jp/sports/taekwondo/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0115",
+      "question": "通算3021試合に出場した元プロ野球捕手は？",
+      "choices": [
+        "古田敦也",
+        "阿部慎之助",
+        "城島健司",
+        "谷繁元信"
+      ],
+      "answer": "谷繁元信",
+      "explanation": "谷繁元信は1989年から2015年まで現役でした。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本野球機構 通算記録ランキング",
+          "url": "https://npb.jp/bis/history/index_alltime.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0116",
+      "question": "アルペンスキーのダウンヒルに対応する日本語は？",
+      "choices": [
+        "回転",
+        "滑降",
+        "スーパー大回転",
+        "大回転"
+      ],
+      "answer": "滑降",
+      "explanation": "滑降はスピードを競う種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ソチ2014 アルペン競技ガイド",
+          "url": "https://www.joc.or.jp/games/olympic/sochi/sports/alpine/guide/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0117",
+      "question": "女子体操の平均台の幅は？",
+      "choices": [
+        "15cm",
+        "10cm",
+        "25cm",
+        "20cm"
+      ],
+      "answer": "10cm",
+      "explanation": "幅10cmの台の上で演技します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0118",
+      "question": "柔道の巴投が属する投技の分類は？",
+      "choices": [
+        "横捨身技",
+        "手技",
+        "真捨身技",
+        "腰技"
+      ],
+      "answer": "真捨身技",
+      "explanation": "巴投は仰向けになる動きを用いる真捨身技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0119",
+      "question": "なでしこジャパンが初優勝した2011年女子サッカーワールドカップの開催国は？",
+      "choices": [
+        "ドイツ",
+        "中国",
+        "カナダ",
+        "フランス"
+      ],
+      "answer": "ドイツ",
+      "explanation": "2011年大会はドイツで開催されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIFA 2011年女子ワールドカップ決勝",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/memorable-matches-japan-usa-2011"
+        }
+      ]
+    },
+    {
+      "id": "sports-0120",
+      "question": "柔道の内股の分類は？",
+      "choices": [
+        "足技",
+        "手技",
+        "腰技",
+        "真捨身技"
+      ],
+      "answer": "足技",
+      "explanation": "国際柔道連盟の分類では内股は足技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0121",
+      "question": "右打者が立つバッターボックスは本塁の何塁側？",
+      "choices": [
+        "一塁側",
+        "投手板側",
+        "三塁側",
+        "二塁側"
+      ],
+      "answer": "三塁側",
+      "explanation": "右打者は本塁の三塁方向の打席に立ちます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "MLB Glossary — Batter",
+          "url": "https://www.mlb.com/glossary/positions/batter"
+        }
+      ]
+    },
+    {
+      "id": "sports-0122",
+      "question": "柔道で横捨身技に分類されるのは？",
+      "choices": [
+        "膝車",
+        "谷落",
+        "浮腰",
+        "大外刈"
+      ],
+      "answer": "谷落",
+      "explanation": "谷落は横捨身技に分類されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0123",
+      "question": "ボブスレーの4人乗りでパイロットとブレーカー以外の2人の役割は？",
+      "choices": [
+        "スキップ",
+        "コックス",
+        "スウィーパー",
+        "プッシャー"
+      ],
+      "answer": "プッシャー",
+      "explanation": "プッシャーはスタート時にそりを押す役割です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ボブスレー",
+          "url": "https://www.joc.or.jp/sports/bobsleigh_bobsleigh/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0124",
+      "question": "新体操の演技面は一辺何mの正方形？",
+      "choices": [
+        "10m",
+        "13m",
+        "15m",
+        "9m"
+      ],
+      "answer": "13m",
+      "explanation": "新体操は13m四方のフロアで演技します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 新体操",
+          "url": "https://www.joc.or.jp/sports/gymnastics_rhythmic/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0125",
+      "question": "体操競技で、次のうち男女共通で実施される種目は？",
+      "choices": [
+        "平均台",
+        "跳馬",
+        "鉄棒",
+        "つり輪"
+      ],
+      "answer": "跳馬",
+      "explanation": "跳馬とゆかは男子・女子ともに行います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0126",
+      "question": "ゴルフで芝が短く刈られたコースの主な通り道は？",
+      "choices": [
+        "ラフ",
+        "バンカー",
+        "フェアウェイ",
+        "カラー"
+      ],
+      "answer": "フェアウェイ",
+      "explanation": "フェアウェイはティーからグリーンへの主な区域です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0127",
+      "question": "北口榛花がパリ2024五輪で金メダルを獲得した種目は？",
+      "choices": [
+        "円盤投",
+        "砲丸投",
+        "ハンマー投",
+        "やり投"
+      ],
+      "answer": "やり投",
+      "explanation": "北口榛花は女子やり投で優勝しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0128",
+      "question": "フィギュアスケートの日本初の五輪金メダリストは？",
+      "choices": [
+        "荒川静香",
+        "村主章枝",
+        "伊藤みどり",
+        "浅田真央"
+      ],
+      "answer": "荒川静香",
+      "explanation": "荒川静香はトリノ2006大会で金メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0129",
+      "question": "冬季五輪で2002年ソルトレークシティー大会に54年ぶりに復活したそり競技は？",
+      "choices": [
+        "ボブスレー",
+        "リュージュ",
+        "スケルトン",
+        "スキークロス"
+      ],
+      "answer": "スケルトン",
+      "explanation": "スケルトンは氷のコースでそりの滑走タイムを競います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スケルトン",
+          "url": "https://www.joc.or.jp/sports/bobsleigh_skeleton/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0130",
+      "question": "大相撲の本場所のうち、七月場所が通常開催される都市は？",
+      "choices": [
+        "名古屋",
+        "東京",
+        "大阪",
+        "福岡"
+      ],
+      "answer": "名古屋",
+      "explanation": "七月場所は名古屋で開催されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 七月場所（名古屋）",
+          "url": "https://www.sumo.or.jp/Watching/guide/tokyo/access/642/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0131",
+      "question": "卓球のシングルスで10対10になる前、サービス権は原則何ポイントで交代？",
+      "choices": [
+        "1ポイント",
+        "5ポイント",
+        "3ポイント",
+        "2ポイント"
+      ],
+      "answer": "2ポイント",
+      "explanation": "通常は2ポイントずつサーブを担当します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "ITTF Table Tennis 101",
+          "url": "https://www.ittf.com/2021/07/22/table-tennis-101/?from=6"
+        }
+      ]
+    },
+    {
+      "id": "sports-0132",
+      "question": "自転車ロード種目で選手が時間差で出発してタイムを競うものは？",
+      "choices": [
+        "ロードレース",
+        "マディソン",
+        "個人タイムトライアル",
+        "ケイリン"
+      ],
+      "answer": "個人タイムトライアル",
+      "explanation": "個人タイムトライアルでは選手が順に出発します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 自転車",
+          "url": "https://www.joc.or.jp/sports/cycling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0133",
+      "question": "ノルディック複合でジャンプと組み合わせる種目は？",
+      "choices": [
+        "モーグル",
+        "クロスカントリー",
+        "スキークロス",
+        "アルペン回転"
+      ],
+      "answer": "クロスカントリー",
+      "explanation": "ジャンプとクロスカントリーの成績を組み合わせます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スキー／ノルディック複合",
+          "url": "https://www.joc.or.jp/sports/nordic/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0134",
+      "question": "6人制バレーボールで前衛と後衛を分ける線はネットから何m？",
+      "choices": [
+        "4m",
+        "2m",
+        "3m",
+        "5m"
+      ],
+      "answer": "3m",
+      "explanation": "この線はアタックラインと呼ばれます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIVB Basic Rules",
+          "url": "https://www.fivb.com/volleyball/the-game/basic-rules/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0135",
+      "question": "五輪のトライアスロン個人種目で3競技を行う正しい順番は？",
+      "choices": [
+        "ラン・自転車・水泳",
+        "水泳・自転車・ラン",
+        "水泳・ラン・自転車",
+        "自転車・水泳・ラン"
+      ],
+      "answer": "水泳・自転車・ラン",
+      "explanation": "水泳の後、自転車、最後にランを行います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC トライアスロン",
+          "url": "https://www.joc.or.jp/sports/triathlon/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0136",
+      "question": "ゴルフで一般的にグリーン上の打球に用いるクラブは？",
+      "choices": [
+        "サンドウェッジ",
+        "ドライバー",
+        "パター",
+        "フェアウェイウッド"
+      ],
+      "answer": "パター",
+      "explanation": "パターはグリーンでボールを転がす際に主に使います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0137",
+      "question": "ゴルフでプレー中に携行できるクラブの本数は最大何本？",
+      "choices": [
+        "15本",
+        "18本",
+        "12本",
+        "14本"
+      ],
+      "answer": "14本",
+      "explanation": "ルール上は14本までのクラブを携行できます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0138",
+      "question": "パリ2024五輪の男子エペ個人で金メダルを獲得した日本選手は？",
+      "choices": [
+        "山田優",
+        "見延和靖",
+        "太田雄貴",
+        "加納虹輝"
+      ],
+      "answer": "加納虹輝",
+      "explanation": "加納虹輝が男子エペ個人の金メダルを獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フェンシング",
+          "url": "https://joc.or.jp/sports/fencing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0139",
+      "question": "五輪トライアスロンのスタンダード距離で自転車区間は何km？",
+      "choices": [
+        "50km",
+        "20km",
+        "40km",
+        "30km"
+      ],
+      "answer": "40km",
+      "explanation": "水泳1.5km、自転車40km、ラン10kmで構成されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC トライアスロン",
+          "url": "https://www.joc.or.jp/sports/triathlon/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0140",
+      "question": "野球で満塁時に打つ本塁打の英語での呼び名は？",
+      "choices": [
+        "グランドスラム",
+        "ウォークオフ",
+        "サイクルヒット",
+        "セーフティバント"
+      ],
+      "answer": "グランドスラム",
+      "explanation": "グランドスラムでは走者3人と打者が生還します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "MLB Glossary — Grand Slam",
+          "url": "https://www.mlb.com/glossary/standard-stats/grand-slam"
+        }
+      ]
+    },
+    {
+      "id": "sports-0141",
+      "question": "投手の防御率を表す英語の略称は？",
+      "choices": [
+        "OPS",
+        "RBI",
+        "ERA",
+        "SLG"
+      ],
+      "answer": "ERA",
+      "explanation": "防御率は9イニング当たりの自責点に換算した指標です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "MLB Glossary — Earned Run Average",
+          "url": "https://www.mlb.com/glossary/standard-stats/earned-run-average"
+        }
+      ]
+    },
+    {
+      "id": "sports-0142",
+      "question": "通常のテニスでデュース直後に得点した側が得る優位を何という？",
+      "choices": [
+        "アドバンテージ",
+        "マッチタイ",
+        "フォルト",
+        "ブレークバック"
+      ],
+      "answer": "アドバンテージ",
+      "explanation": "次のポイントも取れば通常はゲームを獲得します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "USTA Tennis Scoring",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0143",
+      "question": "4人制カーリングの1エンドで1チームが投げるストーンは何個？",
+      "choices": [
+        "6個",
+        "10個",
+        "8個",
+        "12個"
+      ],
+      "answer": "8個",
+      "explanation": "4人が各2個を投げます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カーリング",
+          "url": "https://www.joc.or.jp/sports/curling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0144",
+      "question": "アーチェリーの標的の中心部に命中した矢の得点は？",
+      "choices": [
+        "10点",
+        "5点",
+        "25点",
+        "20点"
+      ],
+      "answer": "10点",
+      "explanation": "的の最内側は10点です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC アーチェリー",
+          "url": "https://www.joc.or.jp/sports/archery/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0145",
+      "question": "卓球が夏季五輪の正式競技に初採用された大会は？",
+      "choices": [
+        "1992年バルセロナ",
+        "1988年ソウル",
+        "1996年アトランタ",
+        "1984年ロサンゼルス"
+      ],
+      "answer": "1988年ソウル",
+      "explanation": "ソウル大会から卓球が実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 卓球",
+          "url": "https://www.joc.or.jp/sports/tabletennis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0146",
+      "question": "バスケットボールで一般にゴール付近を担当する背の高い選手のポジションは？",
+      "choices": [
+        "ポイントガード",
+        "シューティングガード",
+        "センター",
+        "スモールフォワード"
+      ],
+      "answer": "センター",
+      "explanation": "センターはゴール下の攻守などを担うことが多いポジションです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0147",
+      "question": "通常の五輪の4人制カーリングの規定エンド数は？",
+      "choices": [
+        "10エンド",
+        "12エンド",
+        "6エンド",
+        "8エンド"
+      ],
+      "answer": "10エンド",
+      "explanation": "同点の場合は延長エンドで決着をつけます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC カーリング",
+          "url": "https://www.joc.or.jp/sports/curling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0148",
+      "question": "モータースポーツで速度を抑える目的などで設ける連続した小さなカーブは？",
+      "choices": [
+        "パドック",
+        "グリッド",
+        "ピット",
+        "シケイン"
+      ],
+      "answer": "シケイン",
+      "explanation": "シケインは進行方向が短い間隔で変わるコーナーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "Formula 1 公式用語集 A–E",
+          "url": "https://www.formula1.com/en/latest/article/f1-glossary-a-e.1MFONigMlQSbSQtpP7YCy2.1MFONigMlQSbSQtpP7YCy2"
+        }
+      ]
+    },
+    {
+      "id": "sports-0149",
+      "question": "前畑秀子が1936年ベルリン五輪で金メダルを獲得した種目は？",
+      "choices": [
+        "200m背泳ぎ",
+        "100m自由形",
+        "200m平泳ぎ",
+        "400m自由形"
+      ],
+      "answer": "200m平泳ぎ",
+      "explanation": "前畑秀子は女子200m平泳ぎで優勝しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0150",
+      "question": "大相撲で組み合ったまま相手を土俵外へ出して勝つ基本技は？",
+      "choices": [
+        "小手投げ",
+        "突き落とし",
+        "寄り切り",
+        "押し倒し"
+      ],
+      "answer": "寄り切り",
+      "explanation": "組んだ状態で相手を土俵の外に出す決まり手です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 寄り切り",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/5/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0151",
+      "question": "自転車競技のBMXの名称の由来は？",
+      "choices": [
+        "バイシクルモトクロス",
+        "バイシクルミックス",
+        "バイシクルマラソンクロス",
+        "バイシクルマウンテンクロス"
+      ],
+      "answer": "バイシクルモトクロス",
+      "explanation": "BMXはBicycle Motocrossの略です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 自転車",
+          "url": "https://www.joc.or.jp/sports/cycling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0152",
+      "question": "ボウリングで第1〜9フレームにスペアを取ると、10点に何が加算される？",
+      "choices": [
+        "常に5点",
+        "前の1投で倒したピン数",
+        "次の2投で倒したピン数",
+        "次の1投で倒したピン数"
+      ],
+      "answer": "次の1投で倒したピン数",
+      "explanation": "スペアの得点は10点に続く1投のピン数を加えたものです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "全日本ボウリング協会 アジア競技大会競技概要",
+          "url": "https://bowling.or.jp/event/pdf/asiangames2018_summary.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "sports-0153",
+      "question": "仰向けの姿勢でハンドルやブレーキのないそりを滑らせる競技は？",
+      "choices": [
+        "スノーボード",
+        "スケルトン",
+        "ボブスレー",
+        "リュージュ"
+      ],
+      "answer": "リュージュ",
+      "explanation": "リュージュでは足側を進行方向にして滑ります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC リュージュ",
+          "url": "https://www.joc.or.jp/sports/luge/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0154",
+      "question": "男子十種競技の最初の種目は？",
+      "choices": [
+        "400m",
+        "100m",
+        "走幅跳",
+        "砲丸投"
+      ],
+      "answer": "100m",
+      "explanation": "男子十種競技は100mから始まります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Athletics Technical Rules 2024 混成競技",
+          "url": "https://worldathletics.org/download/download?filename=3e00c833-d628-4ec7-a2b6-090748942573.pdf&urlslug=Competition+and+Technical+Rules+%E2%80%93+2024+Edition#page=230"
+        }
+      ]
+    },
+    {
+      "id": "sports-0155",
+      "question": "通常のメジャーリーグ野球で打順を構成する打者は何人？",
+      "choices": [
+        "9人",
+        "11人",
+        "10人",
+        "7人"
+      ],
+      "answer": "9人",
+      "explanation": "通常の打順には9人が並びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "MLB Glossary — Batter",
+          "url": "https://www.mlb.com/glossary/positions/batter"
+        }
+      ]
+    },
+    {
+      "id": "sports-0156",
+      "question": "日本プロ野球で通算533犠打を記録した選手は？",
+      "choices": [
+        "宮本慎也",
+        "井端弘和",
+        "川相昌弘",
+        "荒木雅博"
+      ],
+      "answer": "川相昌弘",
+      "explanation": "川相昌弘の通算犠打は533です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本野球機構 通算記録ランキング",
+          "url": "https://npb.jp/bis/history/index_alltime.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0157",
+      "question": "体操の採点でDスコアは何を評価する？",
+      "choices": [
+        "技の難度や演技構成",
+        "演技の完成度のみ",
+        "演技時間のみ",
+        "選手の体重"
+      ],
+      "answer": "技の難度や演技構成",
+      "explanation": "Dスコアは演技内容の価値を表す得点です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0158",
+      "question": "相手の首の後ろで両手を組み、ひねり倒す決まり手は？",
+      "choices": [
+        "外無双",
+        "徳利投げ",
+        "合掌捻り",
+        "頭捻り"
+      ],
+      "answer": "合掌捻り",
+      "explanation": "両手を組んだ形が合掌に似ていることから名付けられています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 合掌捻り",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/60/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0159",
+      "question": "日本ハムファイターズの前身球団が1973年に名乗っていたチーム名は？",
+      "choices": [
+        "東京オリオンズ",
+        "日拓ホームフライヤーズ",
+        "高橋ユニオンズ",
+        "大映スターズ"
+      ],
+      "answer": "日拓ホームフライヤーズ",
+      "explanation": "1973年は日拓ホームフライヤーズで、翌年から日本ハムファイターズとなりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "NPB 北海道日本ハムファイターズ 球団変遷",
+          "url": "https://npb.jp/bis/teams/index_f.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0160",
+      "question": "硬式テニスで0点を表す呼び方は？",
+      "choices": [
+        "アドバンテージ",
+        "ラブ",
+        "デュース",
+        "ゼロオール"
+      ],
+      "answer": "ラブ",
+      "explanation": "テニスでは0ポイントをラブと呼びます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "USTA Tennis Scoring",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0161",
+      "question": "硬式テニスの通常のゲームで双方のポイント表示が40になった状態は？",
+      "choices": [
+        "セットポイント",
+        "マッチポイント",
+        "タイブレーク",
+        "デュース"
+      ],
+      "answer": "デュース",
+      "explanation": "通常のゲームではここから2ポイント差をつける必要があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "USTA Tennis Scoring",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0162",
+      "question": "陸上の投てき種目でないのは？",
+      "choices": [
+        "砲丸投",
+        "棒高跳",
+        "ハンマー投",
+        "円盤投"
+      ],
+      "answer": "棒高跳",
+      "explanation": "棒高跳は跳躍種目に分類されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0163",
+      "question": "柔道の大腰は何技に分類される？",
+      "choices": [
+        "腰技",
+        "手技",
+        "横捨身技",
+        "足技"
+      ],
+      "answer": "腰技",
+      "explanation": "大腰は腰を利用する投技です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "IJF Judo classification",
+          "url": "https://judo.ijf.org/classification"
+        }
+      ]
+    },
+    {
+      "id": "sports-0164",
+      "question": "全仏オープンのコートは一般に何コートと呼ばれる？",
+      "choices": [
+        "グラスコート",
+        "クレーコート",
+        "カーペットコート",
+        "ハードコート"
+      ],
+      "answer": "クレーコート",
+      "explanation": "全仏オープンは赤土のクレーコートで行われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "国際テニス連盟 テニスコートの歴史",
+          "url": "https://www.itftennis.com/media/2101/surfaces-history-of-tennis-courts.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "sports-0165",
+      "question": "長野1998五輪のショートトラック男子500mで優勝した選手は？",
+      "choices": [
+        "寺尾悟",
+        "植松仁",
+        "西谷岳文",
+        "清水宏保"
+      ],
+      "answer": "西谷岳文",
+      "explanation": "西谷岳文が金、植松仁が銅を獲得しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 長野1998 オリンピック特別賞",
+          "url": "https://joc.or.jp/for-athletes/awards/olympicaward/index1998.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0166",
+      "question": "ラグビーでプレー中にボールを地面に弾ませて蹴り、ゴールを狙う得点方法は？",
+      "choices": [
+        "コンバージョン",
+        "ラインアウト",
+        "ドロップゴール",
+        "ペナルティートライ"
+      ],
+      "answer": "ドロップゴール",
+      "explanation": "ドロップゴールは通常3点になります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Scoring points",
+          "url": "https://www.world.rugby/the-game/beginners-guide/points?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "sports-0167",
+      "question": "レスリングで相手の腰より下をつかむ攻撃が禁じられるスタイルは？",
+      "choices": [
+        "グレコローマン",
+        "フォークスタイル",
+        "フリースタイル",
+        "ビーチレスリング"
+      ],
+      "answer": "グレコローマン",
+      "explanation": "グレコローマンでは腰より下への攻撃が制限されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC レスリング",
+          "url": "https://www.joc.or.jp/sports/wrestling/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0168",
+      "question": "ゴルフでパー4のホールを6打で終えたときのスコアの名称は？",
+      "choices": [
+        "ボギー",
+        "ダブルボギー",
+        "ダブルパー",
+        "トリプルボギー"
+      ],
+      "answer": "ダブルボギー",
+      "explanation": "規定打数を2打超えるとダブルボギーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0169",
+      "question": "相手の胸などに手を当て、押して土俵外へ出す相撲の基本技は？",
+      "choices": [
+        "送り出し",
+        "押し出し",
+        "引き落とし",
+        "上手投げ"
+      ],
+      "answer": "押し出し",
+      "explanation": "手で相手を押して土俵の外へ出す決まり手です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 押し出し",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/3/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0170",
+      "question": "F1で決勝のスタートグリッド最前方の位置を何と呼ぶ？",
+      "choices": [
+        "ポールポジション",
+        "スリップストリーム",
+        "ピットレーン",
+        "セーフティゾーン"
+      ],
+      "answer": "ポールポジション",
+      "explanation": "ポールポジションはスタートグリッドの先頭位置です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "Formula 1 公式用語集 P–T",
+          "url": "https://www.formula1.com/en/latest/article/f1-glossary-p-t.GBhLQtpeu9b8LrK5VM0F1"
+        }
+      ]
+    },
+    {
+      "id": "sports-0171",
+      "question": "卓球の混合ダブルスが五輪で初めて実施された大会は？",
+      "choices": [
+        "東京2020",
+        "リオ2016",
+        "ロンドン2012",
+        "北京2008"
+      ],
+      "answer": "東京2020",
+      "explanation": "東京大会で混合ダブルスが加わりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 卓球",
+          "url": "https://www.joc.or.jp/sports/tabletennis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0172",
+      "question": "ゴルフのパー5のホールを3打で終えた場合の呼び方は？",
+      "choices": [
+        "バーディー",
+        "イーグル",
+        "ボギー",
+        "パー"
+      ],
+      "answer": "イーグル",
+      "explanation": "規定打数より2打少ないのでイーグルです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0173",
+      "question": "フェンシングの競技場を何と呼ぶ？",
+      "choices": [
+        "レーン",
+        "ピスト",
+        "リンク",
+        "マット"
+      ],
+      "answer": "ピスト",
+      "explanation": "ピスト上で相対して競技を行います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フェンシング",
+          "url": "https://joc.or.jp/sports/fencing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0174",
+      "question": "フィギュアスケートのトウを使うジャンプで、ルッツとは対照的に内側エッジから踏み切る技は？",
+      "choices": [
+        "ループ",
+        "アクセル",
+        "フリップ",
+        "サルコウ"
+      ],
+      "answer": "フリップ",
+      "explanation": "ルッツとフリップは踏切足のエッジに違いがあります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0175",
+      "question": "相撲の決まり手で「仏壇返し」とも呼ばれる技は？",
+      "choices": [
+        "呼び戻し",
+        "二枚蹴り",
+        "外掛け",
+        "うっちゃり"
+      ],
+      "answer": "呼び戻し",
+      "explanation": "呼び戻しには仏壇返しという別名があります。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 呼び戻し",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/82/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0176",
+      "question": "15人制ラグビーで背番号9の一般的なポジションは？",
+      "choices": [
+        "フルバック",
+        "フッカー",
+        "スタンドオフ",
+        "スクラムハーフ"
+      ],
+      "answer": "スクラムハーフ",
+      "explanation": "スクラムから出るボールの配球などを担当します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Players and positions",
+          "url": "https://www.world.rugby/the-game/beginners-guide/positions"
+        }
+      ]
+    },
+    {
+      "id": "sports-0177",
+      "question": "FIBAの通常のバスケットボールでコートに出る1チームの人数は？",
+      "choices": [
+        "8人",
+        "6人",
+        "5人",
+        "7人"
+      ],
+      "answer": "5人",
+      "explanation": "5人制バスケットボールでは各チーム5人がプレーします。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0178",
+      "question": "日本が五輪フェンシングで最初に金メダルを獲得した種目は？",
+      "choices": [
+        "男子サーブル個人",
+        "男子エペ団体",
+        "女子サーブル個人",
+        "男子フルーレ団体"
+      ],
+      "answer": "男子エペ団体",
+      "explanation": "東京2020大会の男子エペ団体で優勝しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フェンシング",
+          "url": "https://joc.or.jp/sports/fencing/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0179",
+      "question": "フィギュアスケートの6種類の主要ジャンプで前向きに踏み切るのは？",
+      "choices": [
+        "サルコウ",
+        "フリップ",
+        "ルッツ",
+        "アクセル"
+      ],
+      "answer": "アクセル",
+      "explanation": "アクセルは前向きに踏み切って後ろ向きに着氷します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC フィギュアスケート",
+          "url": "https://joc.or.jp/sports/figure/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0180",
+      "question": "ゴルフが100年以上の中断を経て五輪に復活した大会は？",
+      "choices": [
+        "2016年リオデジャネイロ",
+        "2004年アテネ",
+        "2008年北京",
+        "2012年ロンドン"
+      ],
+      "answer": "2016年リオデジャネイロ",
+      "explanation": "1904年の後、2016年大会で復活しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC ゴルフ",
+          "url": "https://joc.or.jp/sports/golf/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0181",
+      "question": "野球で失策などの影響を除いて投手の責任とされる失点は？",
+      "choices": [
+        "自責点",
+        "打点",
+        "残塁",
+        "得点"
+      ],
+      "answer": "自責点",
+      "explanation": "自責点は防御率の計算に用います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "MLB Glossary — Earned Run",
+          "url": "https://www.mlb.com/glossary/standard-stats/earned-run"
+        }
+      ]
+    },
+    {
+      "id": "sports-0182",
+      "question": "インドアの6人制バレーボールでレシーブなど守備を専門にするポジションは？",
+      "choices": [
+        "リベロ",
+        "ミドルブロッカー",
+        "セッター",
+        "アウトサイドヒッター"
+      ],
+      "answer": "リベロ",
+      "explanation": "リベロは後衛でレシーブや守備を担います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIVB Basic Rules",
+          "url": "https://www.fivb.com/volleyball/the-game/basic-rules/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0183",
+      "question": "F1で決勝の上位3人が表彰される場所を指す用語は？",
+      "choices": [
+        "グラベル",
+        "ポディウム",
+        "パドック",
+        "シケイン"
+      ],
+      "answer": "ポディウム",
+      "explanation": "ポディウムは表彰台を意味し、通常上位3人の表彰が行われます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "Formula 1 公式用語集 P–T",
+          "url": "https://www.formula1.com/en/latest/article/f1-glossary-p-t.GBhLQtpeu9b8LrK5VM0F1"
+        }
+      ]
+    },
+    {
+      "id": "sports-0184",
+      "question": "パリ2024五輪の自転車競技で1日に4種目をこなし総合点で競う種目は？",
+      "choices": [
+        "スプリント",
+        "ケイリン",
+        "オムニアム",
+        "マディソン"
+      ],
+      "answer": "オムニアム",
+      "explanation": "オムニアムは複数のレースを組み合わせるトラック種目です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 自転車",
+          "url": "https://www.joc.or.jp/sports/cycling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0185",
+      "question": "競泳の個人メドレーで最初に泳ぐ泳法は？",
+      "choices": [
+        "バタフライ",
+        "背泳ぎ",
+        "平泳ぎ",
+        "自由形"
+      ],
+      "answer": "バタフライ",
+      "explanation": "個人メドレーはバタフライ、背泳ぎ、平泳ぎ、自由形の順です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0186",
+      "question": "1976年モントリオール五輪で体操史上初の10点満点を記録した選手は？",
+      "choices": [
+        "ナディア・コマネチ",
+        "オルガ・コルブト",
+        "ネリー・キム",
+        "ラリサ・ラチニナ"
+      ],
+      "answer": "ナディア・コマネチ",
+      "explanation": "コマネチはルーマニアの体操選手です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 体操競技",
+          "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0187",
+      "question": "ラグビーでボールがタッチラインの外へ出た後の代表的な再開方法は？",
+      "choices": [
+        "ラック",
+        "ラインアウト",
+        "スクラム",
+        "ドロップゴール"
+      ],
+      "answer": "ラインアウト",
+      "explanation": "ラインアウトでは両チームの選手が列を作り、ボールを投入します。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — The lineout",
+          "url": "https://www.world.rugby/the-game/beginners-guide/lineout?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "sports-0188",
+      "question": "競泳の混合メドレーリレーが初めて五輪に採用された大会は？",
+      "choices": [
+        "ロンドン2012",
+        "リオ2016",
+        "アテネ2004",
+        "東京2020"
+      ],
+      "answer": "東京2020",
+      "explanation": "男女混合のメドレーリレーは東京大会で加わりました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 水泳／競泳",
+          "url": "https://joc.or.jp/sports/swimming/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0189",
+      "question": "パリ2024五輪の新体操個人種目で使われなかった手具は？",
+      "choices": [
+        "ロープ",
+        "ボール",
+        "クラブ",
+        "リボン"
+      ],
+      "answer": "ロープ",
+      "explanation": "個人はフープ、ボール、クラブ、リボンの4種目で競います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 新体操",
+          "url": "https://www.joc.or.jp/sports/gymnastics_rhythmic/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sports-0190",
+      "question": "パリ2024五輪の自転車チームパシュートで1チームが走る人数は？",
+      "choices": [
+        "4人",
+        "2人",
+        "3人",
+        "5人"
+      ],
+      "answer": "4人",
+      "explanation": "4人で走りタイムを競います。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 自転車",
+          "url": "https://www.joc.or.jp/sports/cycling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0191",
+      "question": "パリ2024五輪の男女混合競歩リレーで、1チームを構成する選手は合計何人？",
+      "choices": [
+        "6人",
+        "2人",
+        "3人",
+        "4人"
+      ],
+      "answer": "2人",
+      "explanation": "男女1人ずつが交互に2区間ずつ歩きます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0192",
+      "question": "相撲で四つに組み、相手の差し手の下からまわしを取って投げる技は？",
+      "choices": [
+        "小手投げ",
+        "下手投げ",
+        "すくい投げ",
+        "上手投げ"
+      ],
+      "answer": "下手投げ",
+      "explanation": "相手の差し手の下側から取って投げます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 下手投げ",
+          "url": "https://www.sumo.or.jp/Kimarite/detail/9/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0193",
+      "question": "6人制バレーボールでラリーに勝った側がサーブ権の有無を問わず得点する方式は？",
+      "choices": [
+        "サイドアウト制",
+        "タイブレーク制",
+        "セットポイント制",
+        "ラリーポイント制"
+      ],
+      "answer": "ラリーポイント制",
+      "explanation": "サーブを打っていない側もラリーに勝てば加点されます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIVB Basic Rules",
+          "url": "https://www.fivb.com/volleyball/the-game/basic-rules/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0194",
+      "question": "バスケットボールで失敗したシュートの跳ね返りを確保することは？",
+      "choices": [
+        "スティール",
+        "アシスト",
+        "リバウンド",
+        "スクリーン"
+      ],
+      "answer": "リバウンド",
+      "explanation": "リングやバックボードから戻った球を取るプレーです。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "FIBA Basketball",
+          "url": "https://about.fiba.basketball/en/our-sport/basketball"
+        }
+      ]
+    },
+    {
+      "id": "sports-0195",
+      "question": "15人制ラグビーでペナルティーゴール成功時の得点は？",
+      "choices": [
+        "7点",
+        "2点",
+        "3点",
+        "5点"
+      ],
+      "answer": "3点",
+      "explanation": "ペナルティーで得たキックをゴールに通すと3点です。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "World Rugby — Scoring points",
+          "url": "https://www.world.rugby/the-game/beginners-guide/points?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "sports-0196",
+      "question": "夏季五輪で日本選手として初めて金メダルを獲得した陸上選手は？",
+      "choices": [
+        "織田幹雄",
+        "田島直人",
+        "人見絹枝",
+        "南部忠平"
+      ],
+      "answer": "織田幹雄",
+      "explanation": "1928年アムステルダム大会の男子三段跳で優勝しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 陸上競技",
+          "url": "https://joc.or.jp/sports/athletics/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0197",
+      "question": "BMXフリースタイルが初めて五輪の正式種目となった大会は？",
+      "choices": [
+        "ロンドン2012",
+        "北京2008",
+        "リオ2016",
+        "東京2020"
+      ],
+      "answer": "東京2020",
+      "explanation": "BMXフリースタイルは東京2020大会から実施されました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC 自転車",
+          "url": "https://www.joc.or.jp/sports/cycling/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0198",
+      "question": "日本相撲協会が定める決まり手は何種類？",
+      "choices": [
+        "64手",
+        "48手",
+        "82手",
+        "100手"
+      ],
+      "answer": "82手",
+      "explanation": "決まり手82手に加えて、非技の勝負結果も定められています。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "日本相撲協会 決まり手八十二手",
+          "url": "https://www.sumo.or.jp/Kimarite/show"
+        }
+      ]
+    },
+    {
+      "id": "sports-0199",
+      "question": "テニスが長期の中断を経て夏季五輪の正式競技に復帰した大会は？",
+      "choices": [
+        "1976年モントリオール",
+        "1984年ロサンゼルス",
+        "1992年バルセロナ",
+        "1988年ソウル"
+      ],
+      "answer": "1988年ソウル",
+      "explanation": "テニスは1988年のソウル大会で復活しました。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC テニス",
+          "url": "https://joc.or.jp/sports/tennis/"
+        }
+      ]
+    },
+    {
+      "id": "sports-0200",
+      "question": "ロングトラックのスピードスケートで標準的なリンクは1周何m？",
+      "choices": [
+        "333m",
+        "400m",
+        "500m",
+        "250m"
+      ],
+      "answer": "400m",
+      "explanation": "400mのダブルトラックが用いられます。",
+      "status": "verified",
+      "verifiedAt": "2026-12-31",
+      "sources": [
+        {
+          "title": "JOC スピードスケート",
+          "url": "https://www.joc.or.jp/sports/speed/index.html"
+        }
+      ]
+    }
+  ]
 }
