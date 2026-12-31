@@ -15,6 +15,8 @@ export type SudokuState = {
   hinted: boolean[]
   /** 元に戻すための、操作前のマスの内容 */
   history: ({ cell: number } & Cell)[]
+  /** 正解を表示して終えた。values は自分で入れた内容のまま残し、表示には solution を使う */
+  revealed?: boolean
 }
 
 export const newGame = (size: Size, { givens, solution }: Puzzle): SudokuState => ({
@@ -58,4 +60,16 @@ export function undo(s: SudokuState): SudokuState {
   return last ? write(s, last.cell, last, s.history.slice(0, -1)) : s
 }
 
-export const isSolved = (s: SudokuState) => s.values.every((v, i) => v === s.solution[i])
+export const reveal = (s: SudokuState): SudokuState => ({ ...s, revealed: true })
+export const isRevealed = (s: SudokuState) => s.revealed === true
+
+/** 正解を表示した盤面で、そのマスの数字がどこから来たか */
+export type Origin = 'given' | 'own' | 'hinted' | 'filled' | 'corrected'
+export function originOf(s: SudokuState, cell: number): Origin {
+  if (s.givens[cell]) return 'given'
+  if (!s.values[cell]) return 'filled'
+  if (s.values[cell] !== s.solution[cell]) return 'corrected'
+  return s.hinted[cell] ? 'hinted' : 'own'
+}
+
+export const isSolved = (s: SudokuState) => !isRevealed(s) && s.values.every((v, i) => v === s.solution[i])

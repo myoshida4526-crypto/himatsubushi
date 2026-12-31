@@ -2,7 +2,7 @@ import type { PuzzleDefinition } from '../../game/PuzzleGame.tsx'
 import { STATE_FORMATS } from '../../games.ts'
 import { SIZES, type Size } from './board.ts'
 import { createPuzzle, LEVELS, type Level } from './generator.ts'
-import { isSolved, newGame, type SudokuState } from './state.ts'
+import { isRevealed, isSolved, newGame, reveal, type SudokuState } from './state.ts'
 import { SudokuBoard } from './SudokuBoard.tsx'
 
 const LEVEL_NAMES: Record<Level, string> = { easy: 'やさしい', normal: 'ふつう', hard: 'むずかしい' }
@@ -21,4 +21,5 @@ const create = (variant: string) => {
 export const sudoku: PuzzleDefinition<SudokuState> = {
   gameId: 'sudoku', title: '数独', formatVersion: STATE_FORMATS.sudoku, variants: VARIANTS,
   create, isCleared: isSolved, Board: SudokuBoard,
+  answer: { reveal, isRevealed },
 }

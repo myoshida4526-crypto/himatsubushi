@@ -1,7 +1,7 @@
 import { useRef, useState } from 'preact/hooks'
 import { playSound } from '../../sound.ts'
 import { boxOf, colOf, completedDigits, conflicts, related, rowOf } from './board.ts'
-import { enter, erase, hint, isSolved, toggleMemo, undo, type SudokuState } from './state.ts'
+import { enter, erase, hint, isRevealed, isSolved, originOf, toggleMemo, undo, type Origin, type SudokuState } from './state.ts'
 import './sudoku.css'
 
 type Props = { state: SudokuState; cleared: boolean; update: (state: SudokuState) => void }
@@ -10,7 +10,58 @@ const ARROWS: Record<string, [number, number]> = {
   ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1],
 }
 
-export function SudokuBoard({ state, cleared, update }: Props) {
+/** 正解を表示した盤面の印と説明。色が見分けにくくても、印と文字の太さで区別できる */
+const ORIGINS: Record<Origin, { mark: string; label: string }> = {
+  given: { mark: '', label: '最初からある数字' },
+  own: { mark: '○', label: '自分で正しく入れた数字' },
+  hinted: { mark: '◇', label: 'ヒントで入れた数字' },
+  filled: { mark: '＋', label: '正解表示で補った数字' },
+  corrected: { mark: '×', label: '正解表示で直した数字' },
+}
+
+export function SudokuBoard(props: Props) {
+  return isRevealed(props.state) ? <AnswerBoard state={props.state} /> : <PlayBoard {...props} />
+}
+
+const edgesOf = (size: SudokuState['size'], cell: number) => [
+  colOf(size, cell) % boxOf(size).cols === 0 ? 'box-left' : '',
+  rowOf(size, cell) % boxOf(size).rows === 0 ? 'box-top' : '',
+]
+
+/** 完成した正解の盤面。見るだけで、操作はできない */
+function AnswerBoard({ state }: { state: SudokuState }) {
+  const { size, solution, values } = state
+  const origins = solution.map((_, cell) => originOf(state, cell))
+  return (
+    <div class="sudoku">
+      <div role="group" aria-label="正解の盤面" class="board answer" style={{ '--size': size }}>
+        {solution.map((digit, cell) => {
+          const origin = origins[cell]
+          const name = `${rowOf(size, cell) + 1}行${colOf(size, cell) + 1}列 ${digit} ${ORIGINS[origin].label}`
+          return (
+            <div
+              key={cell} role="img" data-cell data-origin={origin}
+              class={['cell', origin, ...edgesOf(size, cell)].filter(Boolean).join(' ')}
+              aria-label={origin === 'corrected' ? `${name}(入れた数字は${values[cell]})` : name}
+            >
+              {digit}{ORIGINS[origin].mark && <small>{ORIGINS[origin].mark}</small>}
+            </div>
+          )
+        })}
+      </div>
+      <ul class="legend" aria-label="数字の見分け方">
+        {(Object.keys(ORIGINS) as Origin[]).filter((origin) => origins.includes(origin)).map((origin) => (
+          <li key={origin}>
+            <span class={`cell ${origin}`} aria-hidden="true">{solution[origins.indexOf(origin)]}<small>{ORIGINS[origin].mark}</small></span>
+            {ORIGINS[origin].label}
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+function PlayBoard({ state, cleared, update }: Props) {
   const { size, givens, values, memos, hinted } = state
   const [selected, setSelected] = useState<number>()
   const [memoMode, setMemoMode] = useState(false)
@@ -84,8 +135,7 @@ export function SudokuBoard({ state, cleared, update }: Props) {
   const classOf = (cell: number) => [
     'cell',
     givens[cell] ? 'given' : hinted[cell] ? 'hinted' : '',
-    colOf(size, cell) % box.cols === 0 ? 'box-left' : '',
-    rowOf(size, cell) % box.rows === 0 ? 'box-top' : '',
+    ...edgesOf(size, cell),
     cleared || selected === undefined ? ''
       : picked && values[cell] === picked ? 'same'
       : related(size, cell, selected) ? 'peer' : '',

@@ -35,6 +35,7 @@ test('数独:9種類とも、入力・メモ・消去・ヒント・取り消し
       ])()
       expectValid('sudoku', `${size}-${level}`, initial, state)
     }
+    expectValid('sudoku', `${size}-${level}`, initial, sudoku.reveal(state))
   }
 })
 
@@ -94,4 +95,12 @@ test('検査で使う難易度・ジャンルの区分名と形式番号は、�
     expect(formatVersion).toBe(STATE_FORMATS[gameId])
     expect([...VARIANTS[gameId]].sort()).toEqual(variants.map(({ id }) => id).sort())
   }
+})
+
+test('正解を表示した印は、真偽値だけを受け付ける', () => {
+  const initial = sudoku.newGame(4, createSudoku(4, 'easy'))
+  const ended = { ...session('sudoku', '4-easy', initial, sudoku.reveal(initial)), cleared: true, revealed: true }
+  expect(isSession('sudoku', ended)).toBe(true)
+  expect(isSession('sudoku', { ...ended, revealed: 'はい' })).toBe(false)
+  expect(isSession('sudoku', { ...ended, state: { ...ended.state, revealed: 1 } })).toBe(false)
 })

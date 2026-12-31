@@ -101,6 +101,14 @@ export function repair(s: QuizState, bank: Bank, random: Random = Math.random): 
   return { ...s, queue: s.length ? queue.slice(0, s.length) : queue, order: newOrder(random) }
 }
 
+/** 間違えた問題を出題順に取り出す。number は何問目か。スキップと、更新で収録をやめた問題は含めない */
+export function mistakesOf({ answers }: QuizState, bank: Bank) {
+  return answers.flatMap(({ id, outcome, picked }, i) => {
+    const question = outcome === 'wrong' ? bank.questions.find((q) => q.id === id) : undefined
+    return question ? [{ number: i + 1, picked, question }] : []
+  })
+}
+
 /** スキップは回答数に含めない */
 export function scoreOf({ answers }: QuizState) {
   const count = (outcome: Answer['outcome']) => answers.filter((a) => a.outcome === outcome).length

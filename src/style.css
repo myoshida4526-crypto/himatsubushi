@@ -85,6 +85,9 @@ h1, h2, p, dl, dd { margin: 0; }
 .level-group button { padding: 4px; font-size: 0.95rem; }
 .actions { display: flex; gap: 12px; }
 .actions > * { flex: 1; }
+/* 3つ並べるときは、文字と余白を詰めて1行に収める */
+.actions.compact { gap: 8px; }
+.actions.compact > * { padding: 4px; font-size: 0.85rem; }
 
 button, .button {
   min-height: 56px;

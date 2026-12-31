@@ -49,6 +49,21 @@ async function current(page: Page) {
   const id = await question(page).getAttribute('data-question')
   return bank.questions.find((q) => q.id === id)!
 }
+const review = (page: Page) => page.getByRole('region', { name: '間違えた問題' })
+const REVIEW = '間違えた問題を見返す'
+/** 振り返りの1問ずつの内容が、間違えた順に合っているか */
+async function expectReview(page: Page, wrong: { number: number; id: string; picked: string }[]) {
+  const items = review(page).getByRole('listitem')
+  await expect(items).toHaveCount(wrong.length)
+  for (const [i, { number, id, picked }] of wrong.entries()) {
+    const q = bank.questions.find((b) => b.id === id)!
+    await expect(items.nth(i)).toContainText(`${number}問目 ・ ${GENRES.find((g) => g.id === q.genre)!.name}`)
+    await expect(items.nth(i)).toContainText(q.question)
+    await expect(items.nth(i).locator('.miss dd')).toHaveText(picked)
+    await expect(items.nth(i).locator('.right dd')).toHaveText(q.answer)
+    await expect(items.nth(i)).toContainText(q.explanation)
+  }
+}
 type Way = 'correct' | 'wrong' | 'skip'
 async function reply(page: Page, way: Way) {
   const q = await current(page)
@@ -85,7 +100,7 @@ test('10問コースは、回答後に正解と解説を示し、10問で終わ�
   await expect(result(page)).toContainText(/正解率\s*75%/)
   await expect(result(page)).toContainText(/スキップ\s*2問/)
   await expectTotal(page, 6)
-  await expect(result(page).locator('.stack > *')).toHaveText(['同じコースをもう一度', 'ジャンル選択に戻る', 'ホームに戻る'])
+  await expect(result(page).locator('.stack > *')).toHaveText([REVIEW, '同じコースをもう一度', 'ジャンル選択に戻る', 'ホームに戻る'])
   const totals = await scores(page)
   expect(totals).toMatchObject({ correct: { food: 6 }, answered: { food: 8 } })
   expect(Object.keys(totals.history).sort()).toEqual([...asked].sort())
@@ -109,9 +124,61 @@ test('20問コースは20問で終わり、混合では複数のジャンルか�
   }
   await expect(result(page)).toContainText(/正解数\s*20問/)
   expect(ids.size).toBe(20)
+  // 全問正解なら、振り返りのボタンは出ない
+  await expect(button(page, REVIEW)).toHaveCount(0)
   // 収録済みのジャンルほど多く出るため、ジャンルの数までは決まらない
   expect(genres.size).toBeGreaterThan(1)
   expect(sum((await scores(page)).correct)).toBe(20)
+})
+
+test('間違えた問題だけを出題順に見返せて、結果に戻れ、成績もメダルも変わらない', async ({ page }) => {
+  await open(page)
+  await start(page, 'ジャンル混合', '10問')
+  const ways: Way[] = ['wrong', 'correct', 'skip', 'wrong', 'correct', 'correct', 'correct', 'skip', 'correct', 'wrong']
+  const wrong: { number: number; id: string; picked: string }[] = []
+  for (const [i, way] of ways.entries()) {
+    const { id } = await reply(page, way)
+    if (way === 'wrong') {
+      await answersSaved(page, i + 1)
+      wrong.push({ number: i + 1, id, picked: (await saved(page))!.state.answers[i].picked! })
+    }
+    await advance(page)
+  }
+  await expectTotal(page, 5)
+  const everything = async () => JSON.stringify([
+    await record(page), await saved(page), await read(page, 'records', 'medals'), await page.evaluate(() => ({ ...localStorage })),
+  ])
+  const before = await everything()
+  const shown = await result(page).textContent()
+  for (let n = 0; n < 2; n++) {
+    await button(page, REVIEW).click()
+    await expect(result(page)).toHaveCount(0)
+    await expect(review(page).getByRole('heading')).toHaveText('間違えた問題(3問)')
+    await expect(review(page).getByRole('heading')).toBeInViewport()
+    await expectReview(page, wrong)
+    await (n ? button(page, '結果に戻る').last() : button(page, '結果に戻る').first()).click()
+    await expect(review(page)).toHaveCount(0)
+    await expect(result(page)).toHaveText(shown!)
+  }
+  expect(await everything()).toBe(before)
+  // 次のクイズには、前のクイズの間違いを持ち越さない
+  await button(page, '同じコースをもう一度').click()
+  await expect(page.locator('.quiz-progress')).toContainText('1 / 10問')
+  for (let i = 0; i < 10; i++) { await reply(page, i ? 'correct' : 'skip'); await advance(page) }
+  await expect(result(page)).toContainText(/正解数\s*9問/)
+  await expect(button(page, REVIEW)).toHaveCount(0)
+})
+
+test('小さな画面の振り返りでも、横にはみ出さない', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 })
+  await open(page)
+  await start(page, '昭和・平成', 'エンドレス')
+  for (let i = 0; i < 6; i++) { await reply(page, 'wrong'); await advance(page) }
+  await button(page, '終了して結果を見る').click()
+  for (const choice of await result(page).locator('button, a').all()) await expect(choice).toBeInViewport({ ratio: 1 })
+  await button(page, REVIEW).click()
+  await expect(review(page).getByRole('listitem')).toHaveCount(6)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
 })
 
 test('エンドレスは終了を押すまで続き、間違えても終わらず、答えていない問題は数えない', async ({ page }) => {
@@ -136,6 +203,12 @@ for (const { id, name } of GENRES) {
       expect((await reply(page, 'skip')).genre).toBe(id)
       await advance(page)
     }
+    const missed = await reply(page, 'wrong')
+    await answersSaved(page, 5)
+    const { picked } = (await saved(page))!.state.answers[4]
+    await button(page, '終了して結果を見る').click()
+    await button(page, REVIEW).click()
+    await expectReview(page, [{ number: 5, id: missed.id, picked: picked! }])
   })
 }
 

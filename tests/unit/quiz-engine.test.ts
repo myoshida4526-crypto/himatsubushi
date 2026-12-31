@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { toBank, type Bank } from '../../src/quiz/bank.ts'
-import { answer, finish, isResolved, newQuiz, next, questionOf, repair, scoreOf, type QuizState } from '../../src/games/quiz/engine.ts'
+import { answer, finish, isResolved, mistakesOf, newQuiz, next, questionOf, repair, scoreOf, type QuizState } from '../../src/games/quiz/engine.ts'
 import { GENRES } from '../../src/quiz/validate.ts'
 import { seeded } from './sudoku-helpers.ts'
 
@@ -133,4 +133,32 @@ test('検査でエラーになる問題があれば、収録しない', () => {
   expect(() => toBank([file('food', [{ ...raw('food-0001', 'verified'), answer: 'オ' }])], [])).toThrow(/food-0001/)
   expect(() => toBank([file('food', [raw('food-9001', 'verified')])], [])).toThrow(/9001/)
   expect(() => toBank([], [file('food', [raw('food-0001', 'draft')])])).toThrow(/0001/)
+})
+
+test('間違えた問題だけを、出題順に、選んだ答えと何問目かを付けて取り出す', () => {
+  const bank = bankOf(30)
+  let s = newQuiz(bank, 'mix', 10, {}, seeded(4))
+  const picks = ['正', '誤2', undefined, '誤1', '正', '正', undefined, '正', '正', '誤3']
+  for (const picked of picks) s = next(answer(s, bank, picked), bank, seeded(1))
+  expect(s.finished).toBe(true)
+  const found = mistakesOf(s, bank)
+  expect(found.map(({ number, picked }) => [number, picked])).toEqual([[2, '誤2'], [4, '誤1'], [10, '誤3']])
+  expect(found.map(({ question }) => question.id)).toEqual([1, 3, 9].map((i) => s.queue[i]))
+})
+
+test('全問正解やスキップだけのとき、間違えた問題はない', () => {
+  const bank = bankOf(30)
+  expect(mistakesOf(play(newQuiz(bank, 'food', 10, {}, seeded(1)), bank, seeded(1)), bank)).toEqual([])
+  const skipped = answer(newQuiz(bank, 'food', 10, {}, seeded(1)), bank, undefined)
+  expect(mistakesOf(skipped, bank)).toEqual([])
+})
+
+test('エンドレスで同じ問題を2回間違えたら、2回とも出し、収録をやめた問題は除く', () => {
+  const bank = bankOf(2, ['food'])
+  let s = newQuiz(bank, 'food', null, {}, seeded(1))
+  for (let n = 0; n < 4; n++) s = next(answer(s, bank, '誤1'), bank, seeded(n))
+  s = finish(s)
+  expect(mistakesOf(s, bank).map(({ number }) => number)).toEqual([1, 2, 3, 4])
+  const smaller = { ...bank, questions: bank.questions.slice(1) }
+  expect(mistakesOf(s, smaller)).toHaveLength(2)
 })

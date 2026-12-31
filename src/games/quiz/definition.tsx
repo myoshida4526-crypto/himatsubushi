@@ -3,11 +3,12 @@ import { STATE_FORMATS } from '../../games.ts'
 import type { Bank } from '../../quiz/bank.ts'
 import { GENRES } from '../../quiz/validate.ts'
 import type { Store } from '../../storage/store.ts'
-import { COURSES, newQuiz, rateOf, scoreOf, type GenreChoice, type QuizState } from './engine.ts'
+import { COURSES, mistakesOf, newQuiz, rateOf, scoreOf, type GenreChoice, type QuizState } from './engine.ts'
 import { genreName } from './load-bank.ts'
 import { historyOf } from './tally.ts'
 import { QuizBoard } from './QuizBoard.tsx'
 import { QuizMenu } from './QuizMenu.tsx'
+import { QuizReview } from './QuizReview.tsx'
 
 const CHOICES: GenreChoice[] = ['mix', ...GENRES.map(({ id }) => id)]
 
@@ -37,6 +38,11 @@ export const quizDefinition = (bank: Bank, store: Store): PuzzleDefinition<QuizS
     unsaved: '前のクイズの成績をまだ記録できていません。記録を残さずに進みますか?',
     unsavedNotice: '成績を記録できませんでした。',
     stale: '別の画面でこのクイズが進んだか、新しいクイズが始まったため、ここからの回答は記録されません。ジャンル選択に戻ると、記録済みの続きから遊べます。',
+  },
+  review: {
+    label: '間違えた問題を見返す',
+    available: (state) => mistakesOf(state, bank).length > 0,
+    View: (props) => <QuizReview {...props} bank={bank} />,
   },
   Menu: (props) => <QuizMenu {...props} bank={bank} />,
   Board: (props) => <QuizBoard {...props} bank={bank} />,

@@ -22,6 +22,8 @@ const WORDS = {
   replace: (label: string) => `途中の問題(${label})は消えます。新しく始めますか?`,
   unsaved: '前のクリアをまだ記録できていません。記録を残さずに進みますか?',
   unsavedNotice: 'クリアを記録できませんでした。',
+  unsavedReveal: '正解を表示したことを、まだ記録できていません。記録を残さずに進みますか?',
+  unsavedRevealNotice: '正解を表示したことを記録できませんでした。',
   replaced: '別の画面でデータの復元か初期化が行われたため、この問題は記録されません。「問題選択に戻る」から始め直してください。',
   stale: '別の画面で新しい問題が始まったため、この問題は記録されません。',
 }
@@ -42,6 +44,14 @@ export type PuzzleDefinition<S> = {
   replayable?: boolean
   /** 途中の操作ごとに成績を記録するゲームか。リセットを出さず、未保存の成績は確認なしに捨てない */
   scored?: boolean
+  /** 「正解を見る」を出すゲームだけが持つ。表示したらその問題は終わり、クリアには数えない */
+  answer?: { reveal: (state: S) => S; isRevealed: (state: S) => boolean }
+  /** 結果画面から開く振り返り。見るだけで、記録には触れない */
+  review?: {
+    label: string
+    available: (state: S) => boolean
+    View: (props: { state: S; onBack: () => void }) => ComponentChildren
+  }
   words?: Partial<typeof WORDS>
   /** 開始画面の選択肢を、難易度の一覧の代わりに表示する */
   Menu?: (props: { busy: boolean; choose: (variant: string) => void }) => ComponentChildren
@@ -52,7 +62,7 @@ type Phase = 'loading' | 'menu' | 'creating' | 'playing'
 type Confirm = { message: string; action: string; run: () => void }
 
 export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinition<S>; store: Store }) {
-  const { gameId, title, variants, scored, Board, Menu } = definition
+  const { gameId, title, variants, scored, Board, Menu, answer, review } = definition
   const words = { ...WORDS, ...definition.words }
   const [phase, setPhase] = useState<Phase>('loading')
   const [resumable, setResumable] = useState<Session<S>>()
@@ -60,6 +70,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   const [createFailed, setCreateFailed] = useState(false)
   const [busy, setBusy] = useState(false)
   const [confirm, setConfirm] = useState<Confirm>()
+  const [reviewing, setReviewing] = useState(false)
   const [, redraw] = useReducer<number, void>((n) => n + 1, 0)
   const session = useRef<GameSession<S> | undefined>(undefined)
   const timer = useRef(new PlayTimer())
@@ -123,13 +134,14 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     // 保存できないまま残っていた前の問題は、ここで手放す(確認済み)。控えから復活させない。
     session.current?.abandon()
     timer.current = new PlayTimer(saved.playMs)
-    session.current = new GameSession(store, saved, timer.current, definition.isCleared, started)
+    session.current = new GameSession(store, saved, timer.current, definition.isCleared, started, answer?.isRevealed)
     setLoadFailed(false)
     show(session.current)
   }
 
   function show(target: GameSession<S>) {
     onBoard.current = true
+    setReviewing(false)
     if (!target.cleared && !document.hidden) timer.current.resume()
     setPhase('playing')
     redraw()
@@ -165,8 +177,15 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     const current = session.current
     if (!current || current.cleared) return
     void current.update(state).then(() => { if (active.current) redraw() })
-    if (current.cleared) playSound('clear')
+    if (current.cleared && !current.revealed) playSound('clear')
     redraw()
+  }
+
+  /** 正解を表示して、この問題を終える */
+  function revealAnswer() {
+    if (!session.current || !answer) return
+    update(answer.reveal(session.current.state))
+    window.scrollTo(0, 0)
   }
 
   /** 保存が終わるまでの間、ボタンの二度押しを防ぐ */
@@ -177,8 +196,8 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     if (active.current) setBusy(false)
   }
 
-  const askWithoutRecord = (onAccept: () => void) => setConfirm({
-    message: words.unsaved,
+  const askWithoutRecord = (onAccept: () => void, revealed = false) => setConfirm({
+    message: revealed ? words.unsavedReveal : words.unsaved,
     action: '記録せずに進む', run: onAccept,
   })
 
@@ -201,7 +220,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
     if (kept) {
       await flush()
       if (!active.current) return
-      if (kept.unsavedClear || (scored && kept.failed)) return askWithoutRecord(() => { kept.abandon(); void start(variant) })
+      if (kept.unsavedClear || (scored && kept.failed)) return askWithoutRecord(() => { kept.abandon(); void start(variant) }, kept.revealed)
       if (!kept.failed) session.current = undefined
     }
     if (!session.current) {
@@ -224,7 +243,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
   const proceed = (current: GameSession<S>, go: () => void) => whileBusy(async () => {
     await flush()
     if (!active.current) return
-    if (current.unsavedClear) return askWithoutRecord(() => { current.abandon(); go() })
+    if (current.unsavedClear) return askWithoutRecord(() => { current.abandon(); go() }, current.revealed)
     // 復元か初期化の後は、復元した途中の問題を置き換えないよう、問題選択から選び直してもらう。
     const replaced = await store.replacedSince(current.epoch)
     if (!active.current) return
@@ -239,12 +258,16 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
 
   const current = phase === 'playing' ? session.current : undefined
   const clearCard = useRef<HTMLElement>(null)
+  const result = current?.result
+  /** この画面か別の画面で正解を表示したため、クリアに数えない */
+  const revealed = !!current?.cleared && (current.revealed || (!!result && result.status !== 'stale' && !!result.revealed))
+  const reviewed = current?.cleared && reviewing ? current : undefined
   useEffect(() => {
     // 盤面が大きいと結果が画面の外に出るため、続けて遊べる位置まで送る。
     // 記録が終わると累計の行が増えるため、そのときも送り直す。
-    if (current?.cleared) clearCard.current?.scrollIntoView({ block: 'end' })
-  }, [current?.cleared, current?.result, current?.failed])
-  const result = current?.result
+    // 正解を表示したときは、盤面を見てもらうため送らない。
+    if (current?.cleared && !current.revealed) clearCard.current?.scrollIntoView({ block: 'end' })
+  }, [current?.cleared, current?.result, current?.failed, reviewing])
   return (
     <Screen title={current ? `${title} ${labelOf(current.saved.variant)}` : title}>
       {(current ? current.failed && !current.cleared : loadFailed || kept?.unsavedClear || unfinished?.failed) && (
@@ -283,28 +306,33 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
       )}
       {phase === 'creating' && <p role="status">問題を作っています…</p>}
 
-      {current && (
+      {reviewed && review && <review.View state={reviewed.state} onBack={() => setReviewing(false)} />}
+      {current && !reviewed && (
         <>
           <Board key={current.saved.puzzleId} state={current.state} cleared={current.cleared} update={update} />
           {current.cleared ? (
-            <section ref={clearCard} class="card clear" aria-label="クリア">
-              <h2>{words.cleared}{current.saved.replay && '(再挑戦)'}</h2>
+            <section ref={clearCard} class="card clear" aria-label={revealed ? '正解の表示' : 'クリア'}>
+              <h2>{revealed ? '正解を表示しました' : words.cleared}{current.saved.replay && '(再挑戦)'}</h2>
+              {revealed && <p class="small">この問題はクリアに数えません</p>}
               <dl>
                 {definition.stats?.(current.state).map(({ label, value }) => (
                   <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
                 ))}
                 <div><dt>プレイ時間</dt><dd>{formatDuration(current.playMs)}</dd></div>
-                {!current.unsavedClear && result && result.status !== 'stale' && (
+                {!revealed && !current.unsavedClear && result && result.status !== 'stale' && (
                   <div><dt>{words.total(labelOf(current.saved.variant))}</dt><dd>{result.variantCount}{words.unit}</dd></div>
                 )}
               </dl>
               {current.unsavedClear && current.failed && (
                 <div class="notice stack" role="alert">
-                  <p>{words.unsavedNotice}</p>
+                  <p>{revealed ? words.unsavedRevealNotice : words.unsavedNotice}</p>
                   <button type="button" disabled={busy} onClick={() => void whileBusy(flush)}>もう一度保存する</button>
                 </div>
               )}
               <div class={definition.replayable ? 'stack paired' : 'stack'}>
+                {review?.available(current.state) && (
+                  <button type="button" onClick={() => setReviewing(true)}>{review.label}</button>
+                )}
                 <button
                   type="button" class="primary" disabled={busy}
                   onClick={() => void proceed(current, () => void start(current.saved.variant))}
@@ -321,7 +349,7 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
               </div>
             </section>
           ) : (
-            <div class="actions">
+            <div class={answer ? 'actions compact' : 'actions'}>
               {!scored && (
                 <button
                   type="button"
@@ -331,6 +359,17 @@ export function PuzzleGame<S>({ definition, store }: { definition: PuzzleDefinit
                   })}
                 >
                   リセット
+                </button>
+              )}
+              {answer && (
+                <button
+                  type="button"
+                  onClick={() => setConfirm({
+                    message: '正解を表示すると、この問題はクリア扱いになりません。', action: '正解を表示する',
+                    run: revealAnswer,
+                  })}
+                >
+                  正解を見る
                 </button>
               )}
               <button type="button" disabled={busy} onClick={() => void backToMenu(current)}>{words.back}</button>

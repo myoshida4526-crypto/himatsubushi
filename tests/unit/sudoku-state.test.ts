@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import {
-  enter, erase, hint, isSolved, newGame, toggleMemo, undo, type SudokuState,
+  enter, erase, hint, isRevealed, isSolved, newGame, originOf, reveal, toggleMemo, undo, type SudokuState,
 } from '../../src/games/sudoku/state.ts'
 
 const solution = [1, 2, 3, 4, 3, 4, 1, 2, 2, 1, 4, 3, 4, 3, 2, 1]
@@ -75,4 +75,21 @@ test('全マスが正しいときだけクリアになる', () => {
 test('途中経過はそのまま保存・復元できる形になっている', () => {
   const s = hint(toggleMemo(start(), 0, 2), 1)
   expect(JSON.parse(JSON.stringify(s))).toEqual(s)
+})
+
+test('正解を表示すると、自分の入力を残したまま終わり、クリアにはならない', () => {
+  const s = enter(start(), 0, 4)
+  const shown = reveal(s)
+  expect(isRevealed(s)).toBe(false)
+  expect(isRevealed(shown)).toBe(true)
+  expect(shown.values).toEqual(s.values)
+  expect(isSolved(shown)).toBe(false)
+  // 万一、すべて正しい盤面に表示済みの印が付いていても、クリアにしない
+  expect(isSolved({ ...shown, values: [...solution] })).toBe(false)
+  expect(JSON.parse(JSON.stringify(shown))).toEqual(shown)
+})
+
+test('初期配置・自力の正解・ヒント・補われた数字・訂正された数字を見分ける', () => {
+  const s = reveal(toggleMemo(hint(enter(enter(start(), 0, 1), 1, 4), 2), 3, 2))
+  expect([4, 0, 2, 3, 1].map((cell) => originOf(s, cell))).toEqual(['given', 'own', 'hinted', 'filled', 'corrected'])
 })

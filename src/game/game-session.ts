@@ -6,6 +6,7 @@ import type { PlayTimer } from './play-timer.ts'
 export class GameSession<S> {
   readonly saved: Session<S>
   state: S
+  /** クリアしたか、正解を表示して、これ以上進まない */
   cleared: boolean
   result: SaveResult | undefined
   /** 直前の保存に失敗した。flush() で再試行できる */
@@ -15,6 +16,7 @@ export class GameSession<S> {
   #store: Store
   #timer: PlayTimer
   #isCleared: (state: S) => boolean
+  #isRevealed: (state: S) => boolean
   /** 問題の開始を保存済みか */
   #started: boolean
   #requested = false
@@ -25,18 +27,24 @@ export class GameSession<S> {
 
   constructor(
     store: Store, saved: Session<S>, timer: PlayTimer, isCleared: (state: S) => boolean, started = true,
+    isRevealed: (state: S) => boolean = () => false,
   ) {
     this.#store = store
     this.#timer = timer
     this.#isCleared = isCleared
+    this.#isRevealed = isRevealed
     this.#started = started
     this.epoch = store.epoch
     this.saved = saved
     this.state = saved.state
-    this.cleared = isCleared(saved.state)
+    this.cleared = isCleared(saved.state) || isRevealed(saved.state)
   }
 
-  /** クリアしたが、まだ記録できていない */
+  /** 正解を表示して終えた。クリアには数えない */
+  get revealed() {
+    return this.#isRevealed(this.state)
+  }
+  /** クリアしたか正解を表示したが、まだ記録できていない */
   get unsavedClear() {
     return this.cleared && !this.#done
   }
@@ -47,7 +55,7 @@ export class GameSession<S> {
   update(state: S): Promise<void> {
     if (this.cleared) return this.flush()
     this.state = state
-    this.cleared = this.#isCleared(state)
+    this.cleared = this.#isCleared(state) || this.revealed
     if (this.cleared) this.#timer.pause()
     return this.flush()
   }
@@ -78,7 +86,7 @@ export class GameSession<S> {
   }
 
   #progress(): Progress<S> {
-    return { state: this.state, playMs: this.playMs, cleared: this.cleared }
+    return { state: this.state, playMs: this.playMs, cleared: this.cleared, ...(this.revealed ? { revealed: true } : {}) }
   }
 
   async #run() {

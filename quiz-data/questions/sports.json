@@ -3704,7 +3704,7 @@
     },
     {
       "id": "sports-0186",
-      "question": "1976年モントリオール五輪で、五輪体操競技史上初の10点満点を記録した選手は？",
+      "question": "1976年モントリオール五輪の体操競技で、10点満点を7回記録した女子選手は？",
       "choices": [
         "ナディア・コマネチ",
         "オルガ・コルブト",
@@ -3712,13 +3712,17 @@
         "ラリサ・ラチニナ"
       ],
       "answer": "ナディア・コマネチ",
-      "explanation": "コマネチはルーマニアの体操選手です。",
+      "explanation": "コマネチはルーマニアの体操選手で、この大会で7回の10点満点を記録しました。",
       "status": "verified",
       "verifiedAt": "2026-12-31",
       "sources": [
         {
           "title": "JOC 体操競技",
           "url": "https://www.joc.or.jp/sports/gymnastics_artistic/"
+        },
+        {
+          "title": "国際体操連盟(FIG) 体操競技の名選手(英語)",
+          "url": "https://www.gymnastics.sport/site/athletes/atg_view.php?discipline=3"
         }
       ]
     },

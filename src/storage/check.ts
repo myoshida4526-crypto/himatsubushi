@@ -45,6 +45,7 @@ function isSudoku(s: Loose) {
     && isList(s.memos, isMemo, cells) && isList(s.hinted, isBoolean, cells)
     && isList(s.history, (h): h is Loose => isObject(h) && isInt(h.cell, 0, cells - 1) && !givens[h.cell]
       && isDigit(h.value) && isMemo(h.memo) && isBoolean(h.hinted))
+    && (s.revealed === undefined || isBoolean(s.revealed))
 }
 
 function isParking(s: Loose) {
@@ -111,7 +112,7 @@ const STATES: Record<GameId, (s: Loose) => boolean> = { sudoku: isSudoku, parkin
 
 export function isSession(gameId: GameId, v: unknown) {
   if (!isObject(v) || v.gameId !== gameId || typeof v.puzzleId !== 'string' || !v.puzzleId || !VARIANTS[gameId].includes(v.variant as string)
-    || !isTime(v.playMs) || !isBoolean(v.cleared) || !(v.replay === undefined || isBoolean(v.replay))
+    || !isTime(v.playMs) || !isBoolean(v.cleared) || !(v.replay === undefined || isBoolean(v.replay)) || !(v.revealed === undefined || isBoolean(v.revealed))
     || !isInt(v.formatVersion, 1, STATE_FORMATS[gameId])) return false
   // 古い形の途中経過は再開の対象にならないため、中身は確かめない。
   if (v.formatVersion < STATE_FORMATS[gameId]) return true

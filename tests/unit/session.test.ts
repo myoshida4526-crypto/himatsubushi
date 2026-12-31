@@ -197,3 +197,62 @@ test('前の問題の控えや壊れた控えは、今の問題に影響しな�
   local.set('himatsubushi:stash:sudoku', '{')
   await expect(recoverStash(store, 'sudoku')).resolves.toBeUndefined()
 })
+
+/** 10以上を「正解を表示した」とみなす */
+const REVEALED = 10
+async function setupReveal(name: string) {
+  let now = 0
+  const store = new Store(name)
+  const saved = await store.start({ gameId: 'sudoku', puzzleId: 'p', formatVersion: 1, variant: 'v', initial: 0 })
+  const timer = new PlayTimer(0, () => now)
+  const open = (from = saved) => new GameSession<number>(store, from, timer, (s) => s >= 3 && s < REVEALED, true, (s) => s >= REVEALED)
+  timer.resume()
+  return { store, open, session: open(), advance: (ms: number) => { now += ms } }
+}
+
+test('正解を表示すると終わるが、クリアにもメダルにも数えず、遊んだ時間だけ加える', async () => {
+  const { store, session, advance } = await setupReveal('r1')
+  let awards = 0
+  store.onAward = () => { awards++ }
+  advance(30)
+  await session.update(REVEALED)
+  expect(session).toMatchObject({ cleared: true, revealed: true, unsavedClear: false })
+  await session.update(3)
+  await session.flush()
+  expect(session.state).toBe(REVEALED)
+  expect(await store.session('sudoku')).toMatchObject({ state: REVEALED, cleared: true, revealed: true })
+  expect(await store.record('sudoku')).toEqual({ count: 0, byVariant: {}, playMs: 30 })
+  expect(await store.medals()).toEqual({})
+  expect(awards).toBe(0)
+})
+
+test('正解の表示を保存できずに閉じても、次に開いたときクリアとして数えない', async () => {
+  const { store, session } = await setupReveal('r2')
+  const real = store.save
+  store.save = failing
+  await session.update(REVEALED)
+  expect(session.unsavedClear).toBe(true)
+  store.save = real
+  await recoverStash(store, 'sudoku')
+  await recoverStash(store, 'sudoku')
+  expect(await store.session('sudoku')).toMatchObject({ cleared: true, revealed: true })
+  expect((await store.record('sudoku')).count).toBe(0)
+})
+
+test('別の画面で正解を表示した問題は、もう一方の画面で解いてもクリアに数えない', async () => {
+  const { store, session, open } = await setupReveal('r3')
+  const other = open()
+  await session.update(REVEALED)
+  await other.update(3)
+  expect(other.result).toMatchObject({ status: 'already-cleared', revealed: true })
+  expect((await store.record('sudoku')).count).toBe(0)
+})
+
+test('クリアを数えた後に、別の画面で正解を表示しても、数は変わらない', async () => {
+  const { store, session, open } = await setupReveal('r4')
+  const other = open()
+  await session.update(3)
+  await other.update(REVEALED)
+  expect((await store.record('sudoku')).count).toBe(1)
+  expect(await store.session('sudoku')).not.toHaveProperty('revealed')
+})

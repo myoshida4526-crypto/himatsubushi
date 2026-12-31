@@ -16,6 +16,8 @@ export type Session<S> = {
   cleared: boolean
   /** 一度クリアした問題への再挑戦。プレイ時間だけを累計に加え、クリア数には数えない */
   replay?: boolean
+  /** 正解を表示して終えた。cleared も true になるが、クリア数には数えない */
+  revealed?: boolean
 }
 export type NewSession<S> = Pick<Session<S>, 'gameId' | 'puzzleId' | 'formatVersion' | 'variant' | 'initial' | 'replay'>
 
@@ -28,12 +30,18 @@ export type GameRecord = {
   quiz?: QuizRecord
 }
 
-/** ある時点の状態と、その問題を始めてからの合計プレイ時間 */
-export type Progress<S> = { state: S; playMs: number; cleared: boolean }
+/**
+ * ある時点の状態と、その問題を始めてからの合計プレイ時間。
+ * cleared は、これ以上進まないこと。revealed が付いていれば、クリアではなく正解の表示で終わっている。
+ */
+export type Progress<S> = { state: S; playMs: number; cleared: boolean; revealed?: boolean }
 
 export type SaveResult =
-  /** variantCount は遊んだ難易度の累計クリア数。クイズは正式な問題の累計正解数 */
-  | { status: 'saved' | 'already-cleared'; playMs: number; variantCount: number }
+  /**
+   * variantCount は遊んだ難易度の累計クリア数。クイズは正式な問題の累計正解数。
+   * revealed は、正解の表示で終わった問題として保存されていること。
+   */
+  | { status: 'saved' | 'already-cleared'; playMs: number; variantCount: number; revealed?: true }
   /** 別のタブなどで新しい問題が始まっていた、または先へ進んでいた。replaced は、復元か初期化が行われていたとき */
   | { status: 'stale'; replaced?: true }
 
@@ -266,7 +274,7 @@ export class Store {
 
   /**
    * 途中経過と累計を同時に更新する。クリア数は、保存済みの問題が未クリアのときだけ増やすため、
-   * 再起動・再送・複数タブがあっても二重に数えない。再挑戦のクリアは数えない。
+   * 再起動・再送・複数タブがあっても二重に数えない。再挑戦のクリアと、正解を表示した問題は数えない。
    * クイズは、保存済みの内容の続きだけを受け付け、増えた回答だけを成績と出題履歴に加える。
    * 到達点に達したら、同じ処理単位でメダルも付ける。
    */
@@ -288,9 +296,10 @@ export class Store {
         session.state = progress.state
         session.playMs += addedMs
         session.cleared = progress.cleared
+        if (progress.revealed) session.revealed = true
         if (quiz) tally(record, quiz.before, quiz.after, addedMs)
         else record.playMs += addedMs
-        if (!quiz && progress.cleared && !session.replay) {
+        if (!quiz && progress.cleared && !session.replay && !session.revealed) {
           record.count += 1
           record.byVariant[session.variant] = (record.byVariant[session.variant] ?? 0) + 1
         }
@@ -298,7 +307,10 @@ export class Store {
         records.put(record, gameId)
         if (record.count > countBefore) award = await this.#award(records, gameId, countBefore, record.count)
       }
-      return { status, playMs: session.playMs, variantCount: quiz ? record.count : record.byVariant[session.variant] ?? 0 }
+      return {
+        status, playMs: session.playMs, variantCount: quiz ? record.count : record.byVariant[session.variant] ?? 0,
+        ...(session.revealed ? { revealed: true } : {}),
+      }
     })
     if (award) this.onAward?.(award)
     return result
