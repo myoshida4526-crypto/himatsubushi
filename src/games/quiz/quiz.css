@@ -49,6 +49,7 @@
 .quiz-review .card dl > div { justify-content: flex-start; padding: 6px 10px; border-left: 4px solid; }
 .quiz-review .card dl > div + div { margin-top: 6px; }
 .quiz-review dt { flex: none; width: 7.5em; font-size: 0.85rem; }
-.quiz-review dd { white-space: normal; }
+/* 共通の .card dd(折り返さない)より優先する */
+.quiz-review .card dd { min-width: 0; white-space: normal; }
 .quiz-review .miss { color: var(--danger); }
 .quiz-review .right { color: var(--hinted); }

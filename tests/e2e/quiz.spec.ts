@@ -49,6 +49,18 @@ async function current(page: Page) {
   const id = await question(page).getAttribute('data-question')
   return bank.questions.find((q) => q.id === id)!
 }
+/** 指定した問題を、出題済みにしておく */
+async function markShown(page: Page, ids: string[]) {
+  await page.evaluate(async (seen) => {
+    const db = await new Promise<IDBDatabase>((ok) => { const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result) })
+    const tx = db.transaction('records', 'readwrite')
+    const history = Object.fromEntries(seen.map((id) => [id, { shown: 1, last: 'correct', at: 1 }]))
+    const samples = { correct: {}, answered: {}, history, playMs: 0 }
+    tx.objectStore('records').put({ count: 0, byVariant: {}, playMs: 0, quiz: { answered: {}, history, samples } }, 'quiz')
+    await new Promise((ok) => { tx.oncomplete = ok })
+    db.close()
+  }, ids)
+}
 const review = (page: Page) => page.getByRole('region', { name: '間違えた問題' })
 const REVIEW = '間違えた問題を見返す'
 /** 振り返りの1問ずつの内容が、間違えた順に合っているか */
@@ -169,13 +181,23 @@ test('間違えた問題だけを出題順に見返せて、結果に戻れ、�
   await expect(button(page, REVIEW)).toHaveCount(0)
 })
 
-test('小さな画面の振り返りでも、横にはみ出さない', async ({ page }) => {
+test('小さな画面の振り返りでも、最も長い選択肢が折り返され、横にはみ出さない', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 })
   await open(page)
-  await start(page, '昭和・平成', 'エンドレス')
-  for (let i = 0; i < 6; i++) { await reply(page, 'wrong'); await advance(page) }
+  await expect(button(page, '10問')).toBeVisible()
+  // 間違いの選択肢が長い6問だけを未出題にして、必ず出す
+  const longest = (q: (typeof bank.questions)[number]) => q.choices.filter((c) => c !== q.answer).sort((a, b) => b.length - a.length)[0]
+  const top = [...bank.questions].sort((a, b) => longest(b).length - longest(a).length).slice(0, 6)
+  await markShown(page, bank.questions.filter((q) => !top.includes(q)).map(({ id }) => id))
+  await start(page, 'ジャンル混合', 'エンドレス')
+  for (let i = 0; i < 6; i++) {
+    const q = await current(page)
+    expect(top).toContain(q)
+    await choice(page, longest(q)).click()
+    await advance(page)
+  }
   await button(page, '終了して結果を見る').click()
-  for (const choice of await result(page).locator('button, a').all()) await expect(choice).toBeInViewport({ ratio: 1 })
+  for (const item of await result(page).locator('button, a').all()) await expect(item).toBeInViewport({ ratio: 1 })
   await button(page, REVIEW).click()
   await expect(review(page).getByRole('listitem')).toHaveCount(6)
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
@@ -218,15 +240,7 @@ test('出題済みの問題を避け、残りを先に出す', async ({ page }) 
   const ids = bank.questions.filter((q) => q.genre === 'science').map((q) => q.id)
   const left = ids.slice(-3)
   // 残り3問になるまで出題済みにしておく
-  await page.evaluate(async (seen) => {
-    const db = await new Promise<IDBDatabase>((ok) => { const r = indexedDB.open('himatsubushi'); r.onsuccess = () => ok(r.result) })
-    const tx = db.transaction('records', 'readwrite')
-    const history = Object.fromEntries(seen.map((id) => [id, { shown: 1, last: 'correct', at: 1 }]))
-    const samples = { correct: {}, answered: {}, history, playMs: 0 }
-    tx.objectStore('records').put({ count: 0, byVariant: {}, playMs: 0, quiz: { answered: {}, history, samples } }, 'quiz')
-    await new Promise((ok) => { tx.oncomplete = ok })
-    db.close()
-  }, ids.slice(0, -3))
+  await markShown(page, ids.slice(0, -3))
   await start(page, '科学・自然', '10問')
   const asked: string[] = []
   for (let i = 0; i < 4; i++) { asked.push((await reply(page, 'correct')).id); await advance(page) }
